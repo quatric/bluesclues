@@ -85,3 +85,4 @@ nav.actions,div.actions{justify-content:space-between}
 @media(max-width:36rem){.bar>div{position:relative}.bar .brand{flex-basis:100%;padding-right:3rem}.bar button{position:absolute;right:0;top:.85rem}}
 .facts dt{white-space:nowrap}
 .wall{display:flex;flex-wrap:wrap;gap:.8rem;margin:0 0 .5rem}.wall img{width:min(11rem,44%);height:auto;align-self:center}
+.cols .details{grid-column:1/-1}
