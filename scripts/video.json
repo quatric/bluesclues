@@ -331,5 +331,40 @@
    ],
    "cut": "ink"
   }
+ },
+ "you-welcome-to-blues-bistro": {
+  "clue1": {
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E06_Welcome to Blue's Bistro.mp4",
+   "time": 376.376,
+   "box": [
+    285,
+    105,
+    615,
+    450
+   ],
+   "cut": "outline"
+  },
+  "clue2": {
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E06_Welcome to Blue's Bistro.mp4",
+   "time": 1113.112,
+   "box": [
+    870,
+    15,
+    1125,
+    270
+   ],
+   "cut": "outline"
+  },
+  "clue3": {
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E06_Welcome to Blue's Bistro.mp4",
+   "time": 1113.112,
+   "box": [
+    1380,
+    105,
+    1665,
+    375
+   ],
+   "cut": "outline"
+  }
  }
 }

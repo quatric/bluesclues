@@ -7111,25 +7111,25 @@
  "you-welcome-to-blues-bistro": {
   "clues": [
    {
-    "src": "/art/you-welcome-to-blues-bistro/clue1.webp",
-    "w": 167,
-    "h": 264,
-    "color": false,
-    "file": "Welcome to Blue's Bistro Wrong Answer.png"
+    "src": "/art/you-welcome-to-blues-bistro/clue1-video.webp",
+    "w": 286,
+    "h": 312,
+    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E06_Welcome to Blue's Bistro.mp4",
+    "color": true
    },
    {
-    "src": "/art/you-welcome-to-blues-bistro/clue2.webp",
-    "w": 255,
-    "h": 264,
-    "color": false,
-    "file": "Welcome to Blue's Bistro Wrong Answer.png"
+    "src": "/art/you-welcome-to-blues-bistro/clue2-video.webp",
+    "w": 205,
+    "h": 205,
+    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E06_Welcome to Blue's Bistro.mp4",
+    "color": true
    },
    {
-    "src": "/art/you-welcome-to-blues-bistro/clue3.webp",
-    "w": 168,
-    "h": 137,
-    "color": false,
-    "file": "Welcome to Blue's Bistro Wrong Answer.png"
+    "src": "/art/you-welcome-to-blues-bistro/clue3-video.webp",
+    "w": 237,
+    "h": 227,
+    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E06_Welcome to Blue's Bistro.mp4",
+    "color": true
    }
   ],
   "answer": {

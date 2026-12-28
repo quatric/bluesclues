@@ -30,7 +30,23 @@ def frame(base, cut, out):
         return img.crop(img.getbbox())
     if mode == 'drawing':
         return lift(img, cut.get('speck'))
+    if mode == 'outline':
+        return outline(img)
     return scribble(img) if mode == 'scribble' else img
+
+
+def outline(img):
+    """Keep the one shape closed by a black or red line, with everything inside it."""
+    a = np.array(img)
+    r, g, b = (a[..., i].astype(int) for i in range(3))
+    ink = ((r + g + b) < 300) | ((r - g > 105) & (r - b > 90))
+    shape = ndimage.binary_fill_holes(ndimage.binary_closing(np.pad(ink, 6), iterations=3))[6:-6, 6:-6]
+    shape = ndimage.binary_opening(shape, iterations=3)  # crumbs of wall stripe
+    labels, n = ndimage.label(shape)
+    shape = labels == 1 + np.argmax(ndimage.sum(shape, labels, range(1, n + 1)))
+    a[..., 3] = np.where(shape, 255, 0)
+    img = Image.fromarray(a)
+    return img.crop(img.getbbox())
 
 
 def scribble(img):
