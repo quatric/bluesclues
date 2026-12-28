@@ -364,7 +364,8 @@ def main():
     with concurrent.futures.ThreadPoolExecutor(4) as pool:
         for slug, out in pool.map(build, todo):
             art[slug] = out
-    target.write_text(json.dumps(dict(sorted(art.items())), indent=1) + '\n')
+    from video import lay_over
+    target.write_text(json.dumps(dict(sorted(lay_over(art).items())), indent=1) + '\n')
     n = [c for v in art.values() for c in v['clues'] if c]
     print(f"{len(n)} clues ({sum(c['color'] for c in n)} color), {sum('answer' in v for v in art.values())} answers, "
           f"{sum('map' in v for v in art.values())} maps")

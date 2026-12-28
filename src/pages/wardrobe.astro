@@ -2,12 +2,12 @@
 import Base from '../layouts/Base.astro';
 import Shirt from '../components/Shirt.astro';
 import { episodes, shirts } from '../lib/data';
-const hosts = ['Steve', 'Joe', 'Josh'].map((host) => ({ host, list: episodes.filter((e) => e.host === host && e.shirt) }));
+const hosts = ['Joe'].map((host) => ({ host, list: episodes.filter((e) => e.host === host && e.shirt) }));
 const tally = (values: string[]) => Object.entries(values.reduce<Record<string, number>>((m, v) => ((m[v] = (m[v] ?? 0) + 1), m), {})).sort((a, b) => b[1] - a[1]);
 ---
-<Base title="Shirt colors by episode | Blue's Clues Index" description="Which color shirt Steve, Joe and Josh wear, episode by episode.">
-<div class="card title"><h1>Shirts</h1><p>What each host wears, episode by episode. A missing shirt hasn't been recorded.</p></div>
-{hosts.map(({ host, list }) => <details class="card" open={host === 'Joe'}><summary>{host}</summary>
+<Base title="Joe's shirt colors by episode | Blue's Clues Index" description="Which color shirt Joe wears, episode by episode.">
+<div class="card title"><h1>Joe's shirts</h1><p>What Joe wears, episode by episode. A missing shirt hasn't been recorded.</p></div>
+{hosts.map(({ host, list }) => <details class="card" open><summary>{host}</summary>
 <p>{tally(list.flatMap(shirts)).map(([c, n]) => <span class="swatch"><Shirt color={c} />{n}</span>)}</p>
 <div class="scrolltable"><table class="wardrobe"><thead><tr><th>Episode</th><th>Shirt</th></tr></thead><tbody>{list.map((e) => <tr><td><a href={`/episode/${e.slug}/`}>{e.title}</a></td><td>{shirts(e).map((c) => <span class="swatch"><Shirt color={c} />{c}</span>)}</td></tr>)}</tbody></table></div></details>)}
 </Base>

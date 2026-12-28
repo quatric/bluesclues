@@ -1,0 +1,31 @@
+{
+ "you-blues-storytime-with-camila": {
+  "clue1": {
+   "src": "/art/you-blues-storytime-with-camila/clue1-video.webp",
+   "w": 483,
+   "h": 279,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E14_Blue's Storytime with Camila.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blues-storytime-with-camila/clue2-video.webp",
+   "w": 495,
+   "h": 281,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E14_Blue's Storytime with Camila.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blues-storytime-with-camila/clue3-video.webp",
+   "w": 488,
+   "h": 281,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E14_Blue's Storytime with Camila.mp4",
+   "color": true
+  },
+  "answer": {
+   "src": "/art/you-blues-storytime-with-camila/answer-video.webp",
+   "w": 390,
+   "h": 337,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E14_Blue's Storytime with Camila.mp4"
+  }
+ }
+}

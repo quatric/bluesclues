@@ -1,0 +1,74 @@
+{
+ "you-blues-storytime-with-camila": {
+  "clue1": {
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E14_Blue's Storytime with Camila.mp4",
+   "time": 1061.06,
+   "box": [
+    117,
+    139,
+    600,
+    418
+   ]
+  },
+  "clue2": {
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E14_Blue's Storytime with Camila.mp4",
+   "time": 1069.068,
+   "box": [
+    710,
+    52,
+    1205,
+    333
+   ]
+  },
+  "clue3": {
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E14_Blue's Storytime with Camila.mp4",
+   "time": 1069.068,
+   "box": [
+    1317,
+    146,
+    1805,
+    427
+   ]
+  },
+  "answer": {
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E14_Blue's Storytime with Camila.mp4",
+   "time": 1093.092,
+   "box": [
+    1400,
+    175,
+    1790,
+    512
+   ],
+   "polygon": [
+    [
+     1502,
+     196
+    ],
+    [
+     1766,
+     180
+    ],
+    [
+     1786,
+     219
+    ],
+    [
+     1705,
+     505
+    ],
+    [
+     1430,
+     508
+    ],
+    [
+     1408,
+     490
+    ],
+    [
+     1411,
+     452
+    ]
+   ]
+  }
+ }
+}
