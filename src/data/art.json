@@ -593,8 +593,8 @@
    },
    {
     "src": "/art/blues-backyard-ballgame-bonanza/clue2.webp",
-    "w": 425,
-    "h": 434,
+    "w": 431,
+    "h": 441,
     "color": false,
     "file": "Plastic Bottles.png"
    },
@@ -1917,13 +1917,13 @@
    {
     "src": "/art/joe-gets-a-clue/clue1.webp",
     "w": 460,
-    "h": 326,
+    "h": 324,
     "color": false,
     "file": "Screen Shot 2015-11-03 at 7.04.04 PM.png"
    },
    {
     "src": "/art/joe-gets-a-clue/clue2.webp",
-    "w": 398,
+    "w": 265,
     "h": 460,
     "color": false,
     "file": "Screen Shot 2015-11-03 at 7.04.33 PM.png"
@@ -1931,7 +1931,7 @@
    {
     "src": "/art/joe-gets-a-clue/clue3.webp",
     "w": 460,
-    "h": 275,
+    "h": 273,
     "color": false,
     "file": "Screen Shot 2015-11-03 at 7.04.54 PM.png"
    }
@@ -1966,14 +1966,14 @@
   "clues": [
    {
     "src": "/art/joes-first-day/clue1.webp",
-    "w": 403,
-    "h": 456,
+    "w": 408,
+    "h": 460,
     "color": false,
     "file": "Screen Shot 2015-11-03 at 7.02.14 PM.png"
    },
    {
     "src": "/art/joes-first-day/clue2.webp",
-    "w": 221,
+    "w": 216,
     "h": 460,
     "color": false,
     "file": "Screen Shot 2015-11-03 at 7.02.50 PM.png"
@@ -2325,14 +2325,14 @@
   "clues": [
    {
     "src": "/art/making-changes/clue1.webp",
-    "w": 199,
-    "h": 162,
+    "w": 208,
+    "h": 168,
     "color": false,
     "file": "5F2A279E-9827-480A-9FCE-7F0E33507757.jpeg"
    },
    {
     "src": "/art/making-changes/clue2.webp",
-    "w": 231,
+    "w": 288,
     "h": 460,
     "color": false,
     "file": "Powder.png"
@@ -3336,22 +3336,22 @@
   "clues": [
    {
     "src": "/art/steve-goes-to-college/clue1.webp",
-    "w": 365,
-    "h": 396,
+    "w": 371,
+    "h": 402,
     "color": false,
     "file": "Numbers.PNG"
    },
    {
     "src": "/art/steve-goes-to-college/clue2.webp",
-    "w": 395,
-    "h": 336,
+    "w": 401,
+    "h": 342,
     "color": false,
     "file": "Buttons.PNG"
    },
    {
     "src": "/art/steve-goes-to-college/clue3.webp",
-    "w": 298,
-    "h": 250,
+    "w": 305,
+    "h": 254,
     "color": false,
     "file": "Ringing Sound.PNG"
    }
@@ -4459,8 +4459,8 @@
    },
    {
     "src": "/art/whats-inside/clue2.webp",
-    "w": 404,
-    "h": 407,
+    "w": 412,
+    "h": 414,
     "color": false,
     "file": "Open.png"
    },
@@ -4490,7 +4490,7 @@
    },
    {
     "src": "/art/whats-new-blue/clue2.webp",
-    "w": 401,
+    "w": 404,
     "h": 460,
     "color": false,
     "file": "870BFC1C-CBD1-4441-969E-2E60F2ABF3BE.jpg"
@@ -4620,8 +4620,8 @@
    },
    {
     "src": "/art/you-123s-with-blue/clue2.webp",
-    "w": 336,
-    "h": 428,
+    "w": 344,
+    "h": 437,
     "color": false,
     "file": "Cup - Blue’s Clues & You.jpeg"
    },
@@ -4725,7 +4725,7 @@
   "clues": [
    {
     "src": "/art/you-abcs-with-blue/clue1.webp",
-    "w": 341,
+    "w": 343,
     "h": 460,
     "color": false,
     "file": "Moon - Blue’s Clues & You.jpeg"
@@ -4733,14 +4733,14 @@
    {
     "src": "/art/you-abcs-with-blue/clue2.webp",
     "w": 460,
-    "h": 406,
+    "h": 408,
     "color": false,
     "file": "Cow - Blue’s Clues & You.jpeg"
    },
    {
     "src": "/art/you-abcs-with-blue/clue3.webp",
-    "w": 364,
-    "h": 206,
+    "w": 372,
+    "h": 213,
     "color": false,
     "file": "The Word Jump - Blue’s Clues & You.jpeg"
    }
@@ -4800,21 +4800,21 @@
   "clues": [
    {
     "src": "/art/you-blue-goes-green/clue1.webp",
-    "w": 392,
+    "w": 393,
     "h": 460,
     "color": false,
     "file": "Food (Blue Goes Green).png"
    },
    {
     "src": "/art/you-blue-goes-green/clue2.webp",
-    "w": 356,
-    "h": 406,
+    "w": 364,
+    "h": 413,
     "color": false,
     "file": "Wheels (Blue Goes Green).png"
    },
    {
     "src": "/art/you-blue-goes-green/clue3.webp",
-    "w": 348,
+    "w": 351,
     "h": 460,
     "color": false,
     "file": "Mr. Salt (Blue Goes Green).png"
@@ -4937,21 +4937,21 @@
   "clues": [
    {
     "src": "/art/you-blues-big-backyard-carnival/clue1.webp",
-    "w": 388,
-    "h": 205,
+    "w": 396,
+    "h": 212,
     "color": false,
     "file": "Rolling Backyard Carnival.png"
    },
    {
     "src": "/art/you-blues-big-backyard-carnival/clue2.webp",
-    "w": 307,
-    "h": 320,
+    "w": 314,
+    "h": 328,
     "color": false,
     "file": "Ball (Backyard Carnival).png"
    },
    {
     "src": "/art/you-blues-big-backyard-carnival/clue3.webp",
-    "w": 317,
+    "w": 320,
     "h": 460,
     "color": false,
     "file": "Paprika and Cinnamon Clue.png"
@@ -4986,25 +4986,25 @@
  "you-blues-big-beat-band": {
   "clues": [
    {
-    "src": "/art/you-blues-big-beat-band/clue1.webp",
-    "w": 460,
-    "h": 327,
-    "color": false,
-    "file": "Blue's Big Beat Band first clue.jpg"
+    "src": "/art/you-blues-big-beat-band/clue1-video.webp",
+    "w": 246,
+    "h": 229,
+    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E01_Blue's Big Beat Band.mp4",
+    "color": true
    },
    {
-    "src": "/art/you-blues-big-beat-band/clue2.webp",
-    "w": 71,
-    "h": 81,
-    "color": false,
-    "file": "Hula hoop.jpg"
+    "src": "/art/you-blues-big-beat-band/clue2-video.webp",
+    "w": 303,
+    "h": 282,
+    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E01_Blue's Big Beat Band.mp4",
+    "color": true
    },
    {
-    "src": "/art/you-blues-big-beat-band/clue3.webp",
-    "w": 460,
-    "h": 327,
-    "color": false,
-    "file": "Blue's Big Beat Band first clue.jpg"
+    "src": "/art/you-blues-big-beat-band/clue3-video.webp",
+    "w": 275,
+    "h": 260,
+    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E01_Blue's Big Beat Band.mp4",
+    "color": true
    }
   ]
  },
@@ -5559,22 +5559,22 @@
   "clues": [
    {
     "src": "/art/you-camp-clue-hits-the-trail/clue1.webp",
-    "w": 460,
-    "h": 333,
+    "w": 401,
+    "h": 375,
     "color": false,
     "file": "Rocks (Camp Clue).png"
    },
    {
     "src": "/art/you-camp-clue-hits-the-trail/clue2.webp",
-    "w": 368,
-    "h": 389,
+    "w": 376,
+    "h": 396,
     "color": false,
     "file": "Triangle (Camp Clue).png"
    },
    {
     "src": "/art/you-camp-clue-hits-the-trail/clue3.webp",
-    "w": 460,
-    "h": 450,
+    "w": 286,
+    "h": 460,
     "color": false,
     "file": "Top (Camp Clue).png"
    }
@@ -5876,22 +5876,22 @@
   "clues": [
    {
     "src": "/art/you-hotel-blue/clue1.webp",
-    "w": 422,
-    "h": 382,
+    "w": 384,
+    "h": 377,
     "color": false,
     "file": "Soft Clue.jpeg"
    },
    {
     "src": "/art/you-hotel-blue/clue2.webp",
-    "w": 460,
-    "h": 403,
+    "w": 437,
+    "h": 426,
     "color": false,
     "file": "Squeeze Clue.jpeg"
    },
    {
     "src": "/art/you-hotel-blue/clue3.webp",
-    "w": 414,
-    "h": 431,
+    "w": 423,
+    "h": 439,
     "color": false,
     "file": "Animal Clue.jpeg"
    }
@@ -6249,21 +6249,21 @@
   "clues": [
    {
     "src": "/art/you-meet-josh/clue1.webp",
-    "w": 416,
-    "h": 433,
+    "w": 424,
+    "h": 441,
     "color": false,
     "file": "Meet Josh! Cup Clue Drawing.png"
    },
    {
     "src": "/art/you-meet-josh/clue2.webp",
     "w": 460,
-    "h": 291,
+    "h": 393,
     "color": false,
     "file": "Meet Josh! Straw Clue Drawing.png"
    },
    {
     "src": "/art/you-meet-josh/clue3.webp",
-    "w": 329,
+    "w": 333,
     "h": 460,
     "color": false,
     "file": "Meet Josh! Cow Clue Drawing.png"
@@ -6722,21 +6722,21 @@
    {
     "src": "/art/you-song-time-with-blue/clue1.webp",
     "w": 460,
-    "h": 236,
+    "h": 240,
     "color": false,
     "file": "Duck - Blue’s Clues & You.jpeg"
    },
    {
     "src": "/art/you-song-time-with-blue/clue2.webp",
-    "w": 414,
-    "h": 347,
+    "w": 425,
+    "h": 355,
     "color": false,
     "file": "Barn - Blue’s Clues & You.jpeg"
    },
    {
     "src": "/art/you-song-time-with-blue/clue3.webp",
-    "w": 439,
-    "h": 460,
+    "w": 447,
+    "h": 255,
     "color": false,
     "file": "Tune - Blue’s Clues & You.jpeg"
    }
@@ -7143,21 +7143,21 @@
   "clues": [
    {
     "src": "/art/you-welcome-to-camp-clue/clue1.webp",
-    "w": 456,
-    "h": 419,
+    "w": 451,
+    "h": 377,
     "color": false,
     "file": "Robin (Camp Clue).png"
    },
    {
     "src": "/art/you-welcome-to-camp-clue/clue2.webp",
-    "w": 460,
-    "h": 364,
+    "w": 389,
+    "h": 373,
     "color": false,
     "file": "Binoculars (Camp Clue).png"
    },
    {
     "src": "/art/you-welcome-to-camp-clue/clue3.webp",
-    "w": 379,
+    "w": 380,
     "h": 460,
     "color": false,
     "file": "Sticks (Camp Clue).png"

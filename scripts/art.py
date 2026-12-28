@@ -187,9 +187,32 @@ def notebook(img):
     share = ink.sum() / max(inner.sum(), 1)
     if not 0.008 < share < 0.4:
         return None
-    out = a.copy()
-    out[..., 3] = 0
-    out[..., 3][ink] = (np.clip((d[ink] - 40) / 60, 0.35, 1) * 255).astype(np.uint8)
+    # White-filled drawings keep their own colors; only bare crayon strokes are redrawn solid.
+    if (a[ink][:, :3].astype(float).mean(-1) > 200).mean() > 0.08:
+        out = a.copy()
+        out[..., 3] = 0
+        out[..., 3][ink] = (np.clip((d[ink] - 40) / 60, 0.35, 1) * 255).astype(np.uint8)
+        return trim(out)
+    return solid_strokes(a, d, ink)
+
+
+def solid_strokes(a, d, ink):
+    """Crayon on yellow paper comes out thin and pale, so fill the grain in and thicken it."""
+    # Take the fainter pixels that touch the strokes, then close the gaps left by the paper grain.
+    soft = ndimage.binary_dilation(ink, iterations=3, mask=d > 30)
+    mask = ndimage.binary_closing(np.pad(soft, 6), iterations=2)[6:-6, 6:-6]
+    mask = ndimage.binary_dilation(mask, iterations=max(1, round(max(a.shape[:2]) / 700)))
+    # Thickening also fattens stray flecks of paper, so drop anything tiny beside the drawing.
+    labels, n = ndimage.label(mask, structure=np.ones((3, 3)))
+    sizes = ndimage.sum_labels(mask, labels, np.arange(1, n + 1))
+    mask = np.isin(labels, 1 + np.flatnonzero(sizes > sizes.max() * 0.03))
+    color = np.median(a[ink][:, :3].astype(float), axis=0)
+    r, g, b = color
+    # Black crayon reads as gold or brown here. The show redraws it in black, so do the same.
+    color = np.array((35, 28, 30)) if r >= g >= b else color * 0.8
+    out = np.zeros_like(a)
+    out[..., :3] = color.astype(np.uint8)
+    out[..., 3] = (ndimage.uniform_filter(mask.astype(float), 3) * 255).astype(np.uint8)
     return trim(out)
 
 

@@ -296,5 +296,40 @@
    ],
    "cut": "ink"
   }
+ },
+ "you-blues-big-beat-band": {
+  "clue1": {
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E01_Blue's Big Beat Band.mp4",
+   "time": 1123.122,
+   "box": [
+    250,
+    120,
+    540,
+    385
+   ],
+   "cut": "drawing"
+  },
+  "clue2": {
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E01_Blue's Big Beat Band.mp4",
+   "time": 1123.122,
+   "box": [
+    775,
+    15,
+    1115,
+    320
+   ],
+   "cut": "drawing"
+  },
+  "clue3": {
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E01_Blue's Big Beat Band.mp4",
+   "time": 1123.122,
+   "box": [
+    1340,
+    115,
+    1660,
+    410
+   ],
+   "cut": "ink"
+  }
  }
 }

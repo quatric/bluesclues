@@ -176,5 +176,28 @@
    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E17_Bluestock.mp4",
    "color": true
   }
+ },
+ "you-blues-big-beat-band": {
+  "clue1": {
+   "src": "/art/you-blues-big-beat-band/clue1-video.webp",
+   "w": 246,
+   "h": 229,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E01_Blue's Big Beat Band.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blues-big-beat-band/clue2-video.webp",
+   "w": 303,
+   "h": 282,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E01_Blue's Big Beat Band.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blues-big-beat-band/clue3-video.webp",
+   "w": 275,
+   "h": 260,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E01_Blue's Big Beat Band.mp4",
+   "color": true
+  }
  }
 }
