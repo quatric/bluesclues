@@ -7,10 +7,16 @@ const map = await (await fetch(`https://${host}/sitemap.xml`)).text();
 const urlList = [...map.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 if (!key || !urlList.length) throw new Error('No key file or no URLs in the sitemap');
 
-const res = await fetch('https://api.indexnow.org/indexnow', {
-  method: 'POST',
-  headers: { 'Content-Type': 'application/json; charset=utf-8' },
-  body: JSON.stringify({ host, key, keyLocation: `https://${host}/${key}.txt`, urlList }),
-});
-console.log(`IndexNow: ${res.status} ${res.statusText} for ${urlList.length} URLs`);
-if (!res.ok) process.exit(1);
+// A new key is refused until the search engine has read the key file, so try again.
+for (let attempt = 1; ; attempt++) {
+  const res = await fetch('https://api.indexnow.org/indexnow', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json; charset=utf-8' },
+    body: JSON.stringify({ host, key, keyLocation: `https://${host}/${key}.txt`, urlList }),
+  });
+  console.log(`IndexNow: ${res.status} for ${urlList.length} URLs`);
+  if (res.ok) break;
+  console.log(await res.text());
+  if (attempt === 3) process.exit(1);
+  await new Promise((done) => setTimeout(done, 60_000));
+}
