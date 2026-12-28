@@ -1,7 +1,7 @@
 import raw from '../data/episodes.json';
 import games from '../data/games.json';
 export type Clue = { name: string; icon: string };
-export type Episode = { slug: string; title: string; show: 'classic' | 'room' | 'you'; season: number | null; episode: number | null; code: string | null; host: string; question: string; clues: Clue[]; answer: string; answerIcon: string; date: string | null; time: string | null; dateStatus: string; wikiDate: string | null; writer: string[]; director: string[]; skidoo: string; snails: string[]; shirt: string; crayon: string[]; wiki: string; rev: number };
+export type Episode = { slug: string; title: string; show: 'classic' | 'room' | 'you'; season: number | null; episode: number | null; code: string | null; host: string; question: string; clues: Clue[]; answer: string; answerIcon: string; date: string | null; time: string | null; dateStatus: string; wikiDate: string | null; writer: string[]; director: string[]; skidoo: string; skidooVia: string; noSkidoo: boolean; snails: string[]; shirt: string; crayon: string[]; wiki: string; rev: number };
 export const episodes = raw as Episode[];
 export { games };
 export const SHOWS = {

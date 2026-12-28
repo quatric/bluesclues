@@ -43,7 +43,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Snack Time",
-  "rev": 301512
+  "rev": 301512,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "what-time-is-it-for-blue",
@@ -81,7 +83,7 @@
   "director": [
    "John Chiapparde"
   ],
-  "skidoo": "",
+  "skidoo": "Jungle",
   "snails": [
    "Under the bed in the bedroom",
    "On a tree in the jungle",
@@ -90,7 +92,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "What Time Is It for Blue?",
-  "rev": 301257
+  "rev": 301257,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "mailboxs-birthday",
@@ -127,7 +131,7 @@
   "director": [
    "Michael T. Holman"
   ],
-  "skidoo": "",
+  "skidoo": "Present Store",
   "snails": [
    "Under the snack table",
    "On the window",
@@ -136,7 +140,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Mailbox's Birthday",
-  "rev": 301937
+  "rev": 301937,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blues-story-time",
@@ -174,11 +180,16 @@
    "Traci Paige Johnson"
   ],
   "skidoo": "Storybook Forest",
-  "snails": [],
+  "snails": [
+   "Behind the left side of the vase on the small round table between the kitchen and the living room",
+   "In front of the white daisy and the red tulip in front of the stump holding the book leading back to the bedroom in the Storybook Forest"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Story Time",
-  "rev": 301431
+  "rev": 301431,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blues-favorite-song",
@@ -215,12 +226,17 @@
   "director": [
    "Todd Kessler"
   ],
-  "skidoo": "",
-  "snails": [],
+  "skidoo": "Farm",
+  "snails": [
+   "On the living room window from behind the right curtain",
+   "Behind the left side of the silo next to the barn on the farm"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Favorite Song",
-  "rev": 301238
+  "rev": 301238,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "what-does-blue-need",
@@ -266,7 +282,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "What Does Blue Need?",
-  "rev": 301264
+  "rev": 301264,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "adventures-in-art",
@@ -304,7 +322,7 @@
   "director": [
    "Matt Sheridan"
   ],
-  "skidoo": "",
+  "skidoo": "Museum",
   "snails": [
    "On top of Steve's picture of Blue",
    "Under the tree in the backyard",
@@ -313,7 +331,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Adventures in Art",
-  "rev": 301260
+  "rev": 301260,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blue-goes-to-the-beach",
@@ -351,7 +371,7 @@
    "Todd Kessler",
    "Angela C. Santomero"
   ],
-  "skidoo": "An island (Postcard on the refrigerator)",
+  "skidoo": "Island",
   "snails": [
    "On window",
    "Behind the aquarium",
@@ -360,7 +380,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue Goes to the Beach",
-  "rev": 301234
+  "rev": 301234,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "a-snowy-day",
@@ -406,7 +428,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "A Snowy Day",
-  "rev": 301452
+  "rev": 301452,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "the-trying-game",
@@ -445,11 +469,17 @@
    "Todd Kessler"
   ],
   "skidoo": "Storybook Forest",
-  "snails": [],
+  "snails": [
+   "On the living room window from behind the right curtain",
+   "Under the picnic table in the backyard holding the Storybook Forest book behind the right front leg",
+   "Inside the 3 Bear's house from behind the right side of the entrance"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "The Trying Game",
-  "rev": 301262
+  "rev": 301262,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "pretend-time",
@@ -487,7 +517,7 @@
   "director": [
    "Matt Sheridan"
   ],
-  "skidoo": "",
+  "skidoo": "Jungle",
   "snails": [
    "To the left side of the patch of flowers",
    "Behind the right side of Side Table Drawer",
@@ -496,7 +526,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Pretend Time",
-  "rev": 301271
+  "rev": 301271,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blue-wants-to-play-a-game",
@@ -542,7 +574,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue Wants to Play a Game",
-  "rev": 301302
+  "rev": 301302,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "the-grow-show",
@@ -589,7 +623,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "The Grow Show",
-  "rev": 301303
+  "rev": 301303,
+  "skidooVia": "the felt frame",
+  "noSkidoo": false
  },
  {
   "slug": "blue-wants-to-play-a-song-game",
@@ -627,7 +663,7 @@
   "director": [
    "Traci Paige Johnson"
   ],
-  "skidoo": "",
+  "skidoo": "Beach",
   "snails": [
    "Next to the toy chest",
    "In the bedroom picture",
@@ -636,7 +672,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue Wants to Play a Song Game",
-  "rev": 301447
+  "rev": 301447,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "magenta-comes-over",
@@ -684,7 +722,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Magenta Comes Over",
-  "rev": 301308
+  "rev": 301308,
+  "skidooVia": "the felt frame",
+  "noSkidoo": false
  },
  {
   "slug": "ticketys-favorite-nursery-rhyme",
@@ -731,7 +771,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Tickety's Favorite Nursery Rhyme",
-  "rev": 301306
+  "rev": 301306,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "what-does-blue-want-to-make",
@@ -769,7 +811,7 @@
    "Matt Sheridan",
    "John Rowe (UK)"
   ],
-  "skidoo": "",
+  "skidoo": "Bakery",
   "snails": [
    "As a call reminder on bulletin board",
    "On the living room baseboard",
@@ -778,7 +820,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "What Does Blue Want to Make?",
-  "rev": 301304
+  "rev": 301304,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blues-news",
@@ -816,11 +860,16 @@
    "Traci Paige Johnson"
   ],
   "skidoo": "Chalkworld",
-  "snails": [],
+  "snails": [
+   "On top of the hand towel hanging on the ring in the bathroom",
+   "On the big kitchen window near the kitchen table from behind the right curtain"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's News",
-  "rev": 301309
+  "rev": 301309,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "what-is-blue-afraid-of",
@@ -858,7 +907,7 @@
    "Matt Sheridan",
    "John Rowe (UK)"
   ],
-  "skidoo": "",
+  "skidoo": "Haunted house",
   "snails": [
    "On the branch in vase",
    "Behind the bush",
@@ -867,7 +916,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "What Is Blue Afraid Of?",
-  "rev": 301307
+  "rev": 301307,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "steve-gets-the-sniffles",
@@ -905,7 +956,7 @@
    "Matt Sheridan",
    "John Rowe (UK)"
   ],
-  "skidoo": "Jill's storybook (Skidoo In), Living Room Picture Frame (Skidoo Out)",
+  "skidoo": "Jill's storybook",
   "snails": [
    "Behind a basket on the table",
    "In the garden",
@@ -914,7 +965,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Steve Gets the Sniffles",
-  "rev": 301311
+  "rev": 301311,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "what-does-blue-want-to-build",
@@ -954,11 +1007,16 @@
    "John Rowe (UK)"
   ],
   "skidoo": "Tink's contraption",
-  "snails": [],
+  "snails": [
+   "Behind the right side of the snack table",
+   "On top of the right side of the brick wall"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "What Does Blue Want to Build?",
-  "rev": 301313
+  "rev": 301313,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blues-abcs",
@@ -996,11 +1054,17 @@
    "Todd Kessler"
   ],
   "skidoo": "The story of \"The Girl and the Puppy\".",
-  "snails": [],
+  "snails": [
+   "On the big kitchen window near the kitchen table from behind the right curtain",
+   "On the Living Room Picture Frame",
+   "Next to a book"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's ABCs",
-  "rev": 301300
+  "rev": 301300,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "math",
@@ -1038,7 +1102,7 @@
    "Daniel Silverman",
    "John Rowe (UK)"
   ],
-  "skidoo": "",
+  "skidoo": "Present Store",
   "snails": [
    "On the table under the miniature orange tree",
    "On the kitchen window",
@@ -1047,7 +1111,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Math!",
-  "rev": 301286
+  "rev": 301286,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "what-experiment-does-blue-want-to-try",
@@ -1084,12 +1150,17 @@
   "director": [
    "Paul Zehrer"
   ],
-  "skidoo": "",
-  "snails": [],
+  "skidoo": "Saturn",
+  "snails": [
+   "Under the left side of the table next to the right side of the leg",
+   "Riding on a shooting star"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "What Experiment Does Blue Want to Try?",
-  "rev": 300745
+  "rev": 300745,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blues-senses",
@@ -1137,7 +1208,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Senses",
-  "rev": 300724
+  "rev": 300724,
+  "skidooVia": "the computer",
+  "noSkidoo": false
  },
  {
   "slug": "what-does-blue-want-to-make-out-of-recycled-things",
@@ -1183,7 +1256,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "What Does Blue Want to Make Out of Recycled Things?",
-  "rev": 300675
+  "rev": 300675,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blues-birthday",
@@ -1221,7 +1296,7 @@
    "Traci Paige Johnson",
    "John Rowe (UK)"
   ],
-  "skidoo": "Live action living room (VHS extended version only)",
+  "skidoo": "Present Store",
   "snails": [
    "Under the chair",
    "Behind the present",
@@ -1230,7 +1305,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Birthday",
-  "rev": 301204
+  "rev": 301204,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "what-was-blues-dream-about",
@@ -1277,7 +1354,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "What Was Blue's Dream About?",
-  "rev": 300375
+  "rev": 300375,
+  "skidooVia": "a book",
+  "noSkidoo": false
  },
  {
   "slug": "what-does-blue-want-to-do-with-her-picture",
@@ -1317,7 +1396,7 @@
    "Nancy Keegan",
    "John Rowe (UK)"
   ],
-  "skidoo": "",
+  "skidoo": "Bakery",
   "snails": [
    "In the bookcase",
    "Under the flower",
@@ -1326,7 +1405,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "What Does Blue Want to Do with Her Picture?",
-  "rev": 299661
+  "rev": 299661,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blues-sad-day",
@@ -1373,7 +1454,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Sad Day",
-  "rev": 300669
+  "rev": 300669,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "what-does-blue-want-to-do-on-a-rainy-day",
@@ -1410,7 +1493,7 @@
   "director": [
    "Daniel Silverman"
   ],
-  "skidoo": "",
+  "skidoo": "Farm",
   "snails": [
    "On Steve's Guitar",
    "Under a bale of hay",
@@ -1419,7 +1502,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "What Does Blue Want to Do on a Rainy Day?",
-  "rev": 300481
+  "rev": 300481,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blues-surprise-at-two-oclock",
@@ -1458,7 +1543,7 @@
    "Alan Zdinak",
    "John Rowe (UK)"
   ],
-  "skidoo": "Inside the Grandfather Clock of Hickory Dickory Dock (The Race Against Time)",
+  "skidoo": "Inside a grandfather clock",
   "snails": [
    "On top of the toy chest",
    "Behind the open book",
@@ -1467,7 +1552,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Surprise at Two O'Clock",
-  "rev": 300482
+  "rev": 300482,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "the-lost-episode",
@@ -1514,7 +1601,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "The Lost Episode!",
-  "rev": 301476
+  "rev": 301476,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "what-game-does-blue-want-to-learn",
@@ -1561,7 +1650,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "What Game Does Blue Want to Learn?",
-  "rev": 300484
+  "rev": 300484,
+  "skidooVia": "the felt frame",
+  "noSkidoo": false
  },
  {
   "slug": "what-story-does-blue-want-to-play",
@@ -1598,7 +1689,7 @@
   "director": [
    "Todd Kessler"
   ],
-  "skidoo": "Forest (not the Storybook Forest from earlier season episodes (e.g. Blue's Story Time/The ",
+  "skidoo": "Forest",
   "snails": [
    "Behind the right side of Side Table Drawer",
    "In the bookcase",
@@ -1607,7 +1698,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "What Story Does Blue Want to Play?",
-  "rev": 301305
+  "rev": 301305,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "what-did-blue-see",
@@ -1646,11 +1739,17 @@
    "Alan Zdinak"
   ],
   "skidoo": "",
-  "snails": [],
+  "snails": [
+   "Next to the Coatrack",
+   "In a Zen Garden",
+   "On the window behind the curtain"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "What Did Blue See?",
-  "rev": 300797
+  "rev": 300797,
+  "skidooVia": "the computer",
+  "noSkidoo": false
  },
  {
   "slug": "nurture",
@@ -1696,7 +1795,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Nurture!",
-  "rev": 300798
+  "rev": 300798,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blue-is-frustrated",
@@ -1734,7 +1835,7 @@
    "Todd Kessler",
    "John Rowe (UK)"
   ],
-  "skidoo": "",
+  "skidoo": "Forest",
   "snails": [
    "Next to the timer",
    "Under the flowers",
@@ -1743,7 +1844,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue Is Frustrated",
-  "rev": 301438
+  "rev": 301438,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "what-is-blue-trying-to-do",
@@ -1781,11 +1884,16 @@
    "Nancy Keegan"
   ],
   "skidoo": "Baby Bear's room",
-  "snails": [],
+  "snails": [
+   "Next to a book in the bookshelf",
+   "Next to Baby Bear's bed"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "What Is Blue Trying to Do?",
-  "rev": 301272
+  "rev": 301272,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blues-big-treasure-hunt",
@@ -1832,7 +1940,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Big Treasure Hunt",
-  "rev": 300494
+  "rev": 300494,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "mechanics",
@@ -1879,7 +1989,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Mechanics!",
-  "rev": 301315
+  "rev": 301315,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "art-appreciation",
@@ -1926,7 +2038,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Art Appreciation",
-  "rev": 299735
+  "rev": 299735,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "weight-and-balance",
@@ -1963,7 +2077,7 @@
   "director": [
    "Alan Zdinak"
   ],
-  "skidoo": "",
+  "skidoo": "Country store",
   "snails": [
    "Behind a picture of Blue",
    "Behind the right side of the Thinking Chair",
@@ -1972,7 +2086,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Weight and Balance",
-  "rev": 299391
+  "rev": 299391,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "whats-that-sound",
@@ -2019,7 +2135,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "What's That Sound?",
-  "rev": 300488
+  "rev": 300488,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "animal-behavior",
@@ -2066,7 +2184,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Animal Behavior!",
-  "rev": 300491
+  "rev": 300491,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blues-big-pajama-party",
@@ -2104,12 +2224,18 @@
    "Lucy Walker",
    "John Rowe (UK)"
   ],
-  "skidoo": "",
-  "snails": [],
+  "skidoo": "Space",
+  "snails": [
+   "Behind the right side of the toy chest",
+   "Behind the right side of the bed",
+   "On the Back Cover next to the What was Blue's Dream About? page"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Big Pajama Party (episode)",
-  "rev": 301323
+  "rev": 301323,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "draw-along-with-blue",
@@ -2156,7 +2282,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Draw Along with Blue",
-  "rev": 300574
+  "rev": 300574,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "hide-and-seek",
@@ -2204,7 +2332,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Hide and Seek",
-  "rev": 301318
+  "rev": 301318,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "thankful",
@@ -2247,7 +2377,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Thankful",
-  "rev": 300712
+  "rev": 300712,
+  "skidooVia": "the felt frame",
+  "noSkidoo": false
  },
  {
   "slug": "blues-big-holiday",
@@ -2287,12 +2419,14 @@
    "Koyalee Chanda",
    "John Rowe (UK)"
   ],
-  "skidoo": "",
+  "skidoo": "Snow globe",
   "snails": [],
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Big Holiday",
-  "rev": 301485
+  "rev": 301485,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "pool-party",
@@ -2331,11 +2465,16 @@
    "John Rowe (UK)"
   ],
   "skidoo": "A card game",
-  "snails": [],
+  "snails": [
+   "On the Bookcase",
+   "Next to a"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Pool Party",
-  "rev": 301197
+  "rev": 301197,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "anatomy",
@@ -2373,7 +2512,7 @@
   "director": [
    "Nancy Keegan"
   ],
-  "skidoo": "",
+  "skidoo": "Laboratory",
   "snails": [
    "On the fireplace mantel",
    "On the round table",
@@ -2382,7 +2521,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Anatomy",
-  "rev": 301432
+  "rev": 301432,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "signs",
@@ -2428,7 +2569,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Signs",
-  "rev": 300489
+  "rev": 300489,
+  "skidooVia": "a book",
+  "noSkidoo": false
  },
  {
   "slug": "nature",
@@ -2474,7 +2617,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Nature",
-  "rev": 301433
+  "rev": 301433,
+  "skidooVia": "a book",
+  "noSkidoo": false
  },
  {
   "slug": "geography",
@@ -2521,7 +2666,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Geography",
-  "rev": 300604
+  "rev": 300604,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "occupations",
@@ -2568,7 +2715,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Occupations",
-  "rev": 300602
+  "rev": 300602,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blues-big-mystery",
@@ -2615,7 +2764,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Big Mystery",
-  "rev": 301324
+  "rev": 301324,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "periwinkle-misses-his-friend",
@@ -2653,7 +2804,7 @@
    "Lucy Walker",
    "John Rowe (UK)"
   ],
-  "skidoo": "",
+  "skidoo": "City",
   "snails": [
    "Under the snack table",
    "In front of the fence",
@@ -2662,7 +2813,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Periwinkle Misses His Friend",
-  "rev": 300038
+  "rev": 300038,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "whats-so-funny",
@@ -2699,7 +2852,7 @@
   "director": [
    "Koyalee Chanda"
   ],
-  "skidoo": "",
+  "skidoo": "Silly Town",
   "snails": [
    "On the bookshelf",
    "Behind the bathtub",
@@ -2708,7 +2861,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "What's So Funny?",
-  "rev": 300378
+  "rev": 300378,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blues-big-costume-party",
@@ -2755,7 +2910,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Big Costume Party",
-  "rev": 300339
+  "rev": 300339,
+  "skidooVia": "a picture frame",
+  "noSkidoo": false
  },
  {
   "slug": "inventions",
@@ -2793,7 +2950,7 @@
   "director": [
    "Marygrace O'Shea"
   ],
-  "skidoo": "",
+  "skidoo": "Invention factory",
   "snails": [
    "Near the flower",
    "In the doorway",
@@ -2802,7 +2959,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Inventions",
-  "rev": 301273
+  "rev": 301273,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blues-play",
@@ -2849,7 +3008,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Play",
-  "rev": 301491
+  "rev": 301491,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "prehistoric-blue",
@@ -2896,7 +3057,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Prehistoric Blue",
-  "rev": 300043
+  "rev": 300043,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "the-wrong-shirt",
@@ -2943,7 +3106,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "The Wrong Shirt",
-  "rev": 301321
+  "rev": 301321,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "words",
@@ -2990,7 +3155,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Words",
-  "rev": 300089
+  "rev": 300089,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "shy",
@@ -3033,7 +3200,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Shy",
-  "rev": 295531
+  "rev": 295531,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "magenta-gets-glasses",
@@ -3079,7 +3248,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Magenta Gets Glasses",
-  "rev": 300667
+  "rev": 300667,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "environments",
@@ -3127,7 +3298,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Environments",
-  "rev": 301287
+  "rev": 301287,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "stormy-weather",
@@ -3173,7 +3346,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Stormy Weather",
-  "rev": 299337
+  "rev": 299337,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blues-collection",
@@ -3220,7 +3395,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Collection",
-  "rev": 300046
+  "rev": 300046,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "cafe-blue",
@@ -3258,7 +3435,7 @@
    "Alan Zdinak",
    "John Rowe (UK)"
   ],
-  "skidoo": "Grocery Store (also the answer to Blue's Clues in Shape Searchers)",
+  "skidoo": "Grocery store",
   "snails": [
    "Behind the right side of Side Table Drawer",
    "Beside the left side of the Thinking Chair",
@@ -3267,7 +3444,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Café Blue",
-  "rev": 301322
+  "rev": 301322,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "adventure",
@@ -3314,7 +3493,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Adventure",
-  "rev": 300061
+  "rev": 300061,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "imagine-nation",
@@ -3353,11 +3534,15 @@
    "John Rowe (UK)"
   ],
   "skidoo": "",
-  "snails": [],
+  "snails": [
+   "On Sidetable Drawer in front of the right side of the telephone"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Imagine Nation",
-  "rev": 300059
+  "rev": 300059,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "the-anything-box",
@@ -3400,7 +3585,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "The Anything Box",
-  "rev": 296318
+  "rev": 296318,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "superfriends",
@@ -3448,7 +3635,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Superfriends",
-  "rev": 301435
+  "rev": 301435,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "whats-new-blue",
@@ -3495,7 +3684,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "What's New, Blue?",
-  "rev": 300676
+  "rev": 300676,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blues-new-place",
@@ -3542,7 +3733,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's New Place",
-  "rev": 299429
+  "rev": 299429,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "mr-salt-and-mrs-pepper-day",
@@ -3588,7 +3781,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Mr. Salt and Mrs. Pepper Day",
-  "rev": 301326
+  "rev": 301326,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "the-babys-here",
@@ -3635,7 +3830,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "The Baby's Here!",
-  "rev": 301942
+  "rev": 301942,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "making-changes",
@@ -3682,7 +3879,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Making Changes",
-  "rev": 301481
+  "rev": 301481,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "bugs",
@@ -3729,7 +3928,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Bugs!",
-  "rev": 301928
+  "rev": 301928,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "un-d-a-con-plum",
@@ -3776,7 +3977,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "¡Un Día Con Plum!",
-  "rev": 301288
+  "rev": 301288,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "whats-inside",
@@ -3823,7 +4026,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "What's Inside?",
-  "rev": 300674
+  "rev": 300674,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blocks",
@@ -3870,7 +4075,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blocks",
-  "rev": 300749
+  "rev": 300749,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blues-big-musical",
@@ -3917,7 +4124,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Big Musical",
-  "rev": 301480
+  "rev": 301480,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "lets-boogie",
@@ -3963,7 +4172,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Let's Boogie",
-  "rev": 301244
+  "rev": 301244,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blues-backyard-ballgame-bonanza",
@@ -4001,11 +4212,15 @@
    "Bruce Caines"
   ],
   "skidoo": "A stadium",
-  "snails": [],
+  "snails": [
+   "Inside the sand castle"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Backyard Ballgame Bonanza",
-  "rev": 301247
+  "rev": 301247,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "lets-plant",
@@ -4052,7 +4267,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Let's Plant",
-  "rev": 299781
+  "rev": 299781,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "steve-goes-to-college",
@@ -4098,7 +4315,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Steve Goes to College",
-  "rev": 301298
+  "rev": 301298,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "can-you-help",
@@ -4146,7 +4365,9 @@
    "Green"
   ],
   "wiki": "Can You Help?",
-  "rev": 301297
+  "rev": 301297,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "colors-everywhere",
@@ -4184,14 +4405,20 @@
    "Koyalee Chanda"
   ],
   "skidoo": "Book of colors",
-  "snails": [],
+  "snails": [
+   "Behind the tulip",
+   "Behind the Thinking Chair",
+   "Behind the left leg of the snack table"
+  ],
   "shirt": "Green",
   "crayon": [
    "Orange",
    "Yellow"
   ],
   "wiki": "Colors Everywhere!",
-  "rev": 301443
+  "rev": 301443,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "the-snack-chart",
@@ -4236,7 +4463,9 @@
    "Red"
   ],
   "wiki": "The Snack Chart",
-  "rev": 300794
+  "rev": 300794,
+  "skidooVia": "the felt frame",
+  "noSkidoo": false
  },
  {
   "slug": "the-big-book-about-us",
@@ -4285,7 +4514,9 @@
    "Orange"
   ],
   "wiki": "The Big Book About Us",
-  "rev": 300785
+  "rev": 300785,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "playing-store",
@@ -4322,7 +4553,7 @@
   "director": [
    "Alan Zdinak"
   ],
-  "skidoo": "",
+  "skidoo": "Furniture store",
   "snails": [],
   "shirt": "Orange",
   "crayon": [
@@ -4330,7 +4561,9 @@
    "Red"
   ],
   "wiki": "Playing Store",
-  "rev": 300792
+  "rev": 300792,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "patience",
@@ -4379,7 +4612,9 @@
    "Red"
   ],
   "wiki": "Patience",
-  "rev": 300793
+  "rev": 300793,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "100th-episode-celebration",
@@ -4404,11 +4639,15 @@
    "Koyalee Chanda"
   ],
   "skidoo": "",
-  "snails": [],
+  "snails": [
+   "On the back cover next to the Joe's surprise party page"
+  ],
   "shirt": "Orange",
   "crayon": [],
   "wiki": "100th Episode Celebration",
-  "rev": 301426
+  "rev": 301426,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "joes-surprise-party",
@@ -4456,7 +4695,9 @@
    "No"
   ],
   "wiki": "Joe's Surprise Party",
-  "rev": 301429
+  "rev": 301429,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "im-so-happy",
@@ -4500,7 +4741,9 @@
    "Green"
   ],
   "wiki": "I'm So Happy!",
-  "rev": 301436
+  "rev": 301436,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "the-boat-float",
@@ -4550,7 +4793,9 @@
    "Green"
   ],
   "wiki": "The Boat Float",
-  "rev": 299458
+  "rev": 299458,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "bedtime-business",
@@ -4598,7 +4843,9 @@
    "Blue"
   ],
   "wiki": "Bedtime Business",
-  "rev": 301179
+  "rev": 301179,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "shape-searchers",
@@ -4647,7 +4894,9 @@
    "Green"
   ],
   "wiki": "Shape Searchers",
-  "rev": 301469
+  "rev": 301469,
+  "skidooVia": "the felt frame",
+  "noSkidoo": false
  },
  {
   "slug": "blue-goes-to-the-doctor",
@@ -4692,7 +4941,9 @@
    "Orange"
   ],
   "wiki": "Blue Goes to The Doctor",
-  "rev": 301293
+  "rev": 301293,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "contraptions",
@@ -4740,7 +4991,9 @@
    "Orange"
   ],
   "wiki": "Contraptions!",
-  "rev": 300800
+  "rev": 300800,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "a-brand-new-game",
@@ -4789,7 +5042,9 @@
    "Blue"
   ],
   "wiki": "A Brand New Game",
-  "rev": 301252
+  "rev": 301252,
+  "skidooVia": "the felt frame",
+  "noSkidoo": false
  },
  {
   "slug": "a-surprise-guest",
@@ -4834,7 +5089,9 @@
    "Green"
   ],
   "wiki": "A Surprise Guest",
-  "rev": 301194
+  "rev": 301194,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "dress-up-day",
@@ -4883,7 +5140,9 @@
    "Green"
   ],
   "wiki": "Dress Up Day",
-  "rev": 300739
+  "rev": 300739,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blues-big-band",
@@ -4931,7 +5190,9 @@
    "Orange"
   ],
   "wiki": "Blue's Big Band",
-  "rev": 300551
+  "rev": 300551,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "up-down-all-around",
@@ -4980,7 +5241,9 @@
    "Orange"
   ],
   "wiki": "Up, Down, All Around!",
-  "rev": 301483
+  "rev": 301483,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "story-wall",
@@ -5018,13 +5281,19 @@
    "Elizabeth Holder"
   ],
   "skidoo": "",
-  "snails": [],
+  "snails": [
+   "Behind the left side of the can holding paintbrushes on the table",
+   "Behind the left side of the stuffed toy broccoli",
+   "Behind the right side of the telephone on Sidetable Drawer"
+  ],
   "shirt": "Purple",
   "crayon": [
    "Purple"
   ],
   "wiki": "Story Wall",
-  "rev": 300411
+  "rev": 300411,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "the-alphabet-train",
@@ -5073,7 +5342,9 @@
    "White"
   ],
   "wiki": "The Alphabet Train",
-  "rev": 300767
+  "rev": 300767,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "numbers-everywhere",
@@ -5111,13 +5382,19 @@
    "Jonathan Judge"
   ],
   "skidoo": "A book of numbers",
-  "snails": [],
+  "snails": [
+   "Next to the left side of the day calendar",
+   "Behind the right of the Thinking Chair",
+   "Behind the left side of the jellybean tree"
+  ],
   "shirt": "Blue",
   "crayon": [
    "Blue"
   ],
   "wiki": "Numbers Everywhere!",
-  "rev": 299472
+  "rev": 299472,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blues-predictions",
@@ -5165,7 +5442,9 @@
    "Purple"
   ],
   "wiki": "Blue's Predictions",
-  "rev": 301255
+  "rev": 301255,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "our-neighborhood-festival",
@@ -5210,7 +5489,9 @@
    "Red"
   ],
   "wiki": "Our Neighborhood Festival",
-  "rev": 301254
+  "rev": 301254,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "blue-takes-you-to-school",
@@ -5254,7 +5535,9 @@
    "Yellow"
   ],
   "wiki": "Blue Takes You To School",
-  "rev": 300622
+  "rev": 300622,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "meet-polka-dots",
@@ -5292,13 +5575,17 @@
    "Jonathan Judge"
   ],
   "skidoo": "",
-  "snails": [],
+  "snails": [
+   "Behind the right side of the planet"
+  ],
   "shirt": "Orange",
   "crayon": [
    "Orange"
   ],
   "wiki": "Meet Polka Dots!",
-  "rev": 301472
+  "rev": 301472,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "the-scavenger-hunt",
@@ -5347,7 +5634,9 @@
    "Blue"
   ],
   "wiki": "The Scavenger Hunt",
-  "rev": 299971
+  "rev": 299971,
+  "skidooVia": "the felt frame",
+  "noSkidoo": false
  },
  {
   "slug": "lets-write",
@@ -5391,7 +5680,9 @@
    "Green"
   ],
   "wiki": "Let's Write!",
-  "rev": 301327
+  "rev": 301327,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "magentas-messages",
@@ -5440,7 +5731,9 @@
    "Magenta"
   ],
   "wiki": "Magenta's Messages",
-  "rev": 299631
+  "rev": 299631,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "body-language",
@@ -5488,7 +5781,9 @@
    "Blue"
   ],
   "wiki": "Body Language",
-  "rev": 301080
+  "rev": 301080,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blues-big-car-trip",
@@ -5533,7 +5828,9 @@
    "Blue"
   ],
   "wiki": "Blue's Big Car Trip",
-  "rev": 301105
+  "rev": 301105,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "look-carefully",
@@ -5570,7 +5867,7 @@
   "director": [
    "Alan Zdinak"
   ],
-  "skidoo": "A game show \"How Observant Are You?\", hosted by Big Booming Voice",
+  "skidoo": "Game show",
   "snails": [],
   "shirt": "Purple",
   "crayon": [
@@ -5578,7 +5875,9 @@
    "Red"
   ],
   "wiki": "Look Carefully…",
-  "rev": 301482
+  "rev": 301482,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "i-did-that",
@@ -5626,7 +5925,9 @@
    "Blue"
   ],
   "wiki": "I Did That!",
-  "rev": 301935
+  "rev": 301935,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "animals-in-our-house",
@@ -5664,13 +5965,18 @@
    "Elizabeth Holder"
   ],
   "skidoo": "",
-  "snails": [],
+  "snails": [
+   "On the window sill behind the right curtain",
+   "Next to some books"
+  ],
   "shirt": "Blue",
   "crayon": [
    "Blue"
   ],
   "wiki": "Animals in Our House?",
-  "rev": 301933
+  "rev": 301933,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "morning-music",
@@ -5719,7 +6025,9 @@
    "Black"
   ],
   "wiki": "Morning Music",
-  "rev": 300524
+  "rev": 300524,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "rhyme-time",
@@ -5765,7 +6073,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Rhyme Time",
-  "rev": 301246
+  "rev": 301246,
+  "skidooVia": "a book",
+  "noSkidoo": false
  },
  {
   "slug": "puppets",
@@ -5811,7 +6121,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Puppets",
-  "rev": 300522
+  "rev": 300522,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "blues-book-nook",
@@ -5854,7 +6166,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Book Nook",
-  "rev": 299437
+  "rev": 299437,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "blues-first-holiday",
@@ -5896,7 +6210,9 @@
   "shirt": "Orange",
   "crayon": [],
   "wiki": "Blue's First Holiday",
-  "rev": 301484
+  "rev": 301484,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "the-legend-of-the-blue-puppy",
@@ -5929,7 +6245,9 @@
   "shirt": "Blue",
   "crayon": [],
   "wiki": "The Legend of the Blue Puppy",
-  "rev": 300568
+  "rev": 300568,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "blues-wishes",
@@ -5977,7 +6295,9 @@
    "Orange"
   ],
   "wiki": "Blue's Wishes",
-  "rev": 300810
+  "rev": 300810,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "love-day",
@@ -6023,7 +6343,9 @@
   "shirt": "Green",
   "crayon": [],
   "wiki": "Love Day",
-  "rev": 301936
+  "rev": 301936,
+  "skidooVia": "a book",
+  "noSkidoo": false
  },
  {
   "slug": "joes-clues",
@@ -6071,7 +6393,9 @@
    "Orange"
   ],
   "wiki": "Joe's Clues",
-  "rev": 300809
+  "rev": 300809,
+  "skidooVia": "a book",
+  "noSkidoo": false
  },
  {
   "slug": "skidoo-adventure",
@@ -6095,12 +6419,14 @@
   "director": [
    "Alan Zdinak"
   ],
-  "skidoo": "",
+  "skidoo": "Wacky Wild World",
   "snails": [],
   "shirt": "Green",
   "crayon": [],
   "wiki": "Skidoo Adventure",
-  "rev": 301413
+  "rev": 301413,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "playdates",
@@ -6137,7 +6463,7 @@
   "director": [
    "Koyalee Chanda"
   ],
-  "skidoo": "",
+  "skidoo": "Stage",
   "snails": [],
   "shirt": "Purple",
   "crayon": [
@@ -6145,7 +6471,9 @@
    "Green"
   ],
   "wiki": "Playdates",
-  "rev": 301943
+  "rev": 301943,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "the-fairy-tale-ball",
@@ -6193,7 +6521,9 @@
    "Purple"
   ],
   "wiki": "The Fairy Tale Ball",
-  "rev": 301205
+  "rev": 301205,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "soccer-practice",
@@ -6241,7 +6571,9 @@
    "Blue"
   ],
   "wiki": "Soccer Practice",
-  "rev": 300805
+  "rev": 300805,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "bluestock",
@@ -6287,7 +6619,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Bluestock",
-  "rev": 301243
+  "rev": 301243,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "blues-school",
@@ -6334,7 +6668,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's School",
-  "rev": 301279
+  "rev": 301279,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "something-to-do-blue",
@@ -6382,7 +6718,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Something To Do Blue",
-  "rev": 301196
+  "rev": 301196,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "joe-gets-a-clue",
@@ -6430,7 +6768,9 @@
    "Green"
   ],
   "wiki": "Joe Gets a Clue",
-  "rev": 300575
+  "rev": 300575,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "joes-first-day",
@@ -6472,7 +6812,9 @@
   "shirt": "Green",
   "crayon": [],
   "wiki": "Joe's First Day",
-  "rev": 300789
+  "rev": 300789,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "room-snacktime-playdate",
@@ -6501,7 +6843,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Snacktime Playdate",
-  "rev": 301932
+  "rev": 301932,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "room-freds-birthday",
@@ -6530,7 +6874,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Fred's Birthday (episode)",
-  "rev": 296179
+  "rev": 296179,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "room-holiday-wishes",
@@ -6561,7 +6907,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Holiday Wishes",
-  "rev": 301314
+  "rev": 301314,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "room-hug-day",
@@ -6591,7 +6939,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Hug Day",
-  "rev": 287389
+  "rev": 287389,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "room-beyond-your-wildest-dreams",
@@ -6620,7 +6970,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Beyond Your Wildest Dreams",
-  "rev": 295262
+  "rev": 295262,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "room-the-power-of-the-alphabet",
@@ -6650,7 +7002,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "The Power of the Alphabet",
-  "rev": 299415
+  "rev": 299415,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "room-meet-blues-baby-brother",
@@ -6693,7 +7047,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Meet Blue's Baby Brother",
-  "rev": 300288
+  "rev": 300288,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "room-blues-farm-playdate",
@@ -6724,7 +7080,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Farm Playdate",
-  "rev": 293005
+  "rev": 293005,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "room-shape-detectives",
@@ -6753,7 +7111,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Shape Detectives",
-  "rev": 290547
+  "rev": 290547,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "room-masterpiece-museum",
@@ -6785,7 +7145,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Masterpiece Museum",
-  "rev": 291671
+  "rev": 291671,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "room-sprinkles-sleepover",
@@ -6817,7 +7179,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Sprinkles' Sleepover",
-  "rev": 290531
+  "rev": 290531,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "room-world-travelers",
@@ -6848,7 +7212,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "World Travelers",
-  "rev": 292523
+  "rev": 292523,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "room-mathstronauts",
@@ -6877,7 +7243,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Mathstronauts",
-  "rev": 287397
+  "rev": 287397,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "room-away-great-playdate",
@@ -6911,7 +7279,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Away Great Playdate",
-  "rev": 296419
+  "rev": 296419,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "room-little-blue-riding-hood",
@@ -6942,7 +7312,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Little Blue Riding Hood",
-  "rev": 292734
+  "rev": 292734,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "room-knights-of-the-snack-table",
@@ -6971,7 +7343,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Knights of the Snack Table (episode)",
-  "rev": 299704
+  "rev": 299704,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "room-music-stars",
@@ -7003,7 +7377,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Music Stars",
-  "rev": 298896
+  "rev": 298896,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-big-news-with-blue",
@@ -7047,7 +7423,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Big News with Blue",
-  "rev": 290292
+  "rev": 290292,
+  "skidooVia": "a chalkboard",
+  "noSkidoo": false
  },
  {
   "slug": "you-meet-josh",
@@ -7085,12 +7463,18 @@
    "M.R. Horhager",
    "Jennifer Sherman"
   ],
-  "skidoo": "",
-  "snails": [],
+  "skidoo": "Farm",
+  "snails": [
+   "On the living room window from behind the left curtain",
+   "Behind the right side of the cabinet under the living room window",
+   "Between the leftmost roots of the tree holding the picture frame leading back to the living room on the farm"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Meet Josh!",
-  "rev": 300431
+  "rev": 300431,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-playdate-with-magenta",
@@ -7129,12 +7513,14 @@
    "Steve Burns",
    "M.R. Horhager"
   ],
-  "skidoo": "",
+  "skidoo": "Playground",
   "snails": [],
   "shirt": "",
   "crayon": [],
   "wiki": "Playdate with Magenta",
-  "rev": 299286
+  "rev": 299286,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-abcs-with-blue",
@@ -7174,11 +7560,16 @@
    "M.R. Horhager"
   ],
   "skidoo": "",
-  "snails": [],
+  "snails": [
+   "Behind the right side of Sidetable Drawer",
+   "Behind the right side of bookshelf"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "ABC's with Blue",
-  "rev": 293186
+  "rev": 293186,
+  "skidooVia": "a book",
+  "noSkidoo": false
  },
  {
   "slug": "you-123s-with-blue",
@@ -7217,12 +7608,14 @@
    "Steve Wright",
    "Jennifer Sherman"
   ],
-  "skidoo": "",
+  "skidoo": "Joe's Present Store",
   "snails": [],
   "shirt": "",
   "crayon": [],
   "wiki": "123's with Blue",
-  "rev": 293187
+  "rev": 293187,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-sad-day-with-blue",
@@ -7265,7 +7658,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Sad Day with Blue",
-  "rev": 290294
+  "rev": 290294,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-laugh-with-blue",
@@ -7309,7 +7704,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Laugh with Blue",
-  "rev": 292401
+  "rev": 292401,
+  "skidooVia": "a book",
+  "noSkidoo": false
  },
  {
   "slug": "you-song-time-with-blue",
@@ -7335,12 +7732,17 @@
    "Steve Wright",
    "M.R. Horhager"
   ],
-  "skidoo": "",
-  "snails": [],
+  "skidoo": "Farm",
+  "snails": [
+   "In the closet on the box with a purple label",
+   "Under the chicken coop behind the left side of the front right leg"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Song Time with Blue",
-  "rev": 290301
+  "rev": 290301,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-getting-glasses-with-magenta",
@@ -7384,7 +7786,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Getting Glasses with Magenta",
-  "rev": 299852
+  "rev": 299852,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "you-growing-with-blue",
@@ -7411,11 +7815,17 @@
    "Jennifer Sherman"
   ],
   "skidoo": "",
-  "snails": [],
+  "snails": [
+   "Behind the left side of the window",
+   "Behind the door",
+   "Behind the sunflower"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Growing with Blue",
-  "rev": 299339
+  "rev": 299339,
+  "skidooVia": "the felt frame",
+  "noSkidoo": false
  },
  {
   "slug": "you-happy-birthday-blue",
@@ -7454,12 +7864,14 @@
    "M.R. Horhager",
    "Jennifer Sherman"
   ],
-  "skidoo": "",
+  "skidoo": "Joe's Present Store",
   "snails": [],
   "shirt": "",
   "crayon": [],
   "wiki": "Happy Birthday Blue",
-  "rev": 299511
+  "rev": 299511,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-story-time-with-blue",
@@ -7503,7 +7915,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Story Time with Blue",
-  "rev": 290964
+  "rev": 290964,
+  "skidooVia": "a book",
+  "noSkidoo": false
  },
  {
   "slug": "you-the-thinking-squad",
@@ -7543,11 +7957,15 @@
    "Jennifer Sherman"
   ],
   "skidoo": "",
-  "snails": [],
+  "snails": [
+   "Under the bed"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "The Thinking Squad",
-  "rev": 300656
+  "rev": 300656,
+  "skidooVia": "a book",
+  "noSkidoo": false
  },
  {
   "slug": "you-science-with-blue",
@@ -7586,12 +8004,14 @@
    "Jeremy Slutskin",
    "Jennifer Sherman"
   ],
-  "skidoo": "",
+  "skidoo": "Space",
   "snails": [],
   "shirt": "",
   "crayon": [],
   "wiki": "Science with Blue",
-  "rev": 300283
+  "rev": 300283,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-colors-everywhere-with-blue",
@@ -7617,11 +8037,15 @@
    "M.R. Horhager"
   ],
   "skidoo": "An app about colors on Josh's Phone",
-  "snails": [],
+  "snails": [
+   "Behind the flowers"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Colors Everywhere with Blue",
-  "rev": 300473
+  "rev": 300473,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-pajama-party-with-blue",
@@ -7660,12 +8084,18 @@
    "Steve Wright",
    "Jennifer Sherman"
   ],
-  "skidoo": "",
-  "snails": [],
+  "skidoo": "Space",
+  "snails": [
+   "Riding a star",
+   "Behind in books",
+   "Behind in Josh's Bed"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Pajama Party with Blue",
-  "rev": 300814
+  "rev": 300814,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-bluestock-blues-clues-you",
@@ -7696,7 +8126,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Bluestock (Blue's Clues & You!)",
-  "rev": 290324
+  "rev": 290324,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "you-blues-big-beat-band",
@@ -7726,7 +8158,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Big Beat Band",
-  "rev": 290382
+  "rev": 290382,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-hide-and-seek-with-blue",
@@ -7769,7 +8203,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Hide and Seek with Blue",
-  "rev": 295841
+  "rev": 295841,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-spooky-costume-party-with-blue",
@@ -7795,12 +8231,14 @@
    "Steve Wright",
    "M.R. Horhager"
   ],
-  "skidoo": "",
+  "skidoo": "Boo's house",
   "snails": [],
   "shirt": "",
   "crayon": [],
   "wiki": "Spooky Costume Party with Blue",
-  "rev": 295837
+  "rev": 295837,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-thankful-with-blue",
@@ -7845,7 +8283,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Thankful with Blue",
-  "rev": 295838
+  "rev": 295838,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-treasure-hunt",
@@ -7884,11 +8324,17 @@
    "Jennifer Sherman"
   ],
   "skidoo": "A Pirate Panda Island image",
-  "snails": [],
+  "snails": [
+   "In Pail's crow's nest",
+   "In Pail's crow's nest",
+   "In Pail's crow's nest"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Treasure Hunt",
-  "rev": 300544
+  "rev": 300544,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-getting-healthy-with-blue",
@@ -7932,7 +8378,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Getting Healthy with Blue",
-  "rev": 292946
+  "rev": 292946,
+  "skidooVia": "a book",
+  "noSkidoo": false
  },
  {
   "slug": "you-welcome-to-blues-bistro",
@@ -7975,7 +8423,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Welcome to Blue's Bistro",
-  "rev": 295849
+  "rev": 295849,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-big-baking-show",
@@ -8018,7 +8468,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Big Baking Show",
-  "rev": 299308
+  "rev": 299308,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-night-before-christmas",
@@ -8057,11 +8509,16 @@
    "M.R. Horhager"
   ],
   "skidoo": "Santa's Workshop (in the snow globe)",
-  "snails": [],
+  "snails": [
+   "Behind the right side of the log pile",
+   "On the book"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Night Before Christmas",
-  "rev": 301316
+  "rev": 301316,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-sleepy-singalong-with-blue",
@@ -8104,7 +8561,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Sleepy Singalong with Blue",
-  "rev": 295850
+  "rev": 295850,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-big-dance-party",
@@ -8143,11 +8602,15 @@
    "Jennifer Sherman"
   ],
   "skidoo": "Banjo Bunnies' Music Video",
-  "snails": [],
+  "snails": [
+   "On top of the red felt frame"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Big Dance Party",
-  "rev": 300453
+  "rev": 300453,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-big-imagination",
@@ -8186,11 +8649,15 @@
    "Jennifer Sherman"
   ],
   "skidoo": "",
-  "snails": [],
+  "snails": [
+   "Behind the right side of Sidetable Drawer"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Big Imagination",
-  "rev": 300537
+  "rev": 300537,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "you-what-i-like-about-blue",
@@ -8233,7 +8700,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "What I Like About Blue (episode)",
-  "rev": 292187
+  "rev": 292187,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-show-and-tell-surprise",
@@ -8272,11 +8741,17 @@
    "Jennifer Sherman"
   ],
   "skidoo": "Blue's painting",
-  "snails": [],
+  "snails": [
+   "On top of the slide",
+   "Behind the Books",
+   "On top of bus seat"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Show and Tell Surprise",
-  "rev": 288996
+  "rev": 288996,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-rainy-day-rainbow",
@@ -8319,7 +8794,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Rainy Day Rainbow",
-  "rev": 300138
+  "rev": 300138,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-anywhere-box-surprise",
@@ -8345,11 +8822,15 @@
    "M.R. Horhager"
   ],
   "skidoo": "A book about Polka Dots",
-  "snails": [],
+  "snails": [
+   "On the frontmost branch of the tree"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Anywhere Box Surprise",
-  "rev": 287438
+  "rev": 287438,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-spring-is-here",
@@ -8388,11 +8869,16 @@
    "Jennifer Sherman"
   ],
   "skidoo": "A book about butterflies",
-  "snails": [],
+  "snails": [
+   "On top of root of tree",
+   "Behind the right side of the tree"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Spring is Here!",
-  "rev": 288965
+  "rev": 288965,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-big-neighborhood-adventure",
@@ -8431,11 +8917,16 @@
    "Jennifer Sherman"
   ],
   "skidoo": "Pizza World",
-  "snails": [],
+  "snails": [
+   "Behind the left side of the right bush near the pizza sign",
+   "On the leftmost swing at the park"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Big Neighborhood Adventure",
-  "rev": 293555
+  "rev": 293555,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-beach-bonanza",
@@ -8474,11 +8965,16 @@
    "Jennifer Sherman"
   ],
   "skidoo": "Underwater",
-  "snails": [],
+  "snails": [
+   "Behind the right side of the inflatable palm tree",
+   "On the 2nd smallest coral rock in the coral rock grouping in the underwater book"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Beach Bonanza",
-  "rev": 299290
+  "rev": 299290,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-mystery-of-the-missing-pies",
@@ -8521,7 +9017,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Mystery of the Missing Pies",
-  "rev": 288966
+  "rev": 288966,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-its-your-birthday",
@@ -8560,11 +9058,15 @@
    "M.R. Horhager"
   ],
   "skidoo": "Birthday World",
-  "snails": [],
+  "snails": [
+   "Behind the inside the left side of the balloon area of Birthday World"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "It's Your Birthday!",
-  "rev": 292922
+  "rev": 292922,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blue-makes-a-movie-with-you",
@@ -8607,7 +9109,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue Makes a Movie with You!",
-  "rev": 290296
+  "rev": 290296,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-big-costume-parade",
@@ -8650,7 +9154,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Big Costume Parade",
-  "rev": 287442
+  "rev": 287442,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-our-new-neighbor",
@@ -8689,11 +9195,15 @@
    "Jennifer Sherman"
   ],
   "skidoo": "Periwinkle's Old Neighborhood",
-  "snails": [],
+  "snails": [
+   "On the right side of the radio in the tree"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Our New Neighbor",
-  "rev": 300324
+  "rev": 300324,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-the-ghost-of-the-living-room",
@@ -8736,7 +9246,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "The Ghost of the Living Room",
-  "rev": 293151
+  "rev": 293151,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-mystery-present",
@@ -8779,7 +9291,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Mystery Present",
-  "rev": 289503
+  "rev": 289503,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-a-blues-clues-festival-of-lights",
@@ -8822,7 +9336,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "A Blue's Clues Festival of Lights",
-  "rev": 295980
+  "rev": 295980,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-snowy-day-surprise",
@@ -8865,7 +9381,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Snowy Day Surprise",
-  "rev": 289992
+  "rev": 289992,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-dino-clues",
@@ -8903,12 +9421,14 @@
    "Donovan Patton",
    "M.R. Horhager"
   ],
-  "skidoo": "",
+  "skidoo": "Land of the Dinosaurs",
   "snails": [],
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Dino Clues",
-  "rev": 288773
+  "rev": 288773,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-building-with-blue",
@@ -8947,11 +9467,16 @@
    "Jennifer Sherman"
   ],
   "skidoo": "Blueprint World",
-  "snails": [],
+  "snails": [
+   "In the felt frame behind the right side",
+   "On top of the treehouse"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Building with Blue",
-  "rev": 288968
+  "rev": 288968,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-backyard-sports-spectacular",
@@ -8994,7 +9519,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Backyard Sports Spectacular",
-  "rev": 287449
+  "rev": 287449,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "you-mailtime-mystery",
@@ -9037,7 +9564,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Mailtime Mystery",
-  "rev": 292920
+  "rev": 292920,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-magentas-case-of-the-giggles",
@@ -9080,7 +9609,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Magenta's Case of the Giggles",
-  "rev": 288948
+  "rev": 288948,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-joshini-the-amazing",
@@ -9123,7 +9654,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Joshini The Amazing",
-  "rev": 291867
+  "rev": 291867,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-ticketys-big-musical-morning",
@@ -9162,11 +9695,16 @@
    "Jennifer Sherman"
   ],
   "skidoo": "Felt Frame",
-  "snails": [],
+  "snails": [
+   "Behind the left side of the bedroom window",
+   "On top of the living room picture frame"
+  ],
   "shirt": "",
   "crayon": [],
   "wiki": "Tickety's Big Musical Morning",
-  "rev": 299292
+  "rev": 299292,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-something-new-at-blues-school",
@@ -9209,7 +9747,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Something New at Blue's School",
-  "rev": 295765
+  "rev": 295765,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-sage-gingers-baby-book",
@@ -9252,7 +9792,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Sage & Ginger's Baby Book",
-  "rev": 292630
+  "rev": 292630,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-storytime-with-camila",
@@ -9295,7 +9837,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Storytime with Camila",
-  "rev": 299277
+  "rev": 299277,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-rainbow-puppys-skidoo-adventure",
@@ -9333,12 +9877,14 @@
    "Jeremy Slutskin",
    "M.R. Horhager"
   ],
-  "skidoo": "Chalkworld, Post Office, Farm, The Ocean, The Theater, Rainbow World, and Skidoo World",
+  "skidoo": "Several places, including Chalkworld, a farm and the ocean",
   "snails": [],
   "shirt": "",
   "crayon": [],
   "wiki": "Rainbow Puppy's Skidoo Adventure",
-  "rev": 300466
+  "rev": 300466,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-treasure-of-clue-lagoon",
@@ -9381,7 +9927,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Treasure of Clue Lagoon",
-  "rev": 289039
+  "rev": 289039,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blue-and-little-rainbow-riding-hood",
@@ -9424,7 +9972,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue and Little Rainbow Riding Hood",
-  "rev": 289776
+  "rev": 289776,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-feelin-filipino",
@@ -9466,7 +10016,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Feelin' Filipino",
-  "rev": 299288
+  "rev": 299288,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-the-legend-of-the-jack-olantern",
@@ -9509,7 +10061,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "The Legend of the Jack O'Lantern",
-  "rev": 292935
+  "rev": 292935,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-into-the-blueniverse",
@@ -9547,12 +10101,14 @@
    "Jeremy Slutskin",
    "Jennifer Sherman"
   ],
-  "skidoo": "",
+  "skidoo": "Blueniverse",
   "snails": [],
   "shirt": "",
   "crayon": [],
   "wiki": "Into the Blueniverse!",
-  "rev": 288997
+  "rev": 288997,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-a-blue-christmas-with-you",
@@ -9590,12 +10146,14 @@
    "Steve Wright",
    "M.R. Horhager"
   ],
-  "skidoo": "",
+  "skidoo": "North Pole",
   "snails": [],
   "shirt": "",
   "crayon": [],
   "wiki": "A Blue Christmas with You!",
-  "rev": 301319
+  "rev": 301319,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-wish-comes-true",
@@ -9633,12 +10191,14 @@
    "Steve Wright",
    "Jennifer Sherman"
   ],
-  "skidoo": "",
+  "skidoo": "Wishing Woods",
   "snails": [],
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Wish Comes True!",
-  "rev": 288788
+  "rev": 288788,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-magentas-thank-you-day-surprise",
@@ -9681,7 +10241,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Magenta's Thank You Day Surprise",
-  "rev": 293943
+  "rev": 293943,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-firefighter-blue-to-the-rescue",
@@ -9724,7 +10286,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Firefighter Blue to the Rescue!",
-  "rev": 289506
+  "rev": 289506,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "you-knights-of-the-snack-table-blues-clues-you",
@@ -9767,7 +10331,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Knights of the Snack Table (Blue's Clues & You!)",
-  "rev": 300258
+  "rev": 300258,
+  "skidooVia": "a picture frame",
+  "noSkidoo": false
  },
  {
   "slug": "you-night-at-the-blueseum",
@@ -9811,7 +10377,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Night at the Blueseum",
-  "rev": 300313
+  "rev": 300313,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-a-tale-of-shovel-pail",
@@ -9853,7 +10421,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "A Tale of Shovel & Pail",
-  "rev": 300316
+  "rev": 300316,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-the-case-of-the-missing-thinking-chair",
@@ -9896,7 +10466,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "The Case of the Missing Thinking Chair",
-  "rev": 290616
+  "rev": 290616,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-return-of-the-thinking-squad",
@@ -9940,7 +10512,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Return of the Thinking Squad",
-  "rev": 300659
+  "rev": 300659,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-rainbow-puppys-big-farm-fair",
@@ -9983,7 +10557,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Rainbow Puppy's Big Farm Fair",
-  "rev": 287476
+  "rev": 287476,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-pearls-kickball-championship",
@@ -10026,7 +10602,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Pearl's Kickball Championship",
-  "rev": 298850
+  "rev": 298850,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "you-the-big-blue-derby",
@@ -10069,7 +10647,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "The Big Blue Derby",
-  "rev": 288954
+  "rev": 288954,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-new-pet",
@@ -10112,7 +10692,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's New Pet",
-  "rev": 288955
+  "rev": 288955,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-the-wizard-of-skidoo",
@@ -10155,7 +10737,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "The Wizard of Skidoo",
-  "rev": 288971
+  "rev": 288971,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-joshs-crummy-day",
@@ -10198,7 +10782,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Josh's Crummy Day",
-  "rev": 294290
+  "rev": 294290,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-josh-and-blues-ice-cream-shop",
@@ -10240,7 +10826,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Josh and Blue's Ice Cream Shop",
-  "rev": 300318
+  "rev": 300318,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-the-silly-smelly-smell",
@@ -10283,7 +10871,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "The Silly Smelly Smell",
-  "rev": 290830
+  "rev": 290830,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-rock-on-rainbow-puppy",
@@ -10326,7 +10916,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Rock On, Rainbow Puppy!",
-  "rev": 300812
+  "rev": 300812,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-hola-mexico-city",
@@ -10369,7 +10961,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Hola, Mexico City!",
-  "rev": 287487
+  "rev": 287487,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-josh-visits-the-philippines",
@@ -10412,7 +11006,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Josh Visits the Philippines!",
-  "rev": 299548
+  "rev": 299548,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-happy-birthday-sage-ginger",
@@ -10455,7 +11051,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Happy Birthday, Sage & Ginger",
-  "rev": 300471
+  "rev": 300471,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-hotel-blue",
@@ -10498,7 +11096,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Hotel Blue",
-  "rev": 300533
+  "rev": 300533,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-breaking-news",
@@ -10541,7 +11141,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Breaking News",
-  "rev": 295308
+  "rev": 295308,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-countdown-celebration",
@@ -10571,7 +11173,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Countdown Celebration",
-  "rev": 299293
+  "rev": 299293,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "you-if-you-dont-see-it-be-it",
@@ -10609,12 +11213,14 @@
    "Steve Wright",
    "M.R. Horhager"
   ],
-  "skidoo": "The Stupendous Song Man Comic Book (Josh's Homemade Comic Book)",
+  "skidoo": "Josh's homemade comic book",
   "snails": [],
   "shirt": "",
   "crayon": [],
   "wiki": "If You Don't See It, Be It!",
-  "rev": 291886
+  "rev": 291886,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-blue-goes-green",
@@ -10657,7 +11263,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue Goes Green",
-  "rev": 300725
+  "rev": 300725,
+  "skidooVia": "a picture frame",
+  "noSkidoo": false
  },
  {
   "slug": "you-blues-big-backyard-carnival",
@@ -10700,7 +11308,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Big Backyard Carnival",
-  "rev": 299528
+  "rev": 299528,
+  "skidooVia": "",
+  "noSkidoo": false
  },
  {
   "slug": "you-camp-clue-hits-the-trail",
@@ -10729,7 +11339,9 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Camp Clue Hits the Trail",
-  "rev": 299559
+  "rev": 299559,
+  "skidooVia": "",
+  "noSkidoo": true
  },
  {
   "slug": "you-welcome-to-camp-clue",
@@ -10760,6 +11372,8 @@
   "shirt": "",
   "crayon": [],
   "wiki": "Welcome to Camp Clue",
-  "rev": 295538
+  "rev": 295538,
+  "skidooVia": "",
+  "noSkidoo": false
  }
 ]
