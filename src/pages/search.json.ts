@@ -1,0 +1,2 @@
+import { episodes, SHOWS } from '../lib/data';
+export const GET = () => new Response(JSON.stringify(Object.fromEntries(episodes.map((e) => [e.slug, [e.title, SHOWS[e.show].name, e.host, e.question, e.answer, ...e.clues.map((c) => c.name), e.skidoo, ...e.snails, ...e.writer, ...e.director, e.shirt && `${e.shirt} shirt`, ...e.crayon.map((c) => `${c} crayon`), e.date, e.code].filter(Boolean).join(' ')]))), { headers: { 'Content-Type': 'application/json' } });
