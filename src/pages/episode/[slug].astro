@@ -11,7 +11,7 @@ const show = SHOWS[e.show]; const pics = art(e.slug); const iso = e.date && e.ti
 const person = (name: string) => ({ '@type': 'Person', name });
 const ld = { '@context': 'https://schema.org', '@type': 'TVEpisode', name: e.title, description: text, url: new URL(Astro.url.pathname, Astro.site), partOfSeries: { '@type': 'TVSeries', name: show.name }, ...(e.season && { partOfSeason: { '@type': 'TVSeason', seasonNumber: e.season } }), ...(e.episode && { episodeNumber: e.episode }), ...(e.date && { datePublished: iso ?? e.date }), ...(e.writer.length && { author: e.writer.map(person) }), ...(e.director.length && { director: e.director.map(person) }) };
 const full = (credits as Record<string, { rev: number; list: string[][] }>)[e.slug];
-const links = ([['Buy on YouTube', e.watch.youtube], ['Paramount+', e.watch.paramount], ['Apple TV', e.watch.apple]] as const).filter(([, u]) => u);
+const links = ([['YouTube', e.watch.youtube], ['Paramount+', e.watch.paramount], ['Apple TV', e.watch.apple]] as const).filter(([, u]) => u);
 ---
 <Base title={`${e.title} | ${show.name} clues and answer`} description={text.slice(0, 300)} show={e.show} ld={ld}>
 <div class="card title"><span class:list={['tag', e.show]}>{show.name}</span><h1>{e.title}</h1><p>{(synopses as Record<string, string>)[e.slug] ?? text}</p></div>

@@ -60,11 +60,11 @@ details summary{cursor:pointer;font:400 1.6rem var(--head)}
 .answer p{font:400 2.2rem var(--head);margin:0}
 .house{padding:.9rem}.house .scroll{overflow-x:auto;border-radius:14px;border:3px solid var(--line)}
 .house img{display:block;height:clamp(12rem,32vw,20rem);width:auto;max-width:none}
-.house input.pan[type=range]{display:block;width:100%;margin:.8rem 0 0;border:0;padding:0;height:1.8rem;appearance:none;-webkit-appearance:none;background:transparent;cursor:pointer}
+.house input.pan[type=range]{display:block;width:100%;margin:.8rem 0 0;border:0;padding:0;height:2.6rem;appearance:none;-webkit-appearance:none;background:transparent;cursor:pointer}
 .house input.pan[type=range]::-webkit-slider-runnable-track{height:.7rem;border-radius:99px;background:var(--sky)}
 .house input.pan[type=range]::-moz-range-track{height:.7rem;border-radius:99px;background:var(--sky)}
-.house input.pan[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:1.8rem;height:1.8rem;margin-top:-.55rem;border:3px solid #fff;border-radius:50%;background:var(--blue) url('/img/paw-white.svg') center/60% no-repeat;box-shadow:0 2px 5px #0005}
-.house input.pan[type=range]::-moz-range-thumb{width:1.4rem;height:1.4rem;border:3px solid #fff;border-radius:50%;background:var(--blue) url('/img/paw-white.svg') center/60% no-repeat}
+.house input.pan[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:2.3rem;height:2.5rem;margin-top:-.9rem;border:0;border-radius:0;background:url('/img/paw-thumb.png') center/contain no-repeat;box-shadow:none}
+.house input.pan[type=range]::-moz-range-thumb{width:2.3rem;height:2.5rem;border:0;border-radius:0;background:url('/img/paw-thumb.png') center/contain no-repeat}
 .source{display:table;margin:1rem auto 0;padding:.1rem .8rem;border-radius:99px;background:var(--card);opacity:.75;font-size:.75rem;font-weight:400;color:var(--soft);text-align:center}
 .source a{color:inherit}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(18rem,100%),1fr));gap:1rem;align-items:start}
