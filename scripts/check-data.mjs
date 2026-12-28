@@ -10,7 +10,7 @@ for (const e of eps) {
   for (const s of e.snails) if (/\b(a|an|the|of|on|in|to|by|and|with|behind|under|near|at|from)$/i.test(s)) errs.push(`${e.slug}: cut-off snail sighting: ${s}`);
   if (e.code === '999') errs.push(`${e.slug}: placeholder production code`);
   if (![0, 3].includes(e.clues.length)) errs.push(`${e.slug}: ${e.clues.length} clues`);
-  if (/[[\]{}<>|]/.test(e.question + e.answer + e.skidoo + e.clues.map((c) => c.name) + e.writer + e.director + e.snails)) errs.push(`${e.slug}: leftover markup`);
+  if (/[[\]{}<>|]/.test(e.question + e.answer + e.skidoo + e.clues.map((c) => c.name) + e.writer + e.director + e.snails + (e.wrong ?? []))) errs.push(`${e.slug}: leftover markup`);
 }
 for (const [slug, a] of Object.entries(read('../src/data/art.json'))) {
   for (const p of [...a.clues, a.answer, a.map]) if (p && !existsSync(new URL(`../public${p.src}`, import.meta.url))) errs.push(`${slug}: missing ${p.src}`);

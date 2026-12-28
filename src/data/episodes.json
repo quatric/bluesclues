@@ -45,7 +45,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/YZqYwu9sJNARDyM1huzbEwC5jzeW6sXB/",
    "apple": "https://tv.apple.com/us/episode/snack-time/umc.cmc.2ejx9i3q62mkgzmg99b5s3qvt",
    "youtube": "https://www.youtube.com/watch?v=UWeRi0tFHIU"
-  }
+  },
+  "wrong": [
+   "Blue wants to put a cow in a cup, and slurp it up with a straw"
+  ]
  },
  {
   "slug": "what-time-is-it-for-blue",
@@ -94,7 +97,12 @@
    "paramount": "https://www.paramountplus.com/shows/video/2jgMNW0O_102Xxaq8tlT9U5V5oz0XJE8/",
    "apple": "https://tv.apple.com/us/episode/what-time-is-it-for-blue/umc.cmc.7bdt7syss0o2itqeqqrbht0dq",
    "youtube": "https://www.youtube.com/watch?v=JQE5D6dK1Tw"
-  }
+  },
+  "wrong": [
+   "Time for Blue to hide under a blanket",
+   "Blanket and Book Time",
+   "Time to wrap a pillow in a blanket and read it a story"
+  ]
  },
  {
   "slug": "mailboxs-birthday",
@@ -142,7 +150,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/4oMnOAgcOuDNW_GhPWmQtsJOd7R_CXr5/",
    "apple": "https://tv.apple.com/us/episode/mailboxs-birthday/umc.cmc.1p271pyc5e7n9av640zu6x5uh",
    "youtube": "https://www.youtube.com/watch?v=wyCuYSkgYU4"
-  }
+  },
+  "wrong": [
+   "Musical Bears"
+  ]
  },
  {
   "slug": "blues-story-time",
@@ -189,7 +200,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/KnqyC59rWVbr7UeIz9ADy9qZrpDAWU2O/",
    "apple": "https://tv.apple.com/us/episode/blues-story-time/umc.cmc.3ufddjc5l9g5ktxujcv3wkk4",
    "youtube": "https://www.youtube.com/watch?v=xc8mURHJ2Bs"
-  }
+  },
+  "wrong": [
+   "The Little Pig Who Cried Wolf"
+  ]
  },
  {
   "slug": "blues-favorite-song",
@@ -236,7 +250,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/2J_vkuSvFNR36vamSQYdr778T_1RiYZz/",
    "apple": "https://tv.apple.com/us/episode/blues-favorite-song/umc.cmc.5u1g9hbpql7uut3ci3fva28te",
    "youtube": "https://www.youtube.com/watch?v=FV-hdSOBl4g"
-  }
+  },
+  "wrong": [
+   "Rubber Duckie Had a Barn"
+  ]
  },
  {
   "slug": "what-does-blue-need",
@@ -284,7 +301,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/Oeo14nEd5079Enjms2ifioL0hHvRjEJO/",
    "apple": "https://tv.apple.com/us/episode/what-does-blue-need/umc.cmc.3bu9vvs9gqa0e8c3jcf5c3fe",
    "youtube": "https://www.youtube.com/watch?v=H9mmSm8GDYg"
-  }
+  },
+  "wrong": [
+   "A bubble sandwich (putting the bubbles in between the towel and soap)"
+  ]
  },
  {
   "slug": "adventures-in-art",
@@ -333,7 +353,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/EbX_v4tUom_p06EiVcsiBQZ_Qffw9WjL/",
    "apple": "https://tv.apple.com/us/episode/adventures-in-art/umc.cmc.2pyvfj1fpoct57rpen9w5wl90",
    "youtube": "https://www.youtube.com/watch?v=evqlOvP4sgU"
-  }
+  },
+  "wrong": [
+   "A car"
+  ]
  },
  {
   "slug": "blue-goes-to-the-beach",
@@ -382,7 +405,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/PfXojXKvOKEkgLBKX6UX3ZpxVQQKEnBn/",
    "apple": "https://tv.apple.com/us/episode/blue-goes-to-the-beach/umc.cmc.z1davdqrv78urt6eabpmttfl",
    "youtube": "https://www.youtube.com/watch?v=c3Oco1hfbdg"
-  }
+  },
+  "wrong": [
+   "Burying a sandwich and basket in the sand and covering them up with a blanket."
+  ]
  },
  {
   "slug": "a-snowy-day",
@@ -430,7 +456,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/SYfEqLlx0OveZCJS57P1_Aj_z6AT8NQo/",
    "apple": "https://tv.apple.com/us/episode/a-snowy-day/umc.cmc.5m472rcoaxl134u1hvo4bzts9",
    "youtube": "https://www.youtube.com/watch?v=ZJGh9F9KZbA"
-  }
+  },
+  "wrong": [
+   "Make a snowball sundae, by putting a snowball in the hat and the carrot on the top."
+  ]
  },
  {
   "slug": "the-trying-game",
@@ -479,7 +508,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/DG3IcnxR2f0icEBoqexC18t_1zLBqmez/",
    "apple": "https://tv.apple.com/us/episode/the-trying-game/umc.cmc.1p8ayxtaoszismmdh9j480ogx",
    "youtube": "https://www.youtube.com/watch?v=pBVKGQCljXU"
-  }
+  },
+  "wrong": [
+   "Put the wheel in the basket, and honk the horn"
+  ]
  },
  {
   "slug": "pretend-time",
@@ -528,7 +560,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/cWroTUCvO_dws9ZwqTCaOZutmjdp0u7l/",
    "apple": "https://tv.apple.com/us/episode/pretend-time/umc.cmc.5gitmukmabxtvmqb3vdb4t5ux",
    "youtube": "https://www.youtube.com/watch?v=4VUaFsi2bNU"
-  }
+  },
+  "wrong": [
+   "Putting a helmet on the star, and \"rocket\" (rock it)"
+  ]
  },
  {
   "slug": "blue-wants-to-play-a-game",
@@ -576,7 +611,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/t93RIcvx_Xy8bvODR_UccsloRS8h1jE_/",
    "apple": "https://tv.apple.com/us/episode/blue-wants-to-play-a-game/umc.cmc.39cfnuk4cek34pz8hpu8qvrz0",
    "youtube": "https://www.youtube.com/watch?v=nGmoDhWlu5M"
-  }
+  },
+  "wrong": [
+   "The Duckity-Duck-Duck with a Goose game (The Duckity-Duck-Duck Goose game in the UK)"
+  ]
  },
  {
   "slug": "the-grow-show",
@@ -625,7 +663,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/ntMZKKLZgipzburSNbbgvL7U0Tt1lxZz/",
    "apple": "https://tv.apple.com/us/episode/the-grow-show/umc.cmc.79p9xkjzbdidw6llk8pts4lxc",
    "youtube": "https://www.youtube.com/watch?v=3K5g48BBRPU"
-  }
+  },
+  "wrong": [
+   "Put the seeds and the dirt in the watering can and mix it all up"
+  ]
  },
  {
   "slug": "blue-wants-to-play-a-song-game",
@@ -674,7 +715,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/b7_nc1FmKTDfIkOnu4i2LiHoM7Ri5St_/",
    "apple": "https://tv.apple.com/us/episode/blue-wants-to-play-a-song-game/umc.cmc.1efkv3dnp8gn2n3fmvxp24jxi",
    "youtube": "https://www.youtube.com/watch?v=zgHNy7dS-IE"
-  }
+  },
+  "wrong": [
+   "The Sunny Spider That Gets Caught in the Rain song"
+  ]
  },
  {
   "slug": "magenta-comes-over",
@@ -724,7 +768,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/olZtOEbm2mXwK6D7G0XKNe4zzWGjYhk0/",
    "apple": "https://tv.apple.com/us/episode/magenta-comes-over/umc.cmc.5hqu4jgrjrk409hbmhn9fb8tc",
    "youtube": "https://www.youtube.com/watch?v=O2I1XCmSxUg"
-  }
+  },
+  "wrong": [
+   "Blue wants Steve to make the camera smile"
+  ]
  },
  {
   "slug": "ticketys-favorite-nursery-rhyme",
@@ -773,7 +820,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/UuK_nvSLeBfco8vkNiYArUAdlCUfjS_0/",
    "apple": "https://tv.apple.com/us/episode/ticketys-favorite-nursery-rhyme/umc.cmc.17r9ti8df1tx23b9h8oktjj8o",
    "youtube": "https://www.youtube.com/watch?v=q3yXP0CNiFA"
-  }
+  },
+  "wrong": [
+   "The clock that struck 1 and was afraid of a mouse"
+  ]
  },
  {
   "slug": "what-does-blue-want-to-make",
@@ -822,7 +872,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/wLIgkmyDHxArlKSo7aCIbYiqLnvAcoTW/",
    "apple": "https://tv.apple.com/us/episode/what-does-blue-want-to-make/umc.cmc.21wkr7psl4menj3nay1gkyggu",
    "youtube": "https://www.youtube.com/watch?v=hlUjhk6ef8Q"
-  }
+  },
+  "wrong": [
+   "Blue wants to button up her sock with yarn"
+  ]
  },
  {
   "slug": "blues-news",
@@ -869,7 +922,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/WyhMATtQVXDd_pdKmqsA9j73EQC24ZIX/",
    "apple": "https://tv.apple.com/us/episode/blues-news/umc.cmc.6l81nsg654gunj3xfmvz2ngq5",
    "youtube": "https://www.youtube.com/watch?v=ZFU6JoNWv8w"
-  }
+  },
+  "wrong": [
+   "Mr. Salt and Mrs. Pepper have a new bottle"
+  ]
  },
  {
   "slug": "what-is-blue-afraid-of",
@@ -918,7 +974,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/QBJ6oPx565sQwwIKKrM1Kc0H3KKpFRGX/",
    "apple": "https://tv.apple.com/us/episode/what-is-blue-afraid-of/umc.cmc.2vsp8spri7v6k5fl2kfmkgei0",
    "youtube": "https://www.youtube.com/watch?v=t_AbTjnaJcU"
-  }
+  },
+  "wrong": [
+   "A shadow-dancing feather"
+  ]
  },
  {
   "slug": "steve-gets-the-sniffles",
@@ -967,7 +1026,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/_DKLMxaB3MU4gsoDRJ9Gg3vJvs8KRa9c/",
    "apple": "https://tv.apple.com/us/episode/steve-gets-the-sniffles/umc.cmc.2y4bgdv24h5ct4bjie3zvkxna",
    "youtube": "https://www.youtube.com/watch?v=HEpvmx_txCY"
-  }
+  },
+  "wrong": [
+   "The vegetable dance with the spoon and bowl."
+  ]
  },
  {
   "slug": "what-does-blue-want-to-build",
@@ -1016,7 +1078,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/MX9i9vroasP0tjmPKmo8HFlLAXg9Jg5R/",
    "apple": "https://tv.apple.com/us/episode/what-does-blue-want-to-build/umc.cmc.5vbjew4u6hh6iirp64k10p5mm",
    "youtube": "https://www.youtube.com/watch?v=RvoEjskgGIk"
-  }
+  },
+  "wrong": [
+   "Put the flashlight in the sheet and do a little flashlight dance on the table"
+  ]
  },
  {
   "slug": "blues-abcs",
@@ -1113,7 +1178,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/Pqq7ER1YOFUuYJ_taSCmZ2SJIOTENN1G/",
    "apple": "https://tv.apple.com/us/episode/math/umc.cmc.ravjmllr1jm6d59cjgjhelqk",
    "youtube": "https://www.youtube.com/watch?v=B7Fa6ZSCIfA"
-  }
+  },
+  "wrong": [
+   "The lemons wear a cup as a hat and slip around on the ice cubes."
+  ]
  },
  {
   "slug": "what-experiment-does-blue-want-to-try",
@@ -1160,7 +1228,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/jaW5ldGPq_MS9BWiyY_qo9P5uBHAo5KF/",
    "apple": "https://tv.apple.com/us/episode/what-experiment-does-blue-want-to-try/umc.cmc.fwtmqjvqwhd992ubmys240k6",
    "youtube": "https://www.youtube.com/watch?v=RN2qAMQbnj4"
-  }
+  },
+  "wrong": [
+   "Taping both plastic bottles and filling them with water"
+  ]
  },
  {
   "slug": "blues-senses",
@@ -1210,7 +1281,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/JirXOf0OVNSlkC_RuIA51u6ULLxiLKVA/",
    "apple": "https://tv.apple.com/us/episode/blues-senses/umc.cmc.66qxu6hekj042onone4tkkiez",
    "youtube": "https://www.youtube.com/watch?v=B_laQknyGM0"
-  }
+  },
+  "wrong": [
+   "Put the box over the light, and then shake it until it makes a \"choo-choo\" sound"
+  ]
  },
  {
   "slug": "what-does-blue-want-to-make-out-of-recycled-things",
@@ -1355,7 +1429,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/PPS0C_TuqHj09sKhipuPgXtAk2n_8l2U/",
    "apple": "https://tv.apple.com/us/episode/what-was-blues-dream-about/umc.cmc.1aqry63ecoghk3rbakyp224yd",
    "youtube": "https://www.youtube.com/watch?v=nCjJyzGuAD0"
-  }
+  },
+  "wrong": [
+   "A leotard that rolled up in a mat and took a nap."
+  ]
  },
  {
   "slug": "what-does-blue-want-to-do-with-her-picture",
@@ -1699,7 +1776,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/sWBsSCZkw9bsmlr154vn2u50GqLR_Xqe/",
    "apple": "https://tv.apple.com/us/episode/what-story-does-blue-want-to-play/umc.cmc.40efzz7b6e9zdhicpo31pr0x5",
    "youtube": "https://www.youtube.com/watch?v=EnxyJITn3pg"
-  }
+  },
+  "wrong": [
+   "The bear that put her bowl on top of a chair"
+  ]
  },
  {
   "slug": "what-did-blue-see",
@@ -2911,7 +2991,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/zcodiOA0DS_FZ_Zks551rReUAyqVyn8z/",
    "apple": "https://tv.apple.com/us/episode/blues-big-costume-party/umc.cmc.7fi05ogaybdmxjhfiupi6vkvd",
    "youtube": "https://www.youtube.com/watch?v=JrwgMxBC3xI"
-  }
+  },
+  "wrong": [
+   "A rhino with whiskers, and a cat with a squeak sound."
+  ]
  },
  {
   "slug": "inventions",
@@ -2960,7 +3043,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/kFe_dfoV9uJO_fW5erezi0_8Zqx7bEyF/",
    "apple": "https://tv.apple.com/us/episode/inventions/umc.cmc.1lcv1443v2k84vkzdvdxc3ber",
    "youtube": "https://www.youtube.com/watch?v=YAvQEUJhMPE"
-  }
+  },
+  "wrong": [
+   "Steve"
+  ]
  },
  {
   "slug": "blues-play",
@@ -4075,7 +4161,10 @@
    "paramount": "https://www.paramountplus.com/shows/video/KFh7yQstA8E8JvHELt3bCFLnY8cr9GiT/",
    "apple": "https://tv.apple.com/us/episode/blocks/umc.cmc.34zudzduip56t5djjovvj9n5g",
    "youtube": "https://www.youtube.com/watch?v=yfXn5Hz3Z6Y"
-  }
+  },
+  "wrong": [
+   "Two triangle blocks on top of an arch block"
+  ]
  },
  {
   "slug": "blues-big-musical",
@@ -7305,7 +7394,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/big-news-with-blue/umc.cmc.49sebvw0fwca2qcsfyi6q0uyd",
    "youtube": "https://www.youtube.com/watch?v=ysFDERUcCVU"
-  }
+  },
+  "wrong": [
+   "Mr. Salt and Mrs. Pepper have a new bottle."
+  ]
  },
  {
   "slug": "you-meet-josh",
@@ -7353,7 +7445,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/meet-josh/umc.cmc.1o4do31wgomxj5eh7601rzms",
    "youtube": "https://www.youtube.com/watch?v=X-UuY_Uw87E"
-  }
+  },
+  "wrong": [
+   "A cow in a cup and slurping it up with a straw"
+  ]
  },
  {
   "slug": "you-playdate-with-magenta",
@@ -7398,7 +7493,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/playdate-with-magenta/umc.cmc.1bpw808ccxlf17n52s6sr394p",
    "youtube": "https://www.youtube.com/watch?v=9uMQEoClFtY"
-  }
+  },
+  "wrong": [
+   "Josh wants to make the phone smile."
+  ]
  },
  {
   "slug": "you-abcs-with-blue",
@@ -7446,7 +7544,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/abcs-with-blue/umc.cmc.3il24vzbcj6pi78thimfg2j5o",
    "youtube": "https://www.youtube.com/watch?v=n0pyLhSk2-k"
-  }
+  },
+  "wrong": [
+   "The moon jumps."
+  ]
  },
  {
   "slug": "you-123s-with-blue",
@@ -7491,7 +7592,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/123s-with-blue/umc.cmc.6we11b5jxlecg1l63hos08uyl",
    "youtube": "https://www.youtube.com/watch?v=eGT0CVi6c5w"
-  }
+  },
+  "wrong": [
+   "Lemons that wear a cup as a hat and slip around on the ice cubes."
+  ]
  },
  {
   "slug": "you-sad-day-with-blue",
@@ -7628,7 +7732,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/song-time-with-blue/umc.cmc.gszw6hzgzwendkltekxq0c4o",
    "youtube": "https://www.youtube.com/watch?v=mEdzv4Hx9Mk"
-  }
+  },
+  "wrong": [
+   "Rubber Duckie Had a Barn, E-I-E-I-O"
+  ]
  },
  {
   "slug": "you-getting-glasses-with-magenta",
@@ -7673,7 +7780,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/getting-glasses-with-magenta/umc.cmc.760kg85m5gmqs0v4iwdkpyv4e",
    "youtube": "https://www.youtube.com/watch?v=V8H4Uo-Dumk"
-  }
+  },
+  "wrong": [
+   "Magenta, wearing her glasses, wants to put a window and Blue on top of her house."
+  ]
  },
  {
   "slug": "you-growing-with-blue",
@@ -7722,7 +7832,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/growing-with-blue/umc.cmc.1nxwywz3xg9aplwza1b8tdnrs",
    "youtube": "https://www.youtube.com/watch?v=YhPeBpwUos4"
-  }
+  },
+  "wrong": [
+   "Put the seeds and the dirt in the watering can."
+  ]
  },
  {
   "slug": "you-happy-birthday-blue",
@@ -7767,7 +7880,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/happy-birthday-blue/umc.cmc.43397218p54tqosom36dmk55j",
    "youtube": "https://www.youtube.com/watch?v=Fdcvh_muVPY"
-  }
+  },
+  "wrong": [
+   "The color Green in a tank with a shell as a hat"
+  ]
  },
  {
   "slug": "you-story-time-with-blue",
@@ -7812,7 +7928,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/story-time-with-blue/umc.cmc.5fwr1ol0ilgzkm5tiaa8mfahn",
    "youtube": "https://www.youtube.com/watch?v=cHmgLMHeMfc"
-  }
+  },
+  "wrong": [
+   "The pig who had bricks and no one believed her so she cried for a wolf"
+  ]
  },
  {
   "slug": "you-the-thinking-squad",
@@ -7904,7 +8023,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/science-with-blue/umc.cmc.41prtpwc2i7e8ovl903tlnls0",
    "youtube": "https://www.youtube.com/watch?v=tCcMYQGBD6U"
-  }
+  },
+  "wrong": [
+   "An experiment where you put water in the plastic bottles and tape them all up."
+  ]
  },
  {
   "slug": "you-colors-everywhere-with-blue",
@@ -8087,7 +8209,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/blues-big-beat-band/umc.cmc.1ijongdk6c4n8bc8hrvdkkojt",
    "youtube": "https://www.youtube.com/watch?v=cp9SNa-kNRQ"
-  }
+  },
+  "wrong": [
+   "A \"beat sandwich\", made by putting the beat in between the two circles."
+  ]
  },
  {
   "slug": "you-hide-and-seek-with-blue",
@@ -8130,7 +8255,10 @@
   "noSkidoo": false,
   "watch": {
    "apple": "https://tv.apple.com/us/episode/hide-and-seek-with-blue/umc.cmc.6dcyks2dmuav91ozmqxtwoep5"
-  }
+  },
+  "wrong": [
+   "A chair that swirls and swirls with the color red going for a ride on top."
+  ]
  },
  {
   "slug": "you-spooky-costume-party-with-blue",
@@ -8175,7 +8303,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/spooky-costume-party-with-blue/umc.cmc.3t0wy8zwfpmm13yxg6x1x4mcf",
    "youtube": "https://www.youtube.com/watch?v=JmReATEQi_Q"
-  }
+  },
+  "wrong": [
+   "A Cat Costume that Squeaks"
+  ]
  },
  {
   "slug": "you-thankful-with-blue",
@@ -8269,7 +8400,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/blues-treasure-hunt/umc.cmc.1ws285g64ps9piowkzd42uogj",
    "youtube": "https://www.youtube.com/watch?v=kB-x7o74Enw"
-  }
+  },
+  "wrong": [
+   "Shovel with a square hat full of sand"
+  ]
  },
  {
   "slug": "you-getting-healthy-with-blue",
@@ -8314,7 +8448,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/getting-healthy-with-blue/umc.cmc.1row82k43wad2sszhlu8kl36m",
    "youtube": "https://www.youtube.com/watch?v=EAn5CkaZARA"
-  }
+  },
+  "wrong": [
+   "Vegetable Dance with the Spoon and the Bowl"
+  ]
  },
  {
   "slug": "you-welcome-to-blues-bistro",
@@ -8358,7 +8495,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/welcome-to-blues-bistro/umc.cmc.6x6hueiqpkbiyo88pp39psqxt",
    "youtube": "https://www.youtube.com/watch?v=u67RgQjqKZU"
-  }
+  },
+  "wrong": [
+   "Blue takes a picture of the circle and the color red and asks them to say, \"Cheese!”"
+  ]
  },
  {
   "slug": "you-blues-big-baking-show",
@@ -8402,7 +8542,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/blues-big-baking-show/umc.cmc.707z0cv0siwa307bk02flg5kg",
    "youtube": "https://www.youtube.com/watch?v=Diboh_MXL_c"
-  }
+  },
+  "wrong": [
+   "A heart that wears glasses and a Blue Striped Scarf"
+  ]
  },
  {
   "slug": "you-blues-night-before-christmas",
@@ -8493,7 +8636,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/sleepy-singalong-with-blue/umc.cmc.17zxnvayzas5ykw5c8dxi8g4t",
    "youtube": "https://www.youtube.com/watch?v=nipQwC2-ocU"
-  }
+  },
+  "wrong": [
+   "A star that looks like Josh playing his guitar"
+  ]
  },
  {
   "slug": "you-blues-big-dance-party",
@@ -8539,7 +8685,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/blues-big-dance-party/umc.cmc.1l1to0t68go808noostuapj46",
    "youtube": "https://www.youtube.com/watch?v=A1NPMrNI1cQ"
-  }
+  },
+  "wrong": [
+   "Tickle the footprints with a feather and make them cluck"
+  ]
  },
  {
   "slug": "you-blues-big-imagination",
@@ -8629,7 +8778,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/what-i-like-about-blue/umc.cmc.3792wowf5v106klm4wslydzyl",
    "youtube": "https://www.youtube.com/watch?v=C6lwabEM4Uk"
-  }
+  },
+  "wrong": [
+   "Put the crayons on the pipe cleaners and have them ride on a paper ocean"
+  ]
  },
  {
   "slug": "you-blues-show-and-tell-surprise",
@@ -8677,7 +8829,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/blues-show-and-tell-surprise/umc.cmc.miafa1uzbhs2583p7jfw3mlp",
    "youtube": "https://www.youtube.com/watch?v=EAUgI0OowUU"
-  }
+  },
+  "wrong": [
+   "Yellow wheels that bounce up and down on top of a rectangle."
+  ]
  },
  {
   "slug": "you-blues-rainy-day-rainbow",
@@ -8721,7 +8876,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/blues-rainy-day-rainbow/umc.cmc.1isa2mka1koniek94w5ld2bfv",
    "youtube": "https://www.youtube.com/watch?v=OMqaVu3dtj0"
-  }
+  },
+  "wrong": [
+   "Make the outside splash inside the rain boots"
+  ]
  },
  {
   "slug": "you-blues-anywhere-box-surprise",
@@ -8814,7 +8972,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/spring-is-here/umc.cmc.1ylpzodze0apu1kcv8cen1b5u",
    "youtube": "https://www.youtube.com/watch?v=VBKBhHR0Kak"
-  }
+  },
+  "wrong": [
+   "Put eyes on all of the stars in the sky"
+  ]
  },
  {
   "slug": "you-blues-big-neighborhood-adventure",
@@ -8861,7 +9022,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/blues-big-neighborhood-adventure/umc.cmc.meexqb0kxqdz4fjae7akkifg",
    "youtube": "https://www.youtube.com/watch?v=-sPSHgPBj5g"
-  }
+  },
+  "wrong": [
+   "Someplace where a grassy tree goes down a slide."
+  ]
  },
  {
   "slug": "you-blues-beach-bonanza",
@@ -8908,7 +9072,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/blues-beach-bonanza/umc.cmc.6e8em003tvudusqfl1q2e29fd",
    "youtube": "https://www.youtube.com/watch?v=uFUmvaOlmjs"
-  }
+  },
+  "wrong": [
+   "Fill the shell with sand and look at it sideways"
+  ]
  },
  {
   "slug": "you-mystery-of-the-missing-pies",
@@ -8952,7 +9119,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/mystery-of-the-missing-pies/umc.cmc.24059b8qwcl86acqtmmxg2otd",
    "youtube": "https://www.youtube.com/watch?v=eyORne7nKac"
-  }
+  },
+  "wrong": [
+   "A basket flying over some grass on a magical blanket."
+  ]
  },
  {
   "slug": "you-its-your-birthday",
@@ -8998,7 +9168,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/its-your-birthday/umc.cmc.3pu7v0ltkdjgdlnq856hwns2g",
    "youtube": "https://www.youtube.com/watch?v=JhfWQCha_jw"
-  }
+  },
+  "wrong": [
+   "Play music and dance around a stop sign"
+  ]
  },
  {
   "slug": "you-blue-makes-a-movie-with-you",
@@ -9042,7 +9215,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/blue-makes-a-movie-with-you/umc.cmc.4ahuccwum770amfvilhfntntj",
    "youtube": "https://www.youtube.com/watch?v=aKEGruuayi4"
-  }
+  },
+  "wrong": [
+   "Saying, \"hands\" really loudly"
+  ]
  },
  {
   "slug": "you-blues-big-costume-parade",
@@ -9086,7 +9262,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/blues-big-costume-parade/umc.cmc.1u77vc9g3chdqeqo9i4mbwend",
    "youtube": "https://www.youtube.com/watch?v=OVeMuboq8HM"
-  }
+  },
+  "wrong": [
+   "Dress the hammer up in the vest and put a hard hat on its head"
+  ]
  },
  {
   "slug": "you-our-new-neighbor",
@@ -9132,7 +9311,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/our-new-neighbor/umc.cmc.308j12qd0t9a2sd7eqw1ttl46",
    "youtube": "https://www.youtube.com/watch?v=YOZK4W6ITZg"
-  }
+  },
+  "wrong": [
+   "Decorating some friends while they make some music"
+  ]
  },
  {
   "slug": "you-the-ghost-of-the-living-room",
@@ -9220,7 +9402,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/blues-mystery-present/umc.cmc.4po0179w8lg1pyh1jxbay311i",
    "youtube": "https://www.youtube.com/watch?v=rHEQcNAeFwI"
-  }
+  },
+  "wrong": [
+   "The soap gets so full of circles that it pops"
+  ]
  },
  {
   "slug": "you-a-blues-clues-festival-of-lights",
@@ -9264,7 +9449,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/a-blues-clues-festival-of-lights/umc.cmc.57nkc6w9xlceka6qf99bi95yf",
    "youtube": "https://www.youtube.com/watch?v=T--vOZLSvMw"
-  }
+  },
+  "wrong": [
+   "A family of cat glasses"
+  ]
  },
  {
   "slug": "you-blues-snowy-day-surprise",
@@ -9308,7 +9496,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/blues-snowy-day-surprise/umc.cmc.6aqez3aj2pfaw1hpm06lajkqa",
    "youtube": "https://www.youtube.com/watch?v=XfqCD5sAyYI"
-  }
+  },
+  "wrong": [
+   "A rectangular hill is falling down"
+  ]
  },
  {
   "slug": "you-blues-dino-clues",
@@ -9352,7 +9543,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/blues-dino-clues/umc.cmc.1boxqhrwzw77j5nmiax7wqldb",
    "youtube": "https://www.youtube.com/watch?v=8CBKM1ZNX7I"
-  }
+  },
+  "wrong": [
+   "A Broccolisaurus"
+  ]
  },
  {
   "slug": "you-building-with-blue",
@@ -9399,7 +9593,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/building-with-blue/umc.cmc.7hc62nnpcjdgdjxpwfeiibhzq",
    "youtube": "https://www.youtube.com/watch?v=bqZIMmEQGUI"
-  }
+  },
+  "wrong": [
+   "A door with a window in it so we can look outside to see a tree"
+  ]
  },
  {
   "slug": "you-blues-backyard-sports-spectacular",
@@ -9487,7 +9684,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/mailtime-mystery/umc.cmc.6kx40cejxzanyriak0ubo50ht",
    "youtube": "https://www.youtube.com/watch?v=C3m9GRlPVOI"
-  }
+  },
+  "wrong": [
+   "A Purple Flag stuck in a box."
+  ]
  },
  {
   "slug": "you-magentas-case-of-the-giggles",
@@ -9531,7 +9731,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/magentas-case-of-the-giggles/umc.cmc.3rogjttlsdpomh1a0owi34ie1",
    "youtube": "https://www.youtube.com/watch?v=yKPC7cH9MlU"
-  }
+  },
+  "wrong": [
+   "The mouth from the smiley face can grow big and gobble up all of the giggling noise"
+  ]
  },
  {
   "slug": "you-joshini-the-amazing",
@@ -9622,7 +9825,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/ticketys-big-musical-morning/umc.cmc.6gfea9yha8468eedm4es7c1et",
    "youtube": "https://www.youtube.com/watch?v=5BSsicJq3v0"
-  }
+  },
+  "wrong": [
+   "The taggers are going to bed on top of hopscotch with the ball as a pillow."
+  ]
  },
  {
   "slug": "you-something-new-at-blues-school",
@@ -9842,7 +10048,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/blues-treasure-of-clue-lagoon/umc.cmc.46trav2062i2zpjkw3knr0g6s",
    "youtube": "https://www.youtube.com/watch?v=g1vDrr94mMM"
-  }
+  },
+  "wrong": [
+   "The cliff jumped over the water"
+  ]
  },
  {
   "slug": "you-blue-and-little-rainbow-riding-hood",
@@ -10061,7 +10270,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/a-blue-christmas-with-you/umc.cmc.52ild6sgrgbw2pw5bavpdrwr8",
    "youtube": "https://www.youtube.com/watch?v=2Gw6xma6CQY"
-  }
+  },
+  "wrong": [
+   "Santa is making a four legged snowman with a pillow for a head and a blanket for a cape."
+  ]
  },
  {
   "slug": "you-blues-wish-comes-true",
@@ -10148,7 +10360,10 @@
   "noSkidoo": false,
   "watch": {
    "apple": "https://tv.apple.com/us/episode/thank-you-day/umc.cmc.5jfecrx654h9oe2h1jgiaiomp"
-  }
+  },
+  "wrong": [
+   "A polka dotted soccer playing heart."
+  ]
  },
  {
   "slug": "you-firefighter-blue-to-the-rescue",
@@ -10280,7 +10495,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/night-at-the-blueseum/umc.cmc.4ypm49rjdbmey2ha2zqt5t32y",
    "youtube": "https://www.youtube.com/watch?v=0r_TBv_JUwg"
-  }
+  },
+  "wrong": [
+   "A blue notebook rolled up the picture and used it as a guitar"
+  ]
  },
  {
   "slug": "you-a-tale-of-shovel-pail",
@@ -10367,7 +10585,10 @@
   "watch": {
    "apple": "https://tv.apple.com/us/episode/the-case-of-the-missing-thinking-chair/umc.cmc.44ruy6ocn11tl0esjtdw8uqiq",
    "youtube": "https://www.youtube.com/watch?v=RcNKgqCqaYg"
-  }
+  },
+  "wrong": [
+   "It is at the top of a tree that is growing inside of a house that is made of grass"
+  ]
  },
  {
   "slug": "you-return-of-the-thinking-squad",
@@ -10718,7 +10939,10 @@
   "noSkidoo": false,
   "watch": {
    "apple": "https://tv.apple.com/us/episode/josh-and-blues-ice-cream-shoppe/umc.cmc.7c9qaoywvej8egvbz0rofgp2t"
-  }
+  },
+  "wrong": [
+   "Everyone took a sandy boat in the water to see the world's biggest flip flops"
+  ]
  },
  {
   "slug": "you-the-silly-smelly-smell",
@@ -10761,7 +10985,10 @@
   "noSkidoo": false,
   "watch": {
    "apple": "https://tv.apple.com/us/episode/the-smelly-smell/umc.cmc.23gzc5eqcp64jckdv1l01t04p"
-  }
+  },
+  "wrong": [
+   "A Door Made Of Frozen Peas"
+  ]
  },
  {
   "slug": "you-rock-on-rainbow-puppy",

@@ -4,7 +4,7 @@
   "description": "Unofficial fan episode guide",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node -e \"require('fs').copyFileSync('dist/sitemap-0.xml','dist/sitemap.xml')\"",
     "preview": "astro preview",
     "check:data": "node scripts/check-data.mjs"
   },

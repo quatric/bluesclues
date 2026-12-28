@@ -86,3 +86,4 @@ nav.actions,div.actions{justify-content:space-between}
 .facts dt{white-space:nowrap}
 .wall{display:flex;flex-wrap:wrap;gap:.8rem;margin:0 0 .5rem}.wall img{width:min(11rem,44%);height:auto;align-self:center}
 .cols .details{grid-column:1/-1}
+.facts .guess{display:block}
