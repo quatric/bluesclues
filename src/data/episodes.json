@@ -10,15 +10,15 @@
   "question": "What does Blue want with her snack?",
   "clues": [
    {
-    "name": "A Cup",
+    "name": "A cup",
     "icon": "mug-saucer"
    },
    {
-    "name": "A Straw",
+    "name": "A straw",
     "icon": "wand-magic-sparkles"
    },
    {
-    "name": "A Cow",
+    "name": "A cow",
     "icon": "cow"
    }
   ],
@@ -45,7 +45,10 @@
   "wiki": "Snack Time",
   "rev": 301512,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/YZqYwu9sJNARDyM1huzbEwC5jzeW6sXB/"
+  }
  },
  {
   "slug": "what-time-is-it-for-blue",
@@ -58,15 +61,15 @@
   "question": "What Time Is It for Blue?",
   "clues": [
    {
-    "name": "A Blanket",
+    "name": "A blanket",
     "icon": "bed"
    },
    {
-    "name": "A Book",
+    "name": "A book",
     "icon": "book"
    },
    {
-    "name": "A Pillow",
+    "name": "A pillow",
     "icon": "bed"
    }
   ],
@@ -94,7 +97,10 @@
   "wiki": "What Time Is It for Blue?",
   "rev": 301257,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/2jgMNW0O_102Xxaq8tlT9U5V5oz0XJE8/"
+  }
  },
  {
   "slug": "mailboxs-birthday",
@@ -107,15 +113,15 @@
   "question": "What is Mailbox's favorite game?",
   "clues": [
    {
-    "name": "A Tape Player",
+    "name": "A tape player",
     "icon": "compact-disc"
    },
    {
-    "name": "A Tape Cassette",
+    "name": "A tape cassette",
     "icon": "compact-disc"
    },
    {
-    "name": "A Chair",
+    "name": "A chair",
     "icon": "chair"
    }
   ],
@@ -142,7 +148,10 @@
   "wiki": "Mailbox's Birthday",
   "rev": 301937,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/4oMnOAgcOuDNW_GhPWmQtsJOd7R_CXr5/"
+  }
  },
  {
   "slug": "blues-story-time",
@@ -159,11 +168,11 @@
     "icon": "trowel-bricks"
    },
    {
-    "name": "A Wolf",
+    "name": "A wolf",
     "icon": "paw"
    },
    {
-    "name": "A Pig",
+    "name": "A pig",
     "icon": "paw"
    }
   ],
@@ -189,7 +198,10 @@
   "wiki": "Blue's Story Time",
   "rev": 301431,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/KnqyC59rWVbr7UeIz9ADy9qZrpDAWU2O/"
+  }
  },
  {
   "slug": "blues-favorite-song",
@@ -202,15 +214,15 @@
   "question": "What song does Blue want to sing?",
   "clues": [
    {
-    "name": "A Duck",
+    "name": "A duck",
     "icon": "feather"
    },
    {
-    "name": "A Barn",
+    "name": "A barn",
     "icon": "school"
    },
    {
-    "name": "A Tune",
+    "name": "A tune",
     "icon": "volume-high"
    }
   ],
@@ -236,7 +248,10 @@
   "wiki": "Blue's Favorite Song",
   "rev": 301238,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/2J_vkuSvFNR36vamSQYdr778T_1RiYZz/"
+  }
  },
  {
   "slug": "what-does-blue-need",
@@ -253,7 +268,7 @@
     "icon": "bath"
    },
    {
-    "name": "A Towel",
+    "name": "A towel",
     "icon": "shirt"
    },
    {
@@ -284,7 +299,10 @@
   "wiki": "What Does Blue Need?",
   "rev": 301264,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/Oeo14nEd5079Enjms2ifioL0hHvRjEJO/"
+  }
  },
  {
   "slug": "adventures-in-art",
@@ -297,15 +315,15 @@
   "question": "What does Blue want to paint in her picture?",
   "clues": [
    {
-    "name": "A Door",
+    "name": "A door",
     "icon": "door-open"
    },
    {
-    "name": "A Window",
+    "name": "A window",
     "icon": "wind"
    },
    {
-    "name": "A Roof",
+    "name": "A roof",
     "icon": "house"
    }
   ],
@@ -333,7 +351,10 @@
   "wiki": "Adventures in Art",
   "rev": 301260,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/EbX_v4tUom_p06EiVcsiBQZ_Qffw9WjL/"
+  }
  },
  {
   "slug": "blue-goes-to-the-beach",
@@ -346,19 +367,19 @@
   "question": "What else is needed to bring to the beach?",
   "clues": [
    {
-    "name": "A Basket",
+    "name": "A basket",
     "icon": "basket-shopping"
    },
    {
-    "name": "A Blanket",
+    "name": "A blanket",
     "icon": "bed"
    },
    {
-    "name": "A Sandwich",
+    "name": "A sandwich",
     "icon": "umbrella-beach"
    }
   ],
-  "answer": "A Picnic (lunch)",
+  "answer": "A picnic (lunch)",
   "answerIcon": "magnifying-glass",
   "date": "1996-12-02",
   "time": "12:30",
@@ -382,7 +403,10 @@
   "wiki": "Blue Goes to the Beach",
   "rev": 301234,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/PfXojXKvOKEkgLBKX6UX3ZpxVQQKEnBn/"
+  }
  },
  {
   "slug": "a-snowy-day",
@@ -395,15 +419,15 @@
   "question": "What does Blue want to do in the snow?",
   "clues": [
    {
-    "name": "A Carrot",
+    "name": "A carrot",
     "icon": "carrot"
    },
    {
-    "name": "A Hat",
+    "name": "A hat",
     "icon": "hat-cowboy"
    },
    {
-    "name": "A Snowball",
+    "name": "A snowball",
     "icon": "snowflake"
    }
   ],
@@ -430,7 +454,10 @@
   "wiki": "A Snowy Day",
   "rev": 301452,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/SYfEqLlx0OveZCJS57P1_Aj_z6AT8NQo/"
+  }
  },
  {
   "slug": "the-trying-game",
@@ -443,15 +470,15 @@
   "question": "What does Blue want to try to do?",
   "clues": [
    {
-    "name": "A Horn",
+    "name": "A horn",
     "icon": "volume-high"
    },
    {
-    "name": "A Basket",
+    "name": "A basket",
     "icon": "basket-shopping"
    },
    {
-    "name": "A Wheel",
+    "name": "A wheel",
     "icon": "dharmachakra"
    }
   ],
@@ -472,14 +499,17 @@
   "snails": [
    "On the living room window from behind the right curtain",
    "Under the picnic table in the backyard holding the Storybook Forest book behind the right front leg",
-   "Inside the 3 Bear's house from behind the right side of the entrance"
+   "Inside The Three Bears' house from behind the right side of the entrance"
   ],
   "shirt": "",
   "crayon": [],
   "wiki": "The Trying Game",
   "rev": 301262,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/DG3IcnxR2f0icEBoqexC18t_1zLBqmez/"
+  }
  },
  {
   "slug": "pretend-time",
@@ -492,15 +522,15 @@
   "question": "What does Blue want to pretend to be?",
   "clues": [
    {
-    "name": "A Helmet",
+    "name": "A helmet",
     "icon": "helmet-safety"
    },
    {
-    "name": "A Star",
+    "name": "A star",
     "icon": "star"
    },
    {
-    "name": "A Rocket",
+    "name": "A rocket",
     "icon": "hill-rockslide"
    }
   ],
@@ -528,7 +558,10 @@
   "wiki": "Pretend Time",
   "rev": 301271,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/cWroTUCvO_dws9ZwqTCaOZutmjdp0u7l/"
+  }
  },
  {
   "slug": "blue-wants-to-play-a-game",
@@ -576,7 +609,10 @@
   "wiki": "Blue Wants to Play a Game",
   "rev": 301302,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/t93RIcvx_Xy8bvODR_UccsloRS8h1jE_/"
+  }
  },
  {
   "slug": "the-grow-show",
@@ -593,7 +629,7 @@
     "icon": "seedling"
    },
    {
-    "name": "A Watering Can",
+    "name": "A watering can",
     "icon": "droplet"
    },
    {
@@ -625,7 +661,10 @@
   "wiki": "The Grow Show",
   "rev": 301303,
   "skidooVia": "the felt frame",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/ntMZKKLZgipzburSNbbgvL7U0Tt1lxZz/"
+  }
  },
  {
   "slug": "blue-wants-to-play-a-song-game",
@@ -638,7 +677,7 @@
   "question": "What song game does Blue want to play?",
   "clues": [
    {
-    "name": "A Sun",
+    "name": "A sun",
     "icon": "sun"
    },
    {
@@ -646,7 +685,7 @@
     "icon": "cloud-rain"
    },
    {
-    "name": "A Spider",
+    "name": "A spider",
     "icon": "bug"
    }
   ],
@@ -674,7 +713,10 @@
   "wiki": "Blue Wants to Play a Song Game",
   "rev": 301447,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/b7_nc1FmKTDfIkOnu4i2LiHoM7Ri5St_/"
+  }
  },
  {
   "slug": "magenta-comes-over",
@@ -687,7 +729,7 @@
   "question": "What does Blue want to do when Magenta comes over?",
   "clues": [
    {
-    "name": "The Male Green-Striped Host",
+    "name": "The male green-striped host",
     "icon": "person"
    },
    {
@@ -695,7 +737,7 @@
     "icon": "face-smile"
    },
    {
-    "name": "A Camera",
+    "name": "A camera",
     "icon": "camera"
    }
   ],
@@ -724,7 +766,10 @@
   "wiki": "Magenta Comes Over",
   "rev": 301308,
   "skidooVia": "the felt frame",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/olZtOEbm2mXwK6D7G0XKNe4zzWGjYhk0/"
+  }
  },
  {
   "slug": "ticketys-favorite-nursery-rhyme",
@@ -737,15 +782,15 @@
   "question": "What is Tickety's favorite nursery rhyme?",
   "clues": [
    {
-    "name": "The Number One",
+    "name": "The number one",
     "icon": "hashtag"
    },
    {
-    "name": "A Clock",
+    "name": "A clock",
     "icon": "clock"
    },
    {
-    "name": "A Mouse",
+    "name": "A mouse",
     "icon": "paw"
    }
   ],
@@ -773,7 +818,10 @@
   "wiki": "Tickety's Favorite Nursery Rhyme",
   "rev": 301306,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/UuK_nvSLeBfco8vkNiYArUAdlCUfjS_0/"
+  }
  },
  {
   "slug": "what-does-blue-want-to-make",
@@ -786,15 +834,15 @@
   "question": "What Does Blue Want to Make?",
   "clues": [
    {
-    "name": "Yarn (Wool in the UK)",
+    "name": "Yarn (wool in the UK)",
     "icon": "shapes"
    },
    {
-    "name": "A Pair of Buttons",
+    "name": "A pair of buttons",
     "icon": "circle-dot"
    },
    {
-    "name": "A Sock",
+    "name": "A sock",
     "icon": "shoe-prints"
    }
   ],
@@ -822,7 +870,10 @@
   "wiki": "What Does Blue Want to Make?",
   "rev": 301304,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/wLIgkmyDHxArlKSo7aCIbYiqLnvAcoTW/"
+  }
  },
  {
   "slug": "blues-news",
@@ -843,7 +894,7 @@
     "icon": "pepper-hot"
    },
    {
-    "name": "A Bottle",
+    "name": "A bottle",
     "icon": "bottle-water"
    }
   ],
@@ -869,7 +920,10 @@
   "wiki": "Blue's News",
   "rev": 301309,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/WyhMATtQVXDd_pdKmqsA9j73EQC24ZIX/"
+  }
  },
  {
   "slug": "what-is-blue-afraid-of",
@@ -918,7 +972,10 @@
   "wiki": "What Is Blue Afraid Of?",
   "rev": 301307,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/QBJ6oPx565sQwwIKKrM1Kc0H3KKpFRGX/"
+  }
  },
  {
   "slug": "steve-gets-the-sniffles",
@@ -931,11 +988,11 @@
   "question": "What does Steve need to feel better?",
   "clues": [
    {
-    "name": "A Spoon",
+    "name": "A spoon",
     "icon": "utensils"
    },
    {
-    "name": "A Bowl",
+    "name": "A bowl",
     "icon": "bowl-food"
    },
    {
@@ -967,7 +1024,10 @@
   "wiki": "Steve Gets the Sniffles",
   "rev": 301311,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/_DKLMxaB3MU4gsoDRJ9Gg3vJvs8KRa9c/"
+  }
  },
  {
   "slug": "what-does-blue-want-to-build",
@@ -980,19 +1040,19 @@
   "question": "What does Blue want to build?",
   "clues": [
    {
-    "name": "A Flashlight",
+    "name": "A flashlight",
     "icon": "lightbulb"
    },
    {
-    "name": "A Sheet",
+    "name": "A sheet",
     "icon": "shirt"
    },
    {
-    "name": "A Table",
+    "name": "A table",
     "icon": "utensils"
    }
   ],
-  "answer": "A Tent",
+  "answer": "A tent",
   "answerIcon": "magnifying-glass",
   "date": "1997-11-10",
   "time": "09:30",
@@ -1016,7 +1076,10 @@
   "wiki": "What Does Blue Want to Build?",
   "rev": 301313,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/MX9i9vroasP0tjmPKmo8HFlLAXg9Jg5R/"
+  }
  },
  {
   "slug": "blues-abcs",
@@ -1029,15 +1092,15 @@
   "question": "What book does Blue want to read?",
   "clues": [
    {
-    "name": "The Moon",
+    "name": "The moon",
     "icon": "moon"
    },
    {
-    "name": "A Cow",
+    "name": "A cow",
     "icon": "cow"
    },
    {
-    "name": "The word \"jump",
+    "name": "The word \"jump\"",
     "icon": "person-running"
    }
   ],
@@ -1056,7 +1119,7 @@
   "skidoo": "The story of \"The Girl and the Puppy\".",
   "snails": [
    "On the big kitchen window near the kitchen table from behind the right curtain",
-   "On the Living Room Picture Frame",
+   "On the living room picture frame",
    "Next to a book"
   ],
   "shirt": "",
@@ -1064,7 +1127,10 @@
   "wiki": "Blue's ABCs",
   "rev": 301300,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/4mcS2pQc_z8EInyml7jXLZtFywUEHy5W/"
+  }
  },
  {
   "slug": "math",
@@ -1113,7 +1179,10 @@
   "wiki": "Math!",
   "rev": 301286,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/Pqq7ER1YOFUuYJ_taSCmZ2SJIOTENN1G/"
+  }
  },
  {
   "slug": "what-experiment-does-blue-want-to-try",
@@ -1134,11 +1203,11 @@
     "icon": "compact-disc"
    },
    {
-    "name": "Two Plastic Bottles",
+    "name": "Two plastic bottles",
     "icon": "bottle-water"
    }
   ],
-  "answer": "The Cyclone Experiment",
+  "answer": "The cyclone experiment",
   "answerIcon": "magnifying-glass",
   "date": "1998-02-09",
   "time": "09:30",
@@ -1160,7 +1229,10 @@
   "wiki": "What Experiment Does Blue Want to Try?",
   "rev": 300745,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/jaW5ldGPq_MS9BWiyY_qo9P5uBHAo5KF/"
+  }
  },
  {
   "slug": "blues-senses",
@@ -1173,15 +1245,15 @@
   "question": "What does Blue want to play?",
   "clues": [
    {
-    "name": "A Box",
+    "name": "A box",
     "icon": "box"
    },
    {
-    "name": "A Light",
+    "name": "A light",
     "icon": "lightbulb"
    },
    {
-    "name": "A Sound Note (Choo Choo)",
+    "name": "A sound note (choo choo)",
     "icon": "music"
    }
   ],
@@ -1210,7 +1282,10 @@
   "wiki": "Blue's Senses",
   "rev": 300724,
   "skidooVia": "the computer",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/JirXOf0OVNSlkC_RuIA51u6ULLxiLKVA/"
+  }
  },
  {
   "slug": "what-does-blue-want-to-make-out-of-recycled-things",
@@ -1223,19 +1298,19 @@
   "question": "What Does Blue Want to Make Out of Recycled Things?",
   "clues": [
    {
-    "name": "A Paper Towel Roll",
+    "name": "A paper towel roll",
     "icon": "shirt"
    },
    {
-    "name": "A Tissue Box",
+    "name": "A tissue box",
     "icon": "box"
    },
    {
-    "name": "Rubber Bands",
+    "name": "Rubber bands",
     "icon": "magnifying-glass"
    }
   ],
-  "answer": "A Guitar",
+  "answer": "A guitar",
   "answerIcon": "guitar",
   "date": "1998-05-18",
   "time": "08:30",
@@ -1258,7 +1333,10 @@
   "wiki": "What Does Blue Want to Make Out of Recycled Things?",
   "rev": 300675,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/tjjxFmHcEAlybEqOahhYL9cEzS_ylFlJ/"
+  }
  },
  {
   "slug": "blues-birthday",
@@ -1307,7 +1385,10 @@
   "wiki": "Blue's Birthday",
   "rev": 301204,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/p6rlpvZzc3UhPrxGpCfzQy2J18XdI0s9/"
+  }
  },
  {
   "slug": "what-was-blues-dream-about",
@@ -1320,15 +1401,15 @@
   "question": "What Was Blue's Dream About?",
   "clues": [
    {
-    "name": "A Leotard",
+    "name": "A leotard",
     "icon": "shirt"
    },
    {
-    "name": "A Mat",
+    "name": "A mat",
     "icon": "shirt"
    },
    {
-    "name": "A Rolling Motion",
+    "name": "A rolling motion",
     "icon": "person-running"
    }
   ],
@@ -1356,7 +1437,10 @@
   "wiki": "What Was Blue's Dream About?",
   "rev": 300375,
   "skidooVia": "a book",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/PPS0C_TuqHj09sKhipuPgXtAk2n_8l2U/"
+  }
  },
  {
   "slug": "what-does-blue-want-to-do-with-her-picture",
@@ -1369,11 +1453,11 @@
   "question": "What does Blue want to do with our drawing?",
   "clues": [
    {
-    "name": "A Stamp",
+    "name": "A stamp",
     "icon": "magnifying-glass"
    },
    {
-    "name": "An Envelope",
+    "name": "An envelope",
     "icon": "envelope"
    },
    {
@@ -1407,7 +1491,10 @@
   "wiki": "What Does Blue Want to Do with Her Picture?",
   "rev": 299661,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/K_xY__cVjMIg7pONd_9gOfnfbPB9_NUL/"
+  }
  },
  {
   "slug": "blues-sad-day",
@@ -1420,7 +1507,7 @@
   "question": "Why is Blue sad?",
   "clues": [
    {
-    "name": "A Tower of Blocks",
+    "name": "A tower of blocks",
     "icon": "square"
    },
    {
@@ -1428,7 +1515,7 @@
     "icon": "palette"
    },
    {
-    "name": "A Fallen Down Tower of Blocks",
+    "name": "A fallen down tower of blocks",
     "icon": "square"
    }
   ],
@@ -1456,7 +1543,10 @@
   "wiki": "Blue's Sad Day",
   "rev": 300669,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/dN2ji_D2YB13tIKPZQm9ttqqH1vVMq4v/"
+  }
  },
  {
   "slug": "what-does-blue-want-to-do-on-a-rainy-day",
@@ -1469,15 +1559,15 @@
   "question": "What does Blue want to do on a rainy day?",
   "clues": [
    {
-    "name": "Pot Lids",
+    "name": "Pot lids",
     "icon": "kitchen-set"
    },
    {
-    "name": "A Drum",
+    "name": "A drum",
     "icon": "drum"
    },
    {
-    "name": "A Marching Toy",
+    "name": "A marching toy",
     "icon": "person-running"
    }
   ],
@@ -1495,7 +1585,7 @@
   ],
   "skidoo": "Farm",
   "snails": [
-   "On Steve's Guitar",
+   "On Steve's guitar",
    "Under a bale of hay",
    "Part of the parade in wagon with Paprika"
   ],
@@ -1504,7 +1594,10 @@
   "wiki": "What Does Blue Want to Do on a Rainy Day?",
   "rev": 300481,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/jthHWIVNWAq8roJrP71QW6ZcCXGpeCKp/"
+  }
  },
  {
   "slug": "blues-surprise-at-two-oclock",
@@ -1521,11 +1614,11 @@
     "icon": "bottle-water"
    },
    {
-    "name": "A Popsicle Stick (Lollipop Stick in the UK)",
+    "name": "A popsicle stick (lollipop stick in the UK)",
     "icon": "wand-magic"
    },
    {
-    "name": "An Ice Cube Tray",
+    "name": "An ice cube tray",
     "icon": "snowflake"
    }
   ],
@@ -1554,7 +1647,10 @@
   "wiki": "Blue's Surprise at Two O'Clock",
   "rev": 300482,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/cxZVqYXaRZESxth6znSHr501lkMEWAX5/"
+  }
  },
  {
   "slug": "the-lost-episode",
@@ -1575,7 +1671,7 @@
     "icon": "seedling"
    },
    {
-    "name": "A Tree",
+    "name": "A tree",
     "icon": "tree"
    }
   ],
@@ -1603,7 +1699,10 @@
   "wiki": "The Lost Episode!",
   "rev": 301476,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/0WEglpMY83yTZTZ9H9Ar_R_VvBi4_jA6/"
+  }
  },
  {
   "slug": "what-game-does-blue-want-to-learn",
@@ -1652,7 +1751,10 @@
   "wiki": "What Game Does Blue Want to Learn?",
   "rev": 300484,
   "skidooVia": "the felt frame",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/RYEPeJGZxoUQvUV5sL2widm8tudOvk2P/"
+  }
  },
  {
   "slug": "what-story-does-blue-want-to-play",
@@ -1665,19 +1767,19 @@
   "question": "What story does Blue want to play?",
   "clues": [
    {
-    "name": "A Bowl",
+    "name": "A bowl",
     "icon": "bowl-food"
    },
    {
-    "name": "A Chair",
+    "name": "A chair",
     "icon": "chair"
    },
    {
-    "name": "A Bear",
+    "name": "A bear",
     "icon": "paw"
    }
   ],
-  "answer": "Goldilocks and the Three Bears",
+  "answer": "Goldilocks and The Three Bears",
   "answerIcon": "paw",
   "date": "1998-11-09",
   "time": "09:30",
@@ -1700,7 +1802,10 @@
   "wiki": "What Story Does Blue Want to Play?",
   "rev": 301305,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/sWBsSCZkw9bsmlr154vn2u50GqLR_Xqe/"
+  }
  },
  {
   "slug": "what-did-blue-see",
@@ -1717,7 +1822,7 @@
     "icon": "wand-magic"
    },
    {
-    "name": "A Tree",
+    "name": "A tree",
     "icon": "tree"
    },
    {
@@ -1725,7 +1830,7 @@
     "icon": "egg"
    }
   ],
-  "answer": "A Bird's Nest",
+  "answer": "A bird's nest",
   "answerIcon": "feather",
   "date": "1998-12-07",
   "time": "09:30",
@@ -1740,8 +1845,8 @@
   ],
   "skidoo": "",
   "snails": [
-   "Next to the Coatrack",
-   "In a Zen Garden",
+   "Next to the coatrack",
+   "In a zen garden",
    "On the window behind the curtain"
   ],
   "shirt": "",
@@ -1749,7 +1854,10 @@
   "wiki": "What Did Blue See?",
   "rev": 300797,
   "skidooVia": "the computer",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/Nq03MtHWb_fqp2GHbwv_X2qMaNkr_vbh/"
+  }
  },
  {
   "slug": "nurture",
@@ -1762,7 +1870,7 @@
   "question": "What do we need to do today?",
   "clues": [
    {
-    "name": "A Bowl",
+    "name": "A bowl",
     "icon": "bowl-food"
    },
    {
@@ -1797,7 +1905,10 @@
   "wiki": "Nurture!",
   "rev": 300798,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/GnLR_sZAq_txspSxfRHuv_zbldLTeZR2/"
+  }
  },
  {
   "slug": "blue-is-frustrated",
@@ -1810,7 +1921,7 @@
   "question": "What's frustrating Blue?",
   "clues": [
    {
-    "name": "A Sink",
+    "name": "A sink",
     "icon": "sink"
    },
    {
@@ -1818,7 +1929,7 @@
     "icon": "droplet"
    },
    {
-    "name": "A Toothbrush",
+    "name": "A toothbrush",
     "icon": "tooth"
    }
   ],
@@ -1846,7 +1957,10 @@
   "wiki": "Blue Is Frustrated",
   "rev": 301438,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/UGud6GFyNCxeUUFCaBPasCmSfsd9cLwk/"
+  }
  },
  {
   "slug": "what-is-blue-trying-to-do",
@@ -1859,7 +1973,7 @@
   "question": "What is Blue trying to do?",
   "clues": [
    {
-    "name": "A Picture",
+    "name": "A picture",
     "icon": "image"
    },
    {
@@ -1893,7 +2007,10 @@
   "wiki": "What Is Blue Trying to Do?",
   "rev": 301272,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/cGmgtz1KVAL4OCd6OL4opsRzlKloNkXT/"
+  }
  },
  {
   "slug": "blues-big-treasure-hunt",
@@ -1910,11 +2027,11 @@
     "icon": "glasses"
    },
    {
-    "name": "A Rocking Chair",
+    "name": "A rocking chair",
     "icon": "hill-rockslide"
    },
    {
-    "name": "A Green Striped Dress",
+    "name": "A green striped dress",
     "icon": "paw"
    }
   ],
@@ -1942,7 +2059,11 @@
   "wiki": "Blue's Big Treasure Hunt",
   "rev": 300494,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/atV40zB5G3aPEsu85BfUujKTnUMgEGOo/",
+   "apple": "https://itunes.apple.com/us/tv-season/blues-big-treasure-hunt/id361225443?i=361464835"
+  }
  },
  {
   "slug": "mechanics",
@@ -1959,11 +2080,11 @@
     "icon": "grip-lines"
    },
    {
-    "name": "The Wind",
+    "name": "The wind",
     "icon": "wind"
    },
    {
-    "name": "A Diamond Shape Piece of Paper",
+    "name": "A diamond shape piece of paper",
     "icon": "shapes"
    }
   ],
@@ -1991,7 +2112,10 @@
   "wiki": "Mechanics!",
   "rev": 301315,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/8uoi__oz_MJirmPT6IED6fRvqeaA7b5K/"
+  }
  },
  {
   "slug": "art-appreciation",
@@ -2004,7 +2128,7 @@
   "question": "What does Blue want to make for the art show?",
   "clues": [
    {
-    "name": "A Pie Plate (Pie Dish in the UK)",
+    "name": "A pie plate (pie dish in the UK)",
     "icon": "utensils"
    },
    {
@@ -2040,7 +2164,11 @@
   "wiki": "Art Appreciation",
   "rev": 299735,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/14lcAIbleCszDD_R7dvf4B4gez1x3wOk/",
+   "apple": "https://itunes.apple.com/us/tv-season/art-appreciation/id361225443?i=361429315"
+  }
  },
  {
   "slug": "weight-and-balance",
@@ -2050,7 +2178,7 @@
   "episode": 3,
   "code": "302",
   "host": "Steve",
-  "question": "What does Blue want to do? as What would Blue be doing? in the thinking chair",
+  "question": "What does Blue want to do?",
   "clues": [
    {
     "name": "Blue",
@@ -2061,7 +2189,7 @@
     "icon": "hashtag"
    },
    {
-    "name": "A Scale",
+    "name": "A scale",
     "icon": "scale-balanced"
    }
   ],
@@ -2088,7 +2216,11 @@
   "wiki": "Weight and Balance",
   "rev": 299391,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/E7IIQ30ynhAmj2tLaDTfE7Yt45Y4emjq/",
+   "apple": "https://itunes.apple.com/us/tv-season/weight-and-balance/id361225443?i=361431416"
+  }
  },
  {
   "slug": "whats-that-sound",
@@ -2101,19 +2233,19 @@
   "question": "What does Blue hear?",
   "clues": [
    {
-    "name": "Drops of Water",
+    "name": "Drops of water",
     "icon": "droplet"
    },
    {
-    "name": "A Cloud",
+    "name": "A cloud",
     "icon": "cloud"
    },
    {
-    "name": "A Sound Button (Booming)",
+    "name": "A sound button (booming)",
     "icon": "volume-high"
    }
   ],
-  "answer": "A Thunderstorm",
+  "answer": "A thunderstorm",
   "answerIcon": "magnifying-glass",
   "date": "1999-06-07",
   "time": null,
@@ -2137,7 +2269,11 @@
   "wiki": "What's That Sound?",
   "rev": 300488,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/Zrs8K_0y6g4hwg_d14pP8wEKFA0V5NpT/",
+   "apple": "https://itunes.apple.com/us/tv-season/whats-that-sound/id361225443?i=361433019"
+  }
  },
  {
   "slug": "animal-behavior",
@@ -2150,7 +2286,7 @@
   "question": "What animal does Blue want to learn about?",
   "clues": [
    {
-    "name": "Black and White",
+    "name": "Black and white",
     "icon": "palette"
    },
    {
@@ -2158,11 +2294,11 @@
     "icon": "snowflake"
    },
    {
-    "name": "A Waddling Motion",
+    "name": "A waddling motion",
     "icon": "person-running"
    }
   ],
-  "answer": "A Penguin",
+  "answer": "A penguin",
   "answerIcon": "magnifying-glass",
   "date": "1999-06-22",
   "time": "08:30",
@@ -2186,7 +2322,11 @@
   "wiki": "Animal Behavior!",
   "rev": 300491,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/TSWIlFkfTynobmcsAidmS7r9Y97n6EfH/",
+   "apple": "https://itunes.apple.com/us/tv-season/animal-behavior/id361225443?i=361435911"
+  }
  },
  {
   "slug": "blues-big-pajama-party",
@@ -2199,15 +2339,15 @@
   "question": "What does Blue want you to do tonight?",
   "clues": [
    {
-    "name": "A Sleeping Bag",
+    "name": "A sleeping bag",
     "icon": "bed"
    },
    {
-    "name": "A Lamp",
+    "name": "A lamp",
     "icon": "lightbulb"
    },
    {
-    "name": "A Book",
+    "name": "A book",
     "icon": "book"
    }
   ],
@@ -2228,14 +2368,18 @@
   "snails": [
    "Behind the right side of the toy chest",
    "Behind the right side of the bed",
-   "On the Back Cover next to the What was Blue's Dream About? page"
+   "On the back cover next to the What Was Blue's Dream About? page"
   ],
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Big Pajama Party (episode)",
   "rev": 301323,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/04zoaTBO8Y_o_E_3LtxDtnrSNvixAGZ6/",
+   "apple": "https://itunes.apple.com/us/tv-season/blues-big-pajama-party/id361225443?i=361450415"
+  }
  },
  {
   "slug": "draw-along-with-blue",
@@ -2248,15 +2392,15 @@
   "question": "What does Blue want to draw?",
   "clues": [
    {
-    "name": "A Notebook",
+    "name": "A notebook",
     "icon": "note-sticky"
    },
    {
-    "name": "Green Stripes",
+    "name": "Green stripes",
     "icon": "paw"
    },
    {
-    "name": "A Person",
+    "name": "A person",
     "icon": "person"
    }
   ],
@@ -2284,7 +2428,11 @@
   "wiki": "Draw Along with Blue",
   "rev": 300574,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/omlleUXFxkmDOBSSWVWpy8X2nQWirwJm/",
+   "apple": "https://itunes.apple.com/us/tv-season/draw-along-with-blue/id361225443?i=361441702"
+  }
  },
  {
   "slug": "hide-and-seek",
@@ -2297,11 +2445,11 @@
   "question": "Where does Blue want to hide?",
   "clues": [
    {
-    "name": "A Clock (Not Tickety Tock)",
+    "name": "A clock (not Tickety Tock)",
     "icon": "clock"
    },
    {
-    "name": "A Pillow",
+    "name": "A pillow",
     "icon": "bed"
    },
    {
@@ -2334,7 +2482,11 @@
   "wiki": "Hide and Seek",
   "rev": 301318,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/wkx5TOhnAj_ooEdLl4gEYY9zxYxWhFq_/",
+   "apple": "https://itunes.apple.com/us/tv-season/hide-and-seek/id361225443?i=361435102"
+  }
  },
  {
   "slug": "thankful",
@@ -2347,15 +2499,15 @@
   "question": "What is Blue thankful for?",
   "clues": [
    {
-    "name": "An Apple",
+    "name": "An apple",
     "icon": "apple-whole"
    },
    {
-    "name": "A Leaf",
+    "name": "A leaf",
     "icon": "leaf"
    },
    {
-    "name": "A Pumpkin",
+    "name": "A pumpkin",
     "icon": "cart-shopping"
    }
   ],
@@ -2379,7 +2531,11 @@
   "wiki": "Thankful",
   "rev": 300712,
   "skidooVia": "the felt frame",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/cswjgybTj1xDGHyqAVYztrb1f8gsv98i/",
+   "apple": "https://itunes.apple.com/us/tv-season/thankful/id361225443?i=361435113"
+  }
  },
  {
   "slug": "blues-big-holiday",
@@ -2392,15 +2548,15 @@
   "question": "What memory does Blue want to add to the holiday quilt?",
   "clues": [
    {
-    "name": "Four Little Prints",
+    "name": "Four little prints",
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Blanket",
+    "name": "A blanket",
     "icon": "bed"
    },
    {
-    "name": "A Rattle",
+    "name": "A rattle",
     "icon": "volume-high"
    }
   ],
@@ -2426,7 +2582,11 @@
   "wiki": "Blue's Big Holiday",
   "rev": 301485,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/q0TpC4mtc0FMw9c2QJKbRSOq7mb1eZfK/",
+   "apple": "https://itunes.apple.com/us/tv-season/blues-big-holiday/id361225443?i=361449969"
+  }
  },
  {
   "slug": "pool-party",
@@ -2439,15 +2599,15 @@
   "question": "Who did we forget to invite?",
   "clues": [
    {
-    "name": "Blue's School",
+    "name": "Blue's school",
     "icon": "school"
    },
    {
-    "name": "A Puppy",
+    "name": "A puppy",
     "icon": "dog"
    },
    {
-    "name": "A Purplish-Pinkish Color",
+    "name": "A purplish-pinkish color",
     "icon": "palette"
    }
   ],
@@ -2466,7 +2626,7 @@
   ],
   "skidoo": "A card game",
   "snails": [
-   "On the Bookcase",
+   "On the bookcase",
    "Next to a"
   ],
   "shirt": "",
@@ -2474,7 +2634,11 @@
   "wiki": "Pool Party",
   "rev": 301197,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/1BtoCRXIRWLjpyfHgzipB6uBoq11b7Dm/",
+   "apple": "https://itunes.apple.com/us/tv-season/pool-party/id361225443?i=361441367"
+  }
  },
  {
   "slug": "anatomy",
@@ -2487,19 +2651,19 @@
   "question": "What did Blue discover?",
   "clues": [
    {
-    "name": "A Mouth",
+    "name": "A mouth",
     "icon": "tooth"
    },
    {
-    "name": "A Wiggle Motion",
+    "name": "A wiggle motion",
     "icon": "person-running"
    },
    {
-    "name": "A Tooth",
+    "name": "A tooth",
     "icon": "tooth"
    }
   ],
-  "answer": "A Loose Tooth",
+  "answer": "A loose tooth",
   "answerIcon": "tooth",
   "date": "2000-04-10",
   "time": "08:30",
@@ -2523,7 +2687,11 @@
   "wiki": "Anatomy",
   "rev": 301432,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/8wDh68fyqS7Pt1w6nBFji_KAFMGJAIMV/",
+   "apple": "https://itunes.apple.com/us/tv-season/anatomy/id361225443?i=361436878"
+  }
  },
  {
   "slug": "signs",
@@ -2536,19 +2704,19 @@
   "question": "Where does Blue want to eat her snack?",
   "clues": [
    {
-    "name": "A Green Light",
+    "name": "A green light",
     "icon": "lightbulb"
    },
    {
-    "name": "A Door with an Arrow",
+    "name": "A door with an arrow",
     "icon": "arrows-up-down"
    },
    {
-    "name": "A Table",
+    "name": "A table",
     "icon": "utensils"
    }
   ],
-  "answer": "The Picnic Table",
+  "answer": "The picnic table",
   "answerIcon": "utensils",
   "date": "2000-04-24",
   "time": "08:30",
@@ -2571,7 +2739,11 @@
   "wiki": "Signs",
   "rev": 300489,
   "skidooVia": "a book",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/l1Rh7gPNs9JMCA7WMCb_wtltRjUNEcmA/",
+   "apple": "https://itunes.apple.com/us/tv-season/signs/id361225443?i=361434166"
+  }
  },
  {
   "slug": "nature",
@@ -2592,11 +2764,11 @@
     "icon": "seedling"
    },
    {
-    "name": "The Sky",
+    "name": "The sky",
     "icon": "cloud"
    }
   ],
-  "answer": "The Find Shapes in the Clouds Game",
+  "answer": "The find shapes in the clouds game",
   "answerIcon": "shapes",
   "date": "2000-07-03",
   "time": "08:30",
@@ -2619,7 +2791,11 @@
   "wiki": "Nature",
   "rev": 301433,
   "skidooVia": "a book",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/p6bQn8LmYd0vn5G91nYHm9Q1nzn0kIp4/",
+   "apple": "https://itunes.apple.com/us/tv-season/nature/id361225443?i=361442585"
+  }
  },
  {
   "slug": "geography",
@@ -2632,19 +2808,19 @@
   "question": "Where does Blue want to go?",
   "clues": [
    {
-    "name": "A Building",
+    "name": "A building",
     "icon": "school"
    },
    {
-    "name": "A Shelf",
+    "name": "A shelf",
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Book",
+    "name": "A book",
     "icon": "book"
    }
   ],
-  "answer": "The Library",
+  "answer": "The library",
   "answerIcon": "magnifying-glass",
   "date": "2000-07-10",
   "time": "08:30",
@@ -2668,7 +2844,11 @@
   "wiki": "Geography",
   "rev": 300604,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/oScDczfKQm1QQTP4AUhA_XF2wKvmOZaY/",
+   "apple": "https://itunes.apple.com/us/tv-season/geography/id361225443?i=361432118"
+  }
  },
  {
   "slug": "occupations",
@@ -2681,19 +2861,19 @@
   "question": "Who does Blue want to be today?",
   "clues": [
    {
-    "name": "A Wooden Stick",
+    "name": "A wooden stick",
     "icon": "tree"
    },
    {
-    "name": "A Bandage (Plaster in the UK)",
+    "name": "A bandage (plaster in the UK)",
     "icon": "bandage"
    },
    {
-    "name": "A Stethoscope",
+    "name": "A stethoscope",
     "icon": "stethoscope"
    }
   ],
-  "answer": "A Doctor",
+  "answer": "A doctor",
   "answerIcon": "bandage",
   "date": "2000-07-17",
   "time": "08:30",
@@ -2717,7 +2897,11 @@
   "wiki": "Occupations",
   "rev": 300602,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/sWBBY2Hg7r3mZqMzmyWSoEGpbELa3cH6/",
+   "apple": "https://itunes.apple.com/us/tv-season/occupations/id361225443?i=361436487"
+  }
  },
  {
   "slug": "blues-big-mystery",
@@ -2734,11 +2918,11 @@
     "icon": "shoe-prints"
    },
    {
-    "name": "A Curvy Skinny Tail",
+    "name": "A curvy skinny tail",
     "icon": "shapes"
    },
    {
-    "name": "A Picture (Ears)",
+    "name": "A picture (ears)",
     "icon": "image"
    }
   ],
@@ -2766,7 +2950,11 @@
   "wiki": "Blue's Big Mystery",
   "rev": 301324,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/tqDouyHKt8QxgccCmKecL9SkD3Ih74Pl/",
+   "apple": "https://itunes.apple.com/us/tv-season/blues-big-mystery/id361225443?i=361449407"
+  }
  },
  {
   "slug": "periwinkle-misses-his-friend",
@@ -2783,11 +2971,11 @@
     "icon": "pencil"
    },
    {
-    "name": "A Folded Piece of Paper",
+    "name": "A folded piece of paper",
     "icon": "note-sticky"
    },
    {
-    "name": "An Envelope",
+    "name": "An envelope",
     "icon": "envelope"
    }
   ],
@@ -2815,7 +3003,11 @@
   "wiki": "Periwinkle Misses His Friend",
   "rev": 300038,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/Tpg0Xc0TTMSObDpu2jHL2s4qQp6DUsLB/",
+   "apple": "https://itunes.apple.com/us/tv-season/periwinkle-misses-his-friend/id361225443?i=361455116"
+  }
  },
  {
   "slug": "whats-so-funny",
@@ -2828,15 +3020,15 @@
   "question": "What makes Blue laugh?",
   "clues": [
    {
-    "name": "A Ball",
+    "name": "A ball",
     "icon": "baseball"
    },
    {
-    "name": "A Second Ball",
+    "name": "A second ball",
     "icon": "baseball"
    },
    {
-    "name": "A Third Ball",
+    "name": "A third ball",
     "icon": "baseball"
    }
   ],
@@ -2863,7 +3055,11 @@
   "wiki": "What's So Funny?",
   "rev": 300378,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/bhGviOWE__QPCJi05qpjywyASyJ1LQwb/",
+   "apple": "https://itunes.apple.com/us/tv-season/whats-so-funny/id361225443?i=361445009"
+  }
  },
  {
   "slug": "blues-big-costume-party",
@@ -2884,11 +3080,11 @@
     "icon": "paw"
    },
    {
-    "name": "A Squeaking Sound",
+    "name": "A squeaking sound",
     "icon": "volume-high"
    }
   ],
-  "answer": "A Mouse",
+  "answer": "A mouse",
   "answerIcon": "paw",
   "date": "2000-10-16",
   "time": "08:30",
@@ -2912,7 +3108,11 @@
   "wiki": "Blue's Big Costume Party",
   "rev": 300339,
   "skidooVia": "a picture frame",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/zcodiOA0DS_FZ_Zks551rReUAyqVyn8z/",
+   "apple": "https://itunes.apple.com/us/tv-season/blues-big-costume-party/id361225443?i=361446555"
+  }
  },
  {
   "slug": "inventions",
@@ -2925,7 +3125,7 @@
   "question": "What did Blue invent?",
   "clues": [
    {
-    "name": "A Notebook",
+    "name": "A notebook",
     "icon": "note-sticky"
    },
    {
@@ -2961,7 +3161,11 @@
   "wiki": "Inventions",
   "rev": 301273,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/kFe_dfoV9uJO_fW5erezi0_8Zqx7bEyF/",
+   "apple": "https://itunes.apple.com/us/tv-season/inventions/id361225443?i=361443703"
+  }
  },
  {
   "slug": "blues-play",
@@ -2971,18 +3175,18 @@
   "episode": 23,
   "code": "323",
   "host": "Steve",
-  "question": "How should our play end? or What should the mouse do?",
+  "question": "How should our play end? Or What should the mouse do?",
   "clues": [
    {
-    "name": "A Mouse",
+    "name": "A mouse",
     "icon": "paw"
    },
    {
-    "name": "A Flower",
+    "name": "A flower",
     "icon": "fan"
    },
    {
-    "name": "A Happy Hippo",
+    "name": "A happy hippo",
     "icon": "face-smile"
    }
   ],
@@ -3010,7 +3214,11 @@
   "wiki": "Blue's Play",
   "rev": 301491,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/_Z3FniBJmDaN2FOxqcGyb8tlMw9ofuyT/",
+   "apple": "https://itunes.apple.com/us/tv-season/blues-play/id361225443?i=361450455"
+  }
  },
  {
   "slug": "prehistoric-blue",
@@ -3027,11 +3235,11 @@
     "icon": "scale-balanced"
    },
    {
-    "name": "A Slenderly-Designed Shape",
+    "name": "A slenderly-designed shape",
     "icon": "shapes"
    },
    {
-    "name": "Changing Colors",
+    "name": "Changing colors",
     "icon": "palette"
    }
   ],
@@ -3059,7 +3267,11 @@
   "wiki": "Prehistoric Blue",
   "rev": 300043,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/IJLh5Ob2_RpXxcLYR0i487st3PyfgUyh/",
+   "apple": "https://itunes.apple.com/us/tv-season/prehistoric-blue/id361225443?i=361452141"
+  }
  },
  {
   "slug": "the-wrong-shirt",
@@ -3072,15 +3284,15 @@
   "question": "What opposite is Blue thinking of?",
   "clues": [
    {
-    "name": "An Up Light Switch",
+    "name": "An up light switch",
     "icon": "arrows-up-down"
    },
    {
-    "name": "A Lamp",
+    "name": "A lamp",
     "icon": "lightbulb"
    },
    {
-    "name": "A Down Light Switch",
+    "name": "A down light switch",
     "icon": "lightbulb"
    }
   ],
@@ -3108,7 +3320,11 @@
   "wiki": "The Wrong Shirt",
   "rev": 301321,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/GRsddEercZjbp_WsYtlzUyNZ2XmKay9o/",
+   "apple": "https://itunes.apple.com/us/tv-season/the-wrong-shirt/id361225443?i=361458189"
+  }
  },
  {
   "slug": "words",
@@ -3125,7 +3341,7 @@
     "icon": "font"
    },
    {
-    "name": "The Letter \"A",
+    "name": "The letter a",
     "icon": "envelope"
    },
    {
@@ -3157,7 +3373,11 @@
   "wiki": "Words",
   "rev": 300089,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/f4U3TCPsB8gkqqF5pO0QuTR_qCW7hgYj/",
+   "apple": "https://itunes.apple.com/us/tv-season/words/id361225443?i=361454640"
+  }
  },
  {
   "slug": "shy",
@@ -3170,11 +3390,11 @@
   "question": "Who do you think Blue is feeling shy about?",
   "clues": [
    {
-    "name": "A Bag",
+    "name": "A bag",
     "icon": "suitcase"
    },
    {
-    "name": "A Footprint",
+    "name": "A footprint",
     "icon": "shoe-prints"
    },
    {
@@ -3202,7 +3422,11 @@
   "wiki": "Shy",
   "rev": 295531,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/HKcTr2JGHeaeuRGsyX25hHL2_f5_CIwx/",
+   "apple": "https://itunes.apple.com/us/tv-season/shy/id361225443?i=361448864"
+  }
  },
  {
   "slug": "magenta-gets-glasses",
@@ -3215,11 +3439,11 @@
   "question": "What could Magenta do after she gets her glasses?",
   "clues": [
    {
-    "name": "Magenta's House",
+    "name": "Magenta's house",
     "icon": "palette"
    },
    {
-    "name": "A Window",
+    "name": "A window",
     "icon": "wind"
    },
    {
@@ -3250,7 +3474,11 @@
   "wiki": "Magenta Gets Glasses",
   "rev": 300667,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/RFcje56uIXC2v3z7jsHu6kJMPuAeIBOh/",
+   "apple": "https://itunes.apple.com/us/tv-season/magenta-gets-glasses/id374743632?i=376713931"
+  }
  },
  {
   "slug": "environments",
@@ -3263,7 +3491,7 @@
   "question": "Where does Blue want to go for her trip?",
   "clues": [
    {
-    "name": "The Sun",
+    "name": "The sun",
     "icon": "sun"
    },
    {
@@ -3271,7 +3499,7 @@
     "icon": "umbrella-beach"
    },
    {
-    "name": "A Cactus",
+    "name": "A cactus",
     "icon": "cloud"
    }
   ],
@@ -3300,7 +3528,11 @@
   "wiki": "Environments",
   "rev": 301287,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/L15ZswhJlKoO9iqAi5gYjEVkyyMk2sSS/",
+   "apple": "https://itunes.apple.com/us/tv-season/environments/id361225443?i=361445867"
+  }
  },
  {
   "slug": "stormy-weather",
@@ -3313,11 +3545,11 @@
   "question": "What kind of weather does Blue think is coming?",
   "clues": [
    {
-    "name": "A Cloud",
+    "name": "A cloud",
     "icon": "cloud"
    },
    {
-    "name": "A Drop of Water",
+    "name": "A drop of water",
     "icon": "droplet"
    },
    {
@@ -3348,7 +3580,11 @@
   "wiki": "Stormy Weather",
   "rev": 299337,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/cQSfKi29g1oxRY_h4O2e86jDC_NGwiOD/",
+   "apple": "https://itunes.apple.com/us/tv-season/stormy-weather/id361225443?i=361456627"
+  }
  },
  {
   "slug": "blues-collection",
@@ -3361,15 +3597,15 @@
   "question": "What is missing from Blue's circle collection?",
   "clues": [
    {
-    "name": "A Red Stripe",
+    "name": "A red stripe",
     "icon": "paw"
    },
    {
-    "name": "A Blue Star",
+    "name": "A Blue star",
     "icon": "star"
    },
    {
-    "name": "A Bouncing Motion",
+    "name": "A bouncing motion",
     "icon": "person-running"
    }
   ],
@@ -3397,7 +3633,11 @@
   "wiki": "Blue's Collection",
   "rev": 300046,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/Z3nvnvZx_mAOsS04xXKqBBDuTUMNk4ZV/",
+   "apple": "https://itunes.apple.com/us/tv-season/blues-collection/id361225443?i=361457331"
+  }
  },
  {
   "slug": "cafe-blue",
@@ -3410,15 +3650,15 @@
   "question": "What should we make for dessert?",
   "clues": [
    {
-    "name": "A Chocolate Chip Cookie (biscuit in the UK)",
+    "name": "A chocolate chip cookie (biscuit in the UK)",
     "icon": "cookie"
    },
    {
-    "name": "A Scoop of Ice Cream",
+    "name": "A scoop of ice cream",
     "icon": "ice-cream"
    },
    {
-    "name": "Another Chocolate Chip Cookie (biscuit in the UK)",
+    "name": "Another chocolate chip cookie (biscuit in the UK)",
     "icon": "cookie"
    }
   ],
@@ -3446,7 +3686,11 @@
   "wiki": "Café Blue",
   "rev": 301322,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/rUESGJ_IDa2hRJEXiZvRuH8x6E65LbKp/",
+   "apple": "https://itunes.apple.com/us/tv-season/cafe-blue/id361225443?i=361459508"
+  }
  },
  {
   "slug": "adventure",
@@ -3459,19 +3703,19 @@
   "question": "What should we be to get up to the castle in the sky?",
   "clues": [
    {
-    "name": "A Person",
+    "name": "A person",
     "icon": "person"
    },
    {
-    "name": "A Sound (Boom)",
+    "name": "A sound (boom)",
     "icon": "volume-high"
    },
    {
-    "name": "Really Big Shoes",
+    "name": "Really big shoes",
     "icon": "shoe-prints"
    }
   ],
-  "answer": "A Giant",
+  "answer": "A giant",
   "answerIcon": "magnifying-glass",
   "date": "2001-04-09",
   "time": "11:30",
@@ -3495,7 +3739,11 @@
   "wiki": "Adventure",
   "rev": 300061,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/__inOBSD1fy2Z192EkxI6wA0Im_HVO1M/",
+   "apple": "https://itunes.apple.com/us/tv-season/adventure/id374743632?i=376486571"
+  }
  },
  {
   "slug": "imagine-nation",
@@ -3508,11 +3756,11 @@
   "question": "What is Blue imagining the shape to be?",
   "clues": [
    {
-    "name": "A Big White Circle",
+    "name": "A big white circle",
     "icon": "circle"
    },
    {
-    "name": "A Button",
+    "name": "A button",
     "icon": "circle-dot"
    },
    {
@@ -3542,7 +3790,11 @@
   "wiki": "Imagine Nation",
   "rev": 300059,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/g4TDL6jX5mTZ2JBFaJTn_6tOAmdbhq7q/",
+   "apple": "https://itunes.apple.com/us/tv-season/imagine-nation/id374743632?i=376485149"
+  }
  },
  {
   "slug": "the-anything-box",
@@ -3563,7 +3815,7 @@
     "icon": "train"
    },
    {
-    "name": "A Line That Goes Up and Down",
+    "name": "A line that goes up and down",
     "icon": "arrows-up-down"
    }
   ],
@@ -3587,7 +3839,11 @@
   "wiki": "The Anything Box",
   "rev": 296318,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/zTzzgVUiraDsuN3fQBL1xTY9GN4GIm29/",
+   "apple": "https://itunes.apple.com/us/tv-season/the-anything-box/id374743632?i=376485540"
+  }
  },
  {
   "slug": "superfriends",
@@ -3597,7 +3853,7 @@
   "episode": 4,
   "code": "405",
   "host": "Steve",
-  "question": "What could've made that strange sound? (Question asked by Super Soap)",
+  "question": "What could've made that strange sound?",
   "clues": [
    {
     "name": "Bubbles",
@@ -3637,7 +3893,11 @@
   "wiki": "Superfriends",
   "rev": 301435,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/VjSmzh6zIBDd7_yP29SZQQ81s6_kARPL/",
+   "apple": "https://itunes.apple.com/us/tv-season/superfriends/id374743632?i=376487836"
+  }
  },
  {
   "slug": "whats-new-blue",
@@ -3650,7 +3910,7 @@
   "question": "What news could Blue want to write about?",
   "clues": [
    {
-    "name": "A Crib",
+    "name": "A crib",
     "icon": "magnifying-glass"
    },
    {
@@ -3658,7 +3918,7 @@
     "icon": "person"
    },
    {
-    "name": "A Bed",
+    "name": "A bed",
     "icon": "bed"
    }
   ],
@@ -3686,7 +3946,11 @@
   "wiki": "What's New, Blue?",
   "rev": 300676,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/kriutLo7FqUY38aoonZIP3M9v6wtaJy4/",
+   "apple": "https://itunes.apple.com/us/tv-season/whats-new-blue/id374743632?i=376533474"
+  }
  },
  {
   "slug": "blues-new-place",
@@ -3703,7 +3967,7 @@
     "icon": "note-sticky"
    },
    {
-    "name": "A Pencil",
+    "name": "A pencil",
     "icon": "pencil"
    },
    {
@@ -3735,7 +3999,11 @@
   "wiki": "Blue's New Place",
   "rev": 299429,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/2bfnKBGCXy6VXoaQmEWb3Q6OzI7Pv5Ce/",
+   "apple": "https://itunes.apple.com/us/tv-season/blues-new-place/id374743632?i=376489380"
+  }
  },
  {
   "slug": "mr-salt-and-mrs-pepper-day",
@@ -3756,7 +4024,7 @@
     "icon": "palette"
    },
    {
-    "name": "A Heart",
+    "name": "A heart",
     "icon": "heart"
    }
   ],
@@ -3783,7 +4051,11 @@
   "wiki": "Mr. Salt and Mrs. Pepper Day",
   "rev": 301326,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/t9Ubxy8F_3ZmJgoJ_B7lIWhwyTI5yqTJ/",
+   "apple": "https://itunes.apple.com/us/tv-season/mr-salt-and-mrs-pepper-day/id374743632?i=376533372"
+  }
  },
  {
   "slug": "the-babys-here",
@@ -3793,18 +4065,18 @@
   "episode": 8,
   "code": "406",
   "host": "Steve",
-  "question": "We should do something special. You know, to welcome the new baby. (Statement)",
+  "question": "We should do something special. You know, to welcome the new baby.",
   "clues": [
    {
-    "name": "A Rattle",
+    "name": "A rattle",
     "icon": "volume-high"
    },
    {
-    "name": "Steve's Guitar",
+    "name": "Steve's guitar",
     "icon": "guitar"
    },
    {
-    "name": "A Picture (Open Mouth)",
+    "name": "A picture (open mouth)",
     "icon": "arrows-up-down"
    }
   ],
@@ -3832,7 +4104,11 @@
   "wiki": "The Baby's Here!",
   "rev": 301942,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/S_bzVwAMUmwujNDyLD1uhV_eEmfv8zmJ/",
+   "apple": "https://itunes.apple.com/us/tv-season/the-babys-here-aka-blues-big-news/id374743632?i=376488658"
+  }
  },
  {
   "slug": "making-changes",
@@ -3845,7 +4121,7 @@
   "question": "What else could we do to help out with Cinnamon?",
   "clues": [
    {
-    "name": "A Table",
+    "name": "A table",
     "icon": "utensils"
    },
    {
@@ -3853,7 +4129,7 @@
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Diaper (Nappy in the UK)",
+    "name": "A diaper (nappy in the UK)",
     "icon": "shirt"
    }
   ],
@@ -3881,7 +4157,11 @@
   "wiki": "Making Changes",
   "rev": 301481,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/GiPCyUJ9rk7vhUq_UF59xha7HvZDM1SQ/",
+   "apple": "https://itunes.apple.com/us/tv-season/making-changes/id374743632?i=376489671"
+  }
  },
  {
   "slug": "bugs",
@@ -3902,7 +4182,7 @@
     "icon": "palette"
    },
    {
-    "name": "A Chrysalis",
+    "name": "A chrysalis",
     "icon": "magnifying-glass"
    }
   ],
@@ -3930,7 +4210,11 @@
   "wiki": "Bugs!",
   "rev": 301928,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/nElv_aSd8Myn8u5RwS0y_IVw7SDb5kIn/",
+   "apple": "https://itunes.apple.com/us/tv-season/bugs/id374743632?i=376533578"
+  }
  },
  {
   "slug": "un-d-a-con-plum",
@@ -3943,15 +4227,15 @@
   "question": "What kind of marioneta should we make?",
   "clues": [
    {
-    "name": "A Pad of Paper",
+    "name": "A pad of paper",
     "icon": "note-sticky"
    },
    {
-    "name": "A Smock (Overall in the UK)",
+    "name": "A smock (overall in the UK)",
     "icon": "shirt"
    },
    {
-    "name": "A Paintbrush",
+    "name": "A paintbrush",
     "icon": "palette"
    }
   ],
@@ -3979,7 +4263,11 @@
   "wiki": "¡Un Día Con Plum!",
   "rev": 301288,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/mXOjxuDC7ugVQ7jl1iv7taBu9TOvLydb/",
+   "apple": "https://itunes.apple.com/us/tv-season/un-d%C3%ADa-con-plum/id374743632?i=376533793"
+  }
  },
  {
   "slug": "whats-inside",
@@ -3992,7 +4280,7 @@
   "question": "Where is the key to our trunk?",
   "clues": [
    {
-    "name": "A Box",
+    "name": "A box",
     "icon": "box"
    },
    {
@@ -4000,7 +4288,7 @@
     "icon": "arrows-up-down"
    },
    {
-    "name": "A Melody",
+    "name": "A melody",
     "icon": "volume-high"
    }
   ],
@@ -4028,7 +4316,11 @@
   "wiki": "What's Inside?",
   "rev": 300674,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/2W1cfUe91pQ_2rnkYgP6tCoAP17buD_b/",
+   "apple": "https://itunes.apple.com/us/tv-season/whats-inside/id374743632?i=376533246"
+  }
  },
  {
   "slug": "blocks",
@@ -4045,11 +4337,11 @@
     "icon": "square"
    },
    {
-    "name": "2 Triangles",
+    "name": "2 triangles",
     "icon": "play"
    },
    {
-    "name": "An Arch",
+    "name": "An arch",
     "icon": "shapes"
    }
   ],
@@ -4077,7 +4369,11 @@
   "wiki": "Blocks",
   "rev": 300749,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/KFh7yQstA8E8JvHELt3bCFLnY8cr9GiT/",
+   "apple": "https://itunes.apple.com/us/tv-season/blocks/id374743632?i=376534286"
+  }
  },
  {
   "slug": "blues-big-musical",
@@ -4094,11 +4390,11 @@
     "icon": "note-sticky"
    },
    {
-    "name": "A Knob",
+    "name": "A knob",
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Drawer",
+    "name": "A drawer",
     "icon": "pencil"
    }
   ],
@@ -4126,7 +4422,8 @@
   "wiki": "Blue's Big Musical",
   "rev": 301480,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {}
  },
  {
   "slug": "lets-boogie",
@@ -4139,15 +4436,15 @@
   "question": "What does Blue want to make a dance about?",
   "clues": [
    {
-    "name": "A Pot",
+    "name": "A pot",
     "icon": "kitchen-set"
    },
    {
-    "name": "A Plate",
+    "name": "A plate",
     "icon": "utensils"
    },
    {
-    "name": "Squiggly Lines",
+    "name": "Squiggly lines",
     "icon": "grip-lines"
    }
   ],
@@ -4174,7 +4471,11 @@
   "wiki": "Let's Boogie",
   "rev": 301244,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/V_pLBsfOTtitDIx1RRrVA8F_BQ3YVVay/",
+   "apple": "https://itunes.apple.com/us/tv-season/lets-boogie/id374743632?i=376533931"
+  }
  },
  {
   "slug": "blues-backyard-ballgame-bonanza",
@@ -4187,15 +4488,15 @@
   "question": "What ball game does Blue want to play?",
   "clues": [
    {
-    "name": "A Rolling Motion",
+    "name": "A rolling motion",
     "icon": "person-running"
    },
    {
-    "name": "Plastic Bottles",
+    "name": "Plastic bottles",
     "icon": "bottle-water"
    },
    {
-    "name": "Fallen Down Plastic Bottles",
+    "name": "Fallen down plastic bottles",
     "icon": "bottle-water"
    }
   ],
@@ -4220,7 +4521,11 @@
   "wiki": "Blue's Backyard Ballgame Bonanza",
   "rev": 301247,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/Vv9_PzppfZ4E_2fxsWVHHVnzqxTp1HwI/",
+   "apple": "https://itunes.apple.com/us/tv-season/blues-backyard-ballgame-bonanza/id374743632?i=376533525"
+  }
  },
  {
   "slug": "lets-plant",
@@ -4233,15 +4538,15 @@
   "question": "What kind of plant is Nero?",
   "clues": [
    {
-    "name": "The Color Red",
+    "name": "The color red",
     "icon": "palette"
    },
    {
-    "name": "Round Shapes",
+    "name": "Round shapes",
     "icon": "shapes"
    },
    {
-    "name": "A Vine",
+    "name": "A vine",
     "icon": "cloud"
    }
   ],
@@ -4269,7 +4574,11 @@
   "wiki": "Let's Plant",
   "rev": 299781,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/Rx12j_bf4WeXdWEFWokJY2rYGfIvX4GI/",
+   "apple": "https://itunes.apple.com/us/tv-season/lets-plant/id374743632?i=376490128"
+  }
  },
  {
   "slug": "steve-goes-to-college",
@@ -4290,7 +4599,7 @@
     "icon": "circle-dot"
    },
    {
-    "name": "A Ringing Sound",
+    "name": "A ringing sound",
     "icon": "volume-high"
    }
   ],
@@ -4317,7 +4626,11 @@
   "wiki": "Steve Goes to College",
   "rev": 301298,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/PsYkzTKiYDwRFD_Js0zgPOo1dLP5bJO7/",
+   "apple": "https://itunes.apple.com/us/tv-season/steve-goes-to-college/id374743632?i=376534266"
+  }
  },
  {
   "slug": "can-you-help",
@@ -4330,15 +4643,15 @@
   "question": "What does Blue need help playing?",
   "clues": [
    {
-    "name": "A Wolf",
+    "name": "A wolf",
     "icon": "paw"
    },
    {
-    "name": "A Basket",
+    "name": "A basket",
     "icon": "basket-shopping"
    },
    {
-    "name": "A Cape",
+    "name": "A cape",
     "icon": "shirt"
    }
   ],
@@ -4367,7 +4680,11 @@
   "wiki": "Can You Help?",
   "rev": 301297,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/PwJWfRya8jzBNR_QrWcfC0ql6UOfgp8f/",
+   "apple": "https://itunes.apple.com/us/tv-season/can-you-help/id374743632?i=376534636"
+  }
  },
  {
   "slug": "colors-everywhere",
@@ -4380,15 +4697,15 @@
   "question": "Who does Blue want to add to the Portrait of Pals?",
   "clues": [
    {
-    "name": "The Color Blue",
+    "name": "The color Blue",
     "icon": "palette"
    },
    {
-    "name": "The Color Yellow",
+    "name": "The color yellow",
     "icon": "palette"
    },
    {
-    "name": "A Puppy",
+    "name": "A puppy",
     "icon": "dog"
    }
   ],
@@ -4418,7 +4735,11 @@
   "wiki": "Colors Everywhere!",
   "rev": 301443,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/fM_7ExfVM2RL1LIS1DB_yGrKaA0Sry0g/",
+   "apple": "https://itunes.apple.com/us/tv-season/colors-everywhere/id715053852?i=720205204"
+  }
  },
  {
   "slug": "the-snack-chart",
@@ -4431,7 +4752,7 @@
   "question": "What is Blue's favorite snack?",
   "clues": [
    {
-    "name": "A Straw",
+    "name": "A straw",
     "icon": "wand-magic-sparkles"
    },
    {
@@ -4439,7 +4760,7 @@
     "icon": "bottle-water"
    },
    {
-    "name": "Chocolate Syrup",
+    "name": "Chocolate syrup",
     "icon": "bottle-water"
    }
   ],
@@ -4465,7 +4786,11 @@
   "wiki": "The Snack Chart",
   "rev": 300794,
   "skidooVia": "the felt frame",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/QoWurLX96MpGdG1TvJNKTjzvMhAAwTuc/",
+   "apple": "https://itunes.apple.com/us/tv-season/the-snack-chart/id715053852?i=720584950"
+  }
  },
  {
   "slug": "the-big-book-about-us",
@@ -4486,7 +4811,7 @@
     "icon": "pencil"
    },
    {
-    "name": "A Mirror",
+    "name": "A mirror",
     "icon": "magnifying-glass-plus"
    }
   ],
@@ -4516,7 +4841,11 @@
   "wiki": "The Big Book About Us",
   "rev": 300785,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/dpPUADHsRmCBh05H7c_BvyXW8UQxYwZW/",
+   "apple": "https://itunes.apple.com/us/tv-season/the-big-book-about-us/id374743632?i=376533831"
+  }
  },
  {
   "slug": "playing-store",
@@ -4563,7 +4892,11 @@
   "wiki": "Playing Store",
   "rev": 300792,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/EKuX55wWOnLw_FTGlTAE141RZDph5uYR/",
+   "apple": "https://itunes.apple.com/us/tv-season/playing-store/id715053852?i=720262009"
+  }
  },
  {
   "slug": "patience",
@@ -4576,15 +4909,15 @@
   "question": "What can we do while we wait for the egg to hatch?",
   "clues": [
    {
-    "name": "Pieces of Wood",
+    "name": "Pieces of wood",
     "icon": "tree"
    },
    {
-    "name": "A Roof",
+    "name": "A roof",
     "icon": "house"
    },
    {
-    "name": "A Bird",
+    "name": "A bird",
     "icon": "feather"
    }
   ],
@@ -4614,7 +4947,11 @@
   "wiki": "Patience",
   "rev": 300793,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/23xx_cPVUBKUIxDVYbzK2t7fgIYeLHX8/",
+   "apple": "https://itunes.apple.com/us/tv-season/patience/id715053852?i=720224799"
+  }
  },
  {
   "slug": "100th-episode-celebration",
@@ -4647,7 +4984,8 @@
   "wiki": "100th Episode Celebration",
   "rev": 301426,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {}
  },
  {
   "slug": "joes-surprise-party",
@@ -4657,18 +4995,18 @@
   "episode": 8,
   "code": "510",
   "host": "Joe",
-  "question": "What else do we need to do to get ready for the surprise party? (by Mr. Salt)",
+  "question": "What else do we need to do to get ready for the surprise party?",
   "clues": [
    {
     "name": "Tape (Tickety Tock)",
     "icon": "compact-disc"
    },
    {
-    "name": "Joe's Present (Slippery Soap)",
+    "name": "Joe's present (Slippery Soap)",
     "icon": "person"
    },
    {
-    "name": "Wrapping Paper (Periwinkle)",
+    "name": "Wrapping paper (Periwinkle)",
     "icon": "note-sticky"
    }
   ],
@@ -4697,7 +5035,11 @@
   "wiki": "Joe's Surprise Party",
   "rev": 301429,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/v_mJ3W5_1CftpsifR5hLuyHsB_f3PXPJ/",
+   "apple": "https://itunes.apple.com/us/tv-season/joes-surprise-party/id715053852?i=720308311"
+  }
  },
  {
   "slug": "im-so-happy",
@@ -4710,15 +5052,15 @@
   "question": "What makes Blue happy?",
   "clues": [
    {
-    "name": "A Pathway",
+    "name": "A pathway",
     "icon": "road"
    },
    {
-    "name": "A Door",
+    "name": "A door",
     "icon": "door-open"
    },
    {
-    "name": "You (The Viewer)",
+    "name": "You (the viewer)",
     "icon": "person"
    }
   ],
@@ -4743,7 +5085,11 @@
   "wiki": "I'm So Happy!",
   "rev": 301436,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/j_V10bWm2uyQVPKir4SYabL8PUNreE1_/",
+   "apple": "https://itunes.apple.com/us/tv-season/im-so-happy/id374743632?i=376534445"
+  }
  },
  {
   "slug": "the-boat-float",
@@ -4756,15 +5102,15 @@
   "question": "What kind of boat should we make for the boat float?",
   "clues": [
    {
-    "name": "The Color Red",
+    "name": "The color red",
     "icon": "palette"
    },
    {
-    "name": "A Hose",
+    "name": "A hose",
     "icon": "bottle-water"
    },
    {
-    "name": "A Siren",
+    "name": "A siren",
     "icon": "volume-high"
    }
   ],
@@ -4795,7 +5141,11 @@
   "wiki": "The Boat Float",
   "rev": 299458,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/3SrJ3u9PX_MOCjjUuQviUaGacMX5yr31/",
+   "apple": "https://itunes.apple.com/us/tv-season/the-boat-float/id374743632?i=376491256"
+  }
  },
  {
   "slug": "bedtime-business",
@@ -4808,15 +5158,15 @@
   "question": "What is Blue's favorite part of bedtime?",
   "clues": [
    {
-    "name": "A Mirror",
+    "name": "A mirror",
     "icon": "magnifying-glass-plus"
    },
    {
-    "name": "A Sink",
+    "name": "A sink",
     "icon": "sink"
    },
    {
-    "name": "A Toothbrush",
+    "name": "A toothbrush",
     "icon": "tooth"
    }
   ],
@@ -4845,7 +5195,11 @@
   "wiki": "Bedtime Business",
   "rev": 301179,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/n1FRK1mfXGGRAy5xsquiXY1BSeSA246A/",
+   "apple": "https://itunes.apple.com/us/tv-season/bedtime-business/id715053852?i=720639590"
+  }
  },
  {
   "slug": "shape-searchers",
@@ -4858,11 +5212,11 @@
   "question": "Where should Joe and Blue go to search for shapes?",
   "clues": [
    {
-    "name": "A Cash Register",
+    "name": "A cash register",
     "icon": "cart-shopping"
    },
    {
-    "name": "A Cart",
+    "name": "A cart",
     "icon": "cart-shopping"
    },
    {
@@ -4870,7 +5224,7 @@
     "icon": "cart-shopping"
    }
   ],
-  "answer": "A Grocery Store",
+  "answer": "A grocery store",
   "answerIcon": "store",
   "date": "2002-09-23",
   "time": "09:00",
@@ -4896,7 +5250,11 @@
   "wiki": "Shape Searchers",
   "rev": 301469,
   "skidooVia": "the felt frame",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/mbSpusvFYz6ohdyLXYKd_2K8Q4QXNSlD/",
+   "apple": "https://itunes.apple.com/us/tv-season/shape-searchers/id715053852?i=720262942"
+  }
  },
  {
   "slug": "blue-goes-to-the-doctor",
@@ -4909,11 +5267,11 @@
   "question": "What does Blue want to do after her checkup?",
   "clues": [
    {
-    "name": "Blue's White Coat",
+    "name": "Blue's white coat",
     "icon": "shirt"
    },
    {
-    "name": "A Bag",
+    "name": "A bag",
     "icon": "suitcase"
    },
    {
@@ -4943,7 +5301,11 @@
   "wiki": "Blue Goes to The Doctor",
   "rev": 301293,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/f_bbZNFGhPYP8rnJXJuuQzb0DZV9YsvE/",
+   "apple": "https://itunes.apple.com/us/tv-season/blue-goes-to-the-doctor/id715053852?i=720518367"
+  }
  },
  {
   "slug": "contraptions",
@@ -4956,7 +5318,7 @@
   "question": "What will Blue's contraption do?",
   "clues": [
    {
-    "name": "A Cup",
+    "name": "A cup",
     "icon": "mug-saucer"
    },
    {
@@ -4964,7 +5326,7 @@
     "icon": "seedling"
    },
    {
-    "name": "A Bird",
+    "name": "A bird",
     "icon": "feather"
    }
   ],
@@ -4993,7 +5355,11 @@
   "wiki": "Contraptions!",
   "rev": 300800,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/04n3ar80RM7xHVPGvFSzWhhi5dQv9My5/",
+   "apple": "https://itunes.apple.com/us/tv-season/contraptions/id715053852?i=720248583"
+  }
  },
  {
   "slug": "a-brand-new-game",
@@ -5010,11 +5376,11 @@
     "icon": "people-group"
    },
    {
-    "name": "A Ball",
+    "name": "A ball",
     "icon": "baseball"
    },
    {
-    "name": "A Slide",
+    "name": "A slide",
     "icon": "arrows-up-down"
    }
   ],
@@ -5044,7 +5410,11 @@
   "wiki": "A Brand New Game",
   "rev": 301252,
   "skidooVia": "the felt frame",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/trq0_h3iTSuqKWLXLgc_U_u9S5bePOO5/",
+   "apple": "https://itunes.apple.com/us/tv-season/a-brand-new-game/id715053852?i=720384650"
+  }
  },
  {
   "slug": "a-surprise-guest",
@@ -5057,11 +5427,11 @@
   "question": "Who is our surprise guest?",
   "clues": [
    {
-    "name": "A School",
+    "name": "A school",
     "icon": "school"
    },
    {
-    "name": "A Person",
+    "name": "A person",
     "icon": "person"
    },
    {
@@ -5091,7 +5461,11 @@
   "wiki": "A Surprise Guest",
   "rev": 301194,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/bh2eKWrO_pr542NZqfEYzkRTWHOIsY8a/",
+   "apple": "https://itunes.apple.com/us/tv-season/surprise-guest/id715053852?i=720225390"
+  }
  },
  {
   "slug": "dress-up-day",
@@ -5104,19 +5478,19 @@
   "question": "What Does Blue Want You (The Viewer) To Dress Up As?",
   "clues": [
    {
-    "name": "The Color Green",
+    "name": "The color green",
     "icon": "palette"
    },
    {
-    "name": "A Pond",
+    "name": "A pond",
     "icon": "cloud"
    },
    {
-    "name": "A Hopping Motion",
+    "name": "A hopping motion",
     "icon": "person-running"
    }
   ],
-  "answer": "A Frog",
+  "answer": "A frog",
   "answerIcon": "frog",
   "date": "2003-01-13",
   "time": "10:30",
@@ -5142,7 +5516,11 @@
   "wiki": "Dress Up Day",
   "rev": 300739,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/9Ii7r8Ku7Evm02H_Z1tPD7gCHb_zYDEp/",
+   "apple": "https://itunes.apple.com/us/tv-season/dress-up-day/id715053852?i=720623438"
+  }
  },
  {
   "slug": "blues-big-band",
@@ -5155,7 +5533,7 @@
   "question": "What instrument does Blue want to play in the band?",
   "clues": [
    {
-    "name": "A Lid",
+    "name": "A lid",
     "icon": "kitchen-set"
    },
    {
@@ -5163,11 +5541,11 @@
     "icon": "cart-shopping"
    },
    {
-    "name": "An Empty Can",
+    "name": "An empty can",
     "icon": "bucket"
    }
   ],
-  "answer": "A Maraca",
+  "answer": "A maraca",
   "answerIcon": "magnifying-glass",
   "date": "2003-02-17",
   "time": "10:30",
@@ -5192,7 +5570,11 @@
   "wiki": "Blue's Big Band",
   "rev": 300551,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/VsSPJa_iXlX0J2d_mvBxaheIxGsbi1xe/",
+   "apple": "https://itunes.apple.com/us/tv-season/blues-big-band/id715053852?i=720433563"
+  }
  },
  {
   "slug": "up-down-all-around",
@@ -5243,7 +5625,11 @@
   "wiki": "Up, Down, All Around!",
   "rev": 301483,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/tWnso7oVg0DpGcaII_qzg_bfxJyxraE2/",
+   "apple": "https://itunes.apple.com/us/tv-season/up-down-all-around/id715053852?i=720602773"
+  }
  },
  {
   "slug": "story-wall",
@@ -5256,7 +5642,7 @@
   "question": "What will the rabbits do with their grandma at the end of the story?",
   "clues": [
    {
-    "name": "A Moving Motion",
+    "name": "A moving motion",
     "icon": "person-running"
    },
    {
@@ -5293,7 +5679,11 @@
   "wiki": "Story Wall",
   "rev": 300411,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/LSbupmzGa7e6lzU9O5VBU0Euh1tNJdqF/",
+   "apple": "https://itunes.apple.com/us/tv-season/the-story-wall/id715053852?i=720511453"
+  }
  },
  {
   "slug": "the-alphabet-train",
@@ -5314,7 +5704,7 @@
     "icon": "palette"
    },
    {
-    "name": "The Letter Z",
+    "name": "The letter Z",
     "icon": "envelope"
    }
   ],
@@ -5344,7 +5734,11 @@
   "wiki": "The Alphabet Train",
   "rev": 300767,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/jvSHsha5BpHJW0dLabnaZVboRvDSY3mv/",
+   "apple": "https://itunes.apple.com/us/tv-season/alphabet-train/id715053852?i=720563322"
+  }
  },
  {
   "slug": "numbers-everywhere",
@@ -5394,7 +5788,11 @@
   "wiki": "Numbers Everywhere!",
   "rev": 299472,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/hSRBSVV8mQGtjkbdDxmGuI_fcZOAzdsv/",
+   "apple": "https://itunes.apple.com/us/tv-season/numbers-everywhere/id715053852?i=720619973"
+  }
  },
  {
   "slug": "blues-predictions",
@@ -5407,7 +5805,7 @@
   "question": "What will happen on the patio?",
   "clues": [
    {
-    "name": "A Stage",
+    "name": "A stage",
     "icon": "microphone"
    },
    {
@@ -5415,7 +5813,7 @@
     "icon": "palette"
    },
    {
-    "name": "A Wand",
+    "name": "A wand",
     "icon": "wand-magic"
    }
   ],
@@ -5444,7 +5842,11 @@
   "wiki": "Blue's Predictions",
   "rev": 301255,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/g81GWW6BF9GDOorYtcvXIQZjSUeYFKKP/",
+   "apple": "https://itunes.apple.com/us/tv-season/blues-prediction/id715053852?i=720555158"
+  }
  },
  {
   "slug": "our-neighborhood-festival",
@@ -5465,7 +5867,7 @@
     "icon": "arrows-up-down"
    },
    {
-    "name": "Flashing Colors",
+    "name": "Flashing colors",
     "icon": "palette"
    }
   ],
@@ -5491,7 +5893,11 @@
   "wiki": "Our Neighborhood Festival",
   "rev": 301254,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/AOMX_O4YSd0OOWn9yTeSHyU9S1lcW5AX/",
+   "apple": "https://itunes.apple.com/us/tv-season/our-neighborhood-festival/id715053852?i=720441754"
+  }
  },
  {
   "slug": "blue-takes-you-to-school",
@@ -5504,7 +5910,7 @@
   "question": "What is Blue's favorite part of school?",
   "clues": [
    {
-    "name": "A Rug",
+    "name": "A rug",
     "icon": "shirt"
    },
    {
@@ -5512,7 +5918,7 @@
     "icon": "people-group"
    },
    {
-    "name": "A Circle",
+    "name": "A circle",
     "icon": "circle"
    }
   ],
@@ -5537,7 +5943,11 @@
   "wiki": "Blue Takes You To School",
   "rev": 300622,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/lQROBj2WWfIYMi8gMdKP_xYDWXV0r4SD/",
+   "apple": "https://itunes.apple.com/us/tv-season/blue-takes-you-to-school/id715053852?i=720494101"
+  }
  },
  {
   "slug": "meet-polka-dots",
@@ -5547,7 +5957,7 @@
   "episode": null,
   "code": "526",
   "host": "Joe",
-  "question": "What are Blue and Polka Dots gonna play? or What topic is Polka Dots going to sing to Blue about?",
+  "question": "What are Blue and Polka Dots gonna play? Or What topic is Polka Dots going to sing to Blue about?",
   "clues": [
    {
     "name": "Up",
@@ -5558,7 +5968,7 @@
     "icon": "star"
    },
    {
-    "name": "A Planet",
+    "name": "A planet",
     "icon": "plane"
    }
   ],
@@ -5585,7 +5995,11 @@
   "wiki": "Meet Polka Dots!",
   "rev": 301472,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/53LgozJZI_7jXmJiYHqFW6lWUPi1w17V/",
+   "apple": "https://itunes.apple.com/us/tv-season/meet-polka-dots/id715053852?i=720468863"
+  }
  },
  {
   "slug": "the-scavenger-hunt",
@@ -5606,7 +6020,7 @@
     "icon": "mug-saucer"
    },
    {
-    "name": "A Balloon",
+    "name": "A balloon",
     "icon": "circle"
    }
   ],
@@ -5636,7 +6050,11 @@
   "wiki": "The Scavenger Hunt",
   "rev": 299971,
   "skidooVia": "the felt frame",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/acg9ZBRBVq_OSBgMv5gWBzV_NJj01VGW/",
+   "apple": "https://itunes.apple.com/us/tv-season/the-scavenger-hunt/id374743632?i=376534560"
+  }
  },
  {
   "slug": "lets-write",
@@ -5682,7 +6100,11 @@
   "wiki": "Let's Write!",
   "rev": 301327,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/DzCLxtZy9mmlzOPTXm4A86f_aSIacxh0/",
+   "apple": "https://itunes.apple.com/us/tv-season/lets-write/id715053852?i=720590516"
+  }
  },
  {
   "slug": "magentas-messages",
@@ -5692,18 +6114,18 @@
   "episode": 29,
   "code": "519",
   "host": "Joe",
-  "question": "What does Blue want to write in her message?, What should Magenta do in Blue's message?, or What is Blue's announcement?",
+  "question": "What does Blue want to write in her message? What should Magenta do in Blue's message? Or What is Blue's announcement?",
   "clues": [
    {
     "name": "Magenta",
     "icon": "palette"
    },
    {
-    "name": "An Arrow",
+    "name": "An arrow",
     "icon": "arrows-up-down"
    },
    {
-    "name": "The House",
+    "name": "The house",
     "icon": "house"
    }
   ],
@@ -5733,7 +6155,11 @@
   "wiki": "Magenta's Messages",
   "rev": 299631,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/tF2XVJKZaBOOD5pTNk5tFsnmFPw8w5eQ/",
+   "apple": "https://itunes.apple.com/us/tv-season/magentas-messages/id715053852?i=720528422"
+  }
  },
  {
   "slug": "body-language",
@@ -5746,15 +6172,15 @@
   "question": "What feeling does Blue want to do in the feelings game?",
   "clues": [
    {
-    "name": "Scrunched Up Eyebrows",
+    "name": "Scrunched up eyebrows",
     "icon": "arrows-up-down"
    },
    {
-    "name": "Hands On Hips",
+    "name": "Hands on hips",
     "icon": "hand"
    },
    {
-    "name": "A Scrunched Up Mouth",
+    "name": "A scrunched up mouth",
     "icon": "arrows-up-down"
    }
   ],
@@ -5783,7 +6209,11 @@
   "wiki": "Body Language",
   "rev": 301080,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/_6JBuiKDTFQ7ebgJQjgrzqdDBBEUUPkO/",
+   "apple": "https://itunes.apple.com/us/tv-season/body-language/id715053852?i=720608827"
+  }
  },
  {
   "slug": "blues-big-car-trip",
@@ -5804,7 +6234,7 @@
     "icon": "bath"
    },
    {
-    "name": "A Car",
+    "name": "A car",
     "icon": "car"
    }
   ],
@@ -5830,7 +6260,11 @@
   "wiki": "Blue's Big Car Trip",
   "rev": 301105,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/NKvWy1okVm7FFkrwn99bqAQX8tfl4FY7/",
+   "apple": "https://itunes.apple.com/us/tv-season/blues-big-car-trip/id715053852?i=720416826"
+  }
  },
  {
   "slug": "look-carefully",
@@ -5843,7 +6277,7 @@
   "question": "What does Blue want to look carefully at?",
   "clues": [
    {
-    "name": "A Bug",
+    "name": "A bug",
     "icon": "bug"
    },
    {
@@ -5851,7 +6285,7 @@
     "icon": "feather"
    },
    {
-    "name": "Red with Black Spots",
+    "name": "Red with black spots",
     "icon": "paw"
    }
   ],
@@ -5877,7 +6311,11 @@
   "wiki": "Look Carefully…",
   "rev": 301482,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/Huqv5O2McPhspJOZI77lrZc5rTeaD6kb/",
+   "apple": "https://itunes.apple.com/us/tv-season/look-carefully/id715053852?i=720394759"
+  }
  },
  {
   "slug": "i-did-that",
@@ -5890,15 +6328,15 @@
   "question": "What does Blue want to make you do?",
   "clues": [
    {
-    "name": "A Mouth",
+    "name": "A mouth",
     "icon": "tooth"
    },
    {
-    "name": "A Curved Line",
+    "name": "A curved line",
     "icon": "grip-lines"
    },
    {
-    "name": "A Sound (Hee Hee Hee)",
+    "name": "A sound (hee hee hee)",
     "icon": "volume-high"
    }
   ],
@@ -5916,7 +6354,7 @@
   ],
   "skidoo": "Blue's School",
   "snails": [
-   "Next to the right side of the Toy Box",
+   "Next to the right side of the toy box",
    "Next to the lamp",
    "Next to the Blue block"
   ],
@@ -5927,7 +6365,11 @@
   "wiki": "I Did That!",
   "rev": 301935,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/hqpDFRbXAQxYJ7X9x_f8aE3Aoamh7DGV/",
+   "apple": "https://itunes.apple.com/us/tv-season/i-did-that/id715053852?i=720617789"
+  }
  },
  {
   "slug": "animals-in-our-house",
@@ -5940,7 +6382,7 @@
   "question": "What animal does Blue want to find?",
   "clues": [
    {
-    "name": "A Tail",
+    "name": "A tail",
     "icon": "paw"
    },
    {
@@ -5948,11 +6390,11 @@
     "icon": "person-running"
    },
    {
-    "name": "A Pocket",
+    "name": "A pocket",
     "icon": "magnifying-glass"
    }
   ],
-  "answer": "a Kangaroo",
+  "answer": "A Kangaroo",
   "answerIcon": "magnifying-glass",
   "date": "2003-09-25",
   "time": "09:30",
@@ -5976,7 +6418,11 @@
   "wiki": "Animals in Our House?",
   "rev": 301933,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/nAE3GGxRb8izS5kIpWSR8O2mBXAI3ttw/",
+   "apple": "https://itunes.apple.com/us/tv-season/animals-in-our-house/id715053852?i=720362111"
+  }
  },
  {
   "slug": "morning-music",
@@ -5989,15 +6435,15 @@
   "question": "What are we going to do outside this morning?",
   "clues": [
    {
-    "name": "A Sidewalk",
+    "name": "A sidewalk",
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Bicycle",
+    "name": "A bicycle",
     "icon": "magnifying-glass"
    },
    {
-    "name": "Magenta's House",
+    "name": "Magenta's house",
     "icon": "palette"
    }
   ],
@@ -6027,7 +6473,11 @@
   "wiki": "Morning Music",
   "rev": 300524,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/8FcSzv5bhQFEEke04sxUFh4vqamLsAk9/",
+   "apple": "https://itunes.apple.com/us/tv-season/morning-music/id715053852?i=720518358"
+  }
  },
  {
   "slug": "rhyme-time",
@@ -6040,15 +6490,15 @@
   "question": "What does Blue want to rhyme about?",
   "clues": [
    {
-    "name": "A Pail",
+    "name": "A pail",
     "icon": "bucket"
    },
    {
-    "name": "A Sail",
+    "name": "A sail",
     "icon": "sailboat"
    },
    {
-    "name": "A Whale",
+    "name": "A whale",
     "icon": "magnifying-glass"
    }
   ],
@@ -6075,7 +6525,11 @@
   "wiki": "Rhyme Time",
   "rev": 301246,
   "skidooVia": "a book",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/hNN41Z9lfGcO0Tub0sNpqQLRiE5UdP_L/",
+   "apple": "https://itunes.apple.com/us/tv-season/rhyme-time/id374743632?i=376534481"
+  }
  },
  {
   "slug": "puppets",
@@ -6088,15 +6542,15 @@
   "question": "What story should we tell with our puppets?",
   "clues": [
    {
-    "name": "A Boy",
+    "name": "A boy",
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Tall Plant",
+    "name": "A tall plant",
     "icon": "arrows-up-down"
    },
    {
-    "name": "A Giant",
+    "name": "A giant",
     "icon": "magnifying-glass"
    }
   ],
@@ -6123,7 +6577,11 @@
   "wiki": "Puppets",
   "rev": 300522,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/KXc6SK5Lyo4AVRmDvXFnhZahU5Ql5OxH/",
+   "apple": "https://itunes.apple.com/us/tv-season/puppets/id374743632?i=376534368"
+  }
  },
  {
   "slug": "blues-book-nook",
@@ -6136,7 +6594,7 @@
   "question": "What does Blue want to read about?",
   "clues": [
    {
-    "name": "The Color Blue",
+    "name": "The color Blue",
     "icon": "palette"
    },
    {
@@ -6144,11 +6602,11 @@
     "icon": "arrows-up-down"
    },
    {
-    "name": "A Cloud",
+    "name": "A cloud",
     "icon": "cloud"
    }
   ],
-  "answer": "The Sky",
+  "answer": "The sky",
   "answerIcon": "cloud",
   "date": "2003-11-26",
   "time": "10:30",
@@ -6168,7 +6626,11 @@
   "wiki": "Blue's Book Nook",
   "rev": 299437,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/vRN5HmfEVvGgpodI6CyHR7cByqFo37Ng/",
+   "apple": "https://itunes.apple.com/us/tv-season/blues-book-nook/id374743632?i=376715440"
+  }
  },
  {
   "slug": "blues-first-holiday",
@@ -6178,14 +6640,14 @@
   "episode": 36,
   "code": "530",
   "host": "Joe",
-  "question": "Where is Joe's duck blanket? (In “Blue's First Clue”)",
+  "question": "Where is Joe's duck blanket?",
   "clues": [
    {
     "name": "Circles",
     "icon": "circle"
    },
    {
-    "name": "A Carrot",
+    "name": "A carrot",
     "icon": "carrot"
    },
    {
@@ -6212,7 +6674,11 @@
   "wiki": "Blue's First Holiday",
   "rev": 301484,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/1uCMAqlxoUwad_74zLSWka129uTIoxpz/",
+   "apple": "https://itunes.apple.com/us/tv-season/blues-first-holiday/id715053852?i=720602316"
+  }
  },
  {
   "slug": "the-legend-of-the-blue-puppy",
@@ -6222,7 +6688,7 @@
   "episode": null,
   "code": "607",
   "host": "Joe",
-  "question": "None",
+  "question": "None.",
   "clues": [],
   "answer": "None",
   "answerIcon": "magnifying-glass",
@@ -6240,14 +6706,17 @@
   "snails": [
    "Next to the flowers",
    "Next to the blue bean bag",
-   "On Doodleboard as a drawing"
+   "On doodleboard as a drawing"
   ],
   "shirt": "Blue",
   "crayon": [],
   "wiki": "The Legend of the Blue Puppy",
   "rev": 300568,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/Q0XXIu6IhwFdMZ30wyksnvLVJLdgTZMy/"
+  }
  },
  {
   "slug": "blues-wishes",
@@ -6260,7 +6729,7 @@
   "question": "What is Blue's wish?",
   "clues": [
    {
-    "name": "The Backyard",
+    "name": "The backyard",
     "icon": "magnifying-glass"
    },
    {
@@ -6268,7 +6737,7 @@
     "icon": "snowflake"
    },
    {
-    "name": "A Gilding Motion",
+    "name": "A gilding motion",
     "icon": "person-running"
    }
   ],
@@ -6286,7 +6755,7 @@
   ],
   "skidoo": "",
   "snails": [
-   "Next to a Purple Genie lamp",
+   "Next to a purple genie lamp",
    "Next to a clay bush",
    "Next to a pile of snow"
   ],
@@ -6297,7 +6766,10 @@
   "wiki": "Blue's Wishes",
   "rev": 300810,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/pAV26XIPbiSuDXzcqkrckRPFyAL7ldno/"
+  }
  },
  {
   "slug": "love-day",
@@ -6307,18 +6779,18 @@
   "episode": null,
   "code": "601",
   "host": "Joe",
-  "question": "Who sent Joe the Love Day card? or Who is Joe's mystery sender?",
+  "question": "Who sent Joe the Love Day card? Or Who is Joe's mystery sender?",
   "clues": [
    {
-    "name": "A Mop",
+    "name": "A mop",
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Castle",
+    "name": "A castle",
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Glass Slipper",
+    "name": "A glass slipper",
     "icon": "magnifying-glass"
    }
   ],
@@ -6337,7 +6809,7 @@
   "skidoo": "",
   "snails": [
    "Behind the right side of Boris",
-   "On the Blossom",
+   "On the blossom",
    "By the window"
   ],
   "shirt": "Green",
@@ -6345,7 +6817,10 @@
   "wiki": "Love Day",
   "rev": 301936,
   "skidooVia": "a book",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/MrAAg5JjdhGkra6ZAqBKn9Z_tA1XG7fz/"
+  }
  },
  {
   "slug": "joes-clues",
@@ -6362,15 +6837,15 @@
     "icon": "person"
    },
    {
-    "name": "A Stage (in the skidoo letter)",
+    "name": "A stage (in the skidoo letter)",
     "icon": "envelope"
    },
    {
-    "name": "A Kazoo (in the skidoo segment)",
+    "name": "A kazoo (in the skidoo segment)",
     "icon": "magnifying-glass"
    }
   ],
-  "answer": "A Music Show (named The Joe Show)",
+  "answer": "A music show (named the Joe show)",
   "answerIcon": "person",
   "date": "2004-02-23",
   "time": "10:30",
@@ -6395,7 +6870,10 @@
   "wiki": "Joe's Clues",
   "rev": 300809,
   "skidooVia": "a book",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/S4YXbMzz7uenu1rWt5aqbkp57i8s3Dq4/"
+  }
  },
  {
   "slug": "skidoo-adventure",
@@ -6426,7 +6904,10 @@
   "wiki": "Skidoo Adventure",
   "rev": 301413,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/khOiGqfnRojoWau0z8ks6qjyhwDaWm0_/"
+  }
  },
  {
   "slug": "playdates",
@@ -6443,11 +6924,11 @@
     "icon": "droplet"
    },
    {
-    "name": "A Hose",
+    "name": "A hose",
     "icon": "bottle-water"
    },
    {
-    "name": "A Ladder",
+    "name": "A ladder",
     "icon": "stairs"
    }
   ],
@@ -6473,7 +6954,10 @@
   "wiki": "Playdates",
   "rev": 301943,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/QsNG3QJUU2LKUJAiURKnl_u_GIZRWVXK/"
+  }
  },
  {
   "slug": "the-fairy-tale-ball",
@@ -6486,15 +6970,15 @@
   "question": "Who does Blue want to see at the Fairy Tale Ball?",
   "clues": [
    {
-    "name": "A Horse",
+    "name": "A horse",
     "icon": "horse"
    },
    {
-    "name": "A Wall",
+    "name": "A wall",
     "icon": "trowel-bricks"
    },
    {
-    "name": "An Egg",
+    "name": "An egg",
     "icon": "egg"
    }
   ],
@@ -6523,7 +7007,10 @@
   "wiki": "The Fairy Tale Ball",
   "rev": 301205,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/mGSmwknGcGDgPmjCjwPuWYyyU5ZlP3jG/"
+  }
  },
  {
   "slug": "soccer-practice",
@@ -6536,11 +7023,11 @@
   "question": "What are we going to do after practice?",
   "clues": [
    {
-    "name": "A Truck",
+    "name": "A truck",
     "icon": "truck"
    },
    {
-    "name": "A Cone",
+    "name": "A cone",
     "icon": "ice-cream"
    },
    {
@@ -6573,7 +7060,10 @@
   "wiki": "Soccer Practice",
   "rev": 300805,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/cs5ava4vNsC3Yh5azISgx5G1oZwhZQJY/"
+  }
  },
  {
   "slug": "bluestock",
@@ -6586,15 +7076,15 @@
   "question": "What song is Blue going to sing in the concert?",
   "clues": [
    {
-    "name": "A Banjo Tune",
+    "name": "A banjo tune",
     "icon": "volume-high"
    },
    {
-    "name": "A Bass Tune",
+    "name": "A bass tune",
     "icon": "volume-high"
    },
    {
-    "name": "A Saxophone Tune",
+    "name": "A saxophone tune",
     "icon": "volume-high"
    }
   ],
@@ -6621,7 +7111,8 @@
   "wiki": "Bluestock",
   "rev": 301243,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {}
  },
  {
   "slug": "blues-school",
@@ -6634,7 +7125,7 @@
   "question": "Where are we going to go on the bus today?",
   "clues": [
    {
-    "name": "A Circle",
+    "name": "A circle",
     "icon": "circle"
    },
    {
@@ -6642,7 +7133,7 @@
     "icon": "cheese"
    },
    {
-    "name": "Tomato Sauce",
+    "name": "Tomato sauce",
     "icon": "magnifying-glass"
    }
   ],
@@ -6670,7 +7161,11 @@
   "wiki": "Blue's School",
   "rev": 301279,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/3y_VXlF87ugm9_Fo7CSzEZW525aE_BeX/",
+   "apple": "https://itunes.apple.com/us/tv-season/blues-school/id374743632?i=376489955"
+  }
  },
  {
   "slug": "something-to-do-blue",
@@ -6687,11 +7182,11 @@
     "icon": "book"
    },
    {
-    "name": "A Lunchbox",
+    "name": "A lunchbox",
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Chalkboard (Blackboard in the UK)",
+    "name": "A chalkboard (blackboard in the UK)",
     "icon": "magnifying-glass"
    }
   ],
@@ -6720,7 +7215,11 @@
   "wiki": "Something To Do Blue",
   "rev": 301196,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/5JJHi_aJ771fEEVX5Eux_3BGeMDtwxKt/",
+   "apple": "https://itunes.apple.com/us/tv-season/something-to-do-blue/id374743632?i=376533834"
+  }
  },
  {
   "slug": "joe-gets-a-clue",
@@ -6730,22 +7229,22 @@
   "episode": 23,
   "code": "424",
   "host": "Joe",
-  "question": "What does Blue want to give to Joe? (Real world) What time is it for Kierstin? (Letter)",
+  "question": "What does Blue want to give to Joe? What time is it for Kierstin?",
   "clues": [
    {
     "name": "Paper",
     "icon": "note-sticky"
    },
    {
-    "name": "A Crayon",
+    "name": "A crayon",
     "icon": "pencil"
    },
    {
-    "name": "A Spiral",
+    "name": "A spiral",
     "icon": "shapes"
    }
   ],
-  "answer": "A Notebook (Blue's Clues) Naptime (Kierstin's Clues)",
+  "answer": "A notebook (Blue's clues) naptime (Kierstin's clues)",
   "answerIcon": "note-sticky",
   "date": "2006-08-03",
   "time": "10:30",
@@ -6770,7 +7269,11 @@
   "wiki": "Joe Gets a Clue",
   "rev": 300575,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/pApSm8m3zbdPK_xMus2watYAdUBqa0X6/",
+   "apple": "https://itunes.apple.com/us/tv-season/joe-gets-a-clue/id374743632?i=376534095"
+  }
  },
  {
   "slug": "joes-first-day",
@@ -6787,11 +7290,11 @@
     "icon": "shoe-prints"
    },
    {
-    "name": "A Feather",
+    "name": "A feather",
     "icon": "feather"
    },
    {
-    "name": "A Sound (Quack)",
+    "name": "A sound (quack)",
     "icon": "volume-high"
    }
   ],
@@ -6814,7 +7317,11 @@
   "wiki": "Joe's First Day",
   "rev": 300789,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "paramount": "https://www.paramountplus.com/shows/video/Bj7um0r0KBC0eM_n_jcjcQDArG5cDA_e/",
+   "apple": "https://itunes.apple.com/us/tv-season/joe-and-tell/id374743632?i=376533950"
+  }
  },
  {
   "slug": "room-snacktime-playdate",
@@ -6845,7 +7352,8 @@
   "wiki": "Snacktime Playdate",
   "rev": 301932,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {}
  },
  {
   "slug": "room-freds-birthday",
@@ -6876,7 +7384,8 @@
   "wiki": "Fred's Birthday (episode)",
   "rev": 296179,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {}
  },
  {
   "slug": "room-holiday-wishes",
@@ -6909,7 +7418,8 @@
   "wiki": "Holiday Wishes",
   "rev": 301314,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {}
  },
  {
   "slug": "room-hug-day",
@@ -6941,7 +7451,8 @@
   "wiki": "Hug Day",
   "rev": 287389,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {}
  },
  {
   "slug": "room-beyond-your-wildest-dreams",
@@ -6972,7 +7483,8 @@
   "wiki": "Beyond Your Wildest Dreams",
   "rev": 295262,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {}
  },
  {
   "slug": "room-the-power-of-the-alphabet",
@@ -7004,7 +7516,8 @@
   "wiki": "The Power of the Alphabet",
   "rev": 299415,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {}
  },
  {
   "slug": "room-meet-blues-baby-brother",
@@ -7017,7 +7530,7 @@
   "question": "Who is Blue's baby brother?",
   "clues": [
    {
-    "name": "The word, \"Puppy",
+    "name": "The word, puppy",
     "icon": "font"
    },
    {
@@ -7049,7 +7562,8 @@
   "wiki": "Meet Blue's Baby Brother",
   "rev": 300288,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {}
  },
  {
   "slug": "room-blues-farm-playdate",
@@ -7082,7 +7596,10 @@
   "wiki": "Blue's Farm Playdate",
   "rev": 293005,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/farm-playdate/id215911115?i=216896259"
+  }
  },
  {
   "slug": "room-shape-detectives",
@@ -7113,7 +7630,10 @@
   "wiki": "Shape Detectives",
   "rev": 290547,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/shape-detectives/id215911115?i=215995843"
+  }
  },
  {
   "slug": "room-masterpiece-museum",
@@ -7147,7 +7667,8 @@
   "wiki": "Masterpiece Museum",
   "rev": 291671,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {}
  },
  {
   "slug": "room-sprinkles-sleepover",
@@ -7181,7 +7702,10 @@
   "wiki": "Sprinkles' Sleepover",
   "rev": 290531,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/sprinkles-sleepover/id215911115?i=215995149"
+  }
  },
  {
   "slug": "room-world-travelers",
@@ -7214,7 +7738,10 @@
   "wiki": "World Travelers",
   "rev": 292523,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/world-travelers/id215911115?i=216113423"
+  }
  },
  {
   "slug": "room-mathstronauts",
@@ -7245,7 +7772,8 @@
   "wiki": "Mathstronauts",
   "rev": 287397,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {}
  },
  {
   "slug": "room-away-great-playdate",
@@ -7281,7 +7809,8 @@
   "wiki": "Away Great Playdate",
   "rev": 296419,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {}
  },
  {
   "slug": "room-little-blue-riding-hood",
@@ -7314,7 +7843,8 @@
   "wiki": "Little Blue Riding Hood",
   "rev": 292734,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {}
  },
  {
   "slug": "room-knights-of-the-snack-table",
@@ -7345,7 +7875,8 @@
   "wiki": "Knights of the Snack Table (episode)",
   "rev": 299704,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {}
  },
  {
   "slug": "room-music-stars",
@@ -7379,7 +7910,8 @@
   "wiki": "Music Stars",
   "rev": 298896,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {}
  },
  {
   "slug": "you-big-news-with-blue",
@@ -7400,7 +7932,7 @@
     "icon": "pepper-hot"
    },
    {
-    "name": "A Bottle",
+    "name": "A bottle",
     "icon": "bottle-water"
    }
   ],
@@ -7425,7 +7957,10 @@
   "wiki": "Big News with Blue",
   "rev": 290292,
   "skidooVia": "a chalkboard",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/big-news-with-blue/id1484853227?i=1486274217"
+  }
  },
  {
   "slug": "you-meet-josh",
@@ -7438,15 +7973,15 @@
   "question": "What does Blue want with her snack?",
   "clues": [
    {
-    "name": "A Cup",
+    "name": "A cup",
     "icon": "mug-saucer"
    },
    {
-    "name": "A Straw",
+    "name": "A straw",
     "icon": "wand-magic-sparkles"
    },
    {
-    "name": "A Cow",
+    "name": "A cow",
     "icon": "cow"
    }
   ],
@@ -7474,7 +8009,10 @@
   "wiki": "Meet Josh!",
   "rev": 300431,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/meet-josh/id1484853227?i=1485402552"
+  }
  },
  {
   "slug": "you-playdate-with-magenta",
@@ -7487,15 +8025,15 @@
   "question": "What does Blue want to do when Magenta comes over?",
   "clues": [
    {
-    "name": "Josh (Himself)",
+    "name": "Josh (himself)",
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Smile",
+    "name": "A smile",
     "icon": "face-smile"
    },
    {
-    "name": "A Phone",
+    "name": "A phone",
     "icon": "phone"
    }
   ],
@@ -7520,7 +8058,10 @@
   "wiki": "Playdate with Magenta",
   "rev": 299286,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/playdate-with-magenta/id1484853227?i=1486276235"
+  }
  },
  {
   "slug": "you-abcs-with-blue",
@@ -7533,15 +8074,15 @@
   "question": "What book does Blue want to read?",
   "clues": [
    {
-    "name": "A Moon",
+    "name": "A moon",
     "icon": "moon"
    },
    {
-    "name": "A Cow",
+    "name": "A cow",
     "icon": "cow"
    },
    {
-    "name": "The Word, “Jump",
+    "name": "The word, “jump",
     "icon": "person-running"
    }
   ],
@@ -7569,7 +8110,10 @@
   "wiki": "ABC's with Blue",
   "rev": 293186,
   "skidooVia": "a book",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/abcs-with-blue/id1484853227?i=1486275077"
+  }
  },
  {
   "slug": "you-123s-with-blue",
@@ -7582,11 +8126,11 @@
   "question": "What does Blue want to buy?",
   "clues": [
    {
-    "name": "Ice Cubes",
+    "name": "Ice cubes",
     "icon": "snowflake"
    },
    {
-    "name": "A Cup",
+    "name": "A cup",
     "icon": "mug-saucer"
    },
    {
@@ -7615,7 +8159,10 @@
   "wiki": "123's with Blue",
   "rev": 293187,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/123s-with-blue/id1484853227?i=1486276136"
+  }
  },
  {
   "slug": "you-sad-day-with-blue",
@@ -7628,7 +8175,7 @@
   "question": "Why is Blue sad?",
   "clues": [
    {
-    "name": "A Tower of Blocks",
+    "name": "A tower of blocks",
     "icon": "square"
    },
    {
@@ -7636,7 +8183,7 @@
     "icon": "palette"
    },
    {
-    "name": "A Fallen Down Tower of Blocks",
+    "name": "A fallen down tower of blocks",
     "icon": "square"
    }
   ],
@@ -7660,7 +8207,10 @@
   "wiki": "Sad Day with Blue",
   "rev": 290294,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/sad-day-with-blue/id1484853227?i=1486229579"
+  }
  },
  {
   "slug": "you-laugh-with-blue",
@@ -7673,15 +8223,15 @@
   "question": "What will make Blue laugh?",
   "clues": [
    {
-    "name": "A Ball",
+    "name": "A ball",
     "icon": "baseball"
    },
    {
-    "name": "A Second Ball",
+    "name": "A second ball",
     "icon": "baseball"
    },
    {
-    "name": "A Third Ball",
+    "name": "A third ball",
     "icon": "baseball"
    }
   ],
@@ -7706,7 +8256,10 @@
   "wiki": "Laugh with Blue",
   "rev": 292401,
   "skidooVia": "a book",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/laugh-with-blue/id1484853227?i=1486784410"
+  }
  },
  {
   "slug": "you-song-time-with-blue",
@@ -7742,7 +8295,10 @@
   "wiki": "Song Time with Blue",
   "rev": 290301,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/song-time-with-blue/id1484853227?i=1488128375"
+  }
  },
  {
   "slug": "you-getting-glasses-with-magenta",
@@ -7755,11 +8311,11 @@
   "question": "What does Magenta want to do when she gets her glasses?",
   "clues": [
    {
-    "name": "Magenta's House",
+    "name": "Magenta's house",
     "icon": "palette"
    },
    {
-    "name": "A Window",
+    "name": "A window",
     "icon": "wind"
    },
    {
@@ -7788,7 +8344,10 @@
   "wiki": "Getting Glasses with Magenta",
   "rev": 299852,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/getting-glasses-with-magenta/id1484853227?i=1491057736"
+  }
  },
  {
   "slug": "you-growing-with-blue",
@@ -7825,7 +8384,10 @@
   "wiki": "Growing with Blue",
   "rev": 299339,
   "skidooVia": "the felt frame",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/growing-with-blue/id1484853227?i=1493266249"
+  }
  },
  {
   "slug": "you-happy-birthday-blue",
@@ -7838,19 +8400,19 @@
   "question": "What does Blue want for her birthday present?",
   "clues": [
    {
-    "name": "The Color Green",
+    "name": "The color green",
     "icon": "palette"
    },
    {
-    "name": "A Tank",
+    "name": "A tank",
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Shell",
+    "name": "A shell",
     "icon": "magnifying-glass"
    }
   ],
-  "answer": "A turtle (Turquoise)",
+  "answer": "A turtle (turquoise)",
   "answerIcon": "magnifying-glass",
   "date": "2020-02-07",
   "time": null,
@@ -7871,7 +8433,10 @@
   "wiki": "Happy Birthday Blue",
   "rev": 299511,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/happy-birthday-blue/id1494503429?i=1494929446"
+  }
  },
  {
   "slug": "you-story-time-with-blue",
@@ -7888,11 +8453,11 @@
     "icon": "trowel-bricks"
    },
    {
-    "name": "A Wolf",
+    "name": "A wolf",
     "icon": "paw"
    },
    {
-    "name": "A Pig",
+    "name": "A pig",
     "icon": "paw"
    }
   ],
@@ -7917,7 +8482,10 @@
   "wiki": "Story Time with Blue",
   "rev": 290964,
   "skidooVia": "a book",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/story-time-with-blue/id1494503429?i=1500746526"
+  }
  },
  {
   "slug": "you-the-thinking-squad",
@@ -7965,7 +8533,10 @@
   "wiki": "The Thinking Squad",
   "rev": 300656,
   "skidooVia": "a book",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/the-thinking-squad/id1494503429?i=1505360037"
+  }
  },
  {
   "slug": "you-science-with-blue",
@@ -7986,7 +8557,7 @@
     "icon": "compact-disc"
    },
    {
-    "name": "Two Plastic Bottles",
+    "name": "Two plastic bottles",
     "icon": "bottle-water"
    }
   ],
@@ -8011,7 +8582,10 @@
   "wiki": "Science with Blue",
   "rev": 300283,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/science-with-blue/id1494503429?i=1510657781"
+  }
  },
  {
   "slug": "you-colors-everywhere-with-blue",
@@ -8045,7 +8619,10 @@
   "wiki": "Colors Everywhere with Blue",
   "rev": 300473,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/colors-everywhere-with-blue/id1494503429?i=1516307351"
+  }
  },
  {
   "slug": "you-pajama-party-with-blue",
@@ -8058,15 +8635,15 @@
   "question": "What does Blue want you to do tonight?",
   "clues": [
    {
-    "name": "A Sleeping Bag",
+    "name": "A sleeping bag",
     "icon": "bed"
    },
    {
-    "name": "A Lamp",
+    "name": "A lamp",
     "icon": "lightbulb"
    },
    {
-    "name": "A Book",
+    "name": "A book",
     "icon": "book"
    }
   ],
@@ -8088,14 +8665,17 @@
   "snails": [
    "Riding a star",
    "Behind in books",
-   "Behind in Josh's Bed"
+   "Behind in Josh's bed"
   ],
   "shirt": "",
   "crayon": [],
   "wiki": "Pajama Party with Blue",
   "rev": 300814,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/pajama-party-with-blue/id1494503429?i=1517404236"
+  }
  },
  {
   "slug": "you-bluestock-blues-clues-you",
@@ -8128,7 +8708,10 @@
   "wiki": "Bluestock (Blue's Clues & You!)",
   "rev": 290324,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/bluestock/id1494503429?i=1522697161"
+  }
  },
  {
   "slug": "you-blues-big-beat-band",
@@ -8160,7 +8743,10 @@
   "wiki": "Blue's Big Beat Band",
   "rev": 290382,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/blues-big-beat-band/id1494503429?i=1528337477"
+  }
  },
  {
   "slug": "you-hide-and-seek-with-blue",
@@ -8173,15 +8759,15 @@
   "question": "What is the best hiding spot?",
   "clues": [
    {
-    "name": "The Color Red",
+    "name": "The color red",
     "icon": "palette"
    },
    {
-    "name": "A Chair",
+    "name": "A chair",
     "icon": "chair"
    },
    {
-    "name": "A Swirl",
+    "name": "A swirl",
     "icon": "magnifying-glass"
    }
   ],
@@ -8205,7 +8791,10 @@
   "wiki": "Hide and Seek with Blue",
   "rev": 295841,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/hide-and-seek-with-blue/id1494503429?i=1531511655"
+  }
  },
  {
   "slug": "you-spooky-costume-party-with-blue",
@@ -8238,7 +8827,10 @@
   "wiki": "Spooky Costume Party with Blue",
   "rev": 295837,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-3-episode-1-spooky-costume-party-with-blue/id1831374184?i=1831862818"
+  }
  },
  {
   "slug": "you-thankful-with-blue",
@@ -8251,15 +8843,15 @@
   "question": "What is Blue thankful for?",
   "clues": [
    {
-    "name": "An Apple",
+    "name": "An apple",
     "icon": "apple-whole"
    },
    {
-    "name": "A Leaf",
+    "name": "A leaf",
     "icon": "leaf"
    },
    {
-    "name": "A Pumpkin",
+    "name": "A pumpkin",
     "icon": "cart-shopping"
    }
   ],
@@ -8285,7 +8877,10 @@
   "wiki": "Thankful with Blue",
   "rev": 295838,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-3-episode-2-thankful-with-blue/id1831374184?i=1831862817"
+  }
  },
  {
   "slug": "you-blues-treasure-hunt",
@@ -8298,7 +8893,7 @@
   "question": "Where is the treasure chest?",
   "clues": [
    {
-    "name": "A Square",
+    "name": "A square",
     "icon": "square"
    },
    {
@@ -8310,7 +8905,7 @@
     "icon": "umbrella-beach"
    }
   ],
-  "answer": "The Sandbox",
+  "answer": "The sandbox",
   "answerIcon": "umbrella-beach",
   "date": "2020-09-30",
   "time": null,
@@ -8325,16 +8920,19 @@
   ],
   "skidoo": "A Pirate Panda Island image",
   "snails": [
-   "In Pail's crow's nest",
-   "In Pail's crow's nest",
-   "In Pail's crow's nest"
+   "In pail's crow's nest",
+   "In pail's crow's nest",
+   "In pail's crow's nest"
   ],
   "shirt": "",
   "crayon": [],
   "wiki": "Blue's Treasure Hunt",
   "rev": 300544,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/blues-treasure-hunt/id1494503429?i=1533445597"
+  }
  },
  {
   "slug": "you-getting-healthy-with-blue",
@@ -8347,11 +8945,11 @@
   "question": "What does Blue think Josh needs to feel better?",
   "clues": [
    {
-    "name": "A Spoon",
+    "name": "A spoon",
     "icon": "utensils"
    },
    {
-    "name": "A Bowl",
+    "name": "A bowl",
     "icon": "bowl-food"
    },
    {
@@ -8380,7 +8978,10 @@
   "wiki": "Getting Healthy with Blue",
   "rev": 292946,
   "skidooVia": "a book",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-6-episode-4-getting-healthy-with-blue/id1831374184?i=1831863852"
+  }
  },
  {
   "slug": "you-welcome-to-blues-bistro",
@@ -8393,11 +8994,11 @@
   "question": "What does Blue want to eat?",
   "clues": [
    {
-    "name": "The Color Red",
+    "name": "The color red",
     "icon": "palette"
    },
    {
-    "name": "A Circle",
+    "name": "A circle",
     "icon": "circle"
    },
    {
@@ -8425,7 +9026,10 @@
   "wiki": "Welcome to Blue's Bistro",
   "rev": 295849,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-3-episode-3-welcome-to-blues-bistro/id1831374184?i=1831862948"
+  }
  },
  {
   "slug": "you-blues-big-baking-show",
@@ -8438,7 +9042,7 @@
   "question": "Who are we baking the bibingka for?",
   "clues": [
    {
-    "name": "A Heart",
+    "name": "A heart",
     "icon": "heart"
    },
    {
@@ -8446,7 +9050,7 @@
     "icon": "glasses"
    },
    {
-    "name": "A Blue Striped Scarf",
+    "name": "A Blue striped scarf",
     "icon": "paw"
    }
   ],
@@ -8470,7 +9074,10 @@
   "wiki": "Blue's Big Baking Show",
   "rev": 299308,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-3-episode-4-blues-big-baking-show/id1831374184?i=1831862971"
+  }
  },
  {
   "slug": "you-blues-night-before-christmas",
@@ -8518,7 +9125,10 @@
   "wiki": "Blue's Night Before Christmas",
   "rev": 301316,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-3-episode-5-blues-night-before-christmas/id1831374184?i=1831863087"
+  }
  },
  {
   "slug": "you-sleepy-singalong-with-blue",
@@ -8535,7 +9145,7 @@
     "icon": "star"
    },
    {
-    "name": "Josh's Guitar",
+    "name": "Josh's guitar",
     "icon": "guitar"
    },
    {
@@ -8563,7 +9173,10 @@
   "wiki": "Sleepy Singalong with Blue",
   "rev": 295850,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-3-episode-6-sleepy-singalong-with-blue/id1831374184?i=1831863090"
+  }
  },
  {
   "slug": "you-blues-big-dance-party",
@@ -8610,7 +9223,10 @@
   "wiki": "Blue's Big Dance Party",
   "rev": 300453,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-3-episode-7-blues-big-dance-party/id1831374184?i=1831862868"
+  }
  },
  {
   "slug": "you-blues-big-imagination",
@@ -8627,15 +9243,15 @@
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Ribbon",
+    "name": "A ribbon",
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Tube",
+    "name": "A tube",
     "icon": "bath"
    }
   ],
-  "answer": "An Elephant",
+  "answer": "An elephant",
   "answerIcon": "magnifying-glass",
   "date": "2021-01-22",
   "time": null,
@@ -8657,7 +9273,10 @@
   "wiki": "Blue's Big Imagination",
   "rev": 300537,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-3-episode-8-blues-big-imagination/id1831374184?i=1831862676"
+  }
  },
  {
   "slug": "you-what-i-like-about-blue",
@@ -8678,7 +9297,7 @@
     "icon": "pencil"
    },
    {
-    "name": "Pipe Cleaners",
+    "name": "Pipe cleaners",
     "icon": "magnifying-glass"
    }
   ],
@@ -8702,7 +9321,10 @@
   "wiki": "What I Like About Blue (episode)",
   "rev": 292187,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-3-episode-9-what-i-like-about-blue/id1831374184?i=1831862994"
+  }
  },
  {
   "slug": "you-blues-show-and-tell-surprise",
@@ -8715,11 +9337,11 @@
   "question": "What does Blue want to share for Show and Tell?",
   "clues": [
    {
-    "name": "A Rectangle",
+    "name": "A rectangle",
     "icon": "magnifying-glass"
    },
    {
-    "name": "The Color Yellow",
+    "name": "The color yellow",
     "icon": "palette"
    },
    {
@@ -8727,7 +9349,7 @@
     "icon": "dharmachakra"
    }
   ],
-  "answer": "A Yellow School Bus",
+  "answer": "A yellow school bus",
   "answerIcon": "school",
   "date": "2021-03-05",
   "time": null,
@@ -8743,7 +9365,7 @@
   "skidoo": "Blue's painting",
   "snails": [
    "On top of the slide",
-   "Behind the Books",
+   "Behind the books",
    "On top of bus seat"
   ],
   "shirt": "",
@@ -8751,7 +9373,10 @@
   "wiki": "Blue's Show and Tell Surprise",
   "rev": 288996,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-3-episode-10-blues-show-and-tell-surprise/id1831374184?i=1831862864"
+  }
  },
  {
   "slug": "you-blues-rainy-day-rainbow",
@@ -8768,7 +9393,7 @@
     "icon": "magnifying-glass"
    },
    {
-    "name": "Josh's Rain Boots",
+    "name": "Josh's rain boots",
     "icon": "cloud-rain"
    },
    {
@@ -8796,7 +9421,10 @@
   "wiki": "Blue's Rainy Day Rainbow",
   "rev": 300138,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-4-episode-1-blues-rainy-day-rainbow/id1831374184?i=1831863384"
+  }
  },
  {
   "slug": "you-blues-anywhere-box-surprise",
@@ -8830,7 +9458,10 @@
   "wiki": "Blue's Anywhere Box Surprise",
   "rev": 287438,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-4-episode-5-blues-anywhere-box-surprise/id1831374184?i=1831863340"
+  }
  },
  {
   "slug": "you-spring-is-here",
@@ -8847,11 +9478,11 @@
     "icon": "eye"
    },
    {
-    "name": "The Sky",
+    "name": "The sky",
     "icon": "cloud"
    },
    {
-    "name": "A Star",
+    "name": "A star",
     "icon": "star"
    }
   ],
@@ -8878,7 +9509,10 @@
   "wiki": "Spring is Here!",
   "rev": 288965,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-4-episode-2-spring-is-here/id1831374184?i=1831863383"
+  }
  },
  {
   "slug": "you-blues-big-neighborhood-adventure",
@@ -8895,15 +9529,15 @@
     "icon": "seedling"
    },
    {
-    "name": "A Tree",
+    "name": "A tree",
     "icon": "tree"
    },
    {
-    "name": "A Slide",
+    "name": "A slide",
     "icon": "arrows-up-down"
    }
   ],
-  "answer": "The Park",
+  "answer": "The park",
   "answerIcon": "magnifying-glass",
   "date": "2021-05-21",
   "time": null,
@@ -8926,7 +9560,10 @@
   "wiki": "Blue's Big Neighborhood Adventure",
   "rev": 293555,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-4-episode-3-blues-big-neighborhood-adventure/id1831374184?i=1831863352"
+  }
  },
  {
   "slug": "you-blues-beach-bonanza",
@@ -8947,7 +9584,7 @@
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Shell",
+    "name": "A shell",
     "icon": "magnifying-glass"
    }
   ],
@@ -8974,7 +9611,10 @@
   "wiki": "Blue's Beach Bonanza",
   "rev": 299290,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-4-episode-4-blues-beach-bonanza/id1831374184?i=1831863395"
+  }
  },
  {
   "slug": "you-mystery-of-the-missing-pies",
@@ -8991,11 +9631,11 @@
     "icon": "seedling"
    },
    {
-    "name": "A Blanket",
+    "name": "A blanket",
     "icon": "bed"
    },
    {
-    "name": "A Basket",
+    "name": "A basket",
     "icon": "basket-shopping"
    }
   ],
@@ -9019,7 +9659,10 @@
   "wiki": "Mystery of the Missing Pies",
   "rev": 288966,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-4-episode-6-mystery-of-the-missing-pies/id1831374184?i=1831863216"
+  }
  },
  {
   "slug": "you-its-your-birthday",
@@ -9059,14 +9702,17 @@
   ],
   "skidoo": "Birthday World",
   "snails": [
-   "Behind the inside the left side of the balloon area of Birthday World"
+   "Behind the inside the left side of the balloon area of birthday world"
   ],
   "shirt": "",
   "crayon": [],
   "wiki": "It's Your Birthday!",
   "rev": 292922,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-4-episode-8-its-your-birthday/id1831374184?i=1831863400"
+  }
  },
  {
   "slug": "you-blue-makes-a-movie-with-you",
@@ -9111,7 +9757,10 @@
   "wiki": "Blue Makes a Movie with You!",
   "rev": 290296,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-4-episode-7-blue-makes-a-movie-with-you/id1831374184?i=1831863467"
+  }
  },
  {
   "slug": "you-blues-big-costume-parade",
@@ -9124,15 +9773,15 @@
   "question": "",
   "clues": [
    {
-    "name": "A Vest",
+    "name": "A vest",
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Hard Hat",
+    "name": "A hard hat",
     "icon": "hat-cowboy"
    },
    {
-    "name": "A Hammer",
+    "name": "A hammer",
     "icon": "magnifying-glass"
    }
   ],
@@ -9156,7 +9805,10 @@
   "wiki": "Blue's Big Costume Parade",
   "rev": 287442,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-4-episode-11-blues-big-costume-parade/id1831374184?i=1831863562"
+  }
  },
  {
   "slug": "you-our-new-neighbor",
@@ -9203,7 +9855,10 @@
   "wiki": "Our New Neighbor",
   "rev": 300324,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-4-episode-9-our-new-neighbor/id1831374184?i=1831863553"
+  }
  },
  {
   "slug": "you-the-ghost-of-the-living-room",
@@ -9224,7 +9879,7 @@
     "icon": "paw"
    },
    {
-    "name": "Two Triangles",
+    "name": "Two triangles",
     "icon": "play"
    }
   ],
@@ -9248,7 +9903,10 @@
   "wiki": "The Ghost of the Living Room",
   "rev": 293151,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-4-episode-10-the-ghost-of-the-living-room/id1831374184?i=1831863380"
+  }
  },
  {
   "slug": "you-blues-mystery-present",
@@ -9293,7 +9951,10 @@
   "wiki": "Blue's Mystery Present",
   "rev": 289503,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/blues-mystery-present/id1604609136?i=1614274868"
+  }
  },
  {
   "slug": "you-a-blues-clues-festival-of-lights",
@@ -9338,7 +9999,10 @@
   "wiki": "A Blue's Clues Festival of Lights",
   "rev": 295980,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-4-episode-12-a-blues-clues-festival-of-lights/id1831374184?i=1831863679"
+  }
  },
  {
   "slug": "you-blues-snowy-day-surprise",
@@ -9383,7 +10047,10 @@
   "wiki": "Blue's Snowy Day Surprise",
   "rev": 289992,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-4-episode-13-blues-snowy-day-surprise/id1831374184?i=1831863453"
+  }
  },
  {
   "slug": "you-blues-dino-clues",
@@ -9408,7 +10075,7 @@
     "icon": "volume-high"
    }
   ],
-  "answer": "A Triceratops",
+  "answer": "A triceratops",
   "answerIcon": "magnifying-glass",
   "date": "2022-01-14",
   "time": null,
@@ -9428,7 +10095,10 @@
   "wiki": "Blue's Dino Clues",
   "rev": 288773,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/blues-dino-clues/id1604609136?i=1604634725"
+  }
  },
  {
   "slug": "you-building-with-blue",
@@ -9441,15 +10111,15 @@
   "question": "What does Blue and Magenta want to build in the yard?",
   "clues": [
    {
-    "name": "A Door",
+    "name": "A door",
     "icon": "door-open"
    },
    {
-    "name": "A Window",
+    "name": "A window",
     "icon": "wind"
    },
    {
-    "name": "A Tree",
+    "name": "A tree",
     "icon": "tree"
    }
   ],
@@ -9476,7 +10146,10 @@
   "wiki": "Building with Blue",
   "rev": 288968,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/building-with-blue/id1604609136?i=1608225421"
+  }
  },
  {
   "slug": "you-blues-backyard-sports-spectacular",
@@ -9489,11 +10162,11 @@
   "question": "How can we help Magenta feel ready to play in the bit soccer game?",
   "clues": [
    {
-    "name": "A Shout",
+    "name": "A shout",
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Clap",
+    "name": "A clap",
     "icon": "hand"
    },
    {
@@ -9521,7 +10194,10 @@
   "wiki": "Blue's Backyard Sports Spectacular",
   "rev": 287449,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/blues-backyard-sports-spectacular/id1604609136?i=1608875511"
+  }
  },
  {
   "slug": "you-mailtime-mystery",
@@ -9566,7 +10242,10 @@
   "wiki": "Mailtime Mystery",
   "rev": 292920,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/mailtime-mystery/id1604609136?i=1614674773"
+  }
  },
  {
   "slug": "you-magentas-case-of-the-giggles",
@@ -9579,11 +10258,11 @@
   "question": "What can stop the giggles?",
   "clues": [
    {
-    "name": "A Smiley Face",
+    "name": "A smiley face",
     "icon": "face-smile"
    },
    {
-    "name": "A Mouth",
+    "name": "A mouth",
     "icon": "tooth"
    },
    {
@@ -9611,7 +10290,10 @@
   "wiki": "Magenta's Case of the Giggles",
   "rev": 288948,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/magentas-case-of-the-giggles/id1604609136?i=1616908977"
+  }
  },
  {
   "slug": "you-joshini-the-amazing",
@@ -9624,11 +10306,11 @@
   "question": "What magic trick will The Amazing Joshini and The Viewer perform at the magic show?",
   "clues": [
    {
-    "name": "Josh's Wand",
+    "name": "Josh's wand",
     "icon": "wand-magic"
    },
    {
-    "name": "Josh's Hat",
+    "name": "Josh's hat",
     "icon": "hat-cowboy"
    },
    {
@@ -9656,7 +10338,10 @@
   "wiki": "Joshini The Amazing",
   "rev": 291867,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-6-episode-5-joshini-the-amazing/id1831374184?i=1831863782"
+  }
  },
  {
   "slug": "you-ticketys-big-musical-morning",
@@ -9704,7 +10389,10 @@
   "wiki": "Tickety's Big Musical Morning",
   "rev": 299292,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/ticketys-big-musical-morning/id1604609136?i=1647792078"
+  }
  },
  {
   "slug": "you-something-new-at-blues-school",
@@ -9721,15 +10409,15 @@
     "icon": "stairs"
    },
    {
-    "name": "The Color Orange",
+    "name": "The color orange",
     "icon": "lemon"
    },
    {
-    "name": "A Spiral",
+    "name": "A spiral",
     "icon": "shapes"
    }
   ],
-  "answer": "The New Swirly Slide",
+  "answer": "The new swirly slide",
   "answerIcon": "arrows-up-down",
   "date": "2022-04-06",
   "time": null,
@@ -9749,7 +10437,10 @@
   "wiki": "Something New at Blue's School",
   "rev": 295765,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/something-new-at-blues-school/id1604609136?i=1647802298"
+  }
  },
  {
   "slug": "you-sage-gingers-baby-book",
@@ -9762,7 +10453,7 @@
   "question": "How can we make the twins smile?",
   "clues": [
    {
-    "name": "You (The Viewer)",
+    "name": "You (the viewer)",
     "icon": "person"
    },
    {
@@ -9794,7 +10485,10 @@
   "wiki": "Sage & Ginger's Baby Book",
   "rev": 292630,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-6-episode-2-sage-and-gingers-baby-book/id1831374184?i=1831863748"
+  }
  },
  {
   "slug": "you-blues-storytime-with-camila",
@@ -9807,15 +10501,15 @@
   "question": "What story should we tell at storytime?",
   "clues": [
    {
-    "name": "The number 5 (Five Hand Sign)",
+    "name": "The number 5 (five hand sign)",
     "icon": "hand"
    },
    {
-    "name": "Little (Hands apart)",
+    "name": "Little (hands apart)",
     "icon": "hand"
    },
    {
-    "name": "A duck (Finger and thumb beak)",
+    "name": "A duck (finger and thumb beak)",
     "icon": "feather"
    }
   ],
@@ -9839,7 +10533,10 @@
   "wiki": "Blue's Storytime with Camila",
   "rev": 299277,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/blues-storytime-with-camila/id1604609136?i=1647790198"
+  }
  },
  {
   "slug": "you-rainbow-puppys-skidoo-adventure",
@@ -9852,11 +10549,11 @@
   "question": "Where does Rainbow Puppy want to go?",
   "clues": [
    {
-    "name": "A Curve",
+    "name": "A curve",
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Globe",
+    "name": "A globe",
     "icon": "magnifying-glass"
    },
    {
@@ -9884,7 +10581,10 @@
   "wiki": "Rainbow Puppy's Skidoo Adventure",
   "rev": 300466,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/rainbow-puppys-skidoo-adventure/id1604609136?i=1623789730"
+  }
  },
  {
   "slug": "you-blues-treasure-of-clue-lagoon",
@@ -9901,7 +10601,7 @@
     "icon": "droplet"
    },
    {
-    "name": "A Cliff",
+    "name": "A cliff",
     "icon": "magnifying-glass"
    },
    {
@@ -9929,7 +10629,10 @@
   "wiki": "Blue's Treasure of Clue Lagoon",
   "rev": 289039,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/blues-treasure-of-clue-lagoon/id1604609136?i=1630975386"
+  }
  },
  {
   "slug": "you-blue-and-little-rainbow-riding-hood",
@@ -9954,7 +10657,7 @@
     "icon": "people-group"
    }
   ],
-  "answer": "The Viewer",
+  "answer": "The viewer",
   "answerIcon": "person",
   "date": "2022-08-05",
   "time": null,
@@ -9974,7 +10677,10 @@
   "wiki": "Blue and Little Rainbow Riding Hood",
   "rev": 289776,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/blue-and-little-rainbow-riding-hood/id1604609136?i=1637296009"
+  }
  },
  {
   "slug": "you-feelin-filipino",
@@ -9991,7 +10697,7 @@
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Microphone",
+    "name": "A microphone",
     "icon": "microphone"
    },
    {
@@ -10018,7 +10724,10 @@
   "wiki": "Feelin' Filipino",
   "rev": 299288,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/feelin-filipino/id1604609136?i=1647871349"
+  }
  },
  {
   "slug": "you-the-legend-of-the-jack-olantern",
@@ -10031,11 +10740,11 @@
   "question": "How to make the legendary Jack O'Lantern emerge from the pumpkin patch?",
   "clues": [
    {
-    "name": "A Spinning motion",
+    "name": "A spinning motion",
     "icon": "person-running"
    },
    {
-    "name": "A Shaking motion",
+    "name": "A shaking motion",
     "icon": "person-running"
    },
    {
@@ -10063,7 +10772,10 @@
   "wiki": "The Legend of the Jack O'Lantern",
   "rev": 292935,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-6-episode-1-the-legend-of-the-jack-olantern/id1831374184?i=1831863890"
+  }
  },
  {
   "slug": "you-into-the-blueniverse",
@@ -10080,15 +10792,15 @@
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Zooming Motion",
+    "name": "A zooming motion",
     "icon": "person-running"
    },
    {
-    "name": "A Star",
+    "name": "A star",
     "icon": "star"
    }
   ],
-  "answer": "A Shooting Star",
+  "answer": "A shooting star",
   "answerIcon": "star",
   "date": "2022-11-07",
   "time": null,
@@ -10108,7 +10820,10 @@
   "wiki": "Into the Blueniverse!",
   "rev": 288997,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-6-episode-3-into-the-blueniverse/id1831374184?i=1831863859"
+  }
  },
  {
   "slug": "you-a-blue-christmas-with-you",
@@ -10121,15 +10836,15 @@
   "question": "Where is Santa Claus?",
   "clues": [
    {
-    "name": "Four Legs",
+    "name": "Four legs",
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Blanket",
+    "name": "A blanket",
     "icon": "bed"
    },
    {
-    "name": "A Pillow",
+    "name": "A pillow",
     "icon": "bed"
    }
   ],
@@ -10153,7 +10868,10 @@
   "wiki": "A Blue Christmas with You!",
   "rev": 301319,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-6-episode-6-a-blue-christmas-with-you/id1831374184?i=1831863752"
+  }
  },
  {
   "slug": "you-blues-wish-comes-true",
@@ -10174,7 +10892,7 @@
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Fork",
+    "name": "A fork",
     "icon": "utensils"
    }
   ],
@@ -10198,7 +10916,10 @@
   "wiki": "Blue's Wish Comes True!",
   "rev": 288788,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-6-episode-7-blues-wish-comes-true/id1831374184?i=1831863780"
+  }
  },
  {
   "slug": "you-magentas-thank-you-day-surprise",
@@ -10211,7 +10932,7 @@
   "question": "What is Magenta thankful for?",
   "clues": [
    {
-    "name": "A Heart",
+    "name": "A heart",
     "icon": "heart"
    },
    {
@@ -10219,7 +10940,7 @@
     "icon": "circle"
    },
    {
-    "name": "A Soccer Ball",
+    "name": "A soccer ball",
     "icon": "baseball"
    }
   ],
@@ -10243,7 +10964,10 @@
   "wiki": "Magenta's Thank You Day Surprise",
   "rev": 293943,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-6-episode-8-thank-you-day/id1831374184?i=1831864023"
+  }
  },
  {
   "slug": "you-firefighter-blue-to-the-rescue",
@@ -10256,11 +10980,11 @@
   "question": "How can we help the firefighters?",
   "clues": [
    {
-    "name": "A Firetruck",
+    "name": "A firetruck",
     "icon": "fire"
    },
    {
-    "name": "Up and Down",
+    "name": "Up and down",
     "icon": "arrows-up-down"
    },
    {
@@ -10288,7 +11012,10 @@
   "wiki": "Firefighter Blue to the Rescue!",
   "rev": 289506,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-6-episode-9-firefighter-blue-to-the-rescue/id1831374184?i=1831863784"
+  }
  },
  {
   "slug": "you-knights-of-the-snack-table-blues-clues-you",
@@ -10301,11 +11028,11 @@
   "question": "What special treat do we need for our snack feast?",
   "clues": [
    {
-    "name": "A Cup",
+    "name": "A cup",
     "icon": "mug-saucer"
    },
    {
-    "name": "A Cow",
+    "name": "A cow",
     "icon": "cow"
    },
    {
@@ -10333,7 +11060,10 @@
   "wiki": "Knights of the Snack Table (Blue's Clues & You!)",
   "rev": 300258,
   "skidooVia": "a picture frame",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/knights-of-the-snack-table/id1640124888?i=1685251987"
+  }
  },
  {
   "slug": "you-night-at-the-blueseum",
@@ -10346,15 +11076,15 @@
   "question": "Who could have taken Blue's picture?",
   "clues": [
    {
-    "name": "A Notebook",
+    "name": "A notebook",
     "icon": "note-sticky"
    },
    {
-    "name": "The Color Blue",
+    "name": "The color Blue",
     "icon": "palette"
    },
    {
-    "name": "A Guitar",
+    "name": "A guitar",
     "icon": "guitar"
    }
   ],
@@ -10379,7 +11109,10 @@
   "wiki": "Night at the Blueseum",
   "rev": 300313,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-6-episode-11-night-at-the-blueseum/id1831374184?i=1831863997"
+  }
  },
  {
   "slug": "you-a-tale-of-shovel-pail",
@@ -10392,15 +11125,15 @@
   "question": "What can get Shovel and Pail to talk to each other again?",
   "clues": [
    {
-    "name": "An Open Motion",
+    "name": "An open motion",
     "icon": "person-running"
    },
    {
-    "name": "A Turning Motion",
+    "name": "A turning motion",
     "icon": "person-running"
    },
    {
-    "name": "A Storybook",
+    "name": "A storybook",
     "icon": "magnifying-glass"
    }
   ],
@@ -10423,7 +11156,10 @@
   "wiki": "A Tale of Shovel & Pail",
   "rev": 300316,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-6-episode-12-a-tale-of-shovel-pail/id1831374184?i=1831864213"
+  }
  },
  {
   "slug": "you-the-case-of-the-missing-thinking-chair",
@@ -10436,7 +11172,7 @@
   "question": "Where is the Thinking Chair?",
   "clues": [
    {
-    "name": "A House",
+    "name": "A house",
     "icon": "house"
    },
    {
@@ -10444,7 +11180,7 @@
     "icon": "seedling"
    },
    {
-    "name": "A Tree",
+    "name": "A tree",
     "icon": "tree"
    }
   ],
@@ -10468,7 +11204,10 @@
   "wiki": "The Case of the Missing Thinking Chair",
   "rev": 290616,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-6-episode-13-the-case-of-the-missing-thinking-chair/id1831374184?i=1831864155"
+  }
  },
  {
   "slug": "you-return-of-the-thinking-squad",
@@ -10481,7 +11220,7 @@
   "question": "How are we going to stop Villain Ice?",
   "clues": [
    {
-    "name": "A Sphere",
+    "name": "A sphere",
     "icon": "magnifying-glass"
    },
    {
@@ -10489,11 +11228,11 @@
     "icon": "fire"
    },
    {
-    "name": "The Sky",
+    "name": "The sky",
     "icon": "cloud"
    }
   ],
-  "answer": "The Sun",
+  "answer": "The sun",
   "answerIcon": "sun",
   "date": "2023-09-11",
   "time": null,
@@ -10514,7 +11253,10 @@
   "wiki": "Return of the Thinking Squad",
   "rev": 300659,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-7-episode-1-return-of-the-thinking-squad/id1831374184?i=1831863838"
+  }
  },
  {
   "slug": "you-rainbow-puppys-big-farm-fair",
@@ -10559,7 +11301,10 @@
   "wiki": "Rainbow Puppy's Big Farm Fair",
   "rev": 287476,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-7-episode-2-rainbow-puppys-big-farm-fair/id1831374184?i=1831864302"
+  }
  },
  {
   "slug": "you-pearls-kickball-championship",
@@ -10580,7 +11325,7 @@
     "icon": "bell"
    },
    {
-    "name": "A Ball",
+    "name": "A ball",
     "icon": "baseball"
    }
   ],
@@ -10604,7 +11349,10 @@
   "wiki": "Pearl's Kickball Championship",
   "rev": 298850,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-7-episode-3-pearls-kickball-championship/id1831374184?i=1831864110"
+  }
  },
  {
   "slug": "you-the-big-blue-derby",
@@ -10649,7 +11397,10 @@
   "wiki": "The Big Blue Derby",
   "rev": 288954,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-7-episode-4-the-big-blue-derby/id1831374184?i=1831864170"
+  }
  },
  {
   "slug": "you-blues-new-pet",
@@ -10662,7 +11413,7 @@
   "question": "Who will cast the last vote?",
   "clues": [
    {
-    "name": "The Color Pink",
+    "name": "The color pink",
     "icon": "palette"
    },
    {
@@ -10670,7 +11421,7 @@
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Shell",
+    "name": "A shell",
     "icon": "magnifying-glass"
    }
   ],
@@ -10694,7 +11445,10 @@
   "wiki": "Blue's New Pet",
   "rev": 288955,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-7-episode-5-blues-new-pet/id1831374184?i=1831864193"
+  }
  },
  {
   "slug": "you-the-wizard-of-skidoo",
@@ -10739,7 +11493,10 @@
   "wiki": "The Wizard of Skidoo",
   "rev": 288971,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-7-episode-6-the-wizard-of-skidoo/id1831374184?i=1831864228"
+  }
  },
  {
   "slug": "you-joshs-crummy-day",
@@ -10752,7 +11509,7 @@
   "question": "How can we make Josh's crummy day better?",
   "clues": [
    {
-    "name": "A Clock",
+    "name": "A clock",
     "icon": "clock"
    },
    {
@@ -10784,7 +11541,10 @@
   "wiki": "Josh's Crummy Day",
   "rev": 294290,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-7-episode-7-joshs-crummy-day/id1831374184?i=1831864145"
+  }
  },
  {
   "slug": "you-josh-and-blues-ice-cream-shop",
@@ -10801,7 +11561,7 @@
     "icon": "droplet"
    },
    {
-    "name": "Flip Flops",
+    "name": "Flip flops",
     "icon": "magnifying-glass"
    },
    {
@@ -10809,7 +11569,7 @@
     "icon": "umbrella-beach"
    }
   ],
-  "answer": "The Beach",
+  "answer": "The beach",
   "answerIcon": "umbrella-beach",
   "date": "2023-10-18",
   "time": null,
@@ -10828,7 +11588,10 @@
   "wiki": "Josh and Blue's Ice Cream Shop",
   "rev": 300318,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-7-episode-8-josh-and-blues-ice-cream-shoppe/id1831374184?i=1831864392"
+  }
  },
  {
   "slug": "you-the-silly-smelly-smell",
@@ -10841,7 +11604,7 @@
   "question": "Where is the smelly smell coming from?",
   "clues": [
    {
-    "name": "A Door",
+    "name": "A door",
     "icon": "door-open"
    },
    {
@@ -10853,7 +11616,7 @@
     "icon": "snowflake"
    }
   ],
-  "answer": "The Refrigerator",
+  "answer": "The refrigerator",
   "answerIcon": "magnifying-glass",
   "date": "2023-10-19",
   "time": null,
@@ -10873,7 +11636,10 @@
   "wiki": "The Silly Smelly Smell",
   "rev": 290830,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-7-episode-9-the-smelly-smell/id1831374184?i=1831864311"
+  }
  },
  {
   "slug": "you-rock-on-rainbow-puppy",
@@ -10886,7 +11652,7 @@
   "question": "Which instrument is Rainbow Puppy's new song missing?",
   "clues": [
    {
-    "name": "Black and White",
+    "name": "Black and white",
     "icon": "palette"
    },
    {
@@ -10898,7 +11664,7 @@
     "icon": "hand"
    }
   ],
-  "answer": "A Piano",
+  "answer": "A piano",
   "answerIcon": "magnifying-glass",
   "date": "2023-10-23",
   "time": null,
@@ -10918,7 +11684,10 @@
   "wiki": "Rock On, Rainbow Puppy!",
   "rev": 300812,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-7-episode-10-rock-on-rainbow-puppy/id1831374184?i=1831864192"
+  }
  },
  {
   "slug": "you-hola-mexico-city",
@@ -10928,14 +11697,14 @@
   "episode": 20,
   "code": null,
   "host": "Josh",
-  "question": "How can we get to Rainbow Puppy’s music video really fast?",
+  "question": "How can we get to Rainbow Puppy's music video really fast?",
   "clues": [
    {
     "name": "Wheels",
     "icon": "dharmachakra"
    },
    {
-    "name": "A Board",
+    "name": "A board",
     "icon": "magnifying-glass"
    },
    {
@@ -10943,7 +11712,7 @@
     "icon": "hand"
    }
   ],
-  "answer": "A Scooter",
+  "answer": "A scooter",
   "answerIcon": "magnifying-glass",
   "date": "2023-10-24",
   "time": null,
@@ -10963,7 +11732,10 @@
   "wiki": "Hola, Mexico City!",
   "rev": 287487,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-7-episode-11-hola-mexico-city/id1831374184?i=1831864206"
+  }
  },
  {
   "slug": "you-josh-visits-the-philippines",
@@ -10976,11 +11748,11 @@
   "question": "How can Josh perform without his lucky seashell?",
   "clues": [
    {
-    "name": "A Heart",
+    "name": "A heart",
     "icon": "heart"
    },
    {
-    "name": "The Philippines",
+    "name": "The philippines",
     "icon": "magnifying-glass"
    },
    {
@@ -11008,7 +11780,10 @@
   "wiki": "Josh Visits the Philippines!",
   "rev": 299548,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-7-episode-12-kamusta-philippines/id1831374184?i=1831864235"
+  }
  },
  {
   "slug": "you-happy-birthday-sage-ginger",
@@ -11021,19 +11796,19 @@
   "question": "Who will make the cake for Sage and Ginger's first birthday?",
   "clues": [
    {
-    "name": "Sage and Ginger",
+    "name": "Sage and ginger",
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Heart",
+    "name": "A heart",
     "icon": "heart"
    },
    {
-    "name": "The Kitchen",
+    "name": "The kitchen",
     "icon": "magnifying-glass"
    }
   ],
-  "answer": "The Spice Family",
+  "answer": "The spice family",
   "answerIcon": "people-group",
   "date": "2023-10-26",
   "time": null,
@@ -11053,7 +11828,10 @@
   "wiki": "Happy Birthday, Sage & Ginger",
   "rev": 300471,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-7-episode-13-happy-birthday-sage-ginger/id1831374184?i=1831864357"
+  }
  },
  {
   "slug": "you-hotel-blue",
@@ -11074,11 +11852,11 @@
     "icon": "magnifying-glass"
    },
    {
-    "name": "An Animal",
+    "name": "An animal",
     "icon": "magnifying-glass"
    }
   ],
-  "answer": "A Stuffy",
+  "answer": "A stuffy",
   "answerIcon": "magnifying-glass",
   "date": "2023-11-25",
   "time": null,
@@ -11098,7 +11876,10 @@
   "wiki": "Hotel Blue",
   "rev": 300533,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-8-episode-1-hotel-bleu/id1831374184?i=1831864240"
+  }
  },
  {
   "slug": "you-blues-breaking-news",
@@ -11111,15 +11892,15 @@
   "question": "What happened to Pail's sandcastle?",
   "clues": [
    {
-    "name": "A Clock",
+    "name": "A clock",
     "icon": "clock"
    },
    {
-    "name": "A Ball",
+    "name": "A ball",
     "icon": "baseball"
    },
    {
-    "name": "A Kicking Motion",
+    "name": "A kicking motion",
     "icon": "person-running"
    }
   ],
@@ -11143,7 +11924,10 @@
   "wiki": "Blue's Breaking News",
   "rev": 295308,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-8-episode-2-blues-breaking-news/id1831374184?i=1831864485"
+  }
  },
  {
   "slug": "you-blues-countdown-celebration",
@@ -11175,7 +11959,10 @@
   "wiki": "Blue's Countdown Celebration",
   "rev": 299293,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-8-episode-3-blues-countdown-celebration/id1831374184?i=1831864327"
+  }
  },
  {
   "slug": "you-if-you-dont-see-it-be-it",
@@ -11192,11 +11979,11 @@
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Mask",
+    "name": "A mask",
     "icon": "masks-theater"
    },
    {
-    "name": "A Lightning Bolt",
+    "name": "A lightning bolt",
     "icon": "lightbulb"
    }
   ],
@@ -11220,7 +12007,10 @@
   "wiki": "If You Don't See It, Be It!",
   "rev": 291886,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-7-episode-14-if-you-dont-see-it-be-it/id1831374184?i=1831864451"
+  }
  },
  {
   "slug": "you-blue-goes-green",
@@ -11265,7 +12055,10 @@
   "wiki": "Blue Goes Green",
   "rev": 300725,
   "skidooVia": "a picture frame",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-8-episode-5-blue-goes-green/id1831374184?i=1831864483"
+  }
  },
  {
   "slug": "you-blues-big-backyard-carnival",
@@ -11278,15 +12071,15 @@
   "question": "How could we win enough tickets to get Ziggy?",
   "clues": [
    {
-    "name": "A Rolling Motion",
+    "name": "A rolling motion",
     "icon": "person-running"
    },
    {
-    "name": "A Ball",
+    "name": "A ball",
     "icon": "baseball"
    },
    {
-    "name": "Paprika and Cinnamon",
+    "name": "Paprika and cinnamon",
     "icon": "person"
    }
   ],
@@ -11310,7 +12103,10 @@
   "wiki": "Blue's Big Backyard Carnival",
   "rev": 299528,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-8-episode-7-blues-big-backyard-carnival-prize/id1831374184?i=1831864609"
+  }
  },
  {
   "slug": "you-camp-clue-hits-the-trail",
@@ -11341,7 +12137,10 @@
   "wiki": "Camp Clue Hits the Trail",
   "rev": 299559,
   "skidooVia": "",
-  "noSkidoo": true
+  "noSkidoo": true,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-8-episode-4-camp-clue-hits-the-trail/id1831374184?i=1831864481"
+  }
  },
  {
   "slug": "you-welcome-to-camp-clue",
@@ -11374,6 +12173,9 @@
   "wiki": "Welcome to Camp Clue",
   "rev": 295538,
   "skidooVia": "",
-  "noSkidoo": false
+  "noSkidoo": false,
+  "watch": {
+   "apple": "https://itunes.apple.com/us/tv-season/volume-8-episode-6-welcome-to-camp-clue/id1831374184?i=1831864203"
+  }
  }
 ]

@@ -18,14 +18,14 @@ const image = new URL('/banner.png', Astro.site).href;
 <title>{title}</title><meta name="description" content={description} />
 <link rel="canonical" href={url} /><link rel="icon" href="/favicon.svg" type="image/svg+xml" /><link rel="sitemap" href="/sitemap-index.xml" />
 {noindex && <meta name="robots" content="noindex" />}
-<meta name="theme-color" content="#4b2a63" />
-<meta property="og:type" content="website" /><meta property="og:site_name" content="The Clue Ledger" /><meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:url" content={url} />
-<meta property="og:image" content={image} /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:image:alt" content="The Clue Ledger, an unofficial episode guide" /><meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#0d86b8" />
+<meta property="og:type" content="website" /><meta property="og:site_name" content="Blue's Clues Index" /><meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:url" content={url} />
+<meta property="og:image" content={image} /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:image:alt" content="Blue's Clues Index, an unofficial episode guide" /><meta name="twitter:card" content="summary_large_image" />
 {ld && <script type="application/ld+json" is:inline set:html={JSON.stringify(ld).replace(/</g, '\\u003c')} />}
 <script is:inline>(()=>{let t;try{t=localStorage.getItem('theme')}catch{}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})()</script>
 </head>
 <body data-show={show}>
-<header class="bar"><div><a class="brand" href="/"><img src="/favicon.svg" width="40" height="40" alt="" />The Clue Ledger</a><a href="/">Episodes</a><a href="/games/">Game clues</a><a href="/about/">Sources</a><button id="theme" type="button" aria-label="Switch light or dark mode"><i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i></button></div></header>
+<header class="bar"><div><a class="brand" href="/"><img src="/favicon.svg" width="40" height="40" alt="" />Blue's Clues Index</a><a href="/">Episodes</a><a href="/games/">Game clues</a><a href="/about/">Sources</a><button id="theme" type="button" aria-label="Switch light or dark mode"><i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i></button></div></header>
 <main><slot /></main>
 <footer class="foot">An unofficial fan reference, not affiliated with or endorsed by Paramount or Nickelodeon. Facts compiled from the <a href="https://bluesclues.fandom.com/">Blue's Clues Wiki</a> (<a href="https://www.fandom.com/licensing">CC BY-SA</a>) and broadcast logs. <a href="/about/">How dates are checked</a>.</footer>
 <script>

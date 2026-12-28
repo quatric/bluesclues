@@ -3,10 +3,10 @@ import Base from '../layouts/Base.astro';
 import { episodes, SHOWS, longDate } from '../lib/data';
 const desc = `Look up the clues, answers, air dates, skidoo destinations and credits for ${episodes.length} episodes of Blue's Clues, Blue's Room and Blue's Clues & You!`;
 const seasons = [...new Set(episodes.map((e) => e.season).filter(Boolean))].sort((a, b) => a! - b!);
-const ld = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'The Clue Ledger', url: Astro.site, description: desc };
+const ld = { '@context': 'https://schema.org', '@type': 'WebSite', name: "Blue's Clues Index", url: Astro.site, description: desc };
 ---
-<Base title="The Clue Ledger: unofficial Blue's Clues episode guide" description={desc} ld={ld}>
-<h1>Every clue, on the record</h1><p>{desc}</p>
+<Base title="Blue's Clues Index: unofficial episode guide" description={desc} ld={ld}>
+<h1>Find any clue, answer or episode</h1><p>{desc}</p>
 <form class="card tools" role="search" onsubmit="return false"><label>Search<input id="q" type="search" placeholder="Title, clue, answer, writer, place…" autocomplete="off" /></label>
 <label>Show<select id="show" class="browser-default"><option value="">All shows</option>{Object.entries(SHOWS).map(([k, s]) => <option value={k}>{s.name}</option>)}</select></label>
 <label>Season<select id="season" class="browser-default"><option value="">All</option>{seasons.map((s) => <option>{s}</option>)}</select></label>

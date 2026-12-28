@@ -1,12 +1,14 @@
 ---
 import Base from '../../layouts/Base.astro';
+import credits from '../../data/credits.json';
 import { episodes, SHOWS, summary, longDate, easternISO, wikiUrl, type Episode } from '../../lib/data';
 export const getStaticPaths = () => episodes.map((e, i) => ({ params: { slug: e.slug }, props: { e, prev: episodes[i - 1]?.show === e.show ? episodes[i - 1] : null, next: episodes[i + 1]?.show === e.show ? episodes[i + 1] : null } }));
 const { e, prev, next } = Astro.props as { e: Episode; prev: Episode | null; next: Episode | null };
 const show = SHOWS[e.show]; const iso = e.date && e.time ? easternISO(e.date, e.time) : null; const text = summary(e);
 const person = (name: string) => ({ '@type': 'Person', name });
 const ld = { '@context': 'https://schema.org', '@type': 'TVEpisode', name: e.title, description: text, url: new URL(Astro.url.pathname, Astro.site), partOfSeries: { '@type': 'TVSeries', name: show.name }, ...(e.season && { partOfSeason: { '@type': 'TVSeason', seasonNumber: e.season } }), ...(e.episode && { episodeNumber: e.episode }), ...(e.date && { datePublished: iso ?? e.date }), ...(e.writer.length && { author: e.writer.map(person) }), ...(e.director.length && { director: e.director.map(person) }) };
-const status: Record<string, string> = { confirmed: 'The broadcast log and the wiki agree on this date.', differs: `Sources differ: the broadcast log is shown; the wiki says ${e.wikiDate ? longDate(e.wikiDate) : 'otherwise'}.`, log: 'Date from the broadcast log only.', wiki: 'Date from the wiki only; no logged air time is available.' };
+const full = (credits as Record<string, { rev: number; list: string[][] }>)[e.slug];
+const links = ([['Paramount+', e.watch.paramount], ['Apple TV', e.watch.apple]] as const).filter(([, u]) => u);
 ---
 <Base title={`${e.title} | ${show.name} clues and answer`} description={text.slice(0, 300)} show={e.show} ld={ld}>
 <p><span class:list={['tag', e.show]}><i class={`fa-solid fa-${show.icon}`} aria-hidden="true"></i> {show.name}</span></p>
@@ -14,12 +16,13 @@ const status: Record<string, string> = { confirmed: 'The broadcast log and the w
 {e.question && <section class="card"><h2>{e.question}</h2>{e.clues.length > 0 && <ol class="clues">{e.clues.map((c, i) => <li><span class="meta">Clue {i + 1}</span><i class={`fa-solid fa-${c.icon}`} aria-hidden="true"></i><strong>{c.name}</strong></li>)}</ol>}</section>}
 {e.answer && <details class="card"><summary>Reveal the answer</summary><p style="font-size:1.4rem;margin:.8rem 0 0"><i class={`fa-solid fa-${e.answerIcon}`} aria-hidden="true"></i> {e.answer}</p></details>}
 <div class="cols">
-<section class="card"><h2><i class="fa-solid fa-calendar-day" aria-hidden="true"></i> First aired</h2>{e.date ? <p>{iso ? <time datetime={iso} data-local>{longDate(e.date)}, {e.time} Eastern</time> : <time datetime={e.date}>{longDate(e.date)}</time>}</p> : <p>Not recorded</p>}<p class="note">{e.date && status[e.dateStatus]}</p></section>
+<section class="card"><h2><i class="fa-solid fa-calendar-day" aria-hidden="true"></i> First aired</h2>{e.date ? <p>{iso ? <time datetime={iso} data-local>{longDate(e.date)}, {e.time} Eastern</time> : <time datetime={e.date}>{longDate(e.date)}</time>}</p> : <p>Not recorded</p>}</section>
 <section class="card"><h2><i class="fa-solid fa-clipboard-list" aria-hidden="true"></i> Details</h2><dl>{e.season && <><dt>Season</dt><dd>{e.season}{e.episode && `, episode ${e.episode}`}</dd></>}{e.code && <><dt>Production code</dt><dd>{e.code}</dd></>}{e.host && <><dt>Host</dt><dd>{e.host}</dd></>}{e.shirt && <><dt>Joe's shirt</dt><dd><span class="swatch" style={`background:${e.shirt.toLowerCase()}`}></span>{e.shirt}</dd></>}{e.crayon.length > 0 && <><dt>Crayon</dt><dd>{e.crayon.map((c) => <><span class="swatch" style={`background:${c.toLowerCase()}`}></span>{c} </>)}</dd></>}{e.skidoo && <><dt>Skidoo to</dt><dd>{e.skidoo}</dd></>}{e.skidooVia && <><dt>Skidoo into</dt><dd>{e.skidooVia[0].toUpperCase() + e.skidooVia.slice(1)}</dd></>}{e.noSkidoo && <><dt>Skidoo</dt><dd>None in this episode</dd></>}</dl></section>
 {e.snails.length > 0 && <section class="card"><h2><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Snail sightings</h2><ol>{e.snails.map((s) => <li>{s}</li>)}</ol>{e.snails.length < 3 && <p class="note">{e.snails.length} of 3 recorded so far.</p>}</section>}
 {(e.writer.length > 0 || e.director.length > 0) && <section class="card"><h2><i class="fa-solid fa-clapperboard" aria-hidden="true"></i> Credits</h2><dl>{e.writer.length > 0 && <><dt>Written by</dt><dd>{e.writer.join(', ')}</dd></>}{e.director.length > 0 && <><dt>Directed by</dt><dd>{e.director.join(', ')}</dd></>}</dl></section>}
-<section class="card"><h2><i class="fa-solid fa-circle-play" aria-hidden="true"></i> Watch officially</h2><p class="actions">{show.watch.map(([n, u]) => <a href={u} rel="noopener">{n}</a>)}</p><p class="note">Links go to the official services. Availability varies by episode and country.</p></section>
-<section class="card"><h2><i class="fa-solid fa-book" aria-hidden="true"></i> Source</h2><p><a href={wikiUrl(e)}>Wiki revision {e.rev}</a></p><p class="note">Pinned to the exact revision used, so later edits can't change this page.</p></section>
+<section class="card"><h2><i class="fa-solid fa-circle-play" aria-hidden="true"></i> Watch officially</h2>{links.length > 0 ? <><p class="actions">{links.map(([n, u]) => <a href={u} rel="noopener"><i class="fa-solid fa-play" aria-hidden="true"></i> {n}</a>)}</p><p class="note">These open this episode's own page. A subscription or purchase, and a US account, may be needed.</p></> : <p>No official page for this episode was found on Paramount+ or Apple TV.</p>}</section>
+<section class="card"><h2><i class="fa-solid fa-book" aria-hidden="true"></i> Source</h2><p><a href={wikiUrl(e)}>Wiki revision {e.rev}</a></p></section>
 </div>
+{full && <details class="card credits"><summary>Full credits</summary><dl>{full.list.map(([role, names]) => <><dt>{role}</dt><dd>{names}</dd></>)}</dl><p class="note"><a href={`https://bluesclues.fandom.com/wiki/${encodeURIComponent(e.wiki.replace(/ /g, '_'))}/Credits?oldid=${full.rev}`} rel="noopener">View these credits on the wiki</a></p></details>}
 <div class="actions" style="margin-top:1.2rem">{prev && <a href={`/episode/${prev.slug}/`}>← {prev.title}</a>}{next && <a href={`/episode/${next.slug}/`}>{next.title} →</a>}</div>
 </Base>

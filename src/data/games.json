@@ -8,11 +8,11 @@
     "icon": "ticket"
    },
    {
-    "name": "A Chair",
+    "name": "A chair",
     "icon": "chair"
    },
    {
-    "name": "A Picture Of Blues Friends",
+    "name": "A picture of Blue's friends",
     "icon": "image"
    }
   ],
@@ -27,11 +27,11 @@
     "icon": "circle-dot"
    },
    {
-    "name": "A Can",
+    "name": "A can",
     "icon": "bucket"
    },
    {
-    "name": "Wrapping Paper",
+    "name": "Wrapping paper",
     "icon": "note-sticky"
    }
   ],
@@ -42,11 +42,11 @@
   "question": "What else does the big show need?",
   "clues": [
    {
-    "name": "A Blackboard",
+    "name": "A blackboard",
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Picture Of A School House",
+    "name": "A picture of a school house",
     "icon": "school"
    },
    {
@@ -61,15 +61,15 @@
   "question": "What else does the big show need?",
   "clues": [
    {
-    "name": "A Music Staff",
+    "name": "A music staff",
     "icon": "music"
    },
    {
-    "name": "A Music Note",
+    "name": "A music note",
     "icon": "music"
    },
    {
-    "name": "A Picture Of A G Clef",
+    "name": "A picture of a G clef",
     "icon": "image"
    }
   ],
@@ -80,15 +80,15 @@
   "question": "What else does the big show need?",
   "clues": [
    {
-    "name": "A Paper Towel Roll",
+    "name": "A paper towel roll",
     "icon": "toilet-paper"
    },
    {
-    "name": "A Tissue Box",
+    "name": "A tissue box",
     "icon": "box"
    },
    {
-    "name": "Rubber Bands",
+    "name": "Rubber bands",
     "icon": "magnifying-glass"
    }
   ],
@@ -99,15 +99,15 @@
   "question": "What else does the big show need?",
   "clues": [
    {
-    "name": "A Stage",
+    "name": "A stage",
     "icon": "microphone"
    },
    {
-    "name": "A Microphone",
+    "name": "A microphone",
     "icon": "microphone"
    },
    {
-    "name": "A Joke Book",
+    "name": "A joke book",
     "icon": "book"
    }
   ],
@@ -115,7 +115,7 @@
  },
  {
   "game": "What Does Blue Want To Do At Her Party?",
-  "question": "What could Blue wanna do at her party?",
+  "question": "What does Blue want to do at her party?",
   "clues": [
    {
     "name": "Sock",
@@ -134,7 +134,7 @@
  },
  {
   "game": "What Does Blue Want To Eat At Her Party?",
-  "question": "What could Blue wanna eat at her party?",
+  "question": "What does Blue want to eat at her party?",
   "clues": [
    {
     "name": "Tomato",
@@ -153,7 +153,7 @@
  },
  {
   "game": "What Does Blue Want To Give Her Guests At Her Party?",
-  "question": "What could Blue want to give her friends at her party?",
+  "question": "What does Blue want to give her friends at her party?",
   "clues": [
    {
     "name": "Crayon",
@@ -172,7 +172,7 @@
  },
  {
   "game": "What Does Blue Want To Play?",
-  "question": "What game Blue wants to play at her party?",
+  "question": "What game does Blue want to play at her party?",
   "clues": [
    {
     "name": "Map",
@@ -194,7 +194,7 @@
   "question": "Where are the pages?",
   "clues": [
    {
-    "name": "A House",
+    "name": "A house",
     "icon": "house"
    },
    {
@@ -202,7 +202,7 @@
     "icon": "envelope"
    },
    {
-    "name": "A Pathway",
+    "name": "A pathway",
     "icon": "road"
    }
   ],
@@ -213,11 +213,11 @@
   "question": "Where are the pages?",
   "clues": [
    {
-    "name": "A Sink",
+    "name": "A sink",
     "icon": "sink"
    },
    {
-    "name": "A Fridge",
+    "name": "A fridge",
     "icon": "magnifying-glass"
    },
    {
@@ -236,7 +236,7 @@
     "icon": "pencil"
    },
    {
-    "name": "A Table",
+    "name": "A table",
     "icon": "utensils"
    },
    {
@@ -251,7 +251,7 @@
   "question": "Where are the pages?",
   "clues": [
    {
-    "name": "A Pillow",
+    "name": "A pillow",
     "icon": "bed"
    },
    {
@@ -270,11 +270,11 @@
   "question": "Where are the pages?",
   "clues": [
    {
-    "name": "A Sink",
+    "name": "A sink",
     "icon": "sink"
    },
    {
-    "name": "A Rubber Duck",
+    "name": "A rubber duck",
     "icon": "feather"
    },
    {
@@ -293,11 +293,11 @@
     "icon": "bath"
    },
    {
-    "name": "A Basket",
+    "name": "A basket",
     "icon": "basket-shopping"
    },
    {
-    "name": "Washing Machine",
+    "name": "Washing machine",
     "icon": "magnifying-glass"
    }
   ],
@@ -308,11 +308,11 @@
   "question": "Where are the pages?",
   "clues": [
    {
-    "name": "A Toy Chest",
+    "name": "A toy chest",
     "icon": "magnifying-glass"
    },
    {
-    "name": "A Paddle Ball",
+    "name": "A paddle ball",
     "icon": "baseball"
    },
    {
@@ -331,7 +331,7 @@
     "icon": "cart-shopping"
    },
    {
-    "name": "A Tree",
+    "name": "A tree",
     "icon": "tree"
    },
    {

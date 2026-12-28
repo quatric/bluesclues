@@ -3,8 +3,8 @@ import Base from '../layouts/Base.astro';
 import { episodes } from '../lib/data';
 const n = (s: string) => episodes.filter((e) => e.dateStatus === s).length;
 ---
-<Base title="Sources and method | The Clue Ledger" description="Where The Clue Ledger's episode facts come from and how air dates are checked.">
-<h1>Sources and method</h1><section class="card"><h2>Air dates</h2><p>Dates are compared between a Nickelodeon broadcast log and the Blue's Clues Wiki. {n('confirmed')} agree, {n('differs')} differ and are labelled on their pages, and {n('wiki')} come from the wiki alone. Logged times are treated as US Eastern and shown in your own time zone.</p></section>
+<Base title="Sources and method | Blue's Clues Index" description="Where this index's episode facts come from and how air dates are checked.">
+<h1>Sources and method</h1><section class="card"><h2>Air dates</h2><p>Dates are compared between a Nickelodeon broadcast log and the Blue's Clues Wiki. {n('confirmed')} agree, {n('differs')} differ (the log is used), and {n('wiki')} come from the wiki alone. Logged times are treated as US Eastern and shown in your own time zone.</p></section>
 <section class="card"><h2>Everything else</h2><p>Clues, answers, skidoo destinations, snail sightings, shirt and crayon colours and credits come from the wiki. Each episode links to the exact revision used. A missing detail means the source doesn't state it.</p></section>
 <section class="card"><h2>Artwork and text</h2><p>The summaries, logo and patterns were made for this site. Clue symbols are from <a href="https://fontawesome.com/">Font Awesome Free</a> (CC BY 4.0). The show, its characters and its artwork belong to their owners and aren't reproduced here.</p></section>
 </Base>

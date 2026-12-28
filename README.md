@@ -1,4 +1,4 @@
-# The Clue Ledger
+# Blue's Clues Index
 
 Unofficial fan episode guide for Blue's Clues, Blue's Room and Blue's Clues & You!, at https://bluesclues.quatricsoftware.com/
 
