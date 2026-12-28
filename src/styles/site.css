@@ -39,7 +39,7 @@ button,input,select,table{font-family:var(--body);font-weight:700}
 .mini img{position:absolute;inset:8%;width:84%;height:84%;object-fit:contain}
 .mini img.paw{opacity:.25;inset:22%;width:56%;height:56%}
 .wear{display:flex;flex-wrap:wrap;gap:.3rem;align-items:center;min-height:1.6rem}
-.tools{display:grid;grid-template-columns:2fr repeat(5,minmax(0,1fr));gap:.8rem}
+.tools{display:grid;grid-template-columns:2fr repeat(4,minmax(0,1fr));gap:.8rem}
 .tools label{display:flex;flex-direction:column;font-weight:700;font-size:.82rem;color:var(--soft)}
 .tools input,.tools select{height:2.8rem!important;box-sizing:border-box!important;margin:0!important;border:2px solid var(--line)!important;border-radius:12px!important;padding:0 .7rem!important;background:var(--card);color:var(--ink);font:700 1rem var(--body)!important;box-shadow:none!important}
 @media(max-width:52rem){.tools{grid-template-columns:1fr 1fr}.tools label:first-child{grid-column:1/-1}}
@@ -71,15 +71,15 @@ details summary{cursor:pointer;font:400 1.6rem var(--head)}
 .cols .card{margin:0}
 dl{display:grid;grid-template-columns:fit-content(40%) minmax(0,1fr);gap:.35rem 1rem;margin:0}dt{font-weight:700}dd{margin:0}dt,dd{overflow-wrap:anywhere}
 @media(max-width:36rem){dl{grid-template-columns:minmax(0,1fr)}dd{margin-bottom:.5rem}}
-.shirt,.crayon{vertical-align:-.3em;margin-right:.15rem}
-.shirt{width:1.7rem;height:1.6rem}.crayon{width:.8rem;height:1.6rem}
+.shirt{vertical-align:-.3em;margin-right:.15rem}
+.shirt{width:1.7rem;height:1.6rem}
 .swatch{display:inline-flex;align-items:center;gap:.2rem;margin-right:.6rem;white-space:nowrap}
 .notebook{max-width:100%;width:9rem;height:auto;border-radius:10px}
 .actions{display:flex;flex-wrap:wrap;gap:.6rem}
 nav.actions,div.actions{justify-content:space-between}
 .actions a{background:var(--blue);color:#fff;border-radius:99px;padding:.35rem 1rem;text-decoration:none;font-weight:700}
 .credits{margin-top:1rem}.credits dl{margin-top:.8rem}
-.scrolltable{overflow-x:auto}.shirt [stroke],.crayon [stroke]{stroke:var(--edge)}
+.scrolltable{overflow-x:auto}.shirt [stroke]{stroke:var(--edge)}
 @media(max-width:36rem){table.wardrobe td,table.wardrobe th{padding:.4rem .2rem}table.wardrobe .swatch{margin-right:.15rem;font-size:0}}table.wardrobe td,table.wardrobe th{padding:.4rem .6rem}
 [hidden]{display:none!important}
 @media(max-width:36rem){.bar>div{position:relative}.bar .brand{flex-basis:100%;padding-right:3rem}.bar button{position:absolute;right:0;top:.85rem}}

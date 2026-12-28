@@ -1,7 +1,7 @@
-"""Record the host's shirt color and crayon colors from each episode's wiki page.
+"""Record the host's shirt color from each episode's wiki page.
 
 A color is only recorded when the page states it outright: a category, a
-"wears a ... shirt" or "Colored Shirt and Crayon" line, or a notebook caption.
+"wears a ... shirt" or "Colored Shirt" line.
 Shirt statements that the page's own "No X Shirt" category contradicts are dropped.
 """
 import json, re
@@ -32,12 +32,7 @@ def wardrobe(text):
             worn += found(rf'wears an? ({C})\b[^.]*?shirt', line)
     shirts = found(rf'\[\[Category:({C}) Shirt\]\]', t)
     shirt = [c for c in dict.fromkeys(listed or worn or shirts) if c not in not_shirt]
-    # The crayon normally matches the shirt, so colors are recorded only where the page
-    # files the episode under drawing with a different crayon, or more than one.
-    crayon = []
-    if re.search(r'\[\[Category:[^\]|]*(?:different crayon|more than one crayon)', t, re.I):
-        crayon = found(rf'\[\[Category:({C}) Crayon\b', t)
-    return shirt, list(dict.fromkeys(crayon))
+    return shirt
 
 
 def main():
@@ -46,11 +41,9 @@ def main():
     path = ROOT / 'src/data/episodes.json'
     episodes = json.loads(path.read_text())
     for e in episodes:
-        shirt, crayon = wardrobe(pages[alias[e['wiki']]]['text'])
+        shirt = wardrobe(pages[alias[e['wiki']]]['text'])
         if shirt:
             e['shirt'] = ', '.join(shirt)
-        usual = e['shirt'].split(', ')[0] or {'Steve': 'Green', 'Josh': 'Blue'}.get(e['host'], '')
-        e['crayon'] = [c for c in crayon if c != usual]
         if e['code'] == '999':
             e['code'] = None  # a placeholder, not a production code
         if e['slug'] == 'blues-wishes':
@@ -58,7 +51,7 @@ def main():
     path.write_text(json.dumps(episodes, indent=1, ensure_ascii=False) + '\n')
     for host in ('Steve', 'Joe', 'Josh'):
         mine = [e for e in episodes if e['host'] == host]
-        print(host, len(mine), 'shirt', sum(bool(e['shirt']) for e in mine), 'crayon', sum(bool(e['crayon']) for e in mine),
+        print(host, len(mine), 'shirt', sum(bool(e['shirt']) for e in mine),
               'multi-shirt', sum(',' in e['shirt'] for e in mine))
 
 

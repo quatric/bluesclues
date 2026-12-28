@@ -8,7 +8,7 @@ export const art = (slug: string) => (artwork as Record<string, Art>)[slug] ?? {
 const HEX: Record<string, string> = { red: '#d8262c', orange: '#f28c28', yellow: '#f5d020', green: '#3f9b3a', blue: '#1f5fd0', purple: '#7b3fa8', pink: '#f27bb0', brown: '#8a5a2b', black: '#222', white: '#fff', gray: '#8c8c96', magenta: '#d6249f' };
 export const hex = (color: string) => HEX[color.toLowerCase()] ?? '#999';
 export const shirts = (e: { shirt: string }) => e.shirt ? e.shirt.split(', ') : [];
-export type Episode = { slug: string; title: string; show: 'classic' | 'room' | 'you'; season: number | null; episode: number | null; code: string | null; host: string; question: string; clues: Clue[]; answer: string; date: string | null; time: string | null; dateStatus: string; wikiDate: string | null; writer: string[]; director: string[]; skidoo: string; skidooVia: string; noSkidoo: boolean; snails: string[]; shirt: string; crayon: string[]; wiki: string; rev: number; watch: { paramount?: string; apple?: string; youtube?: string } };
+export type Episode = { slug: string; title: string; show: 'classic' | 'room' | 'you'; season: number | null; episode: number | null; code: string | null; host: string; question: string; clues: Clue[]; answer: string; date: string | null; time: string | null; dateStatus: string; wikiDate: string | null; writer: string[]; director: string[]; skidoo: string; skidooVia: string; noSkidoo: boolean; snails: string[]; shirt: string; wiki: string; rev: number; watch: { paramount?: string; apple?: string; youtube?: string } };
 export const episodes = raw as Episode[];
 export { games };
 export const SHOWS = {

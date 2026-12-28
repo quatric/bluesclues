@@ -6,7 +6,7 @@ Astro and Materialize CSS, built as a static site and hosted on GitHub Pages.
 
 - `python3 scripts/wiki.py`: fetch the episode pages
 - `python3 scripts/youtube.py`: link each episode to YouTube's official purchase listing
-- `python3 scripts/wardrobe.py`: record shirt and crayon colors
+- `python3 scripts/wardrobe.py`: record shirt colors
 - `python3 scripts/art.py`: cut out clue, answer and house artwork (needs numpy, scipy and pillow)
 - `npm run dev`: local preview
 - `npm run check:data`: validate `src/data`

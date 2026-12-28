@@ -6,7 +6,7 @@ for (const e of eps) {
   if (!e.title || !e.slug) errs.push(`missing title: ${JSON.stringify(e).slice(0, 80)}`);
   if (e.date && Number.isNaN(Date.parse(e.date))) errs.push(`${e.slug}: bad date`);
   const colors = ['Red', 'Orange', 'Yellow', 'Green', 'Blue', 'Purple', 'Pink', 'Brown', 'Black', 'White', 'Gray', 'Magenta'];
-  for (const c of [...e.crayon, ...(e.shirt ? e.shirt.split(', ') : [])]) if (!colors.includes(c)) errs.push(`${e.slug}: not a color: ${c}`);
+  for (const c of [...(e.shirt ? e.shirt.split(', ') : [])]) if (!colors.includes(c)) errs.push(`${e.slug}: not a color: ${c}`);
   for (const s of e.snails) if (/\b(a|an|the|of|on|in|to|by|and|with|behind|under|near|at|from)$/i.test(s)) errs.push(`${e.slug}: cut-off snail sighting: ${s}`);
   if (e.code === '999') errs.push(`${e.slug}: placeholder production code`);
   if (![0, 3].includes(e.clues.length)) errs.push(`${e.slug}: ${e.clues.length} clues`);

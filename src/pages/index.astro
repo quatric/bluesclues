@@ -1,10 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import Shirt from '../components/Shirt.astro';
-import Crayon from '../components/Crayon.astro';
 import { episodes, SHOWS, longDate, art, shirts } from '../lib/data';
 const colors = (list: string[]) => [...new Set(list)].sort();
-const shirtColors = colors(episodes.flatMap(shirts)); const crayonColors = colors(episodes.flatMap((e) => e.crayon));
+const shirtColors = colors(episodes.flatMap(shirts));
 const desc = `Look up the clues, answers, air dates, skidoo destinations and credits for ${episodes.length} episodes of Blue's Clues, Blue's Room and Blue's Clues & You!`;
 const seasons = [...new Set(episodes.map((e) => e.season).filter(Boolean))].sort((a, b) => a! - b!);
 const ld = { '@context': 'https://schema.org', '@type': 'WebSite', name: "Blue's Clues Index", url: Astro.site, description: desc };
@@ -15,15 +14,14 @@ const ld = { '@context': 'https://schema.org', '@type': 'WebSite', name: "Blue's
 <label>Show<select id="show" class="browser-default"><option value="">All shows</option>{Object.entries(SHOWS).map(([k, s]) => <option value={k}>{s.name}</option>)}</select></label>
 <label>Season<select id="season" class="browser-default"><option value="">All</option>{seasons.map((s) => <option>{s}</option>)}</select></label>
 <label>Host<select id="host" class="browser-default"><option value="">All</option>{['Steve', 'Joe', 'Josh'].map((s) => <option>{s}</option>)}</select></label>
-<label>Shirt<select id="shirt" class="browser-default"><option value="">Any</option>{shirtColors.map((s) => <option>{s}</option>)}</select></label>
-<label>Different crayon<select id="crayon" class="browser-default"><option value="">Any</option>{crayonColors.map((s) => <option>{s}</option>)}</select></label></form>
+<label>Shirt<select id="shirt" class="browser-default"><option value="">Any</option>{shirtColors.map((s) => <option>{s}</option>)}</select></label></form>
 <p><span id="count" class="count" aria-live="polite">{episodes.length} episodes</span></p>
-<div class="grid" id="grid">{episodes.map((e) => <a class="card" href={`/episode/${e.slug}/`} data-show={e.show} data-season={e.season} data-host={e.host} data-shirt={shirts(e).join(' ')} data-crayon={e.crayon.join(' ')} data-slug={e.slug}><span><span class:list={['tag', e.show]}>{SHOWS[e.show].name}</span></span><h2>{e.title}</h2><span class="meta">{[e.season && `Season ${e.season}`, e.date && longDate(e.date)].filter(Boolean).join(' · ')}</span><span class="wear">{shirts(e).map((c) => <Shirt color={c} />)}{e.crayon.map((c) => <Crayon color={c} />)}</span>{e.clues.length > 0 && <span class="mini">{e.clues.map((c, i) => { const p = art(e.slug).clues[i]; return <span>{p ? <img src={p.src} width={p.w} height={p.h} alt={c.name} title={c.name} loading="lazy" decoding="async" /> : <img class="paw" src="/img/paw.png" width="60" height="60" alt={c.name} title={c.name} loading="lazy" />}</span>; })}</span>}</a>)}</div>
+<div class="grid" id="grid">{episodes.map((e) => <a class="card" href={`/episode/${e.slug}/`} data-show={e.show} data-season={e.season} data-host={e.host} data-shirt={shirts(e).join(' ')} data-slug={e.slug}><span><span class:list={['tag', e.show]}>{SHOWS[e.show].name}</span></span><h2>{e.title}</h2><span class="meta">{[e.season && `Season ${e.season}`, e.date && longDate(e.date)].filter(Boolean).join(' · ')}</span><span class="wear">{shirts(e).map((c) => <Shirt color={c} />)}</span>{e.clues.length > 0 && <span class="mini">{e.clues.map((c, i) => { const p = art(e.slug).clues[i]; return <span>{p ? <img src={p.src} width={p.w} height={p.h} alt={c.name} title={c.name} loading="lazy" decoding="async" /> : <img class="paw" src="/img/paw.png" width="60" height="60" alt={c.name} title={c.name} loading="lazy" />}</span>; })}</span>}</a>)}</div>
 <p id="none" hidden>No episodes match. Try a shorter search or clear a filter.</p>
 </Base>
 <script>
 const $ = <T extends HTMLElement>(i: string) => document.getElementById(i) as T;
-const q = $<HTMLInputElement>('q'), sel = ['show', 'season', 'host', 'shirt', 'crayon'].map((i) => $<HTMLSelectElement>(i));
+const q = $<HTMLInputElement>('q'), sel = ['show', 'season', 'host', 'shirt'].map((i) => $<HTMLSelectElement>(i));
 const cards = [...document.querySelectorAll<HTMLElement>('#grid .card')];
 const norm = (s: string) => s.normalize('NFKD').replace(/[\u0300-\u036f'’]/g, '').toLowerCase();
 let index: Record<string, string> = {};
