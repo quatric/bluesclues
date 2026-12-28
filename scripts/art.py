@@ -115,7 +115,12 @@ def split_cards(a):
     labels, n = ndimage.label(mask)
     boxes = [b for b in ndimage.find_objects(labels)
              if (b[0].stop - b[0].start) > a.shape[0] * 0.3 and (b[1].stop - b[1].start) > a.shape[1] * 0.15]
+    # A large enclosed shape inside a drawing also qualifies, so keep only the three biggest.
+    boxes = sorted(boxes, key=lambda b: (b[0].stop - b[0].start) * (b[1].stop - b[1].start), reverse=True)[:3]
     if len(boxes) != 3:
+        return None
+    widths = sorted(b[1].stop - b[1].start for b in boxes)
+    if widths[0] < widths[-1] * 0.7:
         return None
     parts = []
     for ys, xs in sorted(boxes, key=lambda b: b[1].start):
@@ -132,6 +137,8 @@ def split_cards(a):
 
 def composite(img):
     img.thumbnail((2400, 2400))
+    # Some of these have a transparent surround, which reads as black until flattened.
+    img = Image.alpha_composite(Image.new('RGBA', img.size, 'white'), img)
     a = np.array(img)
     ring = np.concatenate([a[2], a[-3], a[:, 2], a[:, -3]])[:, :3].astype(float)
     bg = np.median(ring, axis=0)
@@ -270,7 +277,8 @@ def build(e):
     comp, each, answer, maps = C[slug]
     clues = [None, None, None]
     if len(e['clues']) == 3:
-        for name in comp:
+        # A three-card picture picked by hand comes before the ones found by file name.
+        for name in ([fix['composite']] if 'composite' in fix else []) + comp:
             img = fetch(name)
             parts = img and composite(img)
             if parts:
@@ -282,7 +290,8 @@ def build(e):
                 clues[n] = None
             if clues[n] or f'clue{n + 1}' in fix.get('drop', []):
                 continue
-            for name in each[n]:
+            picked = fix.get('drawing', {}).get(f'clue{n + 1}')
+            for name in [picked] if picked else each[n]:
                 img = fetch(name)
                 part = img and notebook(img)
                 box = fix.get('erase', {}).get(f'clue{n + 1}')
@@ -301,7 +310,10 @@ def build(e):
         # Boxes are given on a 720px-wide frame; cut from a larger copy so small drawings stay smooth.
         img = img.resize((2160, round(img.height * 2160 / img.width)), Image.LANCZOS)
         for n, box in enumerate(cut['boxes']):
-            if box:
+            if box and cut.get('raw'):
+                still = img.crop([v * 3 for v in box])
+                clues[n] = {**save(still, f'{slug}/clue{n + 1}.webp', (460, 460)), 'color': True, 'file': cut['file']}
+            elif box:
                 a = np.array(img.crop([v * 3 for v in box]))
                 ring = np.concatenate([a[0], a[-1], a[:, 0], a[:, -1]])[:, :3].astype(float)
                 cleared = key(a, np.median(ring, axis=0), loose=70, tight=30)
@@ -341,9 +353,11 @@ def main():
     (CACHE / 'img').mkdir(parents=True, exist_ok=True)
     only = set(sys.argv[1:])
     todo = [e for e in EPISODES if not only or e['slug'] in only]
+    fetch_too = []
     for slug, fix in FIXES.items():
+        fetch_too.extend([fix.get('composite'), *fix.get('drawing', {}).values()])
         C[slug][2].extend(name for name in (fix.get('answer'), fix.get('frame', {}).get('file')) if name)
-    load_info([n for e in todo for n in notebooks(e)])
+    load_info([n for e in todo for n in notebooks(e)] + [n for n in fetch_too if n])
     load_info([n for e in todo for part in (C[e['slug']][0], *C[e['slug']][1], C[e['slug']][2], C[e['slug']][3]) for n in part])
     target = ROOT / 'src/data/art.json'
     art = json.loads(target.read_text()) if only and target.exists() else {}

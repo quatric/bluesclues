@@ -225,9 +225,27 @@
  },
  "animals-in-our-house": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/animals-in-our-house/clue1.webp",
+    "w": 353,
+    "h": 247,
+    "color": true,
+    "file": "A9C69D5E-CC12-4BFB-9322-A51741329DA4.png"
+   },
+   {
+    "src": "/art/animals-in-our-house/clue2.webp",
+    "w": 424,
+    "h": 190,
+    "color": true,
+    "file": "A9C69D5E-CC12-4BFB-9322-A51741329DA4.png"
+   },
+   {
+    "src": "/art/animals-in-our-house/clue3.webp",
+    "w": 280,
+    "h": 335,
+    "color": true,
+    "file": "A9C69D5E-CC12-4BFB-9322-A51741329DA4.png"
+   }
   ],
   "map": {
    "src": "/art/animals-in-our-house/map.webp",
@@ -566,16 +584,34 @@
  },
  "blues-backyard-ballgame-bonanza": {
   "clues": [
-   null,
-   null,
+   {
+    "src": "/art/blues-backyard-ballgame-bonanza/clue1.webp",
+    "w": 460,
+    "h": 375,
+    "color": false,
+    "file": "Blue's Backyard Ballgame Bonanza 019.png"
+   },
+   {
+    "src": "/art/blues-backyard-ballgame-bonanza/clue2.webp",
+    "w": 425,
+    "h": 434,
+    "color": false,
+    "file": "Plastic Bottles.png"
+   },
    {
     "src": "/art/blues-backyard-ballgame-bonanza/clue3.webp",
-    "w": 165,
-    "h": 165,
+    "w": 460,
+    "h": 313,
     "color": false,
-    "file": "Fallen Down Plastic Bottles.png"
+    "file": "Blue's Backyard Ballgame Bonanza 019.png"
    }
   ],
+  "answer": {
+   "src": "/art/blues-backyard-ballgame-bonanza/answer.webp",
+   "w": 708,
+   "h": 540,
+   "file": "Blue's Backyard Ballgame Bonanza 019.png"
+  },
   "map": {
    "src": "/art/blues-backyard-ballgame-bonanza/map.webp",
    "w": 2343,
@@ -1017,10 +1053,34 @@
  },
  "blues-first-holiday": {
   "clues": [
-   null,
-   null,
-   null
-  ]
+   {
+    "src": "/art/blues-first-holiday/clue1.webp",
+    "w": 430,
+    "h": 395,
+    "color": false,
+    "file": "Blue's First Holiday 047.png"
+   },
+   {
+    "src": "/art/blues-first-holiday/clue2.webp",
+    "w": 393,
+    "h": 416,
+    "color": false,
+    "file": "Blue's First Holiday 047.png"
+   },
+   {
+    "src": "/art/blues-first-holiday/clue3.webp",
+    "w": 431,
+    "h": 404,
+    "color": false,
+    "file": "Blue's First Holiday 047.png"
+   }
+  ],
+  "answer": {
+   "src": "/art/blues-first-holiday/answer.webp",
+   "w": 710,
+   "h": 540,
+   "file": "Blue's First Holiday 047.png"
+  }
  },
  "blues-new-place": {
   "clues": [
@@ -1352,9 +1412,27 @@
  },
  "bluestock": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/bluestock/clue1.webp",
+    "w": 407,
+    "h": 243,
+    "color": true,
+    "file": "032E8680-9686-4B1F-9FF3-B8C65BC31B03.png"
+   },
+   {
+    "src": "/art/bluestock/clue2.webp",
+    "w": 336,
+    "h": 240,
+    "color": true,
+    "file": "032E8680-9686-4B1F-9FF3-B8C65BC31B03.png"
+   },
+   {
+    "src": "/art/bluestock/clue3.webp",
+    "w": 460,
+    "h": 201,
+    "color": true,
+    "file": "032E8680-9686-4B1F-9FF3-B8C65BC31B03.png"
+   }
   ]
  },
  "body-language": {
@@ -1588,15 +1666,27 @@
  },
  "dress-up-day": {
   "clues": [
-   null,
+   {
+    "src": "/art/dress-up-day/clue1.webp",
+    "w": 352,
+    "h": 369,
+    "color": true,
+    "file": "B2C94296-1DC6-4FE9-B593-6F38547143C3.png"
+   },
    {
     "src": "/art/dress-up-day/clue2.webp",
-    "w": 460,
-    "h": 257,
-    "color": false,
-    "file": "Pond.png"
+    "w": 426,
+    "h": 253,
+    "color": true,
+    "file": "B2C94296-1DC6-4FE9-B593-6F38547143C3.png"
    },
-   null
+   {
+    "src": "/art/dress-up-day/clue3.webp",
+    "w": 421,
+    "h": 182,
+    "color": true,
+    "file": "B2C94296-1DC6-4FE9-B593-6F38547143C3.png"
+   }
   ],
   "map": {
    "src": "/art/dress-up-day/map.webp",
@@ -1706,9 +1796,27 @@
  },
  "i-did-that": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/i-did-that/clue1.webp",
+    "w": 364,
+    "h": 228,
+    "color": true,
+    "file": "604D07D5-C8F9-4DC1-B50C-8658B9F4C037.png"
+   },
+   {
+    "src": "/art/i-did-that/clue2.webp",
+    "w": 265,
+    "h": 294,
+    "color": true,
+    "file": "604D07D5-C8F9-4DC1-B50C-8658B9F4C037.png"
+   },
+   {
+    "src": "/art/i-did-that/clue3.webp",
+    "w": 352,
+    "h": 250,
+    "color": true,
+    "file": "604D07D5-C8F9-4DC1-B50C-8658B9F4C037.png"
+   }
   ],
   "map": {
    "src": "/art/i-did-that/map.webp",
@@ -1806,8 +1914,20 @@
  },
  "joe-gets-a-clue": {
   "clues": [
-   null,
-   null,
+   {
+    "src": "/art/joe-gets-a-clue/clue1.webp",
+    "w": 460,
+    "h": 326,
+    "color": false,
+    "file": "Screen Shot 2015-11-03 at 7.04.04 PM.png"
+   },
+   {
+    "src": "/art/joe-gets-a-clue/clue2.webp",
+    "w": 398,
+    "h": 460,
+    "color": false,
+    "file": "Screen Shot 2015-11-03 at 7.04.33 PM.png"
+   },
    {
     "src": "/art/joe-gets-a-clue/clue3.webp",
     "w": 460,
@@ -1844,8 +1964,20 @@
  },
  "joes-first-day": {
   "clues": [
-   null,
-   null,
+   {
+    "src": "/art/joes-first-day/clue1.webp",
+    "w": 403,
+    "h": 456,
+    "color": false,
+    "file": "Screen Shot 2015-11-03 at 7.02.14 PM.png"
+   },
+   {
+    "src": "/art/joes-first-day/clue2.webp",
+    "w": 221,
+    "h": 460,
+    "color": false,
+    "file": "Screen Shot 2015-11-03 at 7.02.50 PM.png"
+   },
    null
   ],
   "map": {
@@ -1987,9 +2119,27 @@
  },
  "look-carefully": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/look-carefully/clue1.webp",
+    "w": 303,
+    "h": 383,
+    "color": true,
+    "file": "0655DE2A-B759-4711-BC97-26AB44C72CDC.png"
+   },
+   {
+    "src": "/art/look-carefully/clue2.webp",
+    "w": 367,
+    "h": 211,
+    "color": true,
+    "file": "0655DE2A-B759-4711-BC97-26AB44C72CDC.png"
+   },
+   {
+    "src": "/art/look-carefully/clue3.webp",
+    "w": 351,
+    "h": 373,
+    "color": true,
+    "file": "0655DE2A-B759-4711-BC97-26AB44C72CDC.png"
+   }
   ],
   "map": {
    "src": "/art/look-carefully/map.webp",
@@ -2266,9 +2416,27 @@
  },
  "meet-polka-dots": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/meet-polka-dots/clue1.webp",
+    "w": 307,
+    "h": 323,
+    "color": true,
+    "file": "2A49B3A8-8B5B-4C70-A972-081A6CB217F3.png"
+   },
+   {
+    "src": "/art/meet-polka-dots/clue2.webp",
+    "w": 409,
+    "h": 242,
+    "color": true,
+    "file": "2A49B3A8-8B5B-4C70-A972-081A6CB217F3.png"
+   },
+   {
+    "src": "/art/meet-polka-dots/clue3.webp",
+    "w": 396,
+    "h": 306,
+    "color": true,
+    "file": "2A49B3A8-8B5B-4C70-A972-081A6CB217F3.png"
+   }
   ],
   "notebook": {
    "src": "/art/meet-polka-dots/notebook.webp",
@@ -2285,9 +2453,27 @@
  },
  "morning-music": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/morning-music/clue1.webp",
+    "w": 399,
+    "h": 214,
+    "color": true,
+    "file": "0321421C-FBB8-4744-AD0A-8D9EEDA2B6C0.png"
+   },
+   {
+    "src": "/art/morning-music/clue2.webp",
+    "w": 338,
+    "h": 306,
+    "color": true,
+    "file": "0321421C-FBB8-4744-AD0A-8D9EEDA2B6C0.png"
+   },
+   {
+    "src": "/art/morning-music/clue3.webp",
+    "w": 333,
+    "h": 313,
+    "color": true,
+    "file": "0321421C-FBB8-4744-AD0A-8D9EEDA2B6C0.png"
+   }
   ]
  },
  "mr-salt-and-mrs-pepper-day": {
@@ -2447,9 +2633,27 @@
  },
  "our-neighborhood-festival": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/our-neighborhood-festival/clue1.webp",
+    "w": 448,
+    "h": 268,
+    "color": true,
+    "file": "69DEBE9D-5E03-49D9-97BC-B882B00BE6CF.png"
+   },
+   {
+    "src": "/art/our-neighborhood-festival/clue2.webp",
+    "w": 314,
+    "h": 338,
+    "color": true,
+    "file": "69DEBE9D-5E03-49D9-97BC-B882B00BE6CF.png"
+   },
+   {
+    "src": "/art/our-neighborhood-festival/clue3.webp",
+    "w": 390,
+    "h": 360,
+    "color": true,
+    "file": "69DEBE9D-5E03-49D9-97BC-B882B00BE6CF.png"
+   }
   ]
  },
  "patience": {
@@ -2510,9 +2714,27 @@
  },
  "playdates": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/playdates/clue1.webp",
+    "w": 460,
+    "h": 207,
+    "color": true,
+    "file": "6DB38AF2-3583-46C8-A655-247B244B7C88.png"
+   },
+   {
+    "src": "/art/playdates/clue2.webp",
+    "w": 331,
+    "h": 336,
+    "color": true,
+    "file": "6DB38AF2-3583-46C8-A655-247B244B7C88.png"
+   },
+   {
+    "src": "/art/playdates/clue3.webp",
+    "w": 247,
+    "h": 433,
+    "color": true,
+    "file": "6DB38AF2-3583-46C8-A655-247B244B7C88.png"
+   }
   ],
   "map": {
    "src": "/art/playdates/map.webp",
@@ -2779,9 +3001,27 @@
  },
  "room-meet-blues-baby-brother": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/room-meet-blues-baby-brother/clue1.webp",
+    "w": 387,
+    "h": 152,
+    "color": true,
+    "file": "A80508C4-728B-4207-A70C-C943BEA9B5D3.png"
+   },
+   {
+    "src": "/art/room-meet-blues-baby-brother/clue2.webp",
+    "w": 372,
+    "h": 343,
+    "color": true,
+    "file": "A80508C4-728B-4207-A70C-C943BEA9B5D3.png"
+   },
+   {
+    "src": "/art/room-meet-blues-baby-brother/clue3.webp",
+    "w": 359,
+    "h": 389,
+    "color": true,
+    "file": "A80508C4-728B-4207-A70C-C943BEA9B5D3.png"
+   }
   ],
   "notebook": {
    "src": "/art/room-meet-blues-baby-brother/notebook.webp",
@@ -2995,9 +3235,27 @@
  },
  "soccer-practice": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/soccer-practice/clue1.webp",
+    "w": 378,
+    "h": 357,
+    "color": true,
+    "file": "A46D056E-7F8D-4204-A220-5B5927C1C1B1.png"
+   },
+   {
+    "src": "/art/soccer-practice/clue2.webp",
+    "w": 339,
+    "h": 363,
+    "color": true,
+    "file": "A46D056E-7F8D-4204-A220-5B5927C1C1B1.png"
+   },
+   {
+    "src": "/art/soccer-practice/clue3.webp",
+    "w": 390,
+    "h": 353,
+    "color": true,
+    "file": "A46D056E-7F8D-4204-A220-5B5927C1C1B1.png"
+   }
   ]
  },
  "something-to-do-blue": {
@@ -3382,7 +3640,13 @@
   "clues": [
    null,
    null,
-   null
+   {
+    "src": "/art/the-fairy-tale-ball/clue3.webp",
+    "w": 343,
+    "h": 460,
+    "color": false,
+    "file": "Bandicam 2017-02-22 23-33-53-756.jpg"
+   }
   ]
  },
  "the-grow-show": {
@@ -4207,8 +4471,20 @@
     "color": false,
     "file": "870BFC1C-CBD1-4441-969E-2E60F2ABF3BE.jpg"
    },
-   null
+   {
+    "src": "/art/whats-new-blue/clue3.webp",
+    "w": 385,
+    "h": 460,
+    "color": false,
+    "file": "37AFB234-A71D-464D-9A42-C50B742EA32E.jpg"
+   }
   ],
+  "answer": {
+   "src": "/art/whats-new-blue/answer.webp",
+   "w": 720,
+   "h": 539,
+   "file": "37AFB234-A71D-464D-9A42-C50B742EA32E.jpg"
+  },
   "map": {
    "src": "/art/whats-new-blue/map.webp",
    "w": 3577,
@@ -4344,43 +4620,49 @@
   "clues": [
    {
     "src": "/art/you-a-blue-christmas-with-you/clue1.webp",
-    "w": 460,
-    "h": 327,
-    "color": false,
-    "file": "Four legs clue.jpeg"
+    "w": 221,
+    "h": 144,
+    "color": true,
+    "file": "3 Clues From A Blue Christmas With You.png"
    },
    {
     "src": "/art/you-a-blue-christmas-with-you/clue2.webp",
-    "w": 379,
-    "h": 460,
-    "color": false,
-    "file": "Blanket clue (A Blue Christmas with You!).jpeg"
+    "w": 243,
+    "h": 224,
+    "color": true,
+    "file": "3 Clues From A Blue Christmas With You.png"
    },
-   null
+   {
+    "src": "/art/you-a-blue-christmas-with-you/clue3.webp",
+    "w": 222,
+    "h": 179,
+    "color": true,
+    "file": "3 Clues From A Blue Christmas With You.png"
+   }
   ]
  },
  "you-a-blues-clues-festival-of-lights": {
   "clues": [
    {
     "src": "/art/you-a-blues-clues-festival-of-lights/clue1.webp",
-    "w": 460,
-    "h": 355,
-    "color": false,
-    "file": "Family.jpeg"
+    "w": 236,
+    "h": 190,
+    "color": true,
+    "file": "3 Clues From A Blue's Clues Festival of Lights.png"
    },
    {
     "src": "/art/you-a-blues-clues-festival-of-lights/clue2.webp",
-    "w": 460,
-    "h": 293,
-    "color": false,
-    "file": "Glasses (Blue's Clues & You!).jpeg"
+    "w": 239,
+    "h": 143,
+    "color": true,
+    "file": "3 Clues From A Blue's Clues Festival of Lights.png"
    },
    {
     "src": "/art/you-a-blues-clues-festival-of-lights/clue3.webp",
-    "w": 313,
-    "h": 380,
-    "color": false,
-    "file": "Cat.jpeg"
+    "w": 224,
+    "h": 253,
+    "color": true,
+    "file": "3 Clues From A Blue's Clues Festival of Lights.png"
    }
   ],
   "notebook": {
@@ -4444,18 +4726,24 @@
   "clues": [
    {
     "src": "/art/you-big-news-with-blue/clue1.webp",
-    "w": 445,
-    "h": 460,
-    "color": false,
-    "file": "Blues-Clues-and-You-Mr-Salt-drawing.png"
+    "w": 240,
+    "h": 253,
+    "color": true,
+    "file": "A9BA22BA-973C-45FC-B361-31237E8BF09F.png"
    },
-   null,
+   {
+    "src": "/art/you-big-news-with-blue/clue2.webp",
+    "w": 221,
+    "h": 254,
+    "color": true,
+    "file": "A9BA22BA-973C-45FC-B361-31237E8BF09F.png"
+   },
    {
     "src": "/art/you-big-news-with-blue/clue3.webp",
-    "w": 302,
-    "h": 460,
-    "color": false,
-    "file": "Bottle - Blue\u2019s Clues & You.jpeg"
+    "w": 160,
+    "h": 289,
+    "color": true,
+    "file": "A9BA22BA-973C-45FC-B361-31237E8BF09F.png"
    }
   ]
  },
@@ -4463,56 +4751,74 @@
   "clues": [
    {
     "src": "/art/you-blue-and-little-rainbow-riding-hood/clue1.webp",
-    "w": 345,
-    "h": 460,
-    "color": false,
-    "file": "Singing clue.jpeg"
+    "w": 210,
+    "h": 244,
+    "color": true,
+    "file": "3 Clues From Blue and Little Rainbow Riding Hood.png"
    },
    {
     "src": "/art/you-blue-and-little-rainbow-riding-hood/clue2.webp",
-    "w": 460,
-    "h": 395,
-    "color": false,
-    "file": "Dancing clue (Blue and Little Rainbow Riding Hood).jpeg"
+    "w": 232,
+    "h": 268,
+    "color": true,
+    "file": "3 Clues From Blue and Little Rainbow Riding Hood.png"
    },
    {
     "src": "/art/you-blue-and-little-rainbow-riding-hood/clue3.webp",
-    "w": 460,
-    "h": 293,
-    "color": false,
-    "file": "Friend clue.jpeg"
+    "w": 221,
+    "h": 234,
+    "color": true,
+    "file": "3 Clues From Blue and Little Rainbow Riding Hood.png"
    }
   ]
  },
  "you-blue-goes-green": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-blue-goes-green/clue1.webp",
+    "w": 392,
+    "h": 460,
+    "color": false,
+    "file": "Food (Blue Goes Green).png"
+   },
+   {
+    "src": "/art/you-blue-goes-green/clue2.webp",
+    "w": 356,
+    "h": 406,
+    "color": false,
+    "file": "Wheels (Blue Goes Green).png"
+   },
+   {
+    "src": "/art/you-blue-goes-green/clue3.webp",
+    "w": 348,
+    "h": 460,
+    "color": false,
+    "file": "Mr. Salt (Blue Goes Green).png"
+   }
   ]
  },
  "you-blue-makes-a-movie-with-you": {
   "clues": [
    {
     "src": "/art/you-blue-makes-a-movie-with-you/clue1.webp",
-    "w": 437,
-    "h": 460,
-    "color": false,
-    "file": "D0323814-8C95-4EFD-A51C-E417BEF4B1A4.jpeg"
+    "w": 218,
+    "h": 179,
+    "color": true,
+    "file": "3 Clues From Blue Makes A Movie With You.png"
    },
    {
     "src": "/art/you-blue-makes-a-movie-with-you/clue2.webp",
-    "w": 379,
-    "h": 408,
-    "color": false,
-    "file": "F6CF1F05-8781-47A8-83A8-2A2DB1B87563.jpeg"
+    "w": 235,
+    "h": 229,
+    "color": true,
+    "file": "3 Clues From Blue Makes A Movie With You.png"
    },
    {
     "src": "/art/you-blue-makes-a-movie-with-you/clue3.webp",
-    "w": 379,
-    "h": 408,
-    "color": false,
-    "file": "F6CF1F05-8781-47A8-83A8-2A2DB1B87563.jpeg"
+    "w": 223,
+    "h": 210,
+    "color": true,
+    "file": "3 Clues From Blue Makes A Movie With You.png"
    }
   ]
  },
@@ -4550,15 +4856,27 @@
  },
  "you-blues-beach-bonanza": {
   "clues": [
-   null,
+   {
+    "src": "/art/you-blues-beach-bonanza/clue1.webp",
+    "w": 127,
+    "h": 145,
+    "color": true,
+    "file": "4707F54B-1A72-4BCC-BA53-1927EA0D2345.png"
+   },
    {
     "src": "/art/you-blues-beach-bonanza/clue2.webp",
-    "w": 406,
-    "h": 199,
-    "color": false,
-    "file": "Sideways.jpeg"
+    "w": 228,
+    "h": 161,
+    "color": true,
+    "file": "4707F54B-1A72-4BCC-BA53-1927EA0D2345.png"
    },
-   null
+   {
+    "src": "/art/you-blues-beach-bonanza/clue3.webp",
+    "w": 242,
+    "h": 165,
+    "color": true,
+    "file": "4707F54B-1A72-4BCC-BA53-1927EA0D2345.png"
+   }
   ],
   "answer": {
    "src": "/art/you-blues-beach-bonanza/answer.webp",
@@ -4569,8 +4887,20 @@
  },
  "you-blues-big-backyard-carnival": {
   "clues": [
-   null,
-   null,
+   {
+    "src": "/art/you-blues-big-backyard-carnival/clue1.webp",
+    "w": 388,
+    "h": 205,
+    "color": false,
+    "file": "Rolling Backyard Carnival.png"
+   },
+   {
+    "src": "/art/you-blues-big-backyard-carnival/clue2.webp",
+    "w": 307,
+    "h": 320,
+    "color": false,
+    "file": "Ball (Backyard Carnival).png"
+   },
    {
     "src": "/art/you-blues-big-backyard-carnival/clue3.webp",
     "w": 317,
@@ -4582,9 +4912,27 @@
  },
  "you-blues-big-baking-show": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-blues-big-baking-show/clue1.webp",
+    "w": 210,
+    "h": 197,
+    "color": true,
+    "file": "B04DAC9B-8D12-42C9-9F6E-521BD5687435.png"
+   },
+   {
+    "src": "/art/you-blues-big-baking-show/clue2.webp",
+    "w": 245,
+    "h": 150,
+    "color": true,
+    "file": "B04DAC9B-8D12-42C9-9F6E-521BD5687435.png"
+   },
+   {
+    "src": "/art/you-blues-big-baking-show/clue3.webp",
+    "w": 230,
+    "h": 253,
+    "color": true,
+    "file": "B04DAC9B-8D12-42C9-9F6E-521BD5687435.png"
+   }
   ]
  },
  "you-blues-big-beat-band": {
@@ -4596,29 +4944,77 @@
  },
  "you-blues-big-costume-parade": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-blues-big-costume-parade/clue1.webp",
+    "w": 217,
+    "h": 233,
+    "color": true,
+    "file": "3 Clues From Blues Big Costume Parade.png"
+   },
+   {
+    "src": "/art/you-blues-big-costume-parade/clue2.webp",
+    "w": 237,
+    "h": 198,
+    "color": true,
+    "file": "3 Clues From Blues Big Costume Parade.png"
+   },
+   {
+    "src": "/art/you-blues-big-costume-parade/clue3.webp",
+    "w": 226,
+    "h": 298,
+    "color": true,
+    "file": "3 Clues From Blues Big Costume Parade.png"
+   }
   ]
  },
  "you-blues-big-dance-party": {
   "clues": [
    {
     "src": "/art/you-blues-big-dance-party/clue1.webp",
-    "w": 114,
-    "h": 305,
-    "color": false,
-    "file": "Dance Party first clue.PNG"
+    "w": 199,
+    "h": 297,
+    "color": true,
+    "file": "37F53DB9-C1BC-4FC8-8BE6-65D5F831833A.png"
    },
-   null,
-   null
+   {
+    "src": "/art/you-blues-big-dance-party/clue2.webp",
+    "w": 197,
+    "h": 190,
+    "color": true,
+    "file": "37F53DB9-C1BC-4FC8-8BE6-65D5F831833A.png"
+   },
+   {
+    "src": "/art/you-blues-big-dance-party/clue3.webp",
+    "w": 225,
+    "h": 179,
+    "color": true,
+    "file": "37F53DB9-C1BC-4FC8-8BE6-65D5F831833A.png"
+   }
   ]
  },
  "you-blues-big-imagination": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-blues-big-imagination/clue1.webp",
+    "w": 209,
+    "h": 234,
+    "color": true,
+    "file": "A85346FA-94FC-4BC4-A7ED-0A299B449D0E.png"
+   },
+   {
+    "src": "/art/you-blues-big-imagination/clue2.webp",
+    "w": 80,
+    "h": 303,
+    "color": true,
+    "file": "A85346FA-94FC-4BC4-A7ED-0A299B449D0E.png"
+   },
+   {
+    "src": "/art/you-blues-big-imagination/clue3.webp",
+    "w": 156,
+    "h": 297,
+    "color": true,
+    "file": "A85346FA-94FC-4BC4-A7ED-0A299B449D0E.png"
+   }
   ],
   "answer": {
    "src": "/art/you-blues-big-imagination/answer.webp",
@@ -4629,9 +5025,27 @@
  },
  "you-blues-big-neighborhood-adventure": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-blues-big-neighborhood-adventure/clue1.webp",
+    "w": 243,
+    "h": 133,
+    "color": true,
+    "file": "D66F28F3-6D5C-410C-9AFA-95686C2259DC.png"
+   },
+   {
+    "src": "/art/you-blues-big-neighborhood-adventure/clue2.webp",
+    "w": 186,
+    "h": 282,
+    "color": true,
+    "file": "D66F28F3-6D5C-410C-9AFA-95686C2259DC.png"
+   },
+   {
+    "src": "/art/you-blues-big-neighborhood-adventure/clue3.webp",
+    "w": 219,
+    "h": 263,
+    "color": true,
+    "file": "D66F28F3-6D5C-410C-9AFA-95686C2259DC.png"
+   }
   ],
   "answer": {
    "src": "/art/you-blues-big-neighborhood-adventure/answer.webp",
@@ -4644,19 +5058,25 @@
   "clues": [
    {
     "src": "/art/you-blues-breaking-news/clue1.webp",
-    "w": 328,
-    "h": 360,
-    "color": false,
-    "file": "Clock Clue (Blue's Breaking News).jpeg"
+    "w": 227,
+    "h": 237,
+    "color": true,
+    "file": "3 Clues From Blue's Breaking News.png"
    },
    {
     "src": "/art/you-blues-breaking-news/clue2.webp",
-    "w": 340,
-    "h": 353,
-    "color": false,
-    "file": "Ball Clue (Blue's Breaking News).jpeg"
+    "w": 225,
+    "h": 219,
+    "color": true,
+    "file": "3 Clues From Blue's Breaking News.png"
    },
-   null
+   {
+    "src": "/art/you-blues-breaking-news/clue3.webp",
+    "w": 226,
+    "h": 214,
+    "color": true,
+    "file": "3 Clues From Blue's Breaking News.png"
+   }
   ]
  },
  "you-blues-countdown-celebration": {
@@ -4705,20 +5125,26 @@
  },
  "you-blues-mystery-present": {
   "clues": [
-   null,
+   {
+    "src": "/art/you-blues-mystery-present/clue1.webp",
+    "w": 248,
+    "h": 391,
+    "color": true,
+    "file": "3 Clues From Blues Mystery Present.png"
+   },
    {
     "src": "/art/you-blues-mystery-present/clue2.webp",
-    "w": 325,
-    "h": 303,
-    "color": false,
-    "file": "Circles clue (Blue's Clues & You!).jpeg"
+    "w": 339,
+    "h": 339,
+    "color": true,
+    "file": "3 Clues From Blues Mystery Present.png"
    },
    {
     "src": "/art/you-blues-mystery-present/clue3.webp",
-    "w": 426,
-    "h": 460,
-    "color": false,
-    "file": "Popping sound clue.jpeg"
+    "w": 374,
+    "h": 327,
+    "color": true,
+    "file": "3 Clues From Blues Mystery Present.png"
    }
   ],
   "answer": {
@@ -4730,20 +5156,26 @@
  },
  "you-blues-new-pet": {
   "clues": [
-   null,
+   {
+    "src": "/art/you-blues-new-pet/clue1.webp",
+    "w": 460,
+    "h": 459,
+    "color": true,
+    "file": "3 Clues From Blue\u2019s New Pet.jpeg"
+   },
    {
     "src": "/art/you-blues-new-pet/clue2.webp",
-    "w": 454,
-    "h": 248,
-    "color": false,
-    "file": "Slow Clue (Blue\u2019s New Pet).png"
+    "w": 460,
+    "h": 274,
+    "color": true,
+    "file": "3 Clues From Blue\u2019s New Pet.jpeg"
    },
    {
     "src": "/art/you-blues-new-pet/clue3.webp",
-    "w": 406,
-    "h": 370,
-    "color": false,
-    "file": "Shell Clue (Blue\u2019s New Pet).png"
+    "w": 460,
+    "h": 447,
+    "color": true,
+    "file": "3 Clues From Blue\u2019s New Pet.jpeg"
    }
   ],
   "answer": {
@@ -4757,13 +5189,25 @@
   "clues": [
    {
     "src": "/art/you-blues-night-before-christmas/clue1.webp",
-    "w": 335,
-    "h": 460,
-    "color": false,
-    "file": "Blue's Clues & You! Song.png"
+    "w": 243,
+    "h": 196,
+    "color": true,
+    "file": "ABE56645-CC7D-4E7F-965D-D32F2943EAA5.png"
    },
-   null,
-   null
+   {
+    "src": "/art/you-blues-night-before-christmas/clue2.webp",
+    "w": 238,
+    "h": 181,
+    "color": true,
+    "file": "ABE56645-CC7D-4E7F-965D-D32F2943EAA5.png"
+   },
+   {
+    "src": "/art/you-blues-night-before-christmas/clue3.webp",
+    "w": 228,
+    "h": 228,
+    "color": true,
+    "file": "ABE56645-CC7D-4E7F-965D-D32F2943EAA5.png"
+   }
   ],
   "notebook": {
    "src": "/art/you-blues-night-before-christmas/notebook.webp",
@@ -4811,14 +5255,26 @@
  },
  "you-blues-show-and-tell-surprise": {
   "clues": [
-   null,
-   null,
+   {
+    "src": "/art/you-blues-show-and-tell-surprise/clue1.webp",
+    "w": 229,
+    "h": 158,
+    "color": true,
+    "file": "D23B21E5-B0DB-4E02-8655-B025125F7C55.png"
+   },
+   {
+    "src": "/art/you-blues-show-and-tell-surprise/clue2.webp",
+    "w": 214,
+    "h": 219,
+    "color": true,
+    "file": "D23B21E5-B0DB-4E02-8655-B025125F7C55.png"
+   },
    {
     "src": "/art/you-blues-show-and-tell-surprise/clue3.webp",
-    "w": 175,
+    "w": 237,
     "h": 182,
-    "color": false,
-    "file": "Blue's Show and Tell Surprise 3rd Clue Wheels B.png"
+    "color": true,
+    "file": "D23B21E5-B0DB-4E02-8655-B025125F7C55.png"
    }
   ],
   "answer": {
@@ -4830,14 +5286,26 @@
  },
  "you-blues-snowy-day-surprise": {
   "clues": [
-   null,
-   null,
+   {
+    "src": "/art/you-blues-snowy-day-surprise/clue1.webp",
+    "w": 211,
+    "h": 274,
+    "color": true,
+    "file": "3 Clues From Blues Snowy Day Surprise.png"
+   },
+   {
+    "src": "/art/you-blues-snowy-day-surprise/clue2.webp",
+    "w": 143,
+    "h": 289,
+    "color": true,
+    "file": "3 Clues From Blues Snowy Day Surprise.png"
+   },
    {
     "src": "/art/you-blues-snowy-day-surprise/clue3.webp",
-    "w": 401,
-    "h": 396,
-    "color": false,
-    "file": "Hill.jpeg"
+    "w": 214,
+    "h": 232,
+    "color": true,
+    "file": "3 Clues From Blues Snowy Day Surprise.png"
    }
   ],
   "notebook": {
@@ -4855,16 +5323,58 @@
  },
  "you-blues-storytime-with-camila": {
   "clues": [
-   null,
-   null,
-   null
-  ]
+   {
+    "src": "/art/you-blues-storytime-with-camila/clue1.webp",
+    "w": 460,
+    "h": 275,
+    "color": true,
+    "file": "3 Clues From Blue's Story Time With Camila.png"
+   },
+   {
+    "src": "/art/you-blues-storytime-with-camila/clue2.webp",
+    "w": 460,
+    "h": 276,
+    "color": true,
+    "file": "3 Clues From Blue's Story Time With Camila.png"
+   },
+   {
+    "src": "/art/you-blues-storytime-with-camila/clue3.webp",
+    "w": 460,
+    "h": 271,
+    "color": true,
+    "file": "3 Clues From Blue's Story Time With Camila.png"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-blues-storytime-with-camila/answer.webp",
+   "w": 720,
+   "h": 170,
+   "file": "3 Clues From Blue's Story Time With Camila.png"
+  }
  },
  "you-blues-treasure-hunt": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-blues-treasure-hunt/clue1.webp",
+    "w": 197,
+    "h": 212,
+    "color": true,
+    "file": "9A0E262A-DAC2-4BD8-8FEE-655115DB795C.png"
+   },
+   {
+    "src": "/art/you-blues-treasure-hunt/clue2.webp",
+    "w": 148,
+    "h": 285,
+    "color": true,
+    "file": "9A0E262A-DAC2-4BD8-8FEE-655115DB795C.png"
+   },
+   {
+    "src": "/art/you-blues-treasure-hunt/clue3.webp",
+    "w": 231,
+    "h": 106,
+    "color": true,
+    "file": "9A0E262A-DAC2-4BD8-8FEE-655115DB795C.png"
+   }
   ],
   "notebook": {
    "src": "/art/you-blues-treasure-hunt/notebook.webp",
@@ -4938,14 +5448,26 @@
  },
  "you-building-with-blue": {
   "clues": [
-   null,
-   null,
+   {
+    "src": "/art/you-building-with-blue/clue1.webp",
+    "w": 195,
+    "h": 287,
+    "color": true,
+    "file": "3 Clues From Blue\u2019s Big Construction Adventure.png"
+   },
+   {
+    "src": "/art/you-building-with-blue/clue2.webp",
+    "w": 210,
+    "h": 249,
+    "color": true,
+    "file": "3 Clues From Blue\u2019s Big Construction Adventure.png"
+   },
    {
     "src": "/art/you-building-with-blue/clue3.webp",
-    "w": 419,
-    "h": 388,
-    "color": false,
-    "file": "Tree drawn 3rd clue.png"
+    "w": 222,
+    "h": 302,
+    "color": true,
+    "file": "3 Clues From Blue\u2019s Big Construction Adventure.png"
    }
   ]
  },
@@ -5015,22 +5537,52 @@
  },
  "you-getting-glasses-with-magenta": {
   "clues": [
-   null,
+   {
+    "src": "/art/you-getting-glasses-with-magenta/clue1.webp",
+    "w": 216,
+    "h": 260,
+    "color": true,
+    "file": "1B9943B2-AB24-4896-B433-242F2F487C7F.png"
+   },
    {
     "src": "/art/you-getting-glasses-with-magenta/clue2.webp",
-    "w": 460,
-    "h": 452,
-    "color": false,
-    "file": "Blue\u2019s Clues & You - Window.jpeg"
+    "w": 237,
+    "h": 224,
+    "color": true,
+    "file": "1B9943B2-AB24-4896-B433-242F2F487C7F.png"
    },
-   null
+   {
+    "src": "/art/you-getting-glasses-with-magenta/clue3.webp",
+    "w": 221,
+    "h": 204,
+    "color": true,
+    "file": "1B9943B2-AB24-4896-B433-242F2F487C7F.png"
+   }
   ]
  },
  "you-getting-healthy-with-blue": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-getting-healthy-with-blue/clue1.webp",
+    "w": 219,
+    "h": 261,
+    "color": true,
+    "file": "67DCA89F-C98C-4744-B274-951F2924CA9D.png"
+   },
+   {
+    "src": "/art/you-getting-healthy-with-blue/clue2.webp",
+    "w": 233,
+    "h": 200,
+    "color": true,
+    "file": "67DCA89F-C98C-4744-B274-951F2924CA9D.png"
+   },
+   {
+    "src": "/art/you-getting-healthy-with-blue/clue3.webp",
+    "w": 225,
+    "h": 226,
+    "color": true,
+    "file": "67DCA89F-C98C-4744-B274-951F2924CA9D.png"
+   }
   ]
  },
  "you-growing-with-blue": {
@@ -5042,9 +5594,27 @@
  },
  "you-happy-birthday-blue": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-happy-birthday-blue/clue1.webp",
+    "w": 196,
+    "h": 185,
+    "color": true,
+    "file": "7C0E6920-6634-4A03-B03A-0F4AF87F7B23.png"
+   },
+   {
+    "src": "/art/you-happy-birthday-blue/clue2.webp",
+    "w": 206,
+    "h": 194,
+    "color": true,
+    "file": "7C0E6920-6634-4A03-B03A-0F4AF87F7B23.png"
+   },
+   {
+    "src": "/art/you-happy-birthday-blue/clue3.webp",
+    "w": 214,
+    "h": 164,
+    "color": true,
+    "file": "7C0E6920-6634-4A03-B03A-0F4AF87F7B23.png"
+   }
   ],
   "answer": {
    "src": "/art/you-happy-birthday-blue/answer.webp",
@@ -5055,14 +5625,26 @@
  },
  "you-happy-birthday-sage-ginger": {
   "clues": [
-   null,
-   null,
+   {
+    "src": "/art/you-happy-birthday-sage-ginger/clue1.webp",
+    "w": 239,
+    "h": 175,
+    "color": true,
+    "file": "3 Clue From Happy Birthday Sage And Ginger.png"
+   },
+   {
+    "src": "/art/you-happy-birthday-sage-ginger/clue2.webp",
+    "w": 220,
+    "h": 213,
+    "color": true,
+    "file": "3 Clue From Happy Birthday Sage And Ginger.png"
+   },
    {
     "src": "/art/you-happy-birthday-sage-ginger/clue3.webp",
-    "w": 448,
-    "h": 394,
-    "color": false,
-    "file": "Third Clue of Happy Birthday, Sage & Ginger.jpeg"
+    "w": 232,
+    "h": 191,
+    "color": true,
+    "file": "3 Clue From Happy Birthday Sage And Ginger.png"
    }
   ],
   "answer": {
@@ -5074,9 +5656,27 @@
  },
  "you-hide-and-seek-with-blue": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-hide-and-seek-with-blue/clue1.webp",
+    "w": 212,
+    "h": 210,
+    "color": true,
+    "file": "E19EEC2A-68D8-41DC-967F-6F04BC263D9D.png"
+   },
+   {
+    "src": "/art/you-hide-and-seek-with-blue/clue2.webp",
+    "w": 196,
+    "h": 252,
+    "color": true,
+    "file": "E19EEC2A-68D8-41DC-967F-6F04BC263D9D.png"
+   },
+   {
+    "src": "/art/you-hide-and-seek-with-blue/clue3.webp",
+    "w": 183,
+    "h": 204,
+    "color": true,
+    "file": "E19EEC2A-68D8-41DC-967F-6F04BC263D9D.png"
+   }
   ],
   "answer": {
    "src": "/art/you-hide-and-seek-with-blue/answer.webp",
@@ -5180,10 +5780,34 @@
  },
  "you-into-the-blueniverse": {
   "clues": [
-   null,
-   null,
-   null
-  ]
+   {
+    "src": "/art/you-into-the-blueniverse/clue1.webp",
+    "w": 373,
+    "h": 390,
+    "color": false,
+    "file": "3 Clues From Into The Blueniverse.png"
+   },
+   {
+    "src": "/art/you-into-the-blueniverse/clue2.webp",
+    "w": 418,
+    "h": 313,
+    "color": false,
+    "file": "3 Clues From Into The Blueniverse.png"
+   },
+   {
+    "src": "/art/you-into-the-blueniverse/clue3.webp",
+    "w": 453,
+    "h": 468,
+    "color": false,
+    "file": "3 Clues From Into The Blueniverse.png"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-into-the-blueniverse/answer.webp",
+   "w": 720,
+   "h": 324,
+   "file": "3 Clues From Into The Blueniverse.png"
+  }
  },
  "you-its-your-birthday": {
   "clues": [
@@ -5218,9 +5842,27 @@
  },
  "you-josh-and-blues-ice-cream-shop": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-josh-and-blues-ice-cream-shop/clue1.webp",
+    "w": 432,
+    "h": 269,
+    "color": false,
+    "file": "All 3 Animated Clues of Josh and Blue's Ice Cream Shop.jpeg"
+   },
+   {
+    "src": "/art/you-josh-and-blues-ice-cream-shop/clue2.webp",
+    "w": 374,
+    "h": 312,
+    "color": false,
+    "file": "All 3 Animated Clues of Josh and Blue's Ice Cream Shop.jpeg"
+   },
+   {
+    "src": "/art/you-josh-and-blues-ice-cream-shop/clue3.webp",
+    "w": 374,
+    "h": 283,
+    "color": false,
+    "file": "All 3 Animated Clues of Josh and Blue's Ice Cream Shop.jpeg"
+   }
   ],
   "answer": {
    "src": "/art/you-josh-and-blues-ice-cream-shop/answer.webp",
@@ -5231,9 +5873,27 @@
  },
  "you-josh-visits-the-philippines": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-josh-visits-the-philippines/clue1.webp",
+    "w": 284,
+    "h": 281,
+    "color": false,
+    "file": "All 3 Animated Clues of Josh Visits the Philippines!.jpeg"
+   },
+   {
+    "src": "/art/you-josh-visits-the-philippines/clue2.webp",
+    "w": 455,
+    "h": 308,
+    "color": false,
+    "file": "All 3 Animated Clues of Josh Visits the Philippines!.jpeg"
+   },
+   {
+    "src": "/art/you-josh-visits-the-philippines/clue3.webp",
+    "w": 414,
+    "h": 388,
+    "color": false,
+    "file": "All 3 Animated Clues of Josh Visits the Philippines!.jpeg"
+   }
   ],
   "answer": {
    "src": "/art/you-josh-visits-the-philippines/answer.webp",
@@ -5271,18 +5931,24 @@
   "clues": [
    {
     "src": "/art/you-joshs-crummy-day/clue1.webp",
-    "w": 215,
-    "h": 218,
-    "color": false,
-    "file": "First Clue of Josh's Crummy Day.png"
+    "w": 236,
+    "h": 232,
+    "color": true,
+    "file": "3 Clues From Josh's Crummy Day.png"
    },
-   null,
+   {
+    "src": "/art/you-joshs-crummy-day/clue2.webp",
+    "w": 235,
+    "h": 152,
+    "color": true,
+    "file": "3 Clues From Josh's Crummy Day.png"
+   },
    {
     "src": "/art/you-joshs-crummy-day/clue3.webp",
-    "w": 340,
-    "h": 326,
-    "color": false,
-    "file": "Start Clue.jpeg"
+    "w": 233,
+    "h": 230,
+    "color": true,
+    "file": "3 Clues From Josh's Crummy Day.png"
    }
   ],
   "answer": {
@@ -5319,41 +5985,77 @@
  },
  "you-laugh-with-blue": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-laugh-with-blue/clue1.webp",
+    "w": 178,
+    "h": 176,
+    "color": true,
+    "file": "662CBB18-8E6E-488E-9ED5-E04FE4E0A674.png"
+   },
+   {
+    "src": "/art/you-laugh-with-blue/clue2.webp",
+    "w": 186,
+    "h": 188,
+    "color": true,
+    "file": "662CBB18-8E6E-488E-9ED5-E04FE4E0A674.png"
+   },
+   {
+    "src": "/art/you-laugh-with-blue/clue3.webp",
+    "w": 186,
+    "h": 194,
+    "color": true,
+    "file": "662CBB18-8E6E-488E-9ED5-E04FE4E0A674.png"
+   }
   ]
  },
  "you-magentas-case-of-the-giggles": {
   "clues": [
    {
     "src": "/art/you-magentas-case-of-the-giggles/clue1.webp",
-    "w": 460,
-    "h": 308,
-    "color": false,
-    "file": "Smiley face clue (Magenta's Case of the Giggles).jpeg"
+    "w": 227,
+    "h": 223,
+    "color": true,
+    "file": "3 Clues From Magenta's Case Of The Giggles.png"
    },
    {
     "src": "/art/you-magentas-case-of-the-giggles/clue2.webp",
-    "w": 460,
-    "h": 401,
-    "color": false,
-    "file": "Mouth clue (Blue's Clues & You!).jpeg"
+    "w": 243,
+    "h": 164,
+    "color": true,
+    "file": "3 Clues From Magenta's Case Of The Giggles.png"
    },
    {
     "src": "/art/you-magentas-case-of-the-giggles/clue3.webp",
-    "w": 460,
-    "h": 427,
-    "color": false,
-    "file": "Noise clue (Magenta's Case of the Giggles).jpeg"
+    "w": 230,
+    "h": 219,
+    "color": true,
+    "file": "3 Clues From Magenta's Case Of The Giggles.png"
    }
   ]
  },
  "you-magentas-thank-you-day-surprise": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-magentas-thank-you-day-surprise/clue1.webp",
+    "w": 218,
+    "h": 222,
+    "color": true,
+    "file": "3 Clues From Thank You Day.png"
+   },
+   {
+    "src": "/art/you-magentas-thank-you-day-surprise/clue2.webp",
+    "w": 231,
+    "h": 177,
+    "color": true,
+    "file": "3 Clues From Thank You Day.png"
+   },
+   {
+    "src": "/art/you-magentas-thank-you-day-surprise/clue3.webp",
+    "w": 228,
+    "h": 229,
+    "color": true,
+    "file": "3 Clues From Thank You Day.png"
+   }
   ],
   "answer": {
    "src": "/art/you-magentas-thank-you-day-surprise/answer.webp",
@@ -5426,33 +6128,51 @@
  },
  "you-mystery-of-the-missing-pies": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-mystery-of-the-missing-pies/clue1.webp",
+    "w": 229,
+    "h": 138,
+    "color": true,
+    "file": "C1D548C2-8070-4051-9C11-98C828BB9D21.png"
+   },
+   {
+    "src": "/art/you-mystery-of-the-missing-pies/clue2.webp",
+    "w": 240,
+    "h": 205,
+    "color": true,
+    "file": "C1D548C2-8070-4051-9C11-98C828BB9D21.png"
+   },
+   {
+    "src": "/art/you-mystery-of-the-missing-pies/clue3.webp",
+    "w": 215,
+    "h": 203,
+    "color": true,
+    "file": "C1D548C2-8070-4051-9C11-98C828BB9D21.png"
+   }
   ]
  },
  "you-night-at-the-blueseum": {
   "clues": [
    {
     "src": "/art/you-night-at-the-blueseum/clue1.webp",
-    "w": 388,
-    "h": 429,
-    "color": false,
-    "file": "EP407-PIC4.jpg"
+    "w": 249,
+    "h": 255,
+    "color": true,
+    "file": "3 Clues From Night At The Blueseum.png"
    },
    {
     "src": "/art/you-night-at-the-blueseum/clue2.webp",
-    "w": 348,
-    "h": 376,
-    "color": false,
-    "file": "EP407-PIC3.jpg"
+    "w": 228,
+    "h": 243,
+    "color": true,
+    "file": "3 Clues From Night At The Blueseum.png"
    },
    {
     "src": "/art/you-night-at-the-blueseum/clue3.webp",
-    "w": 213,
-    "h": 460,
-    "color": false,
-    "file": "EP407-PIC2.jpg"
+    "w": 140,
+    "h": 293,
+    "color": true,
+    "file": "3 Clues From Night At The Blueseum.png"
    }
   ],
   "answer": {
@@ -5495,9 +6215,27 @@
  },
  "you-pajama-party-with-blue": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-pajama-party-with-blue/clue1.webp",
+    "w": 227,
+    "h": 235,
+    "color": true,
+    "file": "4CE99C77-86C1-48A8-9D90-1FA520EBDDD8.png"
+   },
+   {
+    "src": "/art/you-pajama-party-with-blue/clue2.webp",
+    "w": 200,
+    "h": 221,
+    "color": true,
+    "file": "4CE99C77-86C1-48A8-9D90-1FA520EBDDD8.png"
+   },
+   {
+    "src": "/art/you-pajama-party-with-blue/clue3.webp",
+    "w": 228,
+    "h": 243,
+    "color": true,
+    "file": "4CE99C77-86C1-48A8-9D90-1FA520EBDDD8.png"
+   }
   ],
   "notebook": {
    "src": "/art/you-pajama-party-with-blue/notebook.webp",
@@ -5508,20 +6246,26 @@
  },
  "you-pearls-kickball-championship": {
   "clues": [
-   null,
+   {
+    "src": "/art/you-pearls-kickball-championship/clue1.webp",
+    "w": 355,
+    "h": 460,
+    "color": true,
+    "file": "3 Clues From Pearl's Kickball Championship.jpeg"
+   },
    {
     "src": "/art/you-pearls-kickball-championship/clue2.webp",
-    "w": 391,
-    "h": 378,
-    "color": false,
-    "file": "Bells Clue (Pearl's Kickball Championship).jpeg"
+    "w": 460,
+    "h": 386,
+    "color": true,
+    "file": "3 Clues From Pearl's Kickball Championship.jpeg"
    },
    {
     "src": "/art/you-pearls-kickball-championship/clue3.webp",
-    "w": 406,
-    "h": 405,
-    "color": false,
-    "file": "Ball Clue (Pearl's Kickball Championship).jpeg"
+    "w": 460,
+    "h": 453,
+    "color": true,
+    "file": "3 Clues From Pearl's Kickball Championship.jpeg"
    }
   ],
   "answer": {
@@ -5533,20 +6277,26 @@
  },
  "you-playdate-with-magenta": {
   "clues": [
-   null,
+   {
+    "src": "/art/you-playdate-with-magenta/clue1.webp",
+    "w": 190,
+    "h": 300,
+    "color": true,
+    "file": "866FE58C-7860-415A-A26D-7C93A53ECB56.png"
+   },
    {
     "src": "/art/you-playdate-with-magenta/clue2.webp",
-    "w": 344,
-    "h": 325,
-    "color": false,
-    "file": "Smile - Blue\u2019s Clues & You.jpeg"
+    "w": 195,
+    "h": 194,
+    "color": true,
+    "file": "866FE58C-7860-415A-A26D-7C93A53ECB56.png"
    },
    {
     "src": "/art/you-playdate-with-magenta/clue3.webp",
-    "w": 368,
-    "h": 460,
-    "color": false,
-    "file": "Phone - Blue\u2019s Clues & You.jpeg"
+    "w": 184,
+    "h": 264,
+    "color": true,
+    "file": "866FE58C-7860-415A-A26D-7C93A53ECB56.png"
    }
   ],
   "answer": {
@@ -5591,13 +6341,25 @@
   "clues": [
    {
     "src": "/art/you-rainbow-puppys-skidoo-adventure/clue1.webp",
-    "w": 460,
-    "h": 312,
-    "color": false,
-    "file": "Rainbow Puppy's Skidoo Adventure first clue.jpeg"
+    "w": 232,
+    "h": 177,
+    "color": true,
+    "file": "3 Clues From Rainbow Puppy's Skidoo Adventure.png"
    },
-   null,
-   null
+   {
+    "src": "/art/you-rainbow-puppys-skidoo-adventure/clue2.webp",
+    "w": 223,
+    "h": 299,
+    "color": true,
+    "file": "3 Clues From Rainbow Puppy's Skidoo Adventure.png"
+   },
+   {
+    "src": "/art/you-rainbow-puppys-skidoo-adventure/clue3.webp",
+    "w": 242,
+    "h": 246,
+    "color": true,
+    "file": "3 Clues From Rainbow Puppy's Skidoo Adventure.png"
+   }
   ],
   "answer": {
    "src": "/art/you-rainbow-puppys-skidoo-adventure/answer.webp",
@@ -5608,20 +6370,26 @@
  },
  "you-return-of-the-thinking-squad": {
   "clues": [
-   null,
+   {
+    "src": "/art/you-return-of-the-thinking-squad/clue1.webp",
+    "w": 459,
+    "h": 460,
+    "color": true,
+    "file": "3 Clues From Return Of The Thinking Squad.jpeg"
+   },
    {
     "src": "/art/you-return-of-the-thinking-squad/clue2.webp",
-    "w": 127,
-    "h": 373,
-    "color": false,
-    "file": "Return of the Thinking Squad Second Clue- Hot.jpeg"
+    "w": 373,
+    "h": 460,
+    "color": true,
+    "file": "3 Clues From Return Of The Thinking Squad.jpeg"
    },
    {
     "src": "/art/you-return-of-the-thinking-squad/clue3.webp",
     "w": 460,
-    "h": 450,
-    "color": false,
-    "file": "Sky Clue (Return of the Thinking Squad).jpeg"
+    "h": 420,
+    "color": true,
+    "file": "3 Clues From Return Of The Thinking Squad.jpeg"
    }
   ],
   "answer": {
@@ -5672,58 +6440,100 @@
   "clues": [
    {
     "src": "/art/you-sad-day-with-blue/clue1.webp",
-    "w": 428,
-    "h": 427,
-    "color": false,
-    "file": "Tower of Blocks - Blue\u2019s Clues & You.jpeg"
+    "w": 213,
+    "h": 196,
+    "color": true,
+    "file": "7CB0936B-EBAD-44C0-BDE4-9F74602453E9.png"
    },
-   null,
+   {
+    "src": "/art/you-sad-day-with-blue/clue2.webp",
+    "w": 224,
+    "h": 169,
+    "color": true,
+    "file": "7CB0936B-EBAD-44C0-BDE4-9F74602453E9.png"
+   },
    {
     "src": "/art/you-sad-day-with-blue/clue3.webp",
-    "w": 428,
-    "h": 427,
-    "color": false,
-    "file": "Tower of Blocks - Blue\u2019s Clues & You.jpeg"
+    "w": 212,
+    "h": 232,
+    "color": true,
+    "file": "7CB0936B-EBAD-44C0-BDE4-9F74602453E9.png"
    }
   ]
  },
  "you-sage-gingers-baby-book": {
   "clues": [
-   null,
+   {
+    "src": "/art/you-sage-gingers-baby-book/clue1.webp",
+    "w": 234,
+    "h": 235,
+    "color": true,
+    "file": "3 Clues From Sage And Gingers Baby Book.png"
+   },
    {
     "src": "/art/you-sage-gingers-baby-book/clue2.webp",
-    "w": 460,
-    "h": 336,
-    "color": false,
-    "file": "Hands.jpeg"
+    "w": 231,
+    "h": 137,
+    "color": true,
+    "file": "3 Clues From Sage And Gingers Baby Book.png"
    },
-   null
+   {
+    "src": "/art/you-sage-gingers-baby-book/clue3.webp",
+    "w": 112,
+    "h": 303,
+    "color": true,
+    "file": "3 Clues From Sage And Gingers Baby Book.png"
+   }
   ]
  },
  "you-science-with-blue": {
   "clues": [
    {
     "src": "/art/you-science-with-blue/clue1.webp",
-    "w": 356,
-    "h": 387,
-    "color": false,
-    "file": "Bluescluesandyouwater.PNG"
+    "w": 192,
+    "h": 190,
+    "color": true,
+    "file": "F509E059-62E3-4258-9908-EE46F8D5E1A7.png"
    },
    {
     "src": "/art/you-science-with-blue/clue2.webp",
-    "w": 447,
-    "h": 273,
-    "color": false,
-    "file": "Bluescluesandyoutape.PNG"
+    "w": 217,
+    "h": 124,
+    "color": true,
+    "file": "F509E059-62E3-4258-9908-EE46F8D5E1A7.png"
    },
-   null
+   {
+    "src": "/art/you-science-with-blue/clue3.webp",
+    "w": 212,
+    "h": 239,
+    "color": true,
+    "file": "F509E059-62E3-4258-9908-EE46F8D5E1A7.png"
+   }
   ]
  },
  "you-sleepy-singalong-with-blue": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-sleepy-singalong-with-blue/clue1.webp",
+    "w": 191,
+    "h": 216,
+    "color": true,
+    "file": "47E3815C-CAC3-4A05-989E-507BD54DF6C0.png"
+   },
+   {
+    "src": "/art/you-sleepy-singalong-with-blue/clue2.webp",
+    "w": 137,
+    "h": 303,
+    "color": true,
+    "file": "47E3815C-CAC3-4A05-989E-507BD54DF6C0.png"
+   },
+   {
+    "src": "/art/you-sleepy-singalong-with-blue/clue3.webp",
+    "w": 228,
+    "h": 195,
+    "color": true,
+    "file": "47E3815C-CAC3-4A05-989E-507BD54DF6C0.png"
+   }
   ],
   "notebook": {
    "src": "/art/you-sleepy-singalong-with-blue/notebook.webp",
@@ -5734,14 +6544,26 @@
  },
  "you-something-new-at-blues-school": {
   "clues": [
-   null,
-   null,
+   {
+    "src": "/art/you-something-new-at-blues-school/clue1.webp",
+    "w": 209,
+    "h": 247,
+    "color": true,
+    "file": "3 Clues From Something New At Blue's School.png"
+   },
+   {
+    "src": "/art/you-something-new-at-blues-school/clue2.webp",
+    "w": 225,
+    "h": 243,
+    "color": true,
+    "file": "3 Clues From Something New At Blue's School.png"
+   },
    {
     "src": "/art/you-something-new-at-blues-school/clue3.webp",
-    "w": 244,
-    "h": 460,
-    "color": false,
-    "file": "Spiral clue (Blue's Clues & You!).jpeg"
+    "w": 133,
+    "h": 284,
+    "color": true,
+    "file": "3 Clues From Something New At Blue's School.png"
    }
   ]
  },
@@ -5761,9 +6583,27 @@
  },
  "you-spring-is-here": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-spring-is-here/clue1.webp",
+    "w": 230,
+    "h": 113,
+    "color": true,
+    "file": "26242F76-E7AC-493C-A0F8-17B7FA2849BB.png"
+   },
+   {
+    "src": "/art/you-spring-is-here/clue2.webp",
+    "w": 245,
+    "h": 266,
+    "color": true,
+    "file": "26242F76-E7AC-493C-A0F8-17B7FA2849BB.png"
+   },
+   {
+    "src": "/art/you-spring-is-here/clue3.webp",
+    "w": 218,
+    "h": 217,
+    "color": true,
+    "file": "26242F76-E7AC-493C-A0F8-17B7FA2849BB.png"
+   }
   ],
   "notebook": {
    "src": "/art/you-spring-is-here/notebook.webp",
@@ -5782,18 +6622,24 @@
   "clues": [
    {
     "src": "/art/you-story-time-with-blue/clue1.webp",
-    "w": 460,
-    "h": 279,
-    "color": false,
-    "file": "Blue's Clues & You - Bricks.png"
+    "w": 216,
+    "h": 144,
+    "color": true,
+    "file": "473ACCB6-3E92-4C9A-B519-3F3B29D230C7.png"
    },
-   null,
+   {
+    "src": "/art/you-story-time-with-blue/clue2.webp",
+    "w": 225,
+    "h": 269,
+    "color": true,
+    "file": "473ACCB6-3E92-4C9A-B519-3F3B29D230C7.png"
+   },
    {
     "src": "/art/you-story-time-with-blue/clue3.webp",
-    "w": 384,
-    "h": 289,
-    "color": false,
-    "file": "Blue's Clues & You - Pig.png"
+    "w": 232,
+    "h": 184,
+    "color": true,
+    "file": "473ACCB6-3E92-4C9A-B519-3F3B29D230C7.png"
    }
   ]
  },
@@ -5863,32 +6709,50 @@
   "clues": [
    {
     "src": "/art/you-the-case-of-the-missing-thinking-chair/clue1.webp",
-    "w": 373,
-    "h": 388,
-    "color": false,
-    "file": "House clue (Blue's Clues & You!).jpeg"
+    "w": 234,
+    "h": 230,
+    "color": true,
+    "file": "3 Clues From The Case Of The Missing Thinking Chair.png"
    },
    {
     "src": "/art/you-the-case-of-the-missing-thinking-chair/clue2.webp",
-    "w": 433,
-    "h": 337,
-    "color": false,
-    "file": "Grass clue (The Case of the Missing Thinking Chair).jpeg"
+    "w": 232,
+    "h": 130,
+    "color": true,
+    "file": "3 Clues From The Case Of The Missing Thinking Chair.png"
    },
    {
     "src": "/art/you-the-case-of-the-missing-thinking-chair/clue3.webp",
-    "w": 318,
-    "h": 460,
-    "color": false,
-    "file": "Tree clue (The Case of the Missing Thinking Chair).jpeg"
+    "w": 211,
+    "h": 298,
+    "color": true,
+    "file": "3 Clues From The Case Of The Missing Thinking Chair.png"
    }
   ]
  },
  "you-the-ghost-of-the-living-room": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-the-ghost-of-the-living-room/clue1.webp",
+    "w": 210,
+    "h": 264,
+    "color": true,
+    "file": "3 Clues From The Ghost Of The Living Room.png"
+   },
+   {
+    "src": "/art/you-the-ghost-of-the-living-room/clue2.webp",
+    "w": 218,
+    "h": 179,
+    "color": true,
+    "file": "3 Clues From The Ghost Of The Living Room.png"
+   },
+   {
+    "src": "/art/you-the-ghost-of-the-living-room/clue3.webp",
+    "w": 225,
+    "h": 169,
+    "color": true,
+    "file": "3 Clues From The Ghost Of The Living Room.png"
+   }
   ],
   "notebook": {
    "src": "/art/you-the-ghost-of-the-living-room/notebook.webp",
@@ -5932,13 +6796,25 @@
   "clues": [
    {
     "src": "/art/you-the-silly-smelly-smell/clue1.webp",
-    "w": 460,
-    "h": 426,
-    "color": false,
-    "file": "Door Clue (The Silly Smelly Smell).jpeg"
+    "w": 188,
+    "h": 264,
+    "color": true,
+    "file": "3 Clues From The Smelly Smell.png"
    },
-   null,
-   null
+   {
+    "src": "/art/you-the-silly-smelly-smell/clue2.webp",
+    "w": 225,
+    "h": 272,
+    "color": true,
+    "file": "3 Clues From The Smelly Smell.png"
+   },
+   {
+    "src": "/art/you-the-silly-smelly-smell/clue3.webp",
+    "w": 218,
+    "h": 268,
+    "color": true,
+    "file": "3 Clues From The Smelly Smell.png"
+   }
   ],
   "answer": {
    "src": "/art/you-the-silly-smelly-smell/answer.webp",
@@ -5949,9 +6825,27 @@
  },
  "you-the-thinking-squad": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-the-thinking-squad/clue1.webp",
+    "w": 233,
+    "h": 161,
+    "color": true,
+    "file": "BB1A525F-C1C4-4FE7-8488-C64BA9F51B34.png"
+   },
+   {
+    "src": "/art/you-the-thinking-squad/clue2.webp",
+    "w": 199,
+    "h": 103,
+    "color": true,
+    "file": "BB1A525F-C1C4-4FE7-8488-C64BA9F51B34.png"
+   },
+   {
+    "src": "/art/you-the-thinking-squad/clue3.webp",
+    "w": 236,
+    "h": 201,
+    "color": true,
+    "file": "BB1A525F-C1C4-4FE7-8488-C64BA9F51B34.png"
+   }
   ],
   "notebook": {
    "src": "/art/you-the-thinking-squad/notebook.webp",
@@ -5962,9 +6856,27 @@
  },
  "you-the-wizard-of-skidoo": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-the-wizard-of-skidoo/clue1.webp",
+    "w": 460,
+    "h": 239,
+    "color": true,
+    "file": "3 Clues From The Wizard Of Skidoos.jpeg"
+   },
+   {
+    "src": "/art/you-the-wizard-of-skidoo/clue2.webp",
+    "w": 460,
+    "h": 358,
+    "color": true,
+    "file": "3 Clues From The Wizard Of Skidoos.jpeg"
+   },
+   {
+    "src": "/art/you-the-wizard-of-skidoo/clue3.webp",
+    "w": 414,
+    "h": 460,
+    "color": true,
+    "file": "3 Clues From The Wizard Of Skidoos.jpeg"
+   }
   ],
   "answer": {
    "src": "/art/you-the-wizard-of-skidoo/answer.webp",

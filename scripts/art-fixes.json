@@ -1,143 +1,121 @@
 {
  "dress-up-day": {
-  "drop": [
-   "clue1"
-  ]
+  "composite": "B2C94296-1DC6-4FE9-B593-6F38547143C3.png"
  },
  "you-a-blue-christmas-with-you": {
-  "drop": [
-   "clue3"
-  ],
-  "erase": {
-   "clue2": [
-    0.82,
-    0,
-    1,
-    0.45
+  "composite": "3 Clues From A Blue Christmas With You.png"
+ },
+ "you-big-news-with-blue": {
+  "composite": "A9BA22BA-973C-45FC-B361-31237E8BF09F.png"
+ },
+ "you-blues-beach-bonanza": {
+  "composite": "4707F54B-1A72-4BCC-BA53-1927EA0D2345.png"
+ },
+ "you-blues-big-baking-show": {
+  "composite": "B04DAC9B-8D12-42C9-9F6E-521BD5687435.png"
+ },
+ "you-blues-big-dance-party": {
+  "composite": "37F53DB9-C1BC-4FC8-8BE6-65D5F831833A.png"
+ },
+ "you-blues-big-neighborhood-adventure": {
+  "composite": "D66F28F3-6D5C-410C-9AFA-95686C2259DC.png"
+ },
+ "you-blues-night-before-christmas": {
+  "composite": "ABE56645-CC7D-4E7F-965D-D32F2943EAA5.png"
+ },
+ "you-blues-show-and-tell-surprise": {
+  "composite": "D23B21E5-B0DB-4E02-8655-B025125F7C55.png"
+ },
+ "you-blues-treasure-hunt": {
+  "composite": "9A0E262A-DAC2-4BD8-8FEE-655115DB795C.png"
+ },
+ "you-building-with-blue": {
+  "composite": "3 Clues From Blue\u2019s Big Construction Adventure.png"
+ },
+ "you-getting-healthy-with-blue": {
+  "composite": "67DCA89F-C98C-4744-B274-951F2924CA9D.png"
+ },
+ "you-happy-birthday-sage-ginger": {
+  "composite": "3 Clue From Happy Birthday Sage And Ginger.png"
+ },
+ "you-josh-and-blues-ice-cream-shop": {
+  "drop": [],
+  "frame": {
+   "file": "All 3 Animated Clues of Josh and Blue's Ice Cream Shop.jpeg",
+   "boxes": [
+    [
+     62,
+     55,
+     212,
+     148
+    ],
+    [
+     264,
+     2,
+     398,
+     110
+    ],
+    [
+     540,
+     36,
+     674,
+     138
+    ]
    ]
   }
  },
- "you-big-news-with-blue": {
-  "drop": [
-   "clue2"
-  ]
- },
- "you-blues-beach-bonanza": {
-  "drop": [
-   "clue3"
-  ]
- },
- "you-blues-big-baking-show": {
-  "drop": [
-   "clue1",
-   "clue2",
-   "clue3"
-  ]
- },
- "you-blues-big-dance-party": {
-  "drop": [
-   "clue2",
-   "clue3"
-  ]
- },
- "you-blues-big-neighborhood-adventure": {
-  "drop": [
-   "clue3"
-  ]
- },
- "you-blues-night-before-christmas": {
-  "drop": [
-   "clue3"
-  ]
- },
- "you-blues-show-and-tell-surprise": {
-  "drop": [
-   "clue1",
-   "clue2"
-  ]
- },
- "you-blues-treasure-hunt": {
-  "drop": [
-   "clue1",
-   "clue2",
-   "clue3"
-  ]
- },
- "you-building-with-blue": {
-  "drop": [
-   "clue1",
-   "clue2"
-  ]
- },
- "you-getting-healthy-with-blue": {
-  "drop": [
-   "clue3"
-  ]
- },
- "you-happy-birthday-sage-ginger": {
-  "drop": [
-   "clue1",
-   "clue2"
-  ]
- },
- "you-josh-and-blues-ice-cream-shop": {
-  "drop": [
-   "clue3"
-  ]
- },
  "you-josh-visits-the-philippines": {
-  "drop": [
-   "clue1",
-   "clue3"
-  ]
+  "drop": [],
+  "frame": {
+   "file": "All 3 Animated Clues of Josh Visits the Philippines!.jpeg",
+   "boxes": [
+    [
+     80,
+     55,
+     176,
+     150
+    ],
+    [
+     268,
+     8,
+     418,
+     108
+    ],
+    [
+     502,
+     38,
+     640,
+     166
+    ]
+   ]
+  }
  },
  "you-joshs-crummy-day": {
-  "drop": [
-   "clue2"
-  ]
+  "composite": "3 Clues From Josh's Crummy Day.png"
  },
  "you-pearls-kickball-championship": {
-  "drop": [
-   "clue1"
-  ]
+  "composite": "3 Clues From Pearl's Kickball Championship.jpeg"
  },
  "you-rainbow-puppys-skidoo-adventure": {
-  "drop": [
-   "clue2",
-   "clue3"
-  ]
+  "composite": "3 Clues From Rainbow Puppy's Skidoo Adventure.png"
  },
  "you-return-of-the-thinking-squad": {
-  "drop": [
-   "clue1"
-  ]
+  "composite": "3 Clues From Return Of The Thinking Squad.jpeg"
  },
  "you-sad-day-with-blue": {
-  "drop": [
-   "clue2"
-  ]
+  "composite": "7CB0936B-EBAD-44C0-BDE4-9F74602453E9.png"
  },
  "you-sage-gingers-baby-book": {
-  "drop": [
-   "clue1"
-  ]
+  "composite": "3 Clues From Sage And Gingers Baby Book.png"
  },
  "you-science-with-blue": {
-  "drop": [
-   "clue3"
-  ]
+  "composite": "F509E059-62E3-4258-9908-EE46F8D5E1A7.png"
  },
  "you-sleepy-singalong-with-blue": {
-  "drop": [
-   "clue2",
-   "clue3"
-  ]
+  "composite": "47E3815C-CAC3-4A05-989E-507BD54DF6C0.png"
  },
  "you-something-new-at-blues-school": {
-  "drop": [
-   "clue1",
-   "clue2"
-  ]
+  "composite": "3 Clues From Something New At Blue's School.png"
  },
  "you-thankful-with-blue": {
   "drop": [
@@ -168,20 +146,13 @@
   }
  },
  "you-the-silly-smelly-smell": {
-  "drop": [
-   "clue2",
-   "clue3"
-  ]
+  "composite": "3 Clues From The Smelly Smell.png"
  },
  "you-the-thinking-squad": {
-  "drop": [
-   "clue3"
-  ]
+  "composite": "BB1A525F-C1C4-4FE7-8488-C64BA9F51B34.png"
  },
  "you-hide-and-seek-with-blue": {
-  "drop": [
-   "clue3"
-  ]
+  "composite": "E19EEC2A-68D8-41DC-967F-6F04BC263D9D.png"
  },
  "whats-so-funny": {
   "drop": [
@@ -196,6 +167,10 @@
     0.2,
     0.4
    ]
+  },
+  "drawing": {
+   "clue1": "Screen Shot 2015-11-03 at 7.04.04 PM.png",
+   "clue2": "Screen Shot 2015-11-03 at 7.04.33 PM.png"
   }
  },
  "you-abcs-with-blue": {
@@ -245,9 +220,28 @@
   }
  },
  "blues-backyard-ballgame-bonanza": {
-  "drop": [
-   "clue2"
-  ]
+  "drop": [],
+  "drawing": {
+   "clue2": "Plastic Bottles.png"
+  },
+  "frame": {
+   "file": "Blue's Backyard Ballgame Bonanza 019.png",
+   "boxes": [
+    [
+     62,
+     92,
+     220,
+     226
+    ],
+    null,
+    [
+     498,
+     128,
+     662,
+     240
+    ]
+   ]
+  }
  },
  "you-welcome-to-blues-bistro": {
   "frame": {
@@ -279,5 +273,201 @@
  },
  "you-blues-big-beat-band": {
   "notebook": ""
+ },
+ "our-neighborhood-festival": {
+  "composite": "69DEBE9D-5E03-49D9-97BC-B882B00BE6CF.png"
+ },
+ "meet-polka-dots": {
+  "composite": "2A49B3A8-8B5B-4C70-A972-081A6CB217F3.png"
+ },
+ "look-carefully": {
+  "composite": "0655DE2A-B759-4711-BC97-26AB44C72CDC.png"
+ },
+ "i-did-that": {
+  "composite": "604D07D5-C8F9-4DC1-B50C-8658B9F4C037.png"
+ },
+ "animals-in-our-house": {
+  "composite": "A9C69D5E-CC12-4BFB-9322-A51741329DA4.png"
+ },
+ "morning-music": {
+  "composite": "0321421C-FBB8-4744-AD0A-8D9EEDA2B6C0.png"
+ },
+ "playdates": {
+  "composite": "6DB38AF2-3583-46C8-A655-247B244B7C88.png"
+ },
+ "soccer-practice": {
+  "composite": "A46D056E-7F8D-4204-A220-5B5927C1C1B1.png"
+ },
+ "bluestock": {
+  "composite": "032E8680-9686-4B1F-9FF3-B8C65BC31B03.png"
+ },
+ "room-meet-blues-baby-brother": {
+  "composite": "A80508C4-728B-4207-A70C-C943BEA9B5D3.png"
+ },
+ "you-playdate-with-magenta": {
+  "composite": "866FE58C-7860-415A-A26D-7C93A53ECB56.png"
+ },
+ "you-laugh-with-blue": {
+  "composite": "662CBB18-8E6E-488E-9ED5-E04FE4E0A674.png"
+ },
+ "you-getting-glasses-with-magenta": {
+  "composite": "1B9943B2-AB24-4896-B433-242F2F487C7F.png"
+ },
+ "you-happy-birthday-blue": {
+  "composite": "7C0E6920-6634-4A03-B03A-0F4AF87F7B23.png"
+ },
+ "you-story-time-with-blue": {
+  "composite": "473ACCB6-3E92-4C9A-B519-3F3B29D230C7.png"
+ },
+ "you-pajama-party-with-blue": {
+  "composite": "4CE99C77-86C1-48A8-9D90-1FA520EBDDD8.png"
+ },
+ "you-blues-big-imagination": {
+  "composite": "A85346FA-94FC-4BC4-A7ED-0A299B449D0E.png"
+ },
+ "you-spring-is-here": {
+  "composite": "26242F76-E7AC-493C-A0F8-17B7FA2849BB.png"
+ },
+ "you-mystery-of-the-missing-pies": {
+  "composite": "C1D548C2-8070-4051-9C11-98C828BB9D21.png"
+ },
+ "you-blues-big-costume-parade": {
+  "composite": "3 Clues From Blues Big Costume Parade.png"
+ },
+ "you-the-ghost-of-the-living-room": {
+  "composite": "3 Clues From The Ghost Of The Living Room.png"
+ },
+ "you-blues-mystery-present": {
+  "composite": "3 Clues From Blues Mystery Present.png"
+ },
+ "you-blues-snowy-day-surprise": {
+  "composite": "3 Clues From Blues Snowy Day Surprise.png"
+ },
+ "you-magentas-thank-you-day-surprise": {
+  "composite": "3 Clues From Thank You Day.png"
+ },
+ "you-blues-new-pet": {
+  "composite": "3 Clues From Blue\u2019s New Pet.jpeg"
+ },
+ "you-the-wizard-of-skidoo": {
+  "composite": "3 Clues From The Wizard Of Skidoos.jpeg"
+ },
+ "you-blues-breaking-news": {
+  "composite": "3 Clues From Blue's Breaking News.png"
+ },
+ "joes-first-day": {
+  "drawing": {
+   "clue1": "Screen Shot 2015-11-03 at 7.02.14 PM.png",
+   "clue2": "Screen Shot 2015-11-03 at 7.02.50 PM.png"
+  }
+ },
+ "the-fairy-tale-ball": {
+  "drawing": {
+   "clue3": "Bandicam 2017-02-22 23-33-53-756.jpg"
+  }
+ },
+ "you-blue-goes-green": {
+  "drawing": {
+   "clue1": "Food (Blue Goes Green).png",
+   "clue2": "Wheels (Blue Goes Green).png",
+   "clue3": "Mr. Salt (Blue Goes Green).png"
+  }
+ },
+ "you-blues-big-backyard-carnival": {
+  "drawing": {
+   "clue1": "Rolling Backyard Carnival.png",
+   "clue2": "Ball (Backyard Carnival).png"
+  }
+ },
+ "whats-new-blue": {
+  "frame": {
+   "file": "37AFB234-A71D-464D-9A42-C50B742EA32E.jpg",
+   "boxes": [
+    null,
+    null,
+    [
+     480,
+     68,
+     665,
+     282
+    ]
+   ]
+  }
+ },
+ "blues-first-holiday": {
+  "frame": {
+   "file": "Blue's First Holiday 047.png",
+   "boxes": [
+    [
+     62,
+     76,
+     212,
+     212
+    ],
+    [
+     308,
+     60,
+     450,
+     204
+    ],
+    [
+     498,
+     86,
+     652,
+     228
+    ]
+   ]
+  }
+ },
+ "you-blues-storytime-with-camila": {
+  "frame": {
+   "file": "3 Clues From Blue's Story Time With Camila.png",
+   "boxes": [
+    [
+     14,
+     20,
+     230,
+     149
+    ],
+    [
+     253,
+     20,
+     468,
+     149
+    ],
+    [
+     482,
+     18,
+     706,
+     150
+    ]
+   ],
+   "raw": true
+  }
+ },
+ "you-into-the-blueniverse": {
+  "frame": {
+   "file": "3 Clues From Into The Blueniverse.png",
+   "boxes": [
+    [
+     40,
+     90,
+     192,
+     250
+    ],
+    [
+     272,
+     100,
+     432,
+     230
+    ],
+    [
+     500,
+     75,
+     682,
+     262
+    ]
+   ]
+  }
  }
 }
