@@ -7590,9 +7590,19 @@
   "episode": 8,
   "code": null,
   "host": "Josh",
-  "question": "",
-  "clues": [],
-  "answer": "",
+  "question": "What song does Blue want to sing?",
+  "clues": [
+   {
+    "name": "A Duck"
+   },
+   {
+    "name": "A Barn"
+   },
+   {
+    "name": "A Tune (G-G-G-D-E-E-D)"
+   }
+  ],
+  "answer": "Old MacDonald Had a Farm",
   "date": "2019-11-21",
   "time": null,
   "dateStatus": "wiki",
@@ -7673,9 +7683,19 @@
   "episode": 10,
   "code": null,
   "host": "Josh",
-  "question": "",
-  "clues": [],
-  "answer": "",
+  "question": "What does Blue want to do outside?",
+  "clues": [
+   {
+    "name": "Dirt"
+   },
+   {
+    "name": "A Watering Can"
+   },
+   {
+    "name": "Seeds"
+   }
+  ],
+  "answer": "Plant a garden",
   "date": "2020-01-10",
   "time": null,
   "dateStatus": "wiki",
@@ -7757,7 +7777,7 @@
   "episode": 12,
   "code": null,
   "host": "Josh",
-  "question": "",
+  "question": "What is Blue's favorite story?",
   "clues": [
    {
     "name": "Bricks"
@@ -7894,9 +7914,19 @@
   "episode": 15,
   "code": null,
   "host": "Josh",
-  "question": "",
-  "clues": [],
-  "answer": "",
+  "question": "Who does Blue wants to add to her picture?",
+  "clues": [
+   {
+    "name": "The Color Red"
+   },
+   {
+    "name": "The Color Purple"
+   },
+   {
+    "name": "A Puppy"
+   }
+  ],
+  "answer": "Magenta",
   "date": "2020-06-02",
   "time": null,
   "dateStatus": "wiki",
@@ -7979,9 +8009,19 @@
   "episode": 17,
   "code": null,
   "host": "Josh",
-  "question": "",
-  "clues": [],
-  "answer": "",
+  "question": "What song could Blue sing in the music show?",
+  "clues": [
+   {
+    "name": "F-F-F-C (piano)"
+   },
+   {
+    "name": "D-D-C (electric guitar)"
+   },
+   {
+    "name": "A-A-G-G-F (saxophone)"
+   }
+  ],
+  "answer": "Old MacDonald Had a Farm",
   "date": "2020-07-14",
   "time": null,
   "dateStatus": "wiki",
@@ -8013,9 +8053,19 @@
   "episode": 1,
   "code": null,
   "host": "Josh",
-  "question": "",
-  "clues": [],
-  "answer": "",
+  "question": "What instrument does Blue want to play with the band?",
+  "clues": [
+   {
+    "name": "A Circle"
+   },
+   {
+    "name": "Another Circle"
+   },
+   {
+    "name": "A Beat"
+   }
+  ],
+  "answer": "The drums",
   "date": "2020-08-19",
   "time": null,
   "dateStatus": "wiki",
@@ -8090,9 +8140,19 @@
   "episode": 18,
   "code": null,
   "host": "Josh",
-  "question": "",
-  "clues": [],
-  "answer": "",
+  "question": "What could Magenta wear to the costume party?",
+  "clues": [
+   {
+    "name": "Little Prints"
+   },
+   {
+    "name": "Whiskers"
+   },
+   {
+    "name": "A Squeak Sound"
+   }
+  ],
+  "answer": "A Cat Costume that Squeaks",
   "date": "2020-09-22",
   "time": null,
   "dateStatus": "wiki",
@@ -8443,7 +8503,7 @@
   "episode": 8,
   "code": null,
   "host": "Josh",
-  "question": "",
+  "question": "What is Blue's favorite dance?",
   "clues": [
    {
     "name": "A feather"
@@ -8671,9 +8731,19 @@
   "episode": 16,
   "code": null,
   "host": "Josh",
-  "question": "",
-  "clues": [],
-  "answer": "",
+  "question": "Where does Blue want to go in the Anywhere Box?",
+  "clues": [
+   {
+    "name": "A helmet"
+   },
+   {
+    "name": "A circle"
+   },
+   {
+    "name": "A star"
+   }
+  ],
+  "answer": "Outer space",
   "date": "2021-04-07",
   "time": null,
   "dateStatus": "wiki",
@@ -8982,7 +9052,7 @@
   "episode": 20,
   "code": null,
   "host": "Josh",
-  "question": "",
+  "question": "What costume does Blue want to wear for the parade?",
   "clues": [
    {
     "name": "A vest"
@@ -11128,9 +11198,19 @@
   "episode": 4,
   "code": null,
   "host": "Josh",
-  "question": "",
-  "clues": [],
-  "answer": "",
+  "question": "Where is Sparkle Falls' secret location?",
+  "clues": [
+   {
+    "name": "Rocks"
+   },
+   {
+    "name": "A Triangle"
+   },
+   {
+    "name": "Top"
+   }
+  ],
+  "answer": "On Top of the Mountain",
   "date": "2024-09-27",
   "time": null,
   "dateStatus": "wiki",
@@ -11161,9 +11241,19 @@
   "episode": 3,
   "code": null,
   "host": "Josh",
-  "question": "",
-  "clues": [],
-  "answer": "",
+  "question": "How can we earn the bird badge?",
+  "clues": [
+   {
+    "name": "A Robin"
+   },
+   {
+    "name": "Binoculars"
+   },
+   {
+    "name": "Sticks"
+   }
+  ],
+  "answer": "Find a Robin’s Nest",
   "date": "2024-09-27",
   "time": null,
   "dateStatus": "wiki",

@@ -4827,7 +4827,13 @@
    null,
    null,
    null
-  ]
+  ],
+  "answer": {
+   "src": "/art/you-blues-anywhere-box-surprise/answer.webp",
+   "w": 720,
+   "h": 410,
+   "file": "Josh said Outer Space.jpg"
+  }
  },
  "you-blues-backyard-sports-spectacular": {
   "clues": [
@@ -4937,9 +4943,27 @@
  },
  "you-blues-big-beat-band": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-blues-big-beat-band/clue1.webp",
+    "w": 460,
+    "h": 327,
+    "color": false,
+    "file": "Blue's Big Beat Band first clue.jpg"
+   },
+   {
+    "src": "/art/you-blues-big-beat-band/clue2.webp",
+    "w": 71,
+    "h": 81,
+    "color": false,
+    "file": "Hula hoop.jpg"
+   },
+   {
+    "src": "/art/you-blues-big-beat-band/clue3.webp",
+    "w": 460,
+    "h": 327,
+    "color": false,
+    "file": "Blue's Big Beat Band first clue.jpg"
+   }
   ]
  },
  "you-blues-big-costume-parade": {
@@ -5473,17 +5497,53 @@
  },
  "you-camp-clue-hits-the-trail": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-camp-clue-hits-the-trail/clue1.webp",
+    "w": 460,
+    "h": 333,
+    "color": false,
+    "file": "Rocks (Camp Clue).png"
+   },
+   {
+    "src": "/art/you-camp-clue-hits-the-trail/clue2.webp",
+    "w": 368,
+    "h": 389,
+    "color": false,
+    "file": "Triangle (Camp Clue).png"
+   },
+   {
+    "src": "/art/you-camp-clue-hits-the-trail/clue3.webp",
+    "w": 460,
+    "h": 450,
+    "color": false,
+    "file": "Top (Camp Clue).png"
+   }
   ]
  },
  "you-colors-everywhere-with-blue": {
   "clues": [
+   {
+    "src": "/art/you-colors-everywhere-with-blue/clue1.webp",
+    "w": 460,
+    "h": 244,
+    "color": false,
+    "file": "Colrs Everwhere with Blue first clue.jpg"
+   },
    null,
-   null,
-   null
-  ]
+   {
+    "src": "/art/you-colors-everywhere-with-blue/clue3.webp",
+    "w": 64,
+    "h": 52,
+    "color": false,
+    "file": "Colors Everywhere with Blue third clue.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-colors-everywhere-with-blue/answer.webp",
+   "w": 720,
+   "h": 401,
+   "file": "BC&Y ColorsWithBlue Magenta Pic 1.PNG"
+  }
  },
  "you-feelin-filipino": {
   "clues": [
@@ -5589,8 +5649,20 @@
   "clues": [
    null,
    null,
-   null
-  ]
+   {
+    "src": "/art/you-growing-with-blue/clue3.webp",
+    "w": 74,
+    "h": 50,
+    "color": false,
+    "file": "Growing third clue.PNG"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-growing-with-blue/answer.webp",
+   "w": 720,
+   "h": 400,
+   "file": "Bandicam 2020-01-19 06-08-31-201.jpg"
+  }
  },
  "you-happy-birthday-blue": {
   "clues": [
@@ -6569,17 +6641,59 @@
  },
  "you-song-time-with-blue": {
   "clues": [
-   null,
-   null,
-   null
-  ]
+   {
+    "src": "/art/you-song-time-with-blue/clue1.webp",
+    "w": 460,
+    "h": 236,
+    "color": false,
+    "file": "Duck - Blue\u2019s Clues & You.jpeg"
+   },
+   {
+    "src": "/art/you-song-time-with-blue/clue2.webp",
+    "w": 414,
+    "h": 347,
+    "color": false,
+    "file": "Barn - Blue\u2019s Clues & You.jpeg"
+   },
+   {
+    "src": "/art/you-song-time-with-blue/clue3.webp",
+    "w": 439,
+    "h": 460,
+    "color": false,
+    "file": "Tune - Blue\u2019s Clues & You.jpeg"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-song-time-with-blue/answer.webp",
+   "w": 720,
+   "h": 400,
+   "file": "Bandicam 2020-01-19 06-05-35-605.jpg"
+  }
  },
  "you-spooky-costume-party-with-blue": {
   "clues": [
-   null,
-   null,
+   {
+    "src": "/art/you-spooky-costume-party-with-blue/clue1.webp",
+    "w": 460,
+    "h": 261,
+    "color": false,
+    "file": "Blue's Clues & You! Little Prints.png"
+   },
+   {
+    "src": "/art/you-spooky-costume-party-with-blue/clue2.webp",
+    "w": 460,
+    "h": 452,
+    "color": false,
+    "file": "Blue's Clues & You! Whiskers.png"
+   },
    null
-  ]
+  ],
+  "answer": {
+   "src": "/art/you-spooky-costume-party-with-blue/answer.webp",
+   "w": 720,
+   "h": 405,
+   "file": "SpookyCostumePartywithBlueWrongAnswer.png"
+  }
  },
  "you-spring-is-here": {
   "clues": [
@@ -6943,9 +7057,27 @@
  },
  "you-welcome-to-camp-clue": {
   "clues": [
-   null,
-   null,
-   null
+   {
+    "src": "/art/you-welcome-to-camp-clue/clue1.webp",
+    "w": 456,
+    "h": 419,
+    "color": false,
+    "file": "Robin (Camp Clue).png"
+   },
+   {
+    "src": "/art/you-welcome-to-camp-clue/clue2.webp",
+    "w": 460,
+    "h": 364,
+    "color": false,
+    "file": "Binoculars (Camp Clue).png"
+   },
+   {
+    "src": "/art/you-welcome-to-camp-clue/clue3.webp",
+    "w": 379,
+    "h": 460,
+    "color": false,
+    "file": "Sticks (Camp Clue).png"
+   }
   ]
  },
  "you-what-i-like-about-blue": {
