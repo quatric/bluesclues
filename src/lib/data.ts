@@ -1,6 +1,7 @@
 import raw from '../data/episodes.json';
 import games from '../data/games.json';
 import artwork from '../data/art.json';
+import frames from '../data/wall.json';
 export type Clue = { name: string };
 export type Pic = { src: string; w: number; h: number; file: string };
 export type Art = { clues: ((Pic & { color: boolean }) | null)[]; answer?: Pic; map?: Pic; notebook?: Pic };
@@ -33,3 +34,6 @@ export function summary(e: Episode) {
   const s = e.skidoo ? ` Skidoo destination: ${e.skidoo}.` : '';
   return `${where}${e.date ? `, first aired ${longDate(e.date)}` : ''}.${c}${s}`;
 }
+
+type Pic = { src: string; w: number; h: number };
+export const wall = (slug: string) => (frames as Record<string, { picture?: Pic[]; felt?: Pic[] }>)[slug] ?? {};
