@@ -27,5 +27,154 @@
    "h": 337,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E14_Blue's Storytime with Camila.mp4"
   }
+ },
+ "making-changes": {
+  "clue3": {
+   "src": "/art/making-changes/clue3-video.webp",
+   "w": 105,
+   "h": 105,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E10.Making.Changes.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "the-fairy-tale-ball": {
+  "clue1": {
+   "src": "/art/the-fairy-tale-ball/clue1-video.webp",
+   "w": 246,
+   "h": 245,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E07.The.Fairy.Tale.Ball.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/the-fairy-tale-ball/clue2-video.webp",
+   "w": 233,
+   "h": 172,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E07.The.Fairy.Tale.Ball.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "whats-inside": {
+  "clue1": {
+   "src": "/art/whats-inside/clue1-video.webp",
+   "w": 151,
+   "h": 138,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E13.Whats.Inside.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "you-growing-with-blue": {
+  "clue1": {
+   "src": "/art/you-growing-with-blue/clue1-video.webp",
+   "w": 512,
+   "h": 251,
+   "file": "Blue's Clues & You!/Amazon Prime (Paramount+ USA)/Season 1/Blue's Clues & You_S01E10_Growing with Blue.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-growing-with-blue/clue2-video.webp",
+   "w": 313,
+   "h": 269,
+   "file": "Blue's Clues & You!/Amazon Prime (Paramount+ USA)/Season 1/Blue's Clues & You_S01E10_Growing with Blue.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-growing-with-blue/clue3-video.webp",
+   "w": 260,
+   "h": 109,
+   "file": "Blue's Clues & You!/Amazon Prime (Paramount+ USA)/Season 1/Blue's Clues & You_S01E10_Growing with Blue.mp4",
+   "color": true
+  }
+ },
+ "you-colors-everywhere-with-blue": {
+  "clue1": {
+   "src": "/art/you-colors-everywhere-with-blue/clue1-video.webp",
+   "w": 273,
+   "h": 264,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E15_Colors Everywhere with Blue.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-colors-everywhere-with-blue/clue2-video.webp",
+   "w": 280,
+   "h": 276,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E15_Colors Everywhere with Blue.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-colors-everywhere-with-blue/clue3-video.webp",
+   "w": 327,
+   "h": 292,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E15_Colors Everywhere with Blue.mp4",
+   "color": true
+  }
+ },
+ "you-blues-anywhere-box-surprise": {
+  "clue1": {
+   "src": "/art/you-blues-anywhere-box-surprise/clue1-video.webp",
+   "w": 240,
+   "h": 248,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E16_Blue's Anywhere Box Surprise.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blues-anywhere-box-surprise/clue2-video.webp",
+   "w": 274,
+   "h": 274,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E16_Blue's Anywhere Box Surprise.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blues-anywhere-box-surprise/clue3-video.webp",
+   "w": 246,
+   "h": 251,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E16_Blue's Anywhere Box Surprise.mp4",
+   "color": true
+  }
+ },
+ "you-spooky-costume-party-with-blue": {
+  "clue1": {
+   "src": "/art/you-spooky-costume-party-with-blue/clue1-video.webp",
+   "w": 378,
+   "h": 356,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E18_Spooky Costume Party with Blue.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-spooky-costume-party-with-blue/clue2-video.webp",
+   "w": 419,
+   "h": 178,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E18_Spooky Costume Party with Blue.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-spooky-costume-party-with-blue/clue3-video.webp",
+   "w": 305,
+   "h": 291,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E18_Spooky Costume Party with Blue.mp4",
+   "color": true
+  }
+ },
+ "you-bluestock-blues-clues-you": {
+  "clue1": {
+   "src": "/art/you-bluestock-blues-clues-you/clue1-video.webp",
+   "w": 307,
+   "h": 226,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E17_Bluestock.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-bluestock-blues-clues-you/clue2-video.webp",
+   "w": 233,
+   "h": 178,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E17_Bluestock.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-bluestock-blues-clues-you/clue3-video.webp",
+   "w": 450,
+   "h": 219,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E17_Bluestock.mp4",
+   "color": true
+  }
  }
 }
