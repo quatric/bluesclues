@@ -1,0 +1,5 @@
+---
+import { hex } from '../lib/data';
+const { color } = Astro.props as { color: string };
+---
+<svg class="crayon" viewBox="0 0 16 32" role="img" aria-label={`${color} crayon`}><title>{color} crayon</title><path d="M8 1 13 10H3Z" fill={hex(color)} stroke="#1d2350" stroke-width="1.5" stroke-linejoin="round" /><rect x="2" y="10" width="12" height="21" rx="1.5" fill={hex(color)} stroke="#1d2350" stroke-width="1.5" /><path d="M2 14h12M2 27h12" stroke="#1d2350" stroke-width="1.5" /></svg>

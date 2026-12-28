@@ -1,0 +1,283 @@
+{
+ "dress-up-day": {
+  "drop": [
+   "clue1"
+  ]
+ },
+ "you-a-blue-christmas-with-you": {
+  "drop": [
+   "clue3"
+  ],
+  "erase": {
+   "clue2": [
+    0.82,
+    0,
+    1,
+    0.45
+   ]
+  }
+ },
+ "you-big-news-with-blue": {
+  "drop": [
+   "clue2"
+  ]
+ },
+ "you-blues-beach-bonanza": {
+  "drop": [
+   "clue3"
+  ]
+ },
+ "you-blues-big-baking-show": {
+  "drop": [
+   "clue1",
+   "clue2",
+   "clue3"
+  ]
+ },
+ "you-blues-big-dance-party": {
+  "drop": [
+   "clue2",
+   "clue3"
+  ]
+ },
+ "you-blues-big-neighborhood-adventure": {
+  "drop": [
+   "clue3"
+  ]
+ },
+ "you-blues-night-before-christmas": {
+  "drop": [
+   "clue3"
+  ]
+ },
+ "you-blues-show-and-tell-surprise": {
+  "drop": [
+   "clue1",
+   "clue2"
+  ]
+ },
+ "you-blues-treasure-hunt": {
+  "drop": [
+   "clue1",
+   "clue2",
+   "clue3"
+  ]
+ },
+ "you-building-with-blue": {
+  "drop": [
+   "clue1",
+   "clue2"
+  ]
+ },
+ "you-getting-healthy-with-blue": {
+  "drop": [
+   "clue3"
+  ]
+ },
+ "you-happy-birthday-sage-ginger": {
+  "drop": [
+   "clue1",
+   "clue2"
+  ]
+ },
+ "you-josh-and-blues-ice-cream-shop": {
+  "drop": [
+   "clue3"
+  ]
+ },
+ "you-josh-visits-the-philippines": {
+  "drop": [
+   "clue1",
+   "clue3"
+  ]
+ },
+ "you-joshs-crummy-day": {
+  "drop": [
+   "clue2"
+  ]
+ },
+ "you-pearls-kickball-championship": {
+  "drop": [
+   "clue1"
+  ]
+ },
+ "you-rainbow-puppys-skidoo-adventure": {
+  "drop": [
+   "clue2",
+   "clue3"
+  ]
+ },
+ "you-return-of-the-thinking-squad": {
+  "drop": [
+   "clue1"
+  ]
+ },
+ "you-sad-day-with-blue": {
+  "drop": [
+   "clue2"
+  ]
+ },
+ "you-sage-gingers-baby-book": {
+  "drop": [
+   "clue1"
+  ]
+ },
+ "you-science-with-blue": {
+  "drop": [
+   "clue3"
+  ]
+ },
+ "you-sleepy-singalong-with-blue": {
+  "drop": [
+   "clue2",
+   "clue3"
+  ]
+ },
+ "you-something-new-at-blues-school": {
+  "drop": [
+   "clue1",
+   "clue2"
+  ]
+ },
+ "you-thankful-with-blue": {
+  "drop": [
+   "clue3"
+  ],
+  "frame": {
+   "file": "Blue is thankful for Fall-Autumn.png",
+   "boxes": [
+    [
+     232,
+     74,
+     300,
+     134
+    ],
+    [
+     396,
+     86,
+     426,
+     107
+    ],
+    [
+     448,
+     64,
+     542,
+     126
+    ]
+   ]
+  }
+ },
+ "you-the-silly-smelly-smell": {
+  "drop": [
+   "clue2",
+   "clue3"
+  ]
+ },
+ "you-the-thinking-squad": {
+  "drop": [
+   "clue3"
+  ]
+ },
+ "you-hide-and-seek-with-blue": {
+  "drop": [
+   "clue3"
+  ]
+ },
+ "whats-so-funny": {
+  "drop": [
+   "answer"
+  ]
+ },
+ "joe-gets-a-clue": {
+  "erase": {
+   "clue3": [
+    0,
+    0,
+    0.2,
+    0.4
+   ]
+  }
+ },
+ "you-abcs-with-blue": {
+  "erase": {
+   "clue2": [
+    0.85,
+    0.4,
+    1,
+    0.85
+   ]
+  }
+ },
+ "you-hotel-blue": {
+  "erase": {
+   "clue3": [
+    0.82,
+    0,
+    1,
+    0.85
+   ]
+  }
+ },
+ "magentas-messages": {
+  "answer": "Magenta's Messages 060.png",
+  "frame": {
+   "file": "Magenta's Messages 060.png",
+   "boxes": [
+    [
+     100,
+     125,
+     222,
+     256
+    ],
+    [
+     298,
+     70,
+     410,
+     162
+    ],
+    [
+     478,
+     120,
+     602,
+     256
+    ]
+   ]
+  }
+ },
+ "blues-backyard-ballgame-bonanza": {
+  "drop": [
+   "clue2"
+  ]
+ },
+ "you-welcome-to-blues-bistro": {
+  "frame": {
+   "file": "Welcome to Blue's Bistro Wrong Answer.png",
+   "boxes": [
+    [
+     506,
+     94,
+     562,
+     182
+    ],
+    [
+     561,
+     100,
+     646,
+     188
+    ],
+    [
+     603,
+     28,
+     657,
+     72
+    ]
+   ]
+  }
+ },
+ "blues-big-treasure-hunt": {
+  "notebook": ""
+ },
+ "you-blues-big-beat-band": {
+  "notebook": ""
+ }
+}

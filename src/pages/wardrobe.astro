@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import Shirt from '../components/Shirt.astro';
+import Crayon from '../components/Crayon.astro';
+import { episodes, shirts } from '../lib/data';
+const hosts = ['Steve', 'Joe', 'Josh'].map((host) => ({ host, list: episodes.filter((e) => e.host === host && (e.shirt || e.crayon.length)) }));
+const tally = (values: string[]) => Object.entries(values.reduce<Record<string, number>>((m, v) => ((m[v] = (m[v] ?? 0) + 1), m), {})).sort((a, b) => b[1] - a[1]);
+---
+<Base title="Shirt and crayon colors by episode | Blue's Clues Index" description="Which shirt Steve, Joe and Josh wear and which crayon they draw the clues with, episode by episode.">
+<div class="card title"><h1>Shirts and crayons</h1><p>The clue crayon normally matches the host's shirt (green stripes for Steve and blue stripes for Josh), so a crayon is listed only when a different color is used to draw a clue. A missing shirt hasn't been recorded.</p></div>
+{hosts.map(({ host, list }) => <details class="card" open={host === 'Joe'}><summary>{host}</summary>
+<p>{tally(list.flatMap(shirts)).map(([c, n]) => <span class="swatch"><Shirt color={c} />{n}</span>)}</p>
+<p>{tally(list.flatMap((e) => e.crayon)).map(([c, n]) => <span class="swatch"><Crayon color={c} />{n}</span>)}</p>
+<div class="scrolltable"><table class="wardrobe"><thead><tr><th>Episode</th><th>Shirt</th><th>Different crayon</th></tr></thead><tbody>{list.map((e) => <tr><td><a href={`/episode/${e.slug}/`}>{e.title}</a></td><td>{shirts(e).map((c) => <span class="swatch"><Shirt color={c} />{c}</span>)}</td><td>{e.crayon.map((c) => <span class="swatch"><Crayon color={c} />{c}</span>)}</td></tr>)}</tbody></table></div></details>)}
+</Base>

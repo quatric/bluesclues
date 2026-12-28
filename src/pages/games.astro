@@ -4,6 +4,6 @@ import { games } from '../lib/data';
 const names = [...new Set(games.map((g) => g.game))];
 ---
 <Base title="Bonus clues from the Blue's Clues games | Blue's Clues Index" description="Clue sets from the Blue's Clues computer and PlayStation games that differ from the TV episodes." show="you">
-<h1>Bonus clues from the games</h1><p>Clue sets from the PC and PlayStation games. Games whose clues aren't written down in the wiki are left out rather than guessed.</p>
-{names.map((n) => <section><h2>{n}</h2><div class="grid" style="margin-bottom:1.5rem">{games.filter((g) => g.game === n).map((g) => <div class="card">{g.question && <h3>{g.question}</h3>}<ul>{g.clues.map((c) => <li><i class={`fa-solid fa-${c.icon} fa-fw`} aria-hidden="true"></i> {c.name}</li>)}</ul>{g.answer && <details><summary>Answer</summary>{g.answer}</details>}</div>)}</div></section>)}
+<div class="card title"><h1>Bonus clues from the games</h1><p>Clue sets from the PC and PlayStation games. Games whose clues aren't recorded are left out rather than guessed.</p></div>
+{names.map((n) => <section><h2>{n}</h2><div class="grid" style="margin-bottom:1.5rem">{games.filter((g) => g.game === n).map((g) => <div class="card">{g.question && <h3>{g.question}</h3>}<ul>{g.clues.map((c) => <li>{c.name}</li>)}</ul>{g.answer && <details><summary>Answer</summary>{g.answer}</details>}</div>)}</div></section>)}
 </Base>

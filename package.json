@@ -11,9 +11,6 @@
   "type": "module",
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",
-    "@fontsource/fredoka": "^6.0.0",
-    "@fontsource/m-plus-rounded-1c": "^6.0.0",
-    "@fortawesome/fontawesome-free": "^7.3.1",
     "@materializecss/materialize": "^2.4.0",
     "astro": "^7.5.3",
     "sharp": "^0.35.6"

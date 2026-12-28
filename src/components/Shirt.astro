@@ -1,0 +1,6 @@
+---
+import { hex } from '../lib/data';
+const { color } = Astro.props as { color: string };
+// Stripes are plain shapes: shared SVG pattern ids break when the first copy sits in a closed <details>.
+---
+<svg class="shirt" viewBox="0 0 34 32" role="img" aria-label={`${color} shirt`}><title>{color} shirt</title><path d="M11 2 2 7l3 8 4-1v17h16V14l4 1 3-8-9-5c-2 4-10 4-12 0Z" fill={hex(color)} /><path d="M9 14h16v3H9Zm0 7h16v3H9Zm0 7h16v2H9Z" fill="#fff" opacity=".35" /><path d="M11 2 2 7l3 8 4-1v17h16V14l4 1 3-8-9-5c-2 4-10 4-12 0Z" fill="none" stroke="#1d2350" stroke-width="2" stroke-linejoin="round" /></svg>

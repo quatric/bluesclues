@@ -1,15 +1,21 @@
 import raw from '../data/episodes.json';
 import games from '../data/games.json';
-export type Clue = { name: string; icon: string };
-export type Episode = { slug: string; title: string; show: 'classic' | 'room' | 'you'; season: number | null; episode: number | null; code: string | null; host: string; question: string; clues: Clue[]; answer: string; answerIcon: string; date: string | null; time: string | null; dateStatus: string; wikiDate: string | null; writer: string[]; director: string[]; skidoo: string; skidooVia: string; noSkidoo: boolean; snails: string[]; shirt: string; crayon: string[]; wiki: string; rev: number; watch: { paramount?: string; apple?: string } };
+import artwork from '../data/art.json';
+export type Clue = { name: string };
+export type Pic = { src: string; w: number; h: number; file: string };
+export type Art = { clues: ((Pic & { color: boolean }) | null)[]; answer?: Pic; map?: Pic; notebook?: Pic };
+export const art = (slug: string) => (artwork as Record<string, Art>)[slug] ?? { clues: [] };
+const HEX: Record<string, string> = { red: '#d8262c', orange: '#f28c28', yellow: '#f5d020', green: '#3f9b3a', blue: '#1f5fd0', purple: '#7b3fa8', pink: '#f27bb0', brown: '#8a5a2b', black: '#222', white: '#fff', gray: '#8c8c96', magenta: '#d6249f' };
+export const hex = (color: string) => HEX[color.toLowerCase()] ?? '#999';
+export const shirts = (e: { shirt: string }) => e.shirt ? e.shirt.split(', ') : [];
+export type Episode = { slug: string; title: string; show: 'classic' | 'room' | 'you'; season: number | null; episode: number | null; code: string | null; host: string; question: string; clues: Clue[]; answer: string; date: string | null; time: string | null; dateStatus: string; wikiDate: string | null; writer: string[]; director: string[]; skidoo: string; skidooVia: string; noSkidoo: boolean; snails: string[]; shirt: string; crayon: string[]; wiki: string; rev: number; watch: { paramount?: string; apple?: string; youtube?: string } };
 export const episodes = raw as Episode[];
 export { games };
 export const SHOWS = {
-  classic: { name: "Blue's Clues", icon: 'magnifying-glass' },
-  room: { name: "Blue's Room", icon: 'puzzle-piece' },
-  you: { name: "Blue's Clues & You!", icon: 'book-open' },
+  classic: { name: "Blue's Clues" },
+  room: { name: "Blue's Room" },
+  you: { name: "Blue's Clues & You!" },
 } as const;
-export const wikiUrl = (e: Episode) => `https://bluesclues.fandom.com/wiki/${encodeURIComponent(e.wiki.replace(/ /g, '_'))}?oldid=${e.rev}`;
 // The broadcast log records US Eastern wall-clock times.
 export function easternISO(date: string, time: string) {
   for (const off of ['-04:00', '-05:00']) {

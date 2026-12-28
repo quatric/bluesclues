@@ -1,0 +1,6070 @@
+{
+ "100th-episode-celebration": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "a-brand-new-game": {
+  "clues": [
+   {
+    "src": "/art/a-brand-new-game/clue1.webp",
+    "w": 355,
+    "h": 258,
+    "color": true,
+    "file": "3 clues from a brand new game by casey265314 dd6z25p-fullview.jpg"
+   },
+   {
+    "src": "/art/a-brand-new-game/clue2.webp",
+    "w": 198,
+    "h": 183,
+    "color": true,
+    "file": "3 clues from a brand new game by casey265314 dd6z25p-fullview.jpg"
+   },
+   {
+    "src": "/art/a-brand-new-game/clue3.webp",
+    "w": 242,
+    "h": 299,
+    "color": true,
+    "file": "3 clues from a brand new game by casey265314 dd6z25p-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/a-brand-new-game/map.webp",
+   "w": 1918,
+   "h": 417,
+   "file": "Blue's clues a brand new game background by jjmunden deviantart.png"
+  }
+ },
+ "a-snowy-day": {
+  "clues": [
+   {
+    "src": "/art/a-snowy-day/clue1.webp",
+    "w": 330,
+    "h": 307,
+    "color": true,
+    "file": "3 clues from a snowy day by casey265314 dd6ua74-fullview.jpg"
+   },
+   {
+    "src": "/art/a-snowy-day/clue2.webp",
+    "w": 308,
+    "h": 298,
+    "color": true,
+    "file": "3 clues from a snowy day by casey265314 dd6ua74-fullview.jpg"
+   },
+   {
+    "src": "/art/a-snowy-day/clue3.webp",
+    "w": 277,
+    "h": 272,
+    "color": true,
+    "file": "3 clues from a snowy day by casey265314 dd6ua74-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/a-snowy-day/map.webp",
+   "w": 5550,
+   "h": 540,
+   "file": "-A-Snowy-Day-Background-821701905.png"
+  }
+ },
+ "a-surprise-guest": {
+  "clues": [
+   {
+    "src": "/art/a-surprise-guest/clue1.webp",
+    "w": 228,
+    "h": 347,
+    "color": true,
+    "file": "3 clues from a surprise guest by casey265314 dd6z285-fullview.jpg"
+   },
+   {
+    "src": "/art/a-surprise-guest/clue2.webp",
+    "w": 163,
+    "h": 280,
+    "color": true,
+    "file": "3 clues from a surprise guest by casey265314 dd6z285-fullview.jpg"
+   },
+   {
+    "src": "/art/a-surprise-guest/clue3.webp",
+    "w": 98,
+    "h": 370,
+    "color": true,
+    "file": "3 clues from a surprise guest by casey265314 dd6z285-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/a-surprise-guest/map.webp",
+   "w": 3224,
+   "h": 248,
+   "file": "Blue's clues a surprise guest background by jjmunden deviantart.png"
+  }
+ },
+ "adventure": {
+  "clues": [
+   {
+    "src": "/art/adventure/clue1.webp",
+    "w": 162,
+    "h": 326,
+    "color": true,
+    "file": "3 clues from adventure by casey265314 dd6ujpu-fullview.jpg"
+   },
+   {
+    "src": "/art/adventure/clue2.webp",
+    "w": 327,
+    "h": 313,
+    "color": true,
+    "file": "3 clues from adventure by casey265314 dd6ujpu-fullview.jpg"
+   },
+   {
+    "src": "/art/adventure/clue3.webp",
+    "w": 445,
+    "h": 245,
+    "color": true,
+    "file": "3 clues from adventure by casey265314 dd6ujpu-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/adventure/map.webp",
+   "w": 2566,
+   "h": 311,
+   "file": "Blue's clues adventure background by jjmunden deviantart.png"
+  }
+ },
+ "adventures-in-art": {
+  "clues": [
+   {
+    "src": "/art/adventures-in-art/clue1.webp",
+    "w": 243,
+    "h": 324,
+    "color": true,
+    "file": "3 clues from adventures in art by casey265314 dd6u9sn-fullview.jpg"
+   },
+   {
+    "src": "/art/adventures-in-art/clue2.webp",
+    "w": 249,
+    "h": 299,
+    "color": true,
+    "file": "3 clues from adventures in art by casey265314 dd6u9sn-fullview.jpg"
+   },
+   {
+    "src": "/art/adventures-in-art/clue3.webp",
+    "w": 365,
+    "h": 210,
+    "color": true,
+    "file": "3 clues from adventures in art by casey265314 dd6u9sn-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/adventures-in-art/answer.webp",
+   "w": 710,
+   "h": 540,
+   "file": "Steve Said a House..jpg"
+  },
+  "map": {
+   "src": "/art/adventures-in-art/map.webp",
+   "w": 4560,
+   "h": 540,
+   "file": "Blue's Clues Adventures in Art Background.png"
+  }
+ },
+ "anatomy": {
+  "clues": [
+   {
+    "src": "/art/anatomy/clue1.webp",
+    "w": 460,
+    "h": 206,
+    "color": true,
+    "file": "3 Clues from Anatomy.png"
+   },
+   {
+    "src": "/art/anatomy/clue2.webp",
+    "w": 155,
+    "h": 460,
+    "color": true,
+    "file": "3 Clues from Anatomy.png"
+   },
+   {
+    "src": "/art/anatomy/clue3.webp",
+    "w": 345,
+    "h": 460,
+    "color": true,
+    "file": "3 Clues from Anatomy.png"
+   }
+  ],
+  "map": {
+   "src": "/art/anatomy/map.webp",
+   "w": 2828,
+   "h": 282,
+   "file": "Blue's clues anatomy background by jjmunden deviantart.png"
+  }
+ },
+ "animal-behavior": {
+  "clues": [
+   {
+    "src": "/art/animal-behavior/clue1.webp",
+    "w": 382,
+    "h": 323,
+    "color": true,
+    "file": "3 clues from animal behavior by casey265314 dd6ugdh-fullview.jpg"
+   },
+   {
+    "src": "/art/animal-behavior/clue2.webp",
+    "w": 310,
+    "h": 345,
+    "color": true,
+    "file": "3 clues from animal behavior by casey265314 dd6ugdh-fullview.jpg"
+   },
+   {
+    "src": "/art/animal-behavior/clue3.webp",
+    "w": 332,
+    "h": 349,
+    "color": true,
+    "file": "3 clues from animal behavior by casey265314 dd6ugdh-fullview.jpg"
+   }
+  ]
+ },
+ "animals-in-our-house": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "map": {
+   "src": "/art/animals-in-our-house/map.webp",
+   "w": 3577,
+   "h": 162,
+   "file": "Blue's clues animals in our house? background by jjmunden deviantart.png"
+  }
+ },
+ "art-appreciation": {
+  "clues": [
+   {
+    "src": "/art/art-appreciation/clue1.webp",
+    "w": 333,
+    "h": 177,
+    "color": true,
+    "file": "3 Clues from Art Appreciation.jpg"
+   },
+   {
+    "src": "/art/art-appreciation/clue2.webp",
+    "w": 313,
+    "h": 240,
+    "color": true,
+    "file": "3 Clues from Art Appreciation.jpg"
+   },
+   {
+    "src": "/art/art-appreciation/clue3.webp",
+    "w": 295,
+    "h": 322,
+    "color": true,
+    "file": "3 Clues from Art Appreciation.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/art-appreciation/map.webp",
+   "w": 6861,
+   "h": 540,
+   "file": "Blue's Clues Art Appreciation Background.png"
+  }
+ },
+ "bedtime-business": {
+  "clues": [
+   {
+    "src": "/art/bedtime-business/clue1.webp",
+    "w": 241,
+    "h": 325,
+    "color": true,
+    "file": "3 clues from bedtime business by casey265314 dd6z1s1-fullview.jpg"
+   },
+   {
+    "src": "/art/bedtime-business/clue2.webp",
+    "w": 299,
+    "h": 279,
+    "color": true,
+    "file": "3 clues from bedtime business by casey265314 dd6z1s1-fullview.jpg"
+   },
+   {
+    "src": "/art/bedtime-business/clue3.webp",
+    "w": 135,
+    "h": 318,
+    "color": true,
+    "file": "3 clues from bedtime business by casey265314 dd6z1s1-fullview.jpg"
+   }
+  ],
+  "notebook": {
+   "src": "/art/bedtime-business/notebook.webp",
+   "w": 240,
+   "h": 320,
+   "file": "A368EE09-71B1-40E1-84C1-C67BEED07C74.png"
+  },
+  "map": {
+   "src": "/art/bedtime-business/map.webp",
+   "w": 3286,
+   "h": 243,
+   "file": "Blue's clues bedtime business background by jjmunden deviantart.png"
+  }
+ },
+ "blocks": {
+  "clues": [
+   {
+    "src": "/art/blocks/clue1.webp",
+    "w": 315,
+    "h": 223,
+    "color": true,
+    "file": "3 Clues from Blocks.jpg"
+   },
+   {
+    "src": "/art/blocks/clue2.webp",
+    "w": 310,
+    "h": 212,
+    "color": true,
+    "file": "3 Clues from Blocks.jpg"
+   },
+   {
+    "src": "/art/blocks/clue3.webp",
+    "w": 334,
+    "h": 200,
+    "color": true,
+    "file": "3 Clues from Blocks.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/blocks/answer.webp",
+   "w": 720,
+   "h": 540,
+   "file": "Vlcsnap-2019-10-05-14h26m41s473.png"
+  },
+  "map": {
+   "src": "/art/blocks/map.webp",
+   "w": 1815,
+   "h": 440,
+   "file": "Blue's clues blocks background by jjmunden deviantart.png"
+  }
+ },
+ "blue-goes-to-the-beach": {
+  "clues": [
+   {
+    "src": "/art/blue-goes-to-the-beach/clue1.webp",
+    "w": 321,
+    "h": 293,
+    "color": true,
+    "file": "3 clues from blue goes to the beach by casey265314 dd6u9y2-fullview.jpg"
+   },
+   {
+    "src": "/art/blue-goes-to-the-beach/clue2.webp",
+    "w": 381,
+    "h": 292,
+    "color": true,
+    "file": "3 clues from blue goes to the beach by casey265314 dd6u9y2-fullview.jpg"
+   },
+   {
+    "src": "/art/blue-goes-to-the-beach/clue3.webp",
+    "w": 362,
+    "h": 254,
+    "color": true,
+    "file": "3 clues from blue goes to the beach by casey265314 dd6u9y2-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/blue-goes-to-the-beach/map.webp",
+   "w": 6384,
+   "h": 540,
+   "file": "Blue's Clues Blue Goes To The Beach Background.png"
+  }
+ },
+ "blue-goes-to-the-doctor": {
+  "clues": [
+   {
+    "src": "/art/blue-goes-to-the-doctor/clue1.webp",
+    "w": 364,
+    "h": 260,
+    "color": true,
+    "file": "3 clues from blue goes to the doctor by casey265314 dd6z203-fullview.jpg"
+   },
+   {
+    "src": "/art/blue-goes-to-the-doctor/clue2.webp",
+    "w": 241,
+    "h": 239,
+    "color": true,
+    "file": "3 clues from blue goes to the doctor by casey265314 dd6z203-fullview.jpg"
+   },
+   {
+    "src": "/art/blue-goes-to-the-doctor/clue3.webp",
+    "w": 320,
+    "h": 366,
+    "color": true,
+    "file": "3 clues from blue goes to the doctor by casey265314 dd6z203-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/blue-goes-to-the-doctor/map.webp",
+   "w": 2538,
+   "h": 315,
+   "file": "Blue's clues blue goes to the doctor background by jjmunden deviantart.png"
+  }
+ },
+ "blue-is-frustrated": {
+  "clues": [
+   {
+    "src": "/art/blue-is-frustrated/clue1.webp",
+    "w": 333,
+    "h": 275,
+    "color": true,
+    "file": "3 clues from blue is frustrated by casey265314 dd6uefa-fullview.jpg"
+   },
+   {
+    "src": "/art/blue-is-frustrated/clue2.webp",
+    "w": 199,
+    "h": 351,
+    "color": true,
+    "file": "3 clues from blue is frustrated by casey265314 dd6uefa-fullview.jpg"
+   },
+   {
+    "src": "/art/blue-is-frustrated/clue3.webp",
+    "w": 107,
+    "h": 340,
+    "color": true,
+    "file": "3 clues from blue is frustrated by casey265314 dd6uefa-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/blue-is-frustrated/map.webp",
+   "w": 2890,
+   "h": 276,
+   "file": "Blue's clues blue is frusturated background by jjmunden deviantart.jpeg"
+  }
+ },
+ "blue-takes-you-to-school": {
+  "clues": [
+   {
+    "src": "/art/blue-takes-you-to-school/clue1.webp",
+    "w": 308,
+    "h": 171,
+    "color": true,
+    "file": "3 clues from blue takes you to school by casey265314 dd6z2wt-fullview.jpg"
+   },
+   {
+    "src": "/art/blue-takes-you-to-school/clue2.webp",
+    "w": 363,
+    "h": 269,
+    "color": true,
+    "file": "3 clues from blue takes you to school by casey265314 dd6z2wt-fullview.jpg"
+   },
+   {
+    "src": "/art/blue-takes-you-to-school/clue3.webp",
+    "w": 265,
+    "h": 246,
+    "color": true,
+    "file": "3 clues from blue takes you to school by casey265314 dd6z2wt-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/blue-takes-you-to-school/answer.webp",
+   "w": 658,
+   "h": 495,
+   "file": "Blue Takes You to School 181.jpg"
+  },
+  "map": {
+   "src": "/art/blue-takes-you-to-school/map.webp",
+   "w": 3349,
+   "h": 238,
+   "file": "Blue's clues blue takes you to school background by jjmunden deviantart.jpeg"
+  }
+ },
+ "blue-wants-to-play-a-game": {
+  "clues": [
+   {
+    "src": "/art/blue-wants-to-play-a-game/clue1.webp",
+    "w": 350,
+    "h": 260,
+    "color": true,
+    "file": "3 clues from blue wants to play a game by casey265314 dd6uae3-fullview.jpg"
+   },
+   {
+    "src": "/art/blue-wants-to-play-a-game/clue2.webp",
+    "w": 365,
+    "h": 269,
+    "color": true,
+    "file": "3 clues from blue wants to play a game by casey265314 dd6uae3-fullview.jpg"
+   },
+   {
+    "src": "/art/blue-wants-to-play-a-game/clue3.webp",
+    "w": 225,
+    "h": 354,
+    "color": true,
+    "file": "3 clues from blue wants to play a game by casey265314 dd6uae3-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/blue-wants-to-play-a-game/map.webp",
+   "w": 8769,
+   "h": 540,
+   "file": "Blue's Clues Blue Wants To Play a Game Background.png"
+  }
+ },
+ "blue-wants-to-play-a-song-game": {
+  "clues": [
+   {
+    "src": "/art/blue-wants-to-play-a-song-game/clue1.webp",
+    "w": 338,
+    "h": 288,
+    "color": true,
+    "file": "3 clues from blue wants to play a song game by casey265314 dd6uam1-fullview.jpg"
+   },
+   {
+    "src": "/art/blue-wants-to-play-a-song-game/clue2.webp",
+    "w": 314,
+    "h": 314,
+    "color": true,
+    "file": "3 clues from blue wants to play a song game by casey265314 dd6uam1-fullview.jpg"
+   },
+   {
+    "src": "/art/blue-wants-to-play-a-song-game/clue3.webp",
+    "w": 296,
+    "h": 210,
+    "color": true,
+    "file": "3 clues from blue wants to play a song game by casey265314 dd6uam1-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/blue-wants-to-play-a-song-game/map.webp",
+   "w": 5100,
+   "h": 540,
+   "file": "Blue's Clues Blue Wants To Play A Song Game Background.png"
+  }
+ },
+ "blues-abcs": {
+  "clues": [
+   {
+    "src": "/art/blues-abcs/clue1.webp",
+    "w": 256,
+    "h": 330,
+    "color": true,
+    "file": "3 clues from blues abcs by casey265314 dd6ud2k-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-abcs/clue2.webp",
+    "w": 336,
+    "h": 307,
+    "color": true,
+    "file": "3 clues from blues abcs by casey265314 dd6ud2k-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-abcs/clue3.webp",
+    "w": 329,
+    "h": 177,
+    "color": true,
+    "file": "3 clues from blues abcs by casey265314 dd6ud2k-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/blues-abcs/map.webp",
+   "w": 2828,
+   "h": 282,
+   "file": "Blue's clues blue's abcs background by jjmunden deviantart.jpeg"
+  }
+ },
+ "blues-backyard-ballgame-bonanza": {
+  "clues": [
+   null,
+   null,
+   {
+    "src": "/art/blues-backyard-ballgame-bonanza/clue3.webp",
+    "w": 165,
+    "h": 165,
+    "color": false,
+    "file": "Fallen Down Plastic Bottles.png"
+   }
+  ],
+  "map": {
+   "src": "/art/blues-backyard-ballgame-bonanza/map.webp",
+   "w": 2343,
+   "h": 341,
+   "file": "Blue's clues blue's backyard ballgame bonaza background by jjmunden deviantart.png"
+  }
+ },
+ "blues-big-band": {
+  "clues": [
+   {
+    "src": "/art/blues-big-band/clue1.webp",
+    "w": 299,
+    "h": 160,
+    "color": true,
+    "file": "3 clues from blues big band by casey265314 dd6z2dm-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-big-band/clue2.webp",
+    "w": 291,
+    "h": 282,
+    "color": true,
+    "file": "3 clues from blues big band by casey265314 dd6z2dm-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-big-band/clue3.webp",
+    "w": 261,
+    "h": 312,
+    "color": true,
+    "file": "3 clues from blues big band by casey265314 dd6z2dm-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/blues-big-band/answer.webp",
+   "w": 67,
+   "h": 108,
+   "file": "Blue's Big Band Correct Answer.png"
+  },
+  "map": {
+   "src": "/art/blues-big-band/map.webp",
+   "w": 2706,
+   "h": 295,
+   "file": "Blue's clues blue's big band background by jjmunden deviantart.jpeg"
+  }
+ },
+ "blues-big-car-trip": {
+  "clues": [
+   {
+    "src": "/art/blues-big-car-trip/clue1.webp",
+    "w": 356,
+    "h": 263,
+    "color": true,
+    "file": "3 clues from blues big car trip by casey265314 dd6z3xu-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-big-car-trip/clue2.webp",
+    "w": 322,
+    "h": 213,
+    "color": true,
+    "file": "3 clues from blues big car trip by casey265314 dd6z3xu-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-big-car-trip/clue3.webp",
+    "w": 344,
+    "h": 275,
+    "color": true,
+    "file": "3 clues from blues big car trip by casey265314 dd6z3xu-fullview.jpg"
+   }
+  ],
+  "notebook": {
+   "src": "/art/blues-big-car-trip/notebook.webp",
+   "w": 240,
+   "h": 320,
+   "file": "8D3008E1-7B59-4DD5-8114-0CEECC4FE6F6.png"
+  },
+  "map": {
+   "src": "/art/blues-big-car-trip/map.webp",
+   "w": 3577,
+   "h": 160,
+   "file": "Blue's clues blue's big car trip background by jjmunden deviantart.jpeg"
+  }
+ },
+ "blues-big-costume-party": {
+  "clues": [
+   {
+    "src": "/art/blues-big-costume-party/clue1.webp",
+    "w": 328,
+    "h": 285,
+    "color": true,
+    "file": "3 clues from blues big costume party by casey265314 dd6ui1j-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-big-costume-party/clue2.webp",
+    "w": 426,
+    "h": 197,
+    "color": true,
+    "file": "3 clues from blues big costume party by casey265314 dd6ui1j-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-big-costume-party/clue3.webp",
+    "w": 235,
+    "h": 300,
+    "color": true,
+    "file": "3 clues from blues big costume party by casey265314 dd6ui1j-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/blues-big-costume-party/answer.webp",
+   "w": 718,
+   "h": 540,
+   "file": "Mouse Costume.jpg"
+  },
+  "map": {
+   "src": "/art/blues-big-costume-party/map.webp",
+   "w": 2290,
+   "h": 349,
+   "file": "Blue's clues blue's big costume party background by jjmunden deviantart.jpeg"
+  }
+ },
+ "blues-big-holiday": {
+  "clues": [
+   {
+    "src": "/art/blues-big-holiday/clue1.webp",
+    "w": 354,
+    "h": 264,
+    "color": true,
+    "file": "3 clues from blues big holiday by casey265314 dd6uguy-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-big-holiday/clue2.webp",
+    "w": 369,
+    "h": 271,
+    "color": true,
+    "file": "3 clues from blues big holiday by casey265314 dd6uguy-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-big-holiday/clue3.webp",
+    "w": 220,
+    "h": 325,
+    "color": true,
+    "file": "3 clues from blues big holiday by casey265314 dd6uguy-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/blues-big-holiday/answer.webp",
+   "w": 257,
+   "h": 196,
+   "file": "Blue as a baby is the answer.jpg"
+  },
+  "map": {
+   "src": "/art/blues-big-holiday/map.webp",
+   "w": 1998,
+   "h": 400,
+   "file": "Blue's clues blue's big hoilday background by jjmunden deviantart.jpeg"
+  }
+ },
+ "blues-big-musical": {
+  "clues": [
+   {
+    "src": "/art/blues-big-musical/clue1.webp",
+    "w": 245,
+    "h": 231,
+    "color": true,
+    "file": "3 clues from blues big musical by alexanderbex dd4t749-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-big-musical/clue2.webp",
+    "w": 231,
+    "h": 213,
+    "color": true,
+    "file": "3 clues from blues big musical by alexanderbex dd4t749-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-big-musical/clue3.webp",
+    "w": 282,
+    "h": 207,
+    "color": true,
+    "file": "3 clues from blues big musical by alexanderbex dd4t749-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/blues-big-musical/answer.webp",
+   "w": 553,
+   "h": 540,
+   "file": "Sidetable Drawer Sticker.png"
+  }
+ },
+ "blues-big-mystery": {
+  "clues": [
+   {
+    "src": "/art/blues-big-mystery/clue1.webp",
+    "w": 331,
+    "h": 341,
+    "color": true,
+    "file": "3 clues from blues big mystery by casey265314 dd6uhjy-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-big-mystery/clue2.webp",
+    "w": 214,
+    "h": 300,
+    "color": true,
+    "file": "3 clues from blues big mystery by casey265314 dd6uhjy-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-big-mystery/clue3.webp",
+    "w": 123,
+    "h": 290,
+    "color": true,
+    "file": "3 clues from blues big mystery by casey265314 dd6uhjy-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/blues-big-mystery/map.webp",
+   "w": 2507,
+   "h": 319,
+   "file": "Blue's clues blue's big mystery background by jjmunden deviantart.jpeg"
+  }
+ },
+ "blues-big-pajama-party": {
+  "clues": [
+   {
+    "src": "/art/blues-big-pajama-party/clue1.webp",
+    "w": 319,
+    "h": 316,
+    "color": true,
+    "file": "3 clues from blues big pajama party by casey265314 dd6ugg4-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-big-pajama-party/clue2.webp",
+    "w": 275,
+    "h": 341,
+    "color": true,
+    "file": "3 clues from blues big pajama party by casey265314 dd6ugg4-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-big-pajama-party/clue3.webp",
+    "w": 233,
+    "h": 313,
+    "color": true,
+    "file": "3 clues from blues big pajama party by casey265314 dd6ugg4-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/blues-big-pajama-party/answer.webp",
+   "w": 696,
+   "h": 540,
+   "file": "Kids said Read a Book.jpg"
+  },
+  "map": {
+   "src": "/art/blues-big-pajama-party/map.webp",
+   "w": 2636,
+   "h": 303,
+   "file": "Blue's clues blue's big pajama party background by jjmunden deviantart.jpeg"
+  }
+ },
+ "blues-big-treasure-hunt": {
+  "clues": [
+   {
+    "src": "/art/blues-big-treasure-hunt/clue1.webp",
+    "w": 370,
+    "h": 182,
+    "color": true,
+    "file": "3 clues from blues big treasure hunt by casey265314 dd6ufer-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-big-treasure-hunt/clue2.webp",
+    "w": 338,
+    "h": 318,
+    "color": true,
+    "file": "3 clues from blues big treasure hunt by casey265314 dd6ufer-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-big-treasure-hunt/clue3.webp",
+    "w": 301,
+    "h": 285,
+    "color": true,
+    "file": "3 clues from blues big treasure hunt by casey265314 dd6ufer-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/blues-big-treasure-hunt/answer.webp",
+   "w": 469,
+   "h": 540,
+   "file": "Steve Blue and Grandma.jpg"
+  },
+  "map": {
+   "src": "/art/blues-big-treasure-hunt/map.webp",
+   "w": 6381,
+   "h": 540,
+   "file": "Blue's Clues Blue's Big Treasure Hunt Background.png"
+  }
+ },
+ "blues-birthday": {
+  "clues": [
+   {
+    "src": "/art/blues-birthday/clue1.webp",
+    "w": 201,
+    "h": 296,
+    "color": true,
+    "file": "3 clues from blues birthday by casey265314 dd6udbt-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-birthday/clue2.webp",
+    "w": 374,
+    "h": 286,
+    "color": true,
+    "file": "3 clues from blues birthday by casey265314 dd6udbt-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-birthday/clue3.webp",
+    "w": 349,
+    "h": 215,
+    "color": true,
+    "file": "3 clues from blues birthday by casey265314 dd6udbt-fullview.jpg"
+   }
+  ],
+  "notebook": {
+   "src": "/art/blues-birthday/notebook.webp",
+   "w": 320,
+   "h": 247,
+   "file": "Steves handy dandy birthday notebook by casey265314 dddwv6j-pre.png"
+  },
+  "answer": {
+   "src": "/art/blues-birthday/answer.webp",
+   "w": 720,
+   "h": 497,
+   "file": "Children said A turtle.jpg"
+  },
+  "map": {
+   "src": "/art/blues-birthday/map.webp",
+   "w": 4096,
+   "h": 466,
+   "file": "Blue's Clues Blue's Birthday Background.png"
+  }
+ },
+ "blues-book-nook": {
+  "clues": [
+   {
+    "src": "/art/blues-book-nook/clue1.webp",
+    "w": 334,
+    "h": 309,
+    "color": true,
+    "file": "3 clues from blues book nook by casey265314 dd6ul3d-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-book-nook/clue2.webp",
+    "w": 322,
+    "h": 304,
+    "color": true,
+    "file": "3 clues from blues book nook by casey265314 dd6ul3d-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-book-nook/clue3.webp",
+    "w": 348,
+    "h": 245,
+    "color": true,
+    "file": "3 clues from blues book nook by casey265314 dd6ul3d-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/blues-book-nook/map.webp",
+   "w": 2454,
+   "h": 325,
+   "file": "Blue's clues blue's book nook background by jjmunden deviantart.png"
+  }
+ },
+ "blues-collection": {
+  "clues": [
+   {
+    "src": "/art/blues-collection/clue1.webp",
+    "w": 358,
+    "h": 142,
+    "color": true,
+    "file": "3 clues from blues collection by casey265314 dd6uir0-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-collection/clue2.webp",
+    "w": 376,
+    "h": 284,
+    "color": true,
+    "file": "3 clues from blues collection by casey265314 dd6uir0-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-collection/clue3.webp",
+    "w": 384,
+    "h": 195,
+    "color": true,
+    "file": "3 clues from blues collection by casey265314 dd6uir0-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/blues-collection/answer.webp",
+   "w": 720,
+   "h": 405,
+   "file": "Blue with her ball.png"
+  },
+  "map": {
+   "src": "/art/blues-collection/map.webp",
+   "w": 2476,
+   "h": 323,
+   "file": "Blue's clues blue's collection background by jjmunden deviantart.jpeg"
+  }
+ },
+ "blues-favorite-song": {
+  "clues": [
+   {
+    "src": "/art/blues-favorite-song/clue1.webp",
+    "w": 391,
+    "h": 290,
+    "color": true,
+    "file": "3 clues from blues favorite song by casey265314 dd6u9p4-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-favorite-song/clue2.webp",
+    "w": 345,
+    "h": 313,
+    "color": true,
+    "file": "3 clues from blues favorite song by casey265314 dd6u9p4-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-favorite-song/clue3.webp",
+    "w": 363,
+    "h": 356,
+    "color": true,
+    "file": "3 clues from blues favorite song by casey265314 dd6u9p4-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/blues-favorite-song/answer.webp",
+   "w": 698,
+   "h": 540,
+   "file": "Steve Said Yes That it! Old MacDonald Had a Farm .jpg"
+  },
+  "map": {
+   "src": "/art/blues-favorite-song/map.webp",
+   "w": 2538,
+   "h": 540,
+   "file": "Blue's Clues Blue's Favortie Song Background.png"
+  }
+ },
+ "blues-first-holiday": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "blues-new-place": {
+  "clues": [
+   {
+    "src": "/art/blues-new-place/clue1.webp",
+    "w": 315,
+    "h": 344,
+    "color": true,
+    "file": "3 clues from blues new place by casey265314 dd6uk5b-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-new-place/clue2.webp",
+    "w": 316,
+    "h": 276,
+    "color": true,
+    "file": "3 clues from blues new place by casey265314 dd6uk5b-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-new-place/clue3.webp",
+    "w": 392,
+    "h": 316,
+    "color": true,
+    "file": "3 clues from blues new place by casey265314 dd6uk5b-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/blues-new-place/map.webp",
+   "w": 3220,
+   "h": 248,
+   "file": "Blue's clues blue's new place background by jjmunden deviantart.png"
+  }
+ },
+ "blues-news": {
+  "clues": [
+   {
+    "src": "/art/blues-news/clue1.webp",
+    "w": 337,
+    "h": 298,
+    "color": true,
+    "file": "3 clues from blues news by casey265314 dd6ubdp-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-news/clue2.webp",
+    "w": 352,
+    "h": 320,
+    "color": true,
+    "file": "3 clues from blues news by casey265314 dd6ubdp-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-news/clue3.webp",
+    "w": 166,
+    "h": 277,
+    "color": true,
+    "file": "3 clues from blues news by casey265314 dd6ubdp-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/blues-news/answer.webp",
+   "w": 704,
+   "h": 540,
+   "file": "Steve SAID A Baby.jpg"
+  },
+  "map": {
+   "src": "/art/blues-news/map.webp",
+   "w": 7680,
+   "h": 540,
+   "file": "Blue's Clues Blue's News Background.png"
+  }
+ },
+ "blues-play": {
+  "clues": [
+   {
+    "src": "/art/blues-play/clue1.webp",
+    "w": 420,
+    "h": 350,
+    "color": true,
+    "file": "3 Clues from Blue's Play.jpg"
+   },
+   {
+    "src": "/art/blues-play/clue2.webp",
+    "w": 270,
+    "h": 379,
+    "color": true,
+    "file": "3 Clues from Blue's Play.jpg"
+   },
+   {
+    "src": "/art/blues-play/clue3.webp",
+    "w": 347,
+    "h": 360,
+    "color": true,
+    "file": "3 Clues from Blue's Play.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/blues-play/map.webp",
+   "w": 2148,
+   "h": 372,
+   "file": "Blue's clues blue's play background by jjmunden deviantart.jpeg"
+  }
+ },
+ "blues-predictions": {
+  "clues": [
+   {
+    "src": "/art/blues-predictions/clue1.webp",
+    "w": 333,
+    "h": 213,
+    "color": true,
+    "file": "3 clues from blues predictions by casey265314 dd6z2su-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-predictions/clue2.webp",
+    "w": 293,
+    "h": 353,
+    "color": true,
+    "file": "3 clues from blues predictions by casey265314 dd6z2su-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-predictions/clue3.webp",
+    "w": 275,
+    "h": 314,
+    "color": true,
+    "file": "3 clues from blues predictions by casey265314 dd6z2su-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/blues-predictions/map.webp",
+   "w": 2721,
+   "h": 293,
+   "file": "Blue's clues blue's predictions background by jjmunden deviantart.jpeg"
+  }
+ },
+ "blues-sad-day": {
+  "clues": [
+   {
+    "src": "/art/blues-sad-day/clue1.webp",
+    "w": 331,
+    "h": 291,
+    "color": true,
+    "file": "3 clues from blues sad day by casey265314 dd6ue2u-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-sad-day/clue2.webp",
+    "w": 367,
+    "h": 277,
+    "color": true,
+    "file": "3 clues from blues sad day by casey265314 dd6ue2u-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-sad-day/clue3.webp",
+    "w": 355,
+    "h": 278,
+    "color": true,
+    "file": "3 clues from blues sad day by casey265314 dd6ue2u-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/blues-sad-day/map.webp",
+   "w": 4302,
+   "h": 540,
+   "file": "Blue's Clues Blue's Sad Day Background.png"
+  }
+ },
+ "blues-school": {
+  "clues": [
+   {
+    "src": "/art/blues-school/clue1.webp",
+    "w": 298,
+    "h": 284,
+    "color": true,
+    "file": "3 clues from blues school by casey265314 dd6ul82-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-school/clue2.webp",
+    "w": 293,
+    "h": 324,
+    "color": true,
+    "file": "3 clues from blues school by casey265314 dd6ul82-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-school/clue3.webp",
+    "w": 277,
+    "h": 319,
+    "color": true,
+    "file": "3 clues from blues school by casey265314 dd6ul82-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/blues-school/map.webp",
+   "w": 3328,
+   "h": 240,
+   "file": "Blue's clues blue's school background by jjmunden deviantart.png"
+  }
+ },
+ "blues-senses": {
+  "clues": [
+   {
+    "src": "/art/blues-senses/clue1.webp",
+    "w": 336,
+    "h": 316,
+    "color": true,
+    "file": "3 clues from blues senses by casey265314 dd6ucas-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-senses/clue2.webp",
+    "w": 293,
+    "h": 255,
+    "color": true,
+    "file": "3 clues from blues senses by casey265314 dd6ucas-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-senses/clue3.webp",
+    "w": 248,
+    "h": 261,
+    "color": true,
+    "file": "3 clues from blues senses by casey265314 dd6ucas-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/blues-senses/answer.webp",
+   "w": 626,
+   "h": 478,
+   "file": "Blue's Senses 049.jpg"
+  },
+  "map": {
+   "src": "/art/blues-senses/map.webp",
+   "w": 4587,
+   "h": 540,
+   "file": "Blue's Clues Blue's Senses Background.png"
+  }
+ },
+ "blues-story-time": {
+  "clues": [
+   {
+    "src": "/art/blues-story-time/clue1.webp",
+    "w": 372,
+    "h": 217,
+    "color": true,
+    "file": "3 clues from blues story time by casey265314 dd6u94u-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-story-time/clue2.webp",
+    "w": 355,
+    "h": 333,
+    "color": true,
+    "file": "3 clues from blues story time by casey265314 dd6u94u-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-story-time/clue3.webp",
+    "w": 357,
+    "h": 282,
+    "color": true,
+    "file": "3 clues from blues story time by casey265314 dd6u94u-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/blues-story-time/answer.webp",
+   "w": 704,
+   "h": 540,
+   "file": "7047683a672255bac9f293e057051d04.jpg"
+  },
+  "map": {
+   "src": "/art/blues-story-time/map.webp",
+   "w": 5610,
+   "h": 540,
+   "file": "Blue's Clues Blue's Story Time Background.png"
+  }
+ },
+ "blues-surprise-at-two-oclock": {
+  "clues": [
+   {
+    "src": "/art/blues-surprise-at-two-oclock/clue1.webp",
+    "w": 217,
+    "h": 330,
+    "color": true,
+    "file": "3 clues from blues surprise at two oclock by casey265314 dd6udwr-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-surprise-at-two-oclock/clue2.webp",
+    "w": 242,
+    "h": 279,
+    "color": true,
+    "file": "3 clues from blues surprise at two oclock by casey265314 dd6udwr-fullview.jpg"
+   },
+   {
+    "src": "/art/blues-surprise-at-two-oclock/clue3.webp",
+    "w": 342,
+    "h": 242,
+    "color": true,
+    "file": "3 clues from blues surprise at two oclock by casey265314 dd6udwr-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/blues-surprise-at-two-oclock/map.webp",
+   "w": 2890,
+   "h": 276,
+   "file": "Blue's clues blue's surprise at 2 o'clock background by jjmunden deviantart.png"
+  }
+ },
+ "blues-wishes": {
+  "clues": [
+   {
+    "src": "/art/blues-wishes/clue1.webp",
+    "w": 427,
+    "h": 357,
+    "color": true,
+    "file": "3 Clues from Blue's Wishes.jpg"
+   },
+   {
+    "src": "/art/blues-wishes/clue2.webp",
+    "w": 376,
+    "h": 324,
+    "color": true,
+    "file": "3 Clues from Blue's Wishes.jpg"
+   },
+   {
+    "src": "/art/blues-wishes/clue3.webp",
+    "w": 388,
+    "h": 105,
+    "color": true,
+    "file": "3 Clues from Blue's Wishes.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/blues-wishes/answer.webp",
+   "w": 715,
+   "h": 540,
+   "file": "Blue's Wishes 62.png"
+  }
+ },
+ "bluestock": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "body-language": {
+  "clues": [
+   {
+    "src": "/art/body-language/clue1.webp",
+    "w": 292,
+    "h": 264,
+    "color": true,
+    "file": "3 clues from body language by casey265314 dd6z3tn-fullview.jpg"
+   },
+   {
+    "src": "/art/body-language/clue2.webp",
+    "w": 363,
+    "h": 247,
+    "color": true,
+    "file": "3 clues from body language by casey265314 dd6z3tn-fullview.jpg"
+   },
+   {
+    "src": "/art/body-language/clue3.webp",
+    "w": 288,
+    "h": 68,
+    "color": true,
+    "file": "3 clues from body language by casey265314 dd6z3tn-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/body-language/map.webp",
+   "w": 2930,
+   "h": 273,
+   "file": "Blue's clues body language background by jjmunden deviantart.png"
+  }
+ },
+ "bugs": {
+  "clues": [
+   {
+    "src": "/art/bugs/clue1.webp",
+    "w": 377,
+    "h": 173,
+    "color": true,
+    "file": "3 clues from bugs by casey265314 dd6ukf3-fullview.jpg"
+   },
+   {
+    "src": "/art/bugs/clue2.webp",
+    "w": 275,
+    "h": 310,
+    "color": true,
+    "file": "3 clues from bugs by casey265314 dd6ukf3-fullview.jpg"
+   },
+   {
+    "src": "/art/bugs/clue3.webp",
+    "w": 162,
+    "h": 340,
+    "color": true,
+    "file": "3 clues from bugs by casey265314 dd6ukf3-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/bugs/map.webp",
+   "w": 2604,
+   "h": 307,
+   "file": "Blue's clues bugs! background by jjmunden deviantart.png"
+  }
+ },
+ "cafe-blue": {
+  "clues": [
+   {
+    "src": "/art/cafe-blue/clue1.webp",
+    "w": 303,
+    "h": 221,
+    "color": true,
+    "file": "3 clues from caf blue by casey265314 dd6uivy-fullview.jpg"
+   },
+   {
+    "src": "/art/cafe-blue/clue2.webp",
+    "w": 261,
+    "h": 290,
+    "color": true,
+    "file": "3 clues from caf blue by casey265314 dd6uivy-fullview.jpg"
+   },
+   {
+    "src": "/art/cafe-blue/clue3.webp",
+    "w": 284,
+    "h": 203,
+    "color": true,
+    "file": "3 clues from caf blue by casey265314 dd6uivy-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/cafe-blue/answer.webp",
+   "w": 711,
+   "h": 540,
+   "file": "Periwinkle Said Ice Cream sandwich.jpg"
+  },
+  "map": {
+   "src": "/art/cafe-blue/map.webp",
+   "w": 5547,
+   "h": 540,
+   "file": "Blue's Clues Cafe Blue Background.png"
+  }
+ },
+ "can-you-help": {
+  "clues": [
+   {
+    "src": "/art/can-you-help/clue1.webp",
+    "w": 355,
+    "h": 261,
+    "color": true,
+    "file": "3 clues from can you help by casey265314 dd6ulut-fullview.jpg"
+   },
+   {
+    "src": "/art/can-you-help/clue2.webp",
+    "w": 227,
+    "h": 318,
+    "color": true,
+    "file": "3 clues from can you help by casey265314 dd6ulut-fullview.jpg"
+   },
+   {
+    "src": "/art/can-you-help/clue3.webp",
+    "w": 274,
+    "h": 332,
+    "color": true,
+    "file": "3 clues from can you help by casey265314 dd6ulut-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/can-you-help/answer.webp",
+   "w": 709,
+   "h": 540,
+   "file": "Joe and Blue Playing Little Red Riding Hood.png"
+  }
+ },
+ "colors-everywhere": {
+  "clues": [
+   {
+    "src": "/art/colors-everywhere/clue1.webp",
+    "w": 264,
+    "h": 293,
+    "color": true,
+    "file": "3 clues from colors everywhere by casey265314 dd6umc6-fullview.jpg"
+   },
+   {
+    "src": "/art/colors-everywhere/clue2.webp",
+    "w": 288,
+    "h": 296,
+    "color": true,
+    "file": "3 clues from colors everywhere by casey265314 dd6umc6-fullview.jpg"
+   },
+   {
+    "src": "/art/colors-everywhere/clue3.webp",
+    "w": 307,
+    "h": 270,
+    "color": true,
+    "file": "3 clues from colors everywhere by casey265314 dd6umc6-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/colors-everywhere/map.webp",
+   "w": 2403,
+   "h": 332,
+   "file": "Blue's clues colors everywhere! background by jjmunden deviantart.png"
+  }
+ },
+ "contraptions": {
+  "clues": [
+   {
+    "src": "/art/contraptions/clue1.webp",
+    "w": 261,
+    "h": 297,
+    "color": true,
+    "file": "3 clues from contraptions by casey265314 dd6z225-fullview.jpg"
+   },
+   {
+    "src": "/art/contraptions/clue2.webp",
+    "w": 248,
+    "h": 292,
+    "color": true,
+    "file": "3 clues from contraptions by casey265314 dd6z225-fullview.jpg"
+   },
+   {
+    "src": "/art/contraptions/clue3.webp",
+    "w": 366,
+    "h": 316,
+    "color": true,
+    "file": "3 clues from contraptions by casey265314 dd6z225-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/contraptions/map.webp",
+   "w": 2712,
+   "h": 294,
+   "file": "Blue's clues contraptions background by jjmunden deviantart.jpeg"
+  }
+ },
+ "draw-along-with-blue": {
+  "clues": [
+   {
+    "src": "/art/draw-along-with-blue/clue1.webp",
+    "w": 274,
+    "h": 290,
+    "color": true,
+    "file": "3 clues from draw along with blue by casey265314 dd6uglk-fullview.jpg"
+   },
+   {
+    "src": "/art/draw-along-with-blue/clue2.webp",
+    "w": 302,
+    "h": 342,
+    "color": true,
+    "file": "3 clues from draw along with blue by casey265314 dd6uglk-fullview.jpg"
+   },
+   {
+    "src": "/art/draw-along-with-blue/clue3.webp",
+    "w": 234,
+    "h": 329,
+    "color": true,
+    "file": "3 clues from draw along with blue by casey265314 dd6uglk-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/draw-along-with-blue/answer.webp",
+   "w": 640,
+   "h": 480,
+   "file": "Draw Along with Blue 074.png"
+  },
+  "map": {
+   "src": "/art/draw-along-with-blue/map.webp",
+   "w": 2309,
+   "h": 346,
+   "file": "Blue's clues draw along with blue background by jjmunden deviantart.jpeg"
+  }
+ },
+ "dress-up-day": {
+  "clues": [
+   null,
+   {
+    "src": "/art/dress-up-day/clue2.webp",
+    "w": 460,
+    "h": 257,
+    "color": false,
+    "file": "Pond.png"
+   },
+   null
+  ],
+  "map": {
+   "src": "/art/dress-up-day/map.webp",
+   "w": 2636,
+   "h": 303,
+   "file": "Blue's clues dress up day background by jjmunden deviantart.png"
+  }
+ },
+ "environments": {
+  "clues": [
+   {
+    "src": "/art/environments/clue1.webp",
+    "w": 325,
+    "h": 331,
+    "color": true,
+    "file": "3 clues from environments by casey265314 dd6uj4j-fullview.jpg"
+   },
+   {
+    "src": "/art/environments/clue2.webp",
+    "w": 402,
+    "h": 154,
+    "color": true,
+    "file": "3 clues from environments by casey265314 dd6uj4j-fullview.jpg"
+   },
+   {
+    "src": "/art/environments/clue3.webp",
+    "w": 286,
+    "h": 333,
+    "color": true,
+    "file": "3 clues from environments by casey265314 dd6uj4j-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/environments/map.webp",
+   "w": 3476,
+   "h": 230,
+   "file": "Blue's clues environments background by jjmunden deviantart.png"
+  }
+ },
+ "geography": {
+  "clues": [
+   {
+    "src": "/art/geography/clue1.webp",
+    "w": 231,
+    "h": 371,
+    "color": true,
+    "file": "3 clues from geography by casey265314 dd6uhb0-fullview.jpg"
+   },
+   {
+    "src": "/art/geography/clue2.webp",
+    "w": 354,
+    "h": 193,
+    "color": true,
+    "file": "3 clues from geography by casey265314 dd6uhb0-fullview.jpg"
+   },
+   {
+    "src": "/art/geography/clue3.webp",
+    "w": 221,
+    "h": 282,
+    "color": true,
+    "file": "3 clues from geography by casey265314 dd6uhb0-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/geography/map.webp",
+   "w": 3399,
+   "h": 235,
+   "file": "Blue's clues geography background by jjmunden deviantart.jpeg"
+  }
+ },
+ "hide-and-seek": {
+  "clues": [
+   {
+    "src": "/art/hide-and-seek/clue1.webp",
+    "w": 316,
+    "h": 307,
+    "color": true,
+    "file": "3 clues from hide and seek by casey265314 dd6ufb4-fullview.jpg"
+   },
+   {
+    "src": "/art/hide-and-seek/clue2.webp",
+    "w": 356,
+    "h": 258,
+    "color": true,
+    "file": "3 clues from hide and seek by casey265314 dd6ufb4-fullview.jpg"
+   },
+   {
+    "src": "/art/hide-and-seek/clue3.webp",
+    "w": 333,
+    "h": 305,
+    "color": true,
+    "file": "3 clues from hide and seek by casey265314 dd6ufb4-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/hide-and-seek/answer.webp",
+   "w": 320,
+   "h": 180,
+   "file": "Steve is ready to hide in the bedroom.jpg"
+  },
+  "map": {
+   "src": "/art/hide-and-seek/map.webp",
+   "w": 6300,
+   "h": 540,
+   "file": "Blue's Clues Hide and Seek Background.png"
+  }
+ },
+ "i-did-that": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "map": {
+   "src": "/art/i-did-that/map.webp",
+   "w": 3319,
+   "h": 240,
+   "file": "Blue's clues i did that! background by jjmunden deviantart.png"
+  }
+ },
+ "im-so-happy": {
+  "clues": [
+   {
+    "src": "/art/im-so-happy/clue1.webp",
+    "w": 304,
+    "h": 267,
+    "color": true,
+    "file": "3 clues from im so happy by casey265314 dd6z1nr-fullview.jpg"
+   },
+   {
+    "src": "/art/im-so-happy/clue2.webp",
+    "w": 229,
+    "h": 283,
+    "color": true,
+    "file": "3 clues from im so happy by casey265314 dd6z1nr-fullview.jpg"
+   },
+   {
+    "src": "/art/im-so-happy/clue3.webp",
+    "w": 281,
+    "h": 285,
+    "color": true,
+    "file": "3 clues from im so happy by casey265314 dd6z1nr-fullview.jpg"
+   }
+  ]
+ },
+ "imagine-nation": {
+  "clues": [
+   {
+    "src": "/art/imagine-nation/clue1.webp",
+    "w": 294,
+    "h": 283,
+    "color": true,
+    "file": "3 clues from imagine nation by casey265314 dd6ujj9-fullview.jpg"
+   },
+   {
+    "src": "/art/imagine-nation/clue2.webp",
+    "w": 291,
+    "h": 269,
+    "color": true,
+    "file": "3 clues from imagine nation by casey265314 dd6ujj9-fullview.jpg"
+   },
+   {
+    "src": "/art/imagine-nation/clue3.webp",
+    "w": 219,
+    "h": 311,
+    "color": true,
+    "file": "3 clues from imagine nation by casey265314 dd6ujj9-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/imagine-nation/map.webp",
+   "w": 2721,
+   "h": 293,
+   "file": "Blue's clues imagine nation background by jjmunden deviantart.png"
+  }
+ },
+ "inventions": {
+  "clues": [
+   {
+    "src": "/art/inventions/clue1.webp",
+    "w": 278,
+    "h": 284,
+    "color": true,
+    "file": "3 clues from inventions by casey265314 dd6ui5m-fullview.jpg"
+   },
+   {
+    "src": "/art/inventions/clue2.webp",
+    "w": 352,
+    "h": 322,
+    "color": true,
+    "file": "3 clues from inventions by casey265314 dd6ui5m-fullview.jpg"
+   },
+   {
+    "src": "/art/inventions/clue3.webp",
+    "w": 351,
+    "h": 271,
+    "color": true,
+    "file": "3 clues from inventions by casey265314 dd6ui5m-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/inventions/map.webp",
+   "w": 3026,
+   "h": 264,
+   "file": "Blue's clues inventions background by jjmunden deviantart.png"
+  }
+ },
+ "joe-gets-a-clue": {
+  "clues": [
+   null,
+   null,
+   {
+    "src": "/art/joe-gets-a-clue/clue3.webp",
+    "w": 460,
+    "h": 275,
+    "color": false,
+    "file": "Screen Shot 2015-11-03 at 7.04.54 PM.png"
+   }
+  ]
+ },
+ "joes-clues": {
+  "clues": [
+   {
+    "src": "/art/joes-clues/clue1.webp",
+    "w": 310,
+    "h": 411,
+    "color": true,
+    "file": "3 Clues from Joe's Clues.jpg"
+   },
+   {
+    "src": "/art/joes-clues/clue2.webp",
+    "w": 319,
+    "h": 337,
+    "color": true,
+    "file": "3 Clues from Joe's Clues.jpg"
+   },
+   {
+    "src": "/art/joes-clues/clue3.webp",
+    "w": 337,
+    "h": 226,
+    "color": true,
+    "file": "3 Clues from Joe's Clues.jpg"
+   }
+  ]
+ },
+ "joes-first-day": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "map": {
+   "src": "/art/joes-first-day/map.webp",
+   "w": 3284,
+   "h": 243,
+   "file": "Blue's clues joe's first day background by jjmunden deviantart.png"
+  }
+ },
+ "joes-surprise-party": {
+  "clues": [
+   {
+    "src": "/art/joes-surprise-party/clue1.webp",
+    "w": 307,
+    "h": 234,
+    "color": true,
+    "file": "3 clues from joes surprise party by casey265314 dd6z1k1-fullview.jpg"
+   },
+   {
+    "src": "/art/joes-surprise-party/clue2.webp",
+    "w": 292,
+    "h": 336,
+    "color": true,
+    "file": "3 clues from joes surprise party by casey265314 dd6z1k1-fullview.jpg"
+   },
+   {
+    "src": "/art/joes-surprise-party/clue3.webp",
+    "w": 272,
+    "h": 279,
+    "color": true,
+    "file": "3 clues from joes surprise party by casey265314 dd6z1k1-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/joes-surprise-party/map.webp",
+   "w": 4096,
+   "h": 456,
+   "file": "Blue's Clues Joe's Surprise Party Background.png"
+  }
+ },
+ "lets-boogie": {
+  "clues": [
+   {
+    "src": "/art/lets-boogie/clue1.webp",
+    "w": 366,
+    "h": 204,
+    "color": true,
+    "file": "3 Clues from Lets Boogie.jpg"
+   },
+   {
+    "src": "/art/lets-boogie/clue2.webp",
+    "w": 367,
+    "h": 209,
+    "color": true,
+    "file": "3 Clues from Lets Boogie.jpg"
+   },
+   {
+    "src": "/art/lets-boogie/clue3.webp",
+    "w": 341,
+    "h": 296,
+    "color": true,
+    "file": "3 Clues from Lets Boogie.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/lets-boogie/answer.webp",
+   "w": 359,
+   "h": 540,
+   "file": "Let's Boogie Correct Answer.png"
+  },
+  "map": {
+   "src": "/art/lets-boogie/map.webp",
+   "w": 2747,
+   "h": 291,
+   "file": "Blue's clues let's boogie background by jjmunden deviantart.png"
+  }
+ },
+ "lets-plant": {
+  "clues": [
+   {
+    "src": "/art/lets-plant/clue1.webp",
+    "w": 363,
+    "h": 312,
+    "color": true,
+    "file": "3 clues from lets plant by casey265314 dd6ul0m-fullview.jpg"
+   },
+   {
+    "src": "/art/lets-plant/clue2.webp",
+    "w": 362,
+    "h": 311,
+    "color": true,
+    "file": "3 clues from lets plant by casey265314 dd6ul0m-fullview.jpg"
+   },
+   {
+    "src": "/art/lets-plant/clue3.webp",
+    "w": 345,
+    "h": 329,
+    "color": true,
+    "file": "3 clues from lets plant by casey265314 dd6ul0m-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/lets-plant/map.webp",
+   "w": 3060,
+   "h": 261,
+   "file": "Blue's clues let's plant background by jjmunden deviantart.png"
+  }
+ },
+ "lets-write": {
+  "clues": [
+   {
+    "src": "/art/lets-write/clue1.webp",
+    "w": 158,
+    "h": 272,
+    "color": true,
+    "file": "3 clues from lets write by casey265314 dd6z35g-fullview.jpg"
+   },
+   {
+    "src": "/art/lets-write/clue2.webp",
+    "w": 279,
+    "h": 271,
+    "color": true,
+    "file": "3 clues from lets write by casey265314 dd6z35g-fullview.jpg"
+   },
+   {
+    "src": "/art/lets-write/clue3.webp",
+    "w": 236,
+    "h": 271,
+    "color": true,
+    "file": "3 clues from lets write by casey265314 dd6z35g-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/lets-write/map.webp",
+   "w": 2795,
+   "h": 286,
+   "file": "Blue's clues let's write background by jjmunden deviantart.png"
+  }
+ },
+ "look-carefully": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "map": {
+   "src": "/art/look-carefully/map.webp",
+   "w": 2629,
+   "h": 304,
+   "file": "Blue's clues look carefully... background by jjmunden deviantart.png"
+  }
+ },
+ "love-day": {
+  "clues": [
+   {
+    "src": "/art/love-day/clue1.webp",
+    "w": 144,
+    "h": 338,
+    "color": true,
+    "file": "3 clues from love day by casey265314 dd6z4pn-fullview.jpg"
+   },
+   {
+    "src": "/art/love-day/clue2.webp",
+    "w": 307,
+    "h": 292,
+    "color": true,
+    "file": "3 clues from love day by casey265314 dd6z4pn-fullview.jpg"
+   },
+   {
+    "src": "/art/love-day/clue3.webp",
+    "w": 272,
+    "h": 249,
+    "color": true,
+    "file": "3 clues from love day by casey265314 dd6z4pn-fullview.jpg"
+   }
+  ],
+  "notebook": {
+   "src": "/art/love-day/notebook.webp",
+   "w": 240,
+   "h": 320,
+   "file": "Joes heart shaped notebook by casey265314 dddwsxd-pre.png"
+  },
+  "map": {
+   "src": "/art/love-day/map.webp",
+   "w": 2284,
+   "h": 350,
+   "file": "Blue's clues love day background by jjmunden deviantart.png"
+  }
+ },
+ "magenta-comes-over": {
+  "clues": [
+   {
+    "src": "/art/magenta-comes-over/clue1.webp",
+    "w": 343,
+    "h": 348,
+    "color": true,
+    "file": "3 clues from magenta comes over by casey265314 dd6uba1-fullview.jpg"
+   },
+   {
+    "src": "/art/magenta-comes-over/clue2.webp",
+    "w": 284,
+    "h": 277,
+    "color": true,
+    "file": "3 clues from magenta comes over by casey265314 dd6uba1-fullview.jpg"
+   },
+   {
+    "src": "/art/magenta-comes-over/clue3.webp",
+    "w": 374,
+    "h": 268,
+    "color": true,
+    "file": "3 clues from magenta comes over by casey265314 dd6uba1-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/magenta-comes-over/answer.webp",
+   "w": 707,
+   "h": 540,
+   "file": "Children Said Taking a picture and say \"Smile!\".jpg"
+  },
+  "map": {
+   "src": "/art/magenta-comes-over/map.webp",
+   "w": 5214,
+   "h": 540,
+   "file": "Magenta Comes Over Background.png"
+  }
+ },
+ "magenta-gets-glasses": {
+  "clues": [
+   {
+    "src": "/art/magenta-gets-glasses/clue1.webp",
+    "w": 308,
+    "h": 327,
+    "color": true,
+    "file": "3 clues from magenta gets glasses by casey265314 dd6uj9l-fullview.jpg"
+   },
+   {
+    "src": "/art/magenta-gets-glasses/clue2.webp",
+    "w": 305,
+    "h": 301,
+    "color": true,
+    "file": "3 clues from magenta gets glasses by casey265314 dd6uj9l-fullview.jpg"
+   },
+   {
+    "src": "/art/magenta-gets-glasses/clue3.webp",
+    "w": 336,
+    "h": 302,
+    "color": true,
+    "file": "3 clues from magenta gets glasses by casey265314 dd6uj9l-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/magenta-gets-glasses/map.webp",
+   "w": 3504,
+   "h": 540,
+   "file": "Blue's Clues Magenta Gets Glasses Background.png"
+  }
+ },
+ "magentas-messages": {
+  "clues": [
+   {
+    "src": "/art/magentas-messages/clue1.webp",
+    "w": 326,
+    "h": 372,
+    "color": false,
+    "file": "Magenta's Messages 060.png"
+   },
+   {
+    "src": "/art/magentas-messages/clue2.webp",
+    "w": 298,
+    "h": 251,
+    "color": false,
+    "file": "Magenta's Messages 060.png"
+   },
+   {
+    "src": "/art/magentas-messages/clue3.webp",
+    "w": 358,
+    "h": 394,
+    "color": false,
+    "file": "Magenta's Messages 060.png"
+   }
+  ],
+  "answer": {
+   "src": "/art/magentas-messages/answer.webp",
+   "w": 720,
+   "h": 540,
+   "file": "Magenta's Messages 060.png"
+  }
+ },
+ "mailboxs-birthday": {
+  "clues": [
+   {
+    "src": "/art/mailboxs-birthday/clue1.webp",
+    "w": 363,
+    "h": 290,
+    "color": true,
+    "file": "3 clues from mailboxs birthday by casey265314 dd6u8x3-fullview.jpg"
+   },
+   {
+    "src": "/art/mailboxs-birthday/clue2.webp",
+    "w": 312,
+    "h": 235,
+    "color": true,
+    "file": "3 clues from mailboxs birthday by casey265314 dd6u8x3-fullview.jpg"
+   },
+   {
+    "src": "/art/mailboxs-birthday/clue3.webp",
+    "w": 282,
+    "h": 344,
+    "color": true,
+    "file": "3 clues from mailboxs birthday by casey265314 dd6u8x3-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/mailboxs-birthday/answer.webp",
+   "w": 720,
+   "h": 530,
+   "file": "Steve Said Yes that answer musical chairs .jpg"
+  },
+  "map": {
+   "src": "/art/mailboxs-birthday/map.webp",
+   "w": 4096,
+   "h": 483,
+   "file": "Blue's Clues Mailbox's Birthday Background.png"
+  }
+ },
+ "making-changes": {
+  "clues": [
+   {
+    "src": "/art/making-changes/clue1.webp",
+    "w": 199,
+    "h": 162,
+    "color": false,
+    "file": "5F2A279E-9827-480A-9FCE-7F0E33507757.jpeg"
+   },
+   {
+    "src": "/art/making-changes/clue2.webp",
+    "w": 231,
+    "h": 460,
+    "color": false,
+    "file": "Powder.png"
+   },
+   null
+  ],
+  "map": {
+   "src": "/art/making-changes/map.webp",
+   "w": 2720,
+   "h": 294,
+   "file": "Blue's clues making changes background by jjmunden deviantart.jpeg"
+  }
+ },
+ "math": {
+  "clues": [
+   {
+    "src": "/art/math/clue1.webp",
+    "w": 332,
+    "h": 231,
+    "color": true,
+    "file": "3 clues from math by casey265314 dd6ud6i-fullview.jpg"
+   },
+   {
+    "src": "/art/math/clue2.webp",
+    "w": 252,
+    "h": 311,
+    "color": true,
+    "file": "3 clues from math by casey265314 dd6ud6i-fullview.jpg"
+   },
+   {
+    "src": "/art/math/clue3.webp",
+    "w": 307,
+    "h": 288,
+    "color": true,
+    "file": "3 clues from math by casey265314 dd6ud6i-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/math/answer.webp",
+   "w": 707,
+   "h": 540,
+   "file": "Children Said Lemonade..jpg"
+  },
+  "map": {
+   "src": "/art/math/map.webp",
+   "w": 2309,
+   "h": 346,
+   "file": "Blue's clues math! background by jjmunden deviantart.jpeg"
+  }
+ },
+ "mechanics": {
+  "clues": [
+   {
+    "src": "/art/mechanics/clue1.webp",
+    "w": 319,
+    "h": 250,
+    "color": true,
+    "file": "3 clues from mechanics by casey265314 dd6ueo6-fullview.jpg"
+   },
+   {
+    "src": "/art/mechanics/clue2.webp",
+    "w": 360,
+    "h": 319,
+    "color": true,
+    "file": "3 clues from mechanics by casey265314 dd6ueo6-fullview.jpg"
+   },
+   {
+    "src": "/art/mechanics/clue3.webp",
+    "w": 345,
+    "h": 225,
+    "color": true,
+    "file": "3 clues from mechanics by casey265314 dd6ueo6-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/mechanics/answer.webp",
+   "w": 697,
+   "h": 540,
+   "file": "Steve Said A kite.jpg"
+  }
+ },
+ "meet-polka-dots": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "notebook": {
+   "src": "/art/meet-polka-dots/notebook.webp",
+   "w": 240,
+   "h": 320,
+   "file": "014392C8-A30A-4099-8528-22A81184C654.png"
+  },
+  "map": {
+   "src": "/art/meet-polka-dots/map.webp",
+   "w": 2887,
+   "h": 277,
+   "file": "Blue's clues meet polka dots! background by jjmunden deviantart.png"
+  }
+ },
+ "morning-music": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "mr-salt-and-mrs-pepper-day": {
+  "clues": [
+   {
+    "src": "/art/mr-salt-and-mrs-pepper-day/clue1.webp",
+    "w": 395,
+    "h": 251,
+    "color": true,
+    "file": "3 clues from mr salt and mrs pepper day by casey265314 dd6uk7l-fullview.jpg"
+   },
+   {
+    "src": "/art/mr-salt-and-mrs-pepper-day/clue2.webp",
+    "w": 404,
+    "h": 218,
+    "color": true,
+    "file": "3 clues from mr salt and mrs pepper day by casey265314 dd6uk7l-fullview.jpg"
+   },
+   {
+    "src": "/art/mr-salt-and-mrs-pepper-day/clue3.webp",
+    "w": 301,
+    "h": 255,
+    "color": true,
+    "file": "3 clues from mr salt and mrs pepper day by casey265314 dd6uk7l-fullview.jpg"
+   }
+  ]
+ },
+ "nature": {
+  "clues": [
+   {
+    "src": "/art/nature/clue1.webp",
+    "w": 349,
+    "h": 330,
+    "color": true,
+    "file": "3 clues from nature by casey265314 dd6uh84-fullview.jpg"
+   },
+   {
+    "src": "/art/nature/clue2.webp",
+    "w": 315,
+    "h": 120,
+    "color": true,
+    "file": "3 clues from nature by casey265314 dd6uh84-fullview.jpg"
+   },
+   {
+    "src": "/art/nature/clue3.webp",
+    "w": 376,
+    "h": 323,
+    "color": true,
+    "file": "3 clues from nature by casey265314 dd6uh84-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/nature/map.webp",
+   "w": 2649,
+   "h": 301,
+   "file": "Blue's clues nature background by jjmunden deviantart.jpeg"
+  }
+ },
+ "numbers-everywhere": {
+  "clues": [
+   {
+    "src": "/art/numbers-everywhere/clue1.webp",
+    "w": 240,
+    "h": 286,
+    "color": true,
+    "file": "3 clues from numbers everywhere by casey265314 dd6z2ol-fullview.jpg"
+   },
+   {
+    "src": "/art/numbers-everywhere/clue2.webp",
+    "w": 168,
+    "h": 302,
+    "color": true,
+    "file": "3 clues from numbers everywhere by casey265314 dd6z2ol-fullview.jpg"
+   },
+   {
+    "src": "/art/numbers-everywhere/clue3.webp",
+    "w": 230,
+    "h": 295,
+    "color": true,
+    "file": "3 clues from numbers everywhere by casey265314 dd6z2ol-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/numbers-everywhere/map.webp",
+   "w": 3016,
+   "h": 265,
+   "file": "Blue's clues numbers everywhere! background by jjmunden deviantart.png"
+  }
+ },
+ "nurture": {
+  "clues": [
+   {
+    "src": "/art/nurture/clue1.webp",
+    "w": 296,
+    "h": 157,
+    "color": true,
+    "file": "3 clues from nurture by casey265314 dd6uecj-fullview.jpg"
+   },
+   {
+    "src": "/art/nurture/clue2.webp",
+    "w": 338,
+    "h": 347,
+    "color": true,
+    "file": "3 clues from nurture by casey265314 dd6uecj-fullview.jpg"
+   },
+   {
+    "src": "/art/nurture/clue3.webp",
+    "w": 324,
+    "h": 193,
+    "color": true,
+    "file": "3 clues from nurture by casey265314 dd6uecj-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/nurture/answer.webp",
+   "w": 707,
+   "h": 540,
+   "file": "Steve said to feeding her with Turquoise.jpg"
+  },
+  "map": {
+   "src": "/art/nurture/map.webp",
+   "w": 5760,
+   "h": 540,
+   "file": "Blue's Clues Nurture Background.png"
+  }
+ },
+ "occupations": {
+  "clues": [
+   {
+    "src": "/art/occupations/clue1.webp",
+    "w": 321,
+    "h": 327,
+    "color": true,
+    "file": "3 Clues from Occupations.jpg"
+   },
+   {
+    "src": "/art/occupations/clue2.webp",
+    "w": 308,
+    "h": 337,
+    "color": true,
+    "file": "3 Clues from Occupations.jpg"
+   },
+   {
+    "src": "/art/occupations/clue3.webp",
+    "w": 241,
+    "h": 380,
+    "color": true,
+    "file": "3 Clues from Occupations.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/occupations/map.webp",
+   "w": 3412,
+   "h": 234,
+   "file": "Blue's clues occupations background by jjmunden deviantart.jpeg"
+  }
+ },
+ "our-neighborhood-festival": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "patience": {
+  "clues": [
+   {
+    "src": "/art/patience/clue1.webp",
+    "w": 223,
+    "h": 243,
+    "color": true,
+    "file": "3 Clues From Patience.jpeg"
+   },
+   {
+    "src": "/art/patience/clue2.webp",
+    "w": 268,
+    "h": 186,
+    "color": true,
+    "file": "3 Clues From Patience.jpeg"
+   },
+   {
+    "src": "/art/patience/clue3.webp",
+    "w": 187,
+    "h": 255,
+    "color": true,
+    "file": "3 Clues From Patience.jpeg"
+   }
+  ],
+  "map": {
+   "src": "/art/patience/map.webp",
+   "w": 2403,
+   "h": 332,
+   "file": "Blue's clues patience background by jjmunden deviantart.png"
+  }
+ },
+ "periwinkle-misses-his-friend": {
+  "clues": [
+   {
+    "src": "/art/periwinkle-misses-his-friend/clue1.webp",
+    "w": 248,
+    "h": 272,
+    "color": true,
+    "file": "3 clues from periwinkle misses his friend by casey265314 dd6uhp0-fullview.jpg"
+   },
+   {
+    "src": "/art/periwinkle-misses-his-friend/clue2.webp",
+    "w": 204,
+    "h": 331,
+    "color": true,
+    "file": "3 clues from periwinkle misses his friend by casey265314 dd6uhp0-fullview.jpg"
+   },
+   {
+    "src": "/art/periwinkle-misses-his-friend/clue3.webp",
+    "w": 294,
+    "h": 179,
+    "color": true,
+    "file": "3 clues from periwinkle misses his friend by casey265314 dd6uhp0-fullview.jpg"
+   }
+  ]
+ },
+ "playdates": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "map": {
+   "src": "/art/playdates/map.webp",
+   "w": 1885,
+   "h": 424,
+   "file": "Blue's clues playdates background by jjmunden deviantart.png"
+  }
+ },
+ "playing-store": {
+  "clues": [
+   {
+    "src": "/art/playing-store/clue1.webp",
+    "w": 187,
+    "h": 317,
+    "color": true,
+    "file": "3 clues from playing store by casey265314 dd6vve5-fullview.jpg"
+   },
+   {
+    "src": "/art/playing-store/clue2.webp",
+    "w": 160,
+    "h": 306,
+    "color": true,
+    "file": "3 clues from playing store by casey265314 dd6vve5-fullview.jpg"
+   },
+   {
+    "src": "/art/playing-store/clue3.webp",
+    "w": 326,
+    "h": 256,
+    "color": true,
+    "file": "3 clues from playing store by casey265314 dd6vve5-fullview.jpg"
+   }
+  ]
+ },
+ "pool-party": {
+  "clues": [
+   {
+    "src": "/art/pool-party/clue1.webp",
+    "w": 214,
+    "h": 321,
+    "color": true,
+    "file": "3 clues from pool party by casey265314 dd6ugxf-fullview.jpg"
+   },
+   {
+    "src": "/art/pool-party/clue2.webp",
+    "w": 334,
+    "h": 299,
+    "color": true,
+    "file": "3 clues from pool party by casey265314 dd6ugxf-fullview.jpg"
+   },
+   {
+    "src": "/art/pool-party/clue3.webp",
+    "w": 223,
+    "h": 200,
+    "color": true,
+    "file": "3 clues from pool party by casey265314 dd6ugxf-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/pool-party/answer.webp",
+   "w": 540,
+   "h": 540,
+   "file": "Purplish Pinkish Color.png"
+  }
+ },
+ "prehistoric-blue": {
+  "clues": [
+   {
+    "src": "/art/prehistoric-blue/clue1.webp",
+    "w": 319,
+    "h": 173,
+    "color": true,
+    "file": "3 clues from prehistoric blue by casey265314 dd6uicp-fullview.jpg"
+   },
+   {
+    "src": "/art/prehistoric-blue/clue2.webp",
+    "w": 370,
+    "h": 246,
+    "color": true,
+    "file": "3 clues from prehistoric blue by casey265314 dd6uicp-fullview.jpg"
+   },
+   {
+    "src": "/art/prehistoric-blue/clue3.webp",
+    "w": 226,
+    "h": 282,
+    "color": true,
+    "file": "3 clues from prehistoric blue by casey265314 dd6uicp-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/prehistoric-blue/map.webp",
+   "w": 2568,
+   "h": 311,
+   "file": "Blue's clues prehistoric blue background by jjmunden deviantart.jpeg"
+  }
+ },
+ "pretend-time": {
+  "clues": [
+   {
+    "src": "/art/pretend-time/clue1.webp",
+    "w": 317,
+    "h": 230,
+    "color": true,
+    "file": "3 clues from pretend time by casey265314 dd6ua2h-fullview.jpg"
+   },
+   {
+    "src": "/art/pretend-time/clue2.webp",
+    "w": 351,
+    "h": 301,
+    "color": true,
+    "file": "3 clues from pretend time by casey265314 dd6ua2h-fullview.jpg"
+   },
+   {
+    "src": "/art/pretend-time/clue3.webp",
+    "w": 273,
+    "h": 322,
+    "color": true,
+    "file": "3 clues from pretend time by casey265314 dd6ua2h-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/pretend-time/answer.webp",
+   "w": 720,
+   "h": 525,
+   "file": "Astronaut.jpg"
+  },
+  "map": {
+   "src": "/art/pretend-time/map.webp",
+   "w": 4500,
+   "h": 540,
+   "file": "Blue's Clues Pretend Time Background.png"
+  }
+ },
+ "puppets": {
+  "clues": [
+   {
+    "src": "/art/puppets/clue1.webp",
+    "w": 211,
+    "h": 303,
+    "color": true,
+    "file": "3 clues from puppets by casey265314 dd6ukun-fullview.jpg"
+   },
+   {
+    "src": "/art/puppets/clue2.webp",
+    "w": 179,
+    "h": 345,
+    "color": true,
+    "file": "3 clues from puppets by casey265314 dd6ukun-fullview.jpg"
+   },
+   {
+    "src": "/art/puppets/clue3.webp",
+    "w": 384,
+    "h": 384,
+    "color": true,
+    "file": "3 clues from puppets by casey265314 dd6ukun-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/puppets/map.webp",
+   "w": 2692,
+   "h": 297,
+   "file": "Blue's clues puppets background by jjmunden deviantart.png"
+  }
+ },
+ "rhyme-time": {
+  "clues": [
+   {
+    "src": "/art/rhyme-time/clue1.webp",
+    "w": 221,
+    "h": 305,
+    "color": true,
+    "file": "3 Clues from Rhyme Time.jpg"
+   },
+   {
+    "src": "/art/rhyme-time/clue2.webp",
+    "w": 198,
+    "h": 315,
+    "color": true,
+    "file": "3 Clues from Rhyme Time.jpg"
+   },
+   {
+    "src": "/art/rhyme-time/clue3.webp",
+    "w": 362,
+    "h": 276,
+    "color": true,
+    "file": "3 Clues from Rhyme Time.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/rhyme-time/map.webp",
+   "w": 3105,
+   "h": 257,
+   "file": "Blue's clues rhyme time background by jjmunden deviantart.png"
+  }
+ },
+ "room-away-great-playdate": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "room-beyond-your-wildest-dreams": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "room-blues-farm-playdate": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "room-freds-birthday": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "room-holiday-wishes": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "room-hug-day": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "room-knights-of-the-snack-table": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "room-little-blue-riding-hood": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "room-masterpiece-museum": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "room-mathstronauts": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "room-meet-blues-baby-brother": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "notebook": {
+   "src": "/art/room-meet-blues-baby-brother/notebook.webp",
+   "w": 264,
+   "h": 320,
+   "file": "155442451 blues-clues-notebooks-in-blues-clues.jpg"
+  }
+ },
+ "room-music-stars": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "room-shape-detectives": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "room-snacktime-playdate": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "room-sprinkles-sleepover": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "room-the-power-of-the-alphabet": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "room-world-travelers": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "shape-searchers": {
+  "clues": [
+   {
+    "src": "/art/shape-searchers/clue1.webp",
+    "w": 250,
+    "h": 342,
+    "color": true,
+    "file": "3 clues from shape searchers by casey265314 dd6z1uu-fullview.jpg"
+   },
+   {
+    "src": "/art/shape-searchers/clue2.webp",
+    "w": 295,
+    "h": 336,
+    "color": true,
+    "file": "3 clues from shape searchers by casey265314 dd6z1uu-fullview.jpg"
+   },
+   {
+    "src": "/art/shape-searchers/clue3.webp",
+    "w": 297,
+    "h": 322,
+    "color": true,
+    "file": "3 clues from shape searchers by casey265314 dd6z1uu-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/shape-searchers/answer.webp",
+   "w": 720,
+   "h": 297,
+   "file": "Inside Grocery Store Shape Searchers 2.png"
+  },
+  "map": {
+   "src": "/art/shape-searchers/map.webp",
+   "w": 2936,
+   "h": 272,
+   "file": "Blue's clues shape searchers background by jjmunden deviantart.jpeg"
+  }
+ },
+ "shy": {
+  "clues": [
+   {
+    "src": "/art/shy/clue1.webp",
+    "w": 262,
+    "h": 336,
+    "color": true,
+    "file": "3 Clues from Shy.jpg"
+   },
+   {
+    "src": "/art/shy/clue2.webp",
+    "w": 280,
+    "h": 310,
+    "color": true,
+    "file": "3 Clues from Shy.jpg"
+   },
+   {
+    "src": "/art/shy/clue3.webp",
+    "w": 316,
+    "h": 228,
+    "color": true,
+    "file": "3 Clues from Shy.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/shy/answer.webp",
+   "w": 633,
+   "h": 476,
+   "file": "Shy 035.jpg"
+  },
+  "map": {
+   "src": "/art/shy/map.webp",
+   "w": 2738,
+   "h": 292,
+   "file": "Blue's clues shy background by jjmunden deviantart.png"
+  }
+ },
+ "signs": {
+  "clues": [
+   {
+    "src": "/art/signs/clue1.webp",
+    "w": 262,
+    "h": 239,
+    "color": true,
+    "file": "3 Clues From Signs.jpg"
+   },
+   {
+    "src": "/art/signs/clue2.webp",
+    "w": 233,
+    "h": 247,
+    "color": true,
+    "file": "3 Clues From Signs.jpg"
+   },
+   {
+    "src": "/art/signs/clue3.webp",
+    "w": 319,
+    "h": 208,
+    "color": true,
+    "file": "3 Clues From Signs.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/signs/answer.webp",
+   "w": 694,
+   "h": 540,
+   "file": "Kids said The Picnic Table.jpg"
+  },
+  "map": {
+   "src": "/art/signs/map.webp",
+   "w": 6450,
+   "h": 540,
+   "file": "Blue's Clues Signs Background.png"
+  }
+ },
+ "skidoo-adventure": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "map": {
+   "src": "/art/skidoo-adventure/map.webp",
+   "w": 2050,
+   "h": 390,
+   "file": "Blue's clues skidoo adventure background by jjmunden deviantart.jpeg"
+  }
+ },
+ "snack-time": {
+  "clues": [
+   {
+    "src": "/art/snack-time/clue1.webp",
+    "w": 348,
+    "h": 406,
+    "color": true,
+    "file": "3 clues from snack time by casey265314 dd6u8cd-pre.jpg"
+   },
+   {
+    "src": "/art/snack-time/clue2.webp",
+    "w": 460,
+    "h": 281,
+    "color": true,
+    "file": "3 clues from snack time by casey265314 dd6u8cd-pre.jpg"
+   },
+   {
+    "src": "/art/snack-time/clue3.webp",
+    "w": 460,
+    "h": 345,
+    "color": true,
+    "file": "3 clues from snack time by casey265314 dd6u8cd-pre.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/snack-time/answer.webp",
+   "w": 705,
+   "h": 540,
+   "file": "Steve and Kids Said Milk.jpg"
+  },
+  "map": {
+   "src": "/art/snack-time/map.webp",
+   "w": 5784,
+   "h": 540,
+   "file": "Snack Time Background.png"
+  }
+ },
+ "soccer-practice": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "something-to-do-blue": {
+  "clues": [
+   {
+    "src": "/art/something-to-do-blue/clue1.webp",
+    "w": 244,
+    "h": 197,
+    "color": true,
+    "file": "3 clues from something to do blue by casey265314 dd6ulbu-400t.jpg"
+   },
+   {
+    "src": "/art/something-to-do-blue/clue2.webp",
+    "w": 203,
+    "h": 182,
+    "color": true,
+    "file": "3 clues from something to do blue by casey265314 dd6ulbu-400t.jpg"
+   },
+   {
+    "src": "/art/something-to-do-blue/clue3.webp",
+    "w": 199,
+    "h": 184,
+    "color": true,
+    "file": "3 clues from something to do blue by casey265314 dd6ulbu-400t.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/something-to-do-blue/map.webp",
+   "w": 2176,
+   "h": 367,
+   "file": "Blue's clues something to do blue background by jjmunden deviantart.png"
+  }
+ },
+ "steve-gets-the-sniffles": {
+  "clues": [
+   {
+    "src": "/art/steve-gets-the-sniffles/clue1.webp",
+    "w": 158,
+    "h": 344,
+    "color": true,
+    "file": "3 clues from steve gets the sniffles by casey265314 dd6ubqm-fullview.jpg"
+   },
+   {
+    "src": "/art/steve-gets-the-sniffles/clue2.webp",
+    "w": 257,
+    "h": 204,
+    "color": true,
+    "file": "3 clues from steve gets the sniffles by casey265314 dd6ubqm-fullview.jpg"
+   },
+   {
+    "src": "/art/steve-gets-the-sniffles/clue3.webp",
+    "w": 284,
+    "h": 341,
+    "color": true,
+    "file": "3 clues from steve gets the sniffles by casey265314 dd6ubqm-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/steve-gets-the-sniffles/answer.webp",
+   "w": 708,
+   "h": 540,
+   "file": "Steve Said Vegetable Soup.jpg"
+  },
+  "map": {
+   "src": "/art/steve-gets-the-sniffles/map.webp",
+   "w": 5838,
+   "h": 540,
+   "file": "Blue's Clues Steve Gets the Sniffles Background.png"
+  }
+ },
+ "steve-goes-to-college": {
+  "clues": [
+   {
+    "src": "/art/steve-goes-to-college/clue1.webp",
+    "w": 365,
+    "h": 396,
+    "color": false,
+    "file": "Numbers.PNG"
+   },
+   {
+    "src": "/art/steve-goes-to-college/clue2.webp",
+    "w": 395,
+    "h": 336,
+    "color": false,
+    "file": "Buttons.PNG"
+   },
+   {
+    "src": "/art/steve-goes-to-college/clue3.webp",
+    "w": 298,
+    "h": 250,
+    "color": false,
+    "file": "Ringing Sound.PNG"
+   }
+  ]
+ },
+ "stormy-weather": {
+  "clues": [
+   {
+    "src": "/art/stormy-weather/clue1.webp",
+    "w": 327,
+    "h": 220,
+    "color": true,
+    "file": "3 clues from stormy weather by casey265314 dd6uj6y-fullview.jpg"
+   },
+   {
+    "src": "/art/stormy-weather/clue2.webp",
+    "w": 173,
+    "h": 268,
+    "color": true,
+    "file": "3 clues from stormy weather by casey265314 dd6uj6y-fullview.jpg"
+   },
+   {
+    "src": "/art/stormy-weather/clue3.webp",
+    "w": 399,
+    "h": 264,
+    "color": true,
+    "file": "3 clues from stormy weather by casey265314 dd6uj6y-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/stormy-weather/map.webp",
+   "w": 2918,
+   "h": 274,
+   "file": "Blue's clues stormy weather background by jjmunden deviantart.png"
+  }
+ },
+ "story-wall": {
+  "clues": [
+   {
+    "src": "/art/story-wall/clue1.webp",
+    "w": 304,
+    "h": 383,
+    "color": true,
+    "file": "3 Clues from Story Wall.jpg"
+   },
+   {
+    "src": "/art/story-wall/clue2.webp",
+    "w": 416,
+    "h": 158,
+    "color": true,
+    "file": "3 Clues from Story Wall.jpg"
+   },
+   {
+    "src": "/art/story-wall/clue3.webp",
+    "w": 371,
+    "h": 320,
+    "color": true,
+    "file": "3 Clues from Story Wall.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/story-wall/map.webp",
+   "w": 2585,
+   "h": 309,
+   "file": "Blue's clues story wall background by jjmunden deviantart.png"
+  }
+ },
+ "superfriends": {
+  "clues": [
+   {
+    "src": "/art/superfriends/clue1.webp",
+    "w": 345,
+    "h": 244,
+    "color": true,
+    "file": "3 clues from superfriends by casey265314 dd6uk0g-fullview.jpg"
+   },
+   {
+    "src": "/art/superfriends/clue2.webp",
+    "w": 382,
+    "h": 180,
+    "color": true,
+    "file": "3 clues from superfriends by casey265314 dd6uk0g-fullview.jpg"
+   },
+   {
+    "src": "/art/superfriends/clue3.webp",
+    "w": 367,
+    "h": 280,
+    "color": true,
+    "file": "3 clues from superfriends by casey265314 dd6uk0g-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/superfriends/map.webp",
+   "w": 3296,
+   "h": 242,
+   "file": "Blue's clues superfriends background by jjmunden deviantart.png"
+  }
+ },
+ "thankful": {
+  "clues": [
+   {
+    "src": "/art/thankful/clue1.webp",
+    "w": 294,
+    "h": 305,
+    "color": true,
+    "file": "3 clues from thankful by casey265314 dd6ugs0-fullview.jpg"
+   },
+   {
+    "src": "/art/thankful/clue2.webp",
+    "w": 354,
+    "h": 233,
+    "color": true,
+    "file": "3 clues from thankful by casey265314 dd6ugs0-fullview.jpg"
+   },
+   {
+    "src": "/art/thankful/clue3.webp",
+    "w": 324,
+    "h": 280,
+    "color": true,
+    "file": "3 clues from thankful by casey265314 dd6ugs0-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/thankful/map.webp",
+   "w": 2890,
+   "h": 276,
+   "file": "Blue's clues thankful background by jjmunden deviantart.jpeg"
+  }
+ },
+ "the-alphabet-train": {
+  "clues": [
+   {
+    "src": "/art/the-alphabet-train/clue1.webp",
+    "w": 296,
+    "h": 320,
+    "color": true,
+    "file": "3 clues from the alphabet train by casey265314 dd6z2mn-fullview.jpg"
+   },
+   {
+    "src": "/art/the-alphabet-train/clue2.webp",
+    "w": 325,
+    "h": 317,
+    "color": true,
+    "file": "3 clues from the alphabet train by casey265314 dd6z2mn-fullview.jpg"
+   },
+   {
+    "src": "/art/the-alphabet-train/clue3.webp",
+    "w": 272,
+    "h": 298,
+    "color": true,
+    "file": "3 clues from the alphabet train by casey265314 dd6z2mn-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/the-alphabet-train/map.webp",
+   "w": 2489,
+   "h": 321,
+   "file": "Blue's clues the alphabet train background by jjmunden deviantart.png"
+  }
+ },
+ "the-anything-box": {
+  "clues": [
+   {
+    "src": "/art/the-anything-box/clue1.webp",
+    "w": 301,
+    "h": 241,
+    "color": true,
+    "file": "3 clues from the anything box by casey265314 dd6ujxn-fullview.jpg"
+   },
+   {
+    "src": "/art/the-anything-box/clue2.webp",
+    "w": 382,
+    "h": 149,
+    "color": true,
+    "file": "3 clues from the anything box by casey265314 dd6ujxn-fullview.jpg"
+   },
+   {
+    "src": "/art/the-anything-box/clue3.webp",
+    "w": 323,
+    "h": 237,
+    "color": true,
+    "file": "3 clues from the anything box by casey265314 dd6ujxn-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/the-anything-box/answer.webp",
+   "w": 653,
+   "h": 488,
+   "file": "The Anything Box 084.png"
+  },
+  "map": {
+   "src": "/art/the-anything-box/map.webp",
+   "w": 2396,
+   "h": 333,
+   "file": "Blue's clues the anything box background by jjmunden deviantart.png"
+  }
+ },
+ "the-babys-here": {
+  "clues": [
+   {
+    "src": "/art/the-babys-here/clue1.webp",
+    "w": 284,
+    "h": 343,
+    "color": true,
+    "file": "3 Clues from The Baby's Here!.jpg"
+   },
+   {
+    "src": "/art/the-babys-here/clue2.webp",
+    "w": 329,
+    "h": 383,
+    "color": true,
+    "file": "3 Clues from The Baby's Here!.jpg"
+   },
+   {
+    "src": "/art/the-babys-here/clue3.webp",
+    "w": 362,
+    "h": 315,
+    "color": true,
+    "file": "3 Clues from The Baby's Here!.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/the-babys-here/map.webp",
+   "w": 2503,
+   "h": 319,
+   "file": "Blue's clues the baby's here! background by jjmunden deviantart.png"
+  }
+ },
+ "the-big-book-about-us": {
+  "clues": [
+   {
+    "src": "/art/the-big-book-about-us/clue1.webp",
+    "w": 331,
+    "h": 245,
+    "color": true,
+    "file": "3 clues from the big book about us by casey265314 dd6voj6-fullview.jpg"
+   },
+   {
+    "src": "/art/the-big-book-about-us/clue2.webp",
+    "w": 320,
+    "h": 313,
+    "color": true,
+    "file": "3 clues from the big book about us by casey265314 dd6voj6-fullview.jpg"
+   },
+   {
+    "src": "/art/the-big-book-about-us/clue3.webp",
+    "w": 255,
+    "h": 310,
+    "color": true,
+    "file": "3 clues from the big book about us by casey265314 dd6voj6-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/the-big-book-about-us/map.webp",
+   "w": 2616,
+   "h": 305,
+   "file": "Blue's clues the big book about us background by jjmunden deviantart.jpeg"
+  }
+ },
+ "the-boat-float": {
+  "clues": [
+   {
+    "src": "/art/the-boat-float/clue1.webp",
+    "w": 298,
+    "h": 273,
+    "color": true,
+    "file": "3 clues from the boat float by casey265314 dd6z1q2-fullview.jpg"
+   },
+   {
+    "src": "/art/the-boat-float/clue2.webp",
+    "w": 329,
+    "h": 299,
+    "color": true,
+    "file": "3 clues from the boat float by casey265314 dd6z1q2-fullview.jpg"
+   },
+   {
+    "src": "/art/the-boat-float/clue3.webp",
+    "w": 264,
+    "h": 302,
+    "color": true,
+    "file": "3 clues from the boat float by casey265314 dd6z1q2-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/the-boat-float/map.webp",
+   "w": 5100,
+   "h": 540,
+   "file": "Blue's Clues The Boat Float Background.png"
+  }
+ },
+ "the-fairy-tale-ball": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "the-grow-show": {
+  "clues": [
+   {
+    "src": "/art/the-grow-show/clue1.webp",
+    "w": 389,
+    "h": 142,
+    "color": true,
+    "file": "3 clues from the grow show by casey265314 dd6uaha-fullview.jpg"
+   },
+   {
+    "src": "/art/the-grow-show/clue2.webp",
+    "w": 389,
+    "h": 322,
+    "color": true,
+    "file": "3 clues from the grow show by casey265314 dd6uaha-fullview.jpg"
+   },
+   {
+    "src": "/art/the-grow-show/clue3.webp",
+    "w": 297,
+    "h": 121,
+    "color": true,
+    "file": "3 clues from the grow show by casey265314 dd6uaha-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/the-grow-show/answer.webp",
+   "w": 718,
+   "h": 540,
+   "file": "Grow Show wrong answer.png"
+  },
+  "map": {
+   "src": "/art/the-grow-show/map.webp",
+   "w": 5040,
+   "h": 540,
+   "file": "Blue's Clues The Grow Show Background.png"
+  }
+ },
+ "the-legend-of-the-blue-puppy": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "the-lost-episode": {
+  "clues": [
+   {
+    "src": "/art/the-lost-episode/clue1.webp",
+    "w": 340,
+    "h": 285,
+    "color": true,
+    "file": "3 clues from the lost episode by casey265314 dd6ue01-fullview.jpg"
+   },
+   {
+    "src": "/art/the-lost-episode/clue2.webp",
+    "w": 345,
+    "h": 136,
+    "color": true,
+    "file": "3 clues from the lost episode by casey265314 dd6ue01-fullview.jpg"
+   },
+   {
+    "src": "/art/the-lost-episode/clue3.webp",
+    "w": 273,
+    "h": 322,
+    "color": true,
+    "file": "3 clues from the lost episode by casey265314 dd6ue01-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/the-lost-episode/answer.webp",
+   "w": 708,
+   "h": 540,
+   "file": "Steve Said Outside Backyard.jpg"
+  },
+  "map": {
+   "src": "/art/the-lost-episode/map.webp",
+   "w": 2626,
+   "h": 304,
+   "file": "Blue's clues the lost episode background by jjmunden deviantart.png"
+  }
+ },
+ "the-scavenger-hunt": {
+  "clues": [
+   {
+    "src": "/art/the-scavenger-hunt/clue1.webp",
+    "w": 290,
+    "h": 326,
+    "color": true,
+    "file": "3 Clues from The Scavenger Hunt.png"
+   },
+   {
+    "src": "/art/the-scavenger-hunt/clue2.webp",
+    "w": 326,
+    "h": 300,
+    "color": true,
+    "file": "3 Clues from The Scavenger Hunt.png"
+   },
+   {
+    "src": "/art/the-scavenger-hunt/clue3.webp",
+    "w": 139,
+    "h": 335,
+    "color": true,
+    "file": "3 Clues from The Scavenger Hunt.png"
+   }
+  ]
+ },
+ "the-snack-chart": {
+  "clues": [
+   {
+    "src": "/art/the-snack-chart/clue1.webp",
+    "w": 342,
+    "h": 280,
+    "color": true,
+    "file": "3 clues from the snack chart by casey265314 dd6vohb-fullview.jpg"
+   },
+   {
+    "src": "/art/the-snack-chart/clue2.webp",
+    "w": 189,
+    "h": 307,
+    "color": true,
+    "file": "3 clues from the snack chart by casey265314 dd6vohb-fullview.jpg"
+   },
+   {
+    "src": "/art/the-snack-chart/clue3.webp",
+    "w": 180,
+    "h": 365,
+    "color": true,
+    "file": "3 clues from the snack chart by casey265314 dd6vohb-fullview.jpg"
+   }
+  ]
+ },
+ "the-trying-game": {
+  "clues": [
+   {
+    "src": "/art/the-trying-game/clue1.webp",
+    "w": 366,
+    "h": 211,
+    "color": true,
+    "file": "3 clues from the trying game by casey265314 dd6uaav-fullview.jpg"
+   },
+   {
+    "src": "/art/the-trying-game/clue2.webp",
+    "w": 318,
+    "h": 269,
+    "color": true,
+    "file": "3 clues from the trying game by casey265314 dd6uaav-fullview.jpg"
+   },
+   {
+    "src": "/art/the-trying-game/clue3.webp",
+    "w": 300,
+    "h": 290,
+    "color": true,
+    "file": "3 clues from the trying game by casey265314 dd6uaav-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/the-trying-game/answer.webp",
+   "w": 707,
+   "h": 540,
+   "file": "Ride on Bicycle.jpg"
+  },
+  "map": {
+   "src": "/art/the-trying-game/map.webp",
+   "w": 5940,
+   "h": 540,
+   "file": "Blue's Clues The Trying Game Background.png"
+  }
+ },
+ "the-wrong-shirt": {
+  "clues": [
+   {
+    "src": "/art/the-wrong-shirt/clue1.webp",
+    "w": 232,
+    "h": 312,
+    "color": true,
+    "file": "3 clues from the wrong shirt by casey265314 dd6uign-fullview.jpg"
+   },
+   {
+    "src": "/art/the-wrong-shirt/clue2.webp",
+    "w": 207,
+    "h": 345,
+    "color": true,
+    "file": "3 clues from the wrong shirt by casey265314 dd6uign-fullview.jpg"
+   },
+   {
+    "src": "/art/the-wrong-shirt/clue3.webp",
+    "w": 202,
+    "h": 305,
+    "color": true,
+    "file": "3 clues from the wrong shirt by casey265314 dd6uign-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/the-wrong-shirt/answer.webp",
+   "w": 707,
+   "h": 540,
+   "file": "Down Light Switch.png"
+  },
+  "map": {
+   "src": "/art/the-wrong-shirt/map.webp",
+   "w": 2319,
+   "h": 344,
+   "file": "Blue's clues the wrong shirt background by jjmunden deviantart.png"
+  }
+ },
+ "ticketys-favorite-nursery-rhyme": {
+  "clues": [
+   {
+    "src": "/art/ticketys-favorite-nursery-rhyme/clue1.webp",
+    "w": 200,
+    "h": 321,
+    "color": true,
+    "file": "3 clues from ticketys favorite nursery rhyme by casey265314 dd6ub0l-pre.jpg"
+   },
+   {
+    "src": "/art/ticketys-favorite-nursery-rhyme/clue2.webp",
+    "w": 184,
+    "h": 438,
+    "color": true,
+    "file": "3 clues from ticketys favorite nursery rhyme by casey265314 dd6ub0l-pre.jpg"
+   },
+   {
+    "src": "/art/ticketys-favorite-nursery-rhyme/clue3.webp",
+    "w": 386,
+    "h": 225,
+    "color": true,
+    "file": "3 clues from ticketys favorite nursery rhyme by casey265314 dd6ub0l-pre.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/ticketys-favorite-nursery-rhyme/answer.webp",
+   "w": 714,
+   "h": 540,
+   "file": "Ead438e9247c76f8db37231b1b87bd38.jpg"
+  },
+  "map": {
+   "src": "/art/ticketys-favorite-nursery-rhyme/map.webp",
+   "w": 5172,
+   "h": 540,
+   "file": "Blue's Clues Tickety's Favorite Nursery Rhyme Back.png"
+  }
+ },
+ "un-d-a-con-plum": {
+  "clues": [
+   {
+    "src": "/art/un-d-a-con-plum/clue1.webp",
+    "w": 310,
+    "h": 303,
+    "color": true,
+    "file": "3 clues from un da con plum by casey265314 dd6ukiq-fullview.jpg"
+   },
+   {
+    "src": "/art/un-d-a-con-plum/clue2.webp",
+    "w": 370,
+    "h": 323,
+    "color": true,
+    "file": "3 clues from un da con plum by casey265314 dd6ukiq-fullview.jpg"
+   },
+   {
+    "src": "/art/un-d-a-con-plum/clue3.webp",
+    "w": 335,
+    "h": 302,
+    "color": true,
+    "file": "3 clues from un da con plum by casey265314 dd6ukiq-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/un-d-a-con-plum/map.webp",
+   "w": 2549,
+   "h": 313,
+   "file": "Blue's clues un d\u00eda con plum! background by jjmunden deviantart.png"
+  }
+ },
+ "up-down-all-around": {
+  "clues": [
+   {
+    "src": "/art/up-down-all-around/clue1.webp",
+    "w": 330,
+    "h": 219,
+    "color": true,
+    "file": "3 clues from up down all around (colored in) by casey265314 dd6z2gh-fullview.jpg"
+   },
+   {
+    "src": "/art/up-down-all-around/clue2.webp",
+    "w": 440,
+    "h": 362,
+    "color": true,
+    "file": "3 clues from up down all around (colored in) by casey265314 dd6z2gh-fullview.jpg"
+   },
+   {
+    "src": "/art/up-down-all-around/clue3.webp",
+    "w": 187,
+    "h": 303,
+    "color": true,
+    "file": "3 clues from up down all around (colored in) by casey265314 dd6z2gh-fullview.jpg"
+   }
+  ]
+ },
+ "weight-and-balance": {
+  "clues": [
+   {
+    "src": "/art/weight-and-balance/clue1.webp",
+    "w": 324,
+    "h": 313,
+    "color": true,
+    "file": "3 clues from weight and balance by casey265314 dd6ufk4-fullview.jpg"
+   },
+   {
+    "src": "/art/weight-and-balance/clue2.webp",
+    "w": 383,
+    "h": 283,
+    "color": true,
+    "file": "3 clues from weight and balance by casey265314 dd6ufk4-fullview.jpg"
+   },
+   {
+    "src": "/art/weight-and-balance/clue3.webp",
+    "w": 186,
+    "h": 300,
+    "color": true,
+    "file": "3 clues from weight and balance by casey265314 dd6ufk4-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/weight-and-balance/answer.webp",
+   "w": 720,
+   "h": 540,
+   "file": "Weight and Balance Correct Answer.png"
+  },
+  "map": {
+   "src": "/art/weight-and-balance/map.webp",
+   "w": 2966,
+   "h": 269,
+   "file": "Blue's clues weight and balance background by jjmunden deviantart.jpeg"
+  }
+ },
+ "what-did-blue-see": {
+  "clues": [
+   {
+    "src": "/art/what-did-blue-see/clue1.webp",
+    "w": 321,
+    "h": 278,
+    "color": true,
+    "file": "3 clues from what did blue see by casey265314 dd6ue8z-fullview.jpg"
+   },
+   {
+    "src": "/art/what-did-blue-see/clue2.webp",
+    "w": 279,
+    "h": 340,
+    "color": true,
+    "file": "3 clues from what did blue see by casey265314 dd6ue8z-fullview.jpg"
+   },
+   {
+    "src": "/art/what-did-blue-see/clue3.webp",
+    "w": 296,
+    "h": 265,
+    "color": true,
+    "file": "3 clues from what did blue see by casey265314 dd6ue8z-fullview.jpg"
+   }
+  ]
+ },
+ "what-does-blue-need": {
+  "clues": [
+   {
+    "src": "/art/what-does-blue-need/clue1.webp",
+    "w": 360,
+    "h": 306,
+    "color": true,
+    "file": "3 clues from what does blue need by casey265314 dd6u9dn-fullview.jpg"
+   },
+   {
+    "src": "/art/what-does-blue-need/clue2.webp",
+    "w": 364,
+    "h": 299,
+    "color": true,
+    "file": "3 clues from what does blue need by casey265314 dd6u9dn-fullview.jpg"
+   },
+   {
+    "src": "/art/what-does-blue-need/clue3.webp",
+    "w": 333,
+    "h": 239,
+    "color": true,
+    "file": "3 clues from what does blue need by casey265314 dd6u9dn-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/what-does-blue-need/answer.webp",
+   "w": 698,
+   "h": 540,
+   "file": "Kids Said a Bath.jpg"
+  },
+  "map": {
+   "src": "/art/what-does-blue-need/map.webp",
+   "w": 4650,
+   "h": 540,
+   "file": "What Does Blue Need Background.png"
+  }
+ },
+ "what-does-blue-want-to-build": {
+  "clues": [
+   {
+    "src": "/art/what-does-blue-want-to-build/clue1.webp",
+    "w": 302,
+    "h": 269,
+    "color": true,
+    "file": "3 clues from what does blue want to build by casey265314 dd6ubw3-fullview.jpg"
+   },
+   {
+    "src": "/art/what-does-blue-want-to-build/clue2.webp",
+    "w": 335,
+    "h": 315,
+    "color": true,
+    "file": "3 clues from what does blue want to build by casey265314 dd6ubw3-fullview.jpg"
+   },
+   {
+    "src": "/art/what-does-blue-want-to-build/clue3.webp",
+    "w": 347,
+    "h": 275,
+    "color": true,
+    "file": "3 clues from what does blue want to build by casey265314 dd6ubw3-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/what-does-blue-want-to-build/map.webp",
+   "w": 2250,
+   "h": 355,
+   "file": "Blue's clues what does blue want to build? background by jjmunden deviantart.png"
+  }
+ },
+ "what-does-blue-want-to-do-on-a-rainy-day": {
+  "clues": [
+   {
+    "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/clue1.webp",
+    "w": 340,
+    "h": 213,
+    "color": true,
+    "file": "3 clues from rainy day music by casey265314 dd6udrh-fullview.jpg"
+   },
+   {
+    "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/clue2.webp",
+    "w": 320,
+    "h": 226,
+    "color": true,
+    "file": "3 clues from rainy day music by casey265314 dd6udrh-fullview.jpg"
+   },
+   {
+    "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/clue3.webp",
+    "w": 245,
+    "h": 332,
+    "color": true,
+    "file": "3 clues from rainy day music by casey265314 dd6udrh-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/answer.webp",
+   "w": 720,
+   "h": 405,
+   "file": "Marching Band Parade is the answer to Blue's Clues.png"
+  }
+ },
+ "what-does-blue-want-to-do-with-her-picture": {
+  "clues": [
+   {
+    "src": "/art/what-does-blue-want-to-do-with-her-picture/clue1.webp",
+    "w": 222,
+    "h": 248,
+    "color": true,
+    "file": "3 clues from step by step by casey265314 dd6udm6-pre.jpg"
+   },
+   {
+    "src": "/art/what-does-blue-want-to-do-with-her-picture/clue2.webp",
+    "w": 460,
+    "h": 268,
+    "color": true,
+    "file": "3 clues from step by step by casey265314 dd6udm6-pre.jpg"
+   },
+   {
+    "src": "/art/what-does-blue-want-to-do-with-her-picture/clue3.webp",
+    "w": 312,
+    "h": 423,
+    "color": true,
+    "file": "3 clues from step by step by casey265314 dd6udm6-pre.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/what-does-blue-want-to-do-with-her-picture/answer.webp",
+   "w": 704,
+   "h": 540,
+   "file": "Mail it (To Magenta).jpg"
+  }
+ },
+ "what-does-blue-want-to-make": {
+  "clues": [
+   {
+    "src": "/art/what-does-blue-want-to-make/clue1.webp",
+    "w": 333,
+    "h": 254,
+    "color": true,
+    "file": "3 clues from what does blue want to make by casey265314 dd6uarg-fullview.jpg"
+   },
+   {
+    "src": "/art/what-does-blue-want-to-make/clue2.webp",
+    "w": 271,
+    "h": 246,
+    "color": true,
+    "file": "3 clues from what does blue want to make by casey265314 dd6uarg-fullview.jpg"
+   },
+   {
+    "src": "/art/what-does-blue-want-to-make/clue3.webp",
+    "w": 278,
+    "h": 300,
+    "color": true,
+    "file": "3 clues from what does blue want to make by casey265314 dd6uarg-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/what-does-blue-want-to-make/answer.webp",
+   "w": 717,
+   "h": 540,
+   "file": "Sock Puppet.jpg"
+  },
+  "map": {
+   "src": "/art/what-does-blue-want-to-make/map.webp",
+   "w": 4740,
+   "h": 540,
+   "file": "Blue's Clues What Does Blue Want To Make Background.png"
+  }
+ },
+ "what-does-blue-want-to-make-out-of-recycled-things": {
+  "clues": [
+   {
+    "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/clue1.webp",
+    "w": 256,
+    "h": 305,
+    "color": true,
+    "file": "3 clues from blue recycles by casey265314 dd6ucu8-fullview.jpg"
+   },
+   {
+    "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/clue2.webp",
+    "w": 319,
+    "h": 322,
+    "color": true,
+    "file": "3 clues from blue recycles by casey265314 dd6ucu8-fullview.jpg"
+   },
+   {
+    "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/clue3.webp",
+    "w": 350,
+    "h": 231,
+    "color": true,
+    "file": "3 clues from blue recycles by casey265314 dd6ucu8-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/answer.webp",
+   "w": 696,
+   "h": 540,
+   "file": "Kids Said a Guitar .jpg"
+  }
+ },
+ "what-experiment-does-blue-want-to-try": {
+  "clues": [
+   {
+    "src": "/art/what-experiment-does-blue-want-to-try/clue1.webp",
+    "w": 340,
+    "h": 308,
+    "color": true,
+    "file": "3 clues from what experiment does blue want to try by casey265314 dd6ucje-fullview.jpg"
+   },
+   {
+    "src": "/art/what-experiment-does-blue-want-to-try/clue2.webp",
+    "w": 349,
+    "h": 173,
+    "color": true,
+    "file": "3 clues from what experiment does blue want to try by casey265314 dd6ucje-fullview.jpg"
+   },
+   {
+    "src": "/art/what-experiment-does-blue-want-to-try/clue3.webp",
+    "w": 327,
+    "h": 355,
+    "color": true,
+    "file": "3 clues from what experiment does blue want to try by casey265314 dd6ucje-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/what-experiment-does-blue-want-to-try/answer.webp",
+   "w": 640,
+   "h": 480,
+   "file": "4639010 l5.jpg"
+  },
+  "map": {
+   "src": "/art/what-experiment-does-blue-want-to-try/map.webp",
+   "w": 2651,
+   "h": 301,
+   "file": "Blue's clues what experiment does blue want to try? background by jjmunden deviantart.png"
+  }
+ },
+ "what-game-does-blue-want-to-learn": {
+  "clues": [
+   {
+    "src": "/art/what-game-does-blue-want-to-learn/clue1.webp",
+    "w": 273,
+    "h": 309,
+    "color": true,
+    "file": "3 clues from what game does blue want to learn by casey265314 dd6ue63-fullview (1).jpg"
+   },
+   {
+    "src": "/art/what-game-does-blue-want-to-learn/clue2.webp",
+    "w": 310,
+    "h": 221,
+    "color": true,
+    "file": "3 clues from what game does blue want to learn by casey265314 dd6ue63-fullview (1).jpg"
+   },
+   {
+    "src": "/art/what-game-does-blue-want-to-learn/clue3.webp",
+    "w": 192,
+    "h": 328,
+    "color": true,
+    "file": "3 clues from what game does blue want to learn by casey265314 dd6ue63-fullview (1).jpg"
+   }
+  ]
+ },
+ "what-is-blue-afraid-of": {
+  "clues": [
+   {
+    "src": "/art/what-is-blue-afraid-of/clue1.webp",
+    "w": 239,
+    "h": 248,
+    "color": true,
+    "file": "3 clues from what is blue afraid of by alexanderbex dd4vyft-fullview.jpg"
+   },
+   {
+    "src": "/art/what-is-blue-afraid-of/clue2.webp",
+    "w": 159,
+    "h": 253,
+    "color": true,
+    "file": "3 clues from what is blue afraid of by alexanderbex dd4vyft-fullview.jpg"
+   },
+   {
+    "src": "/art/what-is-blue-afraid-of/clue3.webp",
+    "w": 260,
+    "h": 246,
+    "color": true,
+    "file": "3 clues from what is blue afraid of by alexanderbex dd4vyft-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/what-is-blue-afraid-of/answer.webp",
+   "w": 708,
+   "h": 540,
+   "file": "Steve's late Season 1-early Season 2 hair said A Owl.jpg"
+  },
+  "map": {
+   "src": "/art/what-is-blue-afraid-of/map.webp",
+   "w": 4950,
+   "h": 540,
+   "file": "Blue's Clues What's Blue Afraid Of Background.png"
+  }
+ },
+ "what-is-blue-trying-to-do": {
+  "clues": [
+   {
+    "src": "/art/what-is-blue-trying-to-do/clue1.webp",
+    "w": 321,
+    "h": 288,
+    "color": true,
+    "file": "3 clues from what is blue trying to do by casey265314 dd6uejc-fullview.jpg"
+   },
+   {
+    "src": "/art/what-is-blue-trying-to-do/clue2.webp",
+    "w": 288,
+    "h": 289,
+    "color": true,
+    "file": "3 clues from what is blue trying to do by casey265314 dd6uejc-fullview.jpg"
+   },
+   {
+    "src": "/art/what-is-blue-trying-to-do/clue3.webp",
+    "w": 331,
+    "h": 302,
+    "color": true,
+    "file": "3 clues from what is blue trying to do by casey265314 dd6uejc-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/what-is-blue-trying-to-do/map.webp",
+   "w": 7050,
+   "h": 540,
+   "file": "Blue's Clues What Is Blue Trying to Do Background.png"
+  }
+ },
+ "what-story-does-blue-want-to-play": {
+  "clues": [
+   {
+    "src": "/art/what-story-does-blue-want-to-play/clue1.webp",
+    "w": 294,
+    "h": 220,
+    "color": true,
+    "file": "3 clues from what story does blue want to play by casey265314 dd6uavz-fullview.jpg"
+   },
+   {
+    "src": "/art/what-story-does-blue-want-to-play/clue2.webp",
+    "w": 278,
+    "h": 336,
+    "color": true,
+    "file": "3 clues from what story does blue want to play by casey265314 dd6uavz-fullview.jpg"
+   },
+   {
+    "src": "/art/what-story-does-blue-want-to-play/clue3.webp",
+    "w": 301,
+    "h": 311,
+    "color": true,
+    "file": "3 clues from what story does blue want to play by casey265314 dd6uavz-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/what-story-does-blue-want-to-play/map.webp",
+   "w": 5640,
+   "h": 540,
+   "file": "Blue's Clues What Story Does Blue Want to Play background.png"
+  }
+ },
+ "what-time-is-it-for-blue": {
+  "clues": [
+   {
+    "src": "/art/what-time-is-it-for-blue/clue1.webp",
+    "w": 373,
+    "h": 287,
+    "color": true,
+    "file": "3 clues from what time is it for blue by casey265314 dd6u8t1-fullview.jpg"
+   },
+   {
+    "src": "/art/what-time-is-it-for-blue/clue2.webp",
+    "w": 225,
+    "h": 337,
+    "color": true,
+    "file": "3 clues from what time is it for blue by casey265314 dd6u8t1-fullview.jpg"
+   },
+   {
+    "src": "/art/what-time-is-it-for-blue/clue3.webp",
+    "w": 382,
+    "h": 329,
+    "color": true,
+    "file": "3 clues from what time is it for blue by casey265314 dd6u8t1-fullview.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/what-time-is-it-for-blue/answer.webp",
+   "w": 704,
+   "h": 540,
+   "file": "Kids said Nap Time.jpg"
+  },
+  "map": {
+   "src": "/art/what-time-is-it-for-blue/map.webp",
+   "w": 4704,
+   "h": 540,
+   "file": "What Time is It For Blue Background.png"
+  }
+ },
+ "what-was-blues-dream-about": {
+  "clues": [
+   {
+    "src": "/art/what-was-blues-dream-about/clue1.webp",
+    "w": 348,
+    "h": 290,
+    "color": true,
+    "file": "3 clues from what was blues dream about by casey265314 dd6ucxo-fullview.jpg"
+   },
+   {
+    "src": "/art/what-was-blues-dream-about/clue2.webp",
+    "w": 379,
+    "h": 175,
+    "color": true,
+    "file": "3 clues from what was blues dream about by casey265314 dd6ucxo-fullview.jpg"
+   },
+   {
+    "src": "/art/what-was-blues-dream-about/clue3.webp",
+    "w": 354,
+    "h": 198,
+    "color": true,
+    "file": "3 clues from what was blues dream about by casey265314 dd6ucxo-fullview.jpg"
+   }
+  ]
+ },
+ "whats-inside": {
+  "clues": [
+   null,
+   {
+    "src": "/art/whats-inside/clue2.webp",
+    "w": 404,
+    "h": 407,
+    "color": false,
+    "file": "Open.png"
+   },
+   {
+    "src": "/art/whats-inside/clue3.webp",
+    "w": 460,
+    "h": 282,
+    "color": false,
+    "file": "Melody.png"
+   }
+  ],
+  "map": {
+   "src": "/art/whats-inside/map.webp",
+   "w": 2912,
+   "h": 274,
+   "file": "Blue's clues what's inside? background by jjmunden deviantart.png"
+  }
+ },
+ "whats-new-blue": {
+  "clues": [
+   {
+    "src": "/art/whats-new-blue/clue1.webp",
+    "w": 460,
+    "h": 425,
+    "color": false,
+    "file": "506C0E88-CA84-46B7-862D-F00665704314.jpg"
+   },
+   {
+    "src": "/art/whats-new-blue/clue2.webp",
+    "w": 401,
+    "h": 460,
+    "color": false,
+    "file": "870BFC1C-CBD1-4441-969E-2E60F2ABF3BE.jpg"
+   },
+   null
+  ],
+  "map": {
+   "src": "/art/whats-new-blue/map.webp",
+   "w": 3577,
+   "h": 166,
+   "file": "Blue's clues what's new, blue? background by jjmunden deviantart.png"
+  }
+ },
+ "whats-so-funny": {
+  "clues": [
+   {
+    "src": "/art/whats-so-funny/clue1.webp",
+    "w": 280,
+    "h": 278,
+    "color": true,
+    "file": "3 clues from whats so funny by casey265314 dd6uhx9-fullview.jpg"
+   },
+   {
+    "src": "/art/whats-so-funny/clue2.webp",
+    "w": 276,
+    "h": 281,
+    "color": true,
+    "file": "3 clues from whats so funny by casey265314 dd6uhx9-fullview.jpg"
+   },
+   {
+    "src": "/art/whats-so-funny/clue3.webp",
+    "w": 273,
+    "h": 277,
+    "color": true,
+    "file": "3 clues from whats so funny by casey265314 dd6uhx9-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/whats-so-funny/map.webp",
+   "w": 3041,
+   "h": 263,
+   "file": "Blue's clues what's so funny? background by jjmunden deviantart.png"
+  }
+ },
+ "whats-that-sound": {
+  "clues": [
+   {
+    "src": "/art/whats-that-sound/clue1.webp",
+    "w": 148,
+    "h": 260,
+    "color": true,
+    "file": "3 clues from whats that sound by alexanderbex dd5zga0-fullview.jpg"
+   },
+   {
+    "src": "/art/whats-that-sound/clue2.webp",
+    "w": 287,
+    "h": 231,
+    "color": true,
+    "file": "3 clues from whats that sound by alexanderbex dd5zga0-fullview.jpg"
+   },
+   {
+    "src": "/art/whats-that-sound/clue3.webp",
+    "w": 295,
+    "h": 228,
+    "color": true,
+    "file": "3 clues from whats that sound by alexanderbex dd5zga0-fullview.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/whats-that-sound/map.webp",
+   "w": 3577,
+   "h": 207,
+   "file": "Blue's clues what's that sound background by jjmunden deviantart.png"
+  }
+ },
+ "words": {
+  "clues": [
+   {
+    "src": "/art/words/clue1.webp",
+    "w": 376,
+    "h": 157,
+    "color": true,
+    "file": "3 Clues from Words.jpg"
+   },
+   {
+    "src": "/art/words/clue2.webp",
+    "w": 336,
+    "h": 185,
+    "color": true,
+    "file": "3 Clues from Words.jpg"
+   },
+   {
+    "src": "/art/words/clue3.webp",
+    "w": 297,
+    "h": 102,
+    "color": true,
+    "file": "3 Clues from Words.jpg"
+   }
+  ],
+  "map": {
+   "src": "/art/words/map.webp",
+   "w": 3412,
+   "h": 234,
+   "file": "Blue's clues words background by jjmunden deviantart.png"
+  }
+ },
+ "you-123s-with-blue": {
+  "clues": [
+   {
+    "src": "/art/you-123s-with-blue/clue1.webp",
+    "w": 251,
+    "h": 182,
+    "color": false,
+    "file": "Josh said first clue is ice cubes..jpg"
+   },
+   {
+    "src": "/art/you-123s-with-blue/clue2.webp",
+    "w": 336,
+    "h": 428,
+    "color": false,
+    "file": "Cup - Blue\u2019s Clues & You.jpeg"
+   },
+   {
+    "src": "/art/you-123s-with-blue/clue3.webp",
+    "w": 460,
+    "h": 350,
+    "color": false,
+    "file": "Lemons - Blue\u2019s Clues & You.jpeg"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-123s-with-blue/answer.webp",
+   "w": 720,
+   "h": 409,
+   "file": "Josh Said Lemonade.jpg"
+  }
+ },
+ "you-a-blue-christmas-with-you": {
+  "clues": [
+   {
+    "src": "/art/you-a-blue-christmas-with-you/clue1.webp",
+    "w": 460,
+    "h": 327,
+    "color": false,
+    "file": "Four legs clue.jpeg"
+   },
+   {
+    "src": "/art/you-a-blue-christmas-with-you/clue2.webp",
+    "w": 379,
+    "h": 460,
+    "color": false,
+    "file": "Blanket clue (A Blue Christmas with You!).jpeg"
+   },
+   null
+  ]
+ },
+ "you-a-blues-clues-festival-of-lights": {
+  "clues": [
+   {
+    "src": "/art/you-a-blues-clues-festival-of-lights/clue1.webp",
+    "w": 460,
+    "h": 355,
+    "color": false,
+    "file": "Family.jpeg"
+   },
+   {
+    "src": "/art/you-a-blues-clues-festival-of-lights/clue2.webp",
+    "w": 460,
+    "h": 293,
+    "color": false,
+    "file": "Glasses (Blue's Clues & You!).jpeg"
+   },
+   {
+    "src": "/art/you-a-blues-clues-festival-of-lights/clue3.webp",
+    "w": 313,
+    "h": 380,
+    "color": false,
+    "file": "Cat.jpeg"
+   }
+  ],
+  "notebook": {
+   "src": "/art/you-a-blues-clues-festival-of-lights/notebook.webp",
+   "w": 320,
+   "h": 180,
+   "file": "Hanukkah Notebook.jpg"
+  }
+ },
+ "you-a-tale-of-shovel-pail": {
+  "clues": [
+   {
+    "src": "/art/you-a-tale-of-shovel-pail/clue1.webp",
+    "w": 224,
+    "h": 115,
+    "color": true,
+    "file": "3 Clues From A Tale Of Shovel And Pail.png"
+   },
+   {
+    "src": "/art/you-a-tale-of-shovel-pail/clue2.webp",
+    "w": 217,
+    "h": 215,
+    "color": true,
+    "file": "3 Clues From A Tale Of Shovel And Pail.png"
+   },
+   {
+    "src": "/art/you-a-tale-of-shovel-pail/clue3.webp",
+    "w": 218,
+    "h": 270,
+    "color": true,
+    "file": "3 Clues From A Tale Of Shovel And Pail.png"
+   }
+  ]
+ },
+ "you-abcs-with-blue": {
+  "clues": [
+   {
+    "src": "/art/you-abcs-with-blue/clue1.webp",
+    "w": 341,
+    "h": 460,
+    "color": false,
+    "file": "Moon - Blue\u2019s Clues & You.jpeg"
+   },
+   {
+    "src": "/art/you-abcs-with-blue/clue2.webp",
+    "w": 460,
+    "h": 406,
+    "color": false,
+    "file": "Cow - Blue\u2019s Clues & You.jpeg"
+   },
+   {
+    "src": "/art/you-abcs-with-blue/clue3.webp",
+    "w": 364,
+    "h": 206,
+    "color": false,
+    "file": "The Word Jump - Blue\u2019s Clues & You.jpeg"
+   }
+  ]
+ },
+ "you-big-news-with-blue": {
+  "clues": [
+   {
+    "src": "/art/you-big-news-with-blue/clue1.webp",
+    "w": 445,
+    "h": 460,
+    "color": false,
+    "file": "Blues-Clues-and-You-Mr-Salt-drawing.png"
+   },
+   null,
+   {
+    "src": "/art/you-big-news-with-blue/clue3.webp",
+    "w": 302,
+    "h": 460,
+    "color": false,
+    "file": "Bottle - Blue\u2019s Clues & You.jpeg"
+   }
+  ]
+ },
+ "you-blue-and-little-rainbow-riding-hood": {
+  "clues": [
+   {
+    "src": "/art/you-blue-and-little-rainbow-riding-hood/clue1.webp",
+    "w": 345,
+    "h": 460,
+    "color": false,
+    "file": "Singing clue.jpeg"
+   },
+   {
+    "src": "/art/you-blue-and-little-rainbow-riding-hood/clue2.webp",
+    "w": 460,
+    "h": 395,
+    "color": false,
+    "file": "Dancing clue (Blue and Little Rainbow Riding Hood).jpeg"
+   },
+   {
+    "src": "/art/you-blue-and-little-rainbow-riding-hood/clue3.webp",
+    "w": 460,
+    "h": 293,
+    "color": false,
+    "file": "Friend clue.jpeg"
+   }
+  ]
+ },
+ "you-blue-goes-green": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "you-blue-makes-a-movie-with-you": {
+  "clues": [
+   {
+    "src": "/art/you-blue-makes-a-movie-with-you/clue1.webp",
+    "w": 437,
+    "h": 460,
+    "color": false,
+    "file": "D0323814-8C95-4EFD-A51C-E417BEF4B1A4.jpeg"
+   },
+   {
+    "src": "/art/you-blue-makes-a-movie-with-you/clue2.webp",
+    "w": 379,
+    "h": 408,
+    "color": false,
+    "file": "F6CF1F05-8781-47A8-83A8-2A2DB1B87563.jpeg"
+   },
+   {
+    "src": "/art/you-blue-makes-a-movie-with-you/clue3.webp",
+    "w": 379,
+    "h": 408,
+    "color": false,
+    "file": "F6CF1F05-8781-47A8-83A8-2A2DB1B87563.jpeg"
+   }
+  ]
+ },
+ "you-blues-anywhere-box-surprise": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "you-blues-backyard-sports-spectacular": {
+  "clues": [
+   {
+    "src": "/art/you-blues-backyard-sports-spectacular/clue1.webp",
+    "w": 225,
+    "h": 213,
+    "color": true,
+    "file": "3 Clues From Blue's Backyard Sports Spectacular.png"
+   },
+   {
+    "src": "/art/you-blues-backyard-sports-spectacular/clue2.webp",
+    "w": 231,
+    "h": 250,
+    "color": true,
+    "file": "3 Clues From Blue's Backyard Sports Spectacular.png"
+   },
+   {
+    "src": "/art/you-blues-backyard-sports-spectacular/clue3.webp",
+    "w": 243,
+    "h": 165,
+    "color": true,
+    "file": "3 Clues From Blue's Backyard Sports Spectacular.png"
+   }
+  ]
+ },
+ "you-blues-beach-bonanza": {
+  "clues": [
+   null,
+   {
+    "src": "/art/you-blues-beach-bonanza/clue2.webp",
+    "w": 406,
+    "h": 199,
+    "color": false,
+    "file": "Sideways.jpeg"
+   },
+   null
+  ],
+  "answer": {
+   "src": "/art/you-blues-beach-bonanza/answer.webp",
+   "w": 720,
+   "h": 402,
+   "file": "Screenshot 2021-06-04 11.27.59 AM.png"
+  }
+ },
+ "you-blues-big-backyard-carnival": {
+  "clues": [
+   null,
+   null,
+   {
+    "src": "/art/you-blues-big-backyard-carnival/clue3.webp",
+    "w": 317,
+    "h": 460,
+    "color": false,
+    "file": "Paprika and Cinnamon Clue.png"
+   }
+  ]
+ },
+ "you-blues-big-baking-show": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "you-blues-big-beat-band": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "you-blues-big-costume-parade": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "you-blues-big-dance-party": {
+  "clues": [
+   {
+    "src": "/art/you-blues-big-dance-party/clue1.webp",
+    "w": 114,
+    "h": 305,
+    "color": false,
+    "file": "Dance Party first clue.PNG"
+   },
+   null,
+   null
+  ]
+ },
+ "you-blues-big-imagination": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "answer": {
+   "src": "/art/you-blues-big-imagination/answer.webp",
+   "w": 720,
+   "h": 499,
+   "file": "D775F0B6-C137-447F-AB1F-1FD6008762AA.jpeg"
+  }
+ },
+ "you-blues-big-neighborhood-adventure": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "answer": {
+   "src": "/art/you-blues-big-neighborhood-adventure/answer.webp",
+   "w": 720,
+   "h": 405,
+   "file": "Park Ground.jpg"
+  }
+ },
+ "you-blues-breaking-news": {
+  "clues": [
+   {
+    "src": "/art/you-blues-breaking-news/clue1.webp",
+    "w": 328,
+    "h": 360,
+    "color": false,
+    "file": "Clock Clue (Blue's Breaking News).jpeg"
+   },
+   {
+    "src": "/art/you-blues-breaking-news/clue2.webp",
+    "w": 340,
+    "h": 353,
+    "color": false,
+    "file": "Ball Clue (Blue's Breaking News).jpeg"
+   },
+   null
+  ]
+ },
+ "you-blues-countdown-celebration": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "you-blues-dino-clues": {
+  "clues": [
+   {
+    "src": "/art/you-blues-dino-clues/clue1.webp",
+    "w": 352,
+    "h": 389,
+    "color": true,
+    "file": "3 Clues From Blue's Dino Clues (colored in).png"
+   },
+   {
+    "src": "/art/you-blues-dino-clues/clue2.webp",
+    "w": 234,
+    "h": 222,
+    "color": true,
+    "file": "3 Clues From Blue's Dino Clues (colored in).png"
+   },
+   {
+    "src": "/art/you-blues-dino-clues/clue3.webp",
+    "w": 224,
+    "h": 290,
+    "color": true,
+    "file": "3 Clues From Blue's Dino Clues (colored in).png"
+   }
+  ],
+  "notebook": {
+   "src": "/art/you-blues-dino-clues/notebook.webp",
+   "w": 320,
+   "h": 180,
+   "file": "Notebooksaur.jpg"
+  },
+  "answer": {
+   "src": "/art/you-blues-dino-clues/answer.webp",
+   "w": 720,
+   "h": 439,
+   "file": "Blue's Dino Clues answer.jpeg"
+  }
+ },
+ "you-blues-mystery-present": {
+  "clues": [
+   null,
+   {
+    "src": "/art/you-blues-mystery-present/clue2.webp",
+    "w": 325,
+    "h": 303,
+    "color": false,
+    "file": "Circles clue (Blue's Clues & You!).jpeg"
+   },
+   {
+    "src": "/art/you-blues-mystery-present/clue3.webp",
+    "w": 426,
+    "h": 460,
+    "color": false,
+    "file": "Popping sound clue.jpeg"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-blues-mystery-present/answer.webp",
+   "w": 720,
+   "h": 417,
+   "file": "Bubbles answer.jpeg"
+  }
+ },
+ "you-blues-new-pet": {
+  "clues": [
+   null,
+   {
+    "src": "/art/you-blues-new-pet/clue2.webp",
+    "w": 454,
+    "h": 248,
+    "color": false,
+    "file": "Slow Clue (Blue\u2019s New Pet).png"
+   },
+   {
+    "src": "/art/you-blues-new-pet/clue3.webp",
+    "w": 406,
+    "h": 370,
+    "color": false,
+    "file": "Shell Clue (Blue\u2019s New Pet).png"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-blues-new-pet/answer.webp",
+   "w": 720,
+   "h": 401,
+   "file": "Answer to Blue's Clues of Blue's New Pet.jpeg"
+  }
+ },
+ "you-blues-night-before-christmas": {
+  "clues": [
+   {
+    "src": "/art/you-blues-night-before-christmas/clue1.webp",
+    "w": 335,
+    "h": 460,
+    "color": false,
+    "file": "Blue's Clues & You! Song.png"
+   },
+   null,
+   null
+  ],
+  "notebook": {
+   "src": "/art/you-blues-night-before-christmas/notebook.webp",
+   "w": 240,
+   "h": 320,
+   "file": "5002E64F-9B85-4D1E-BA0D-84A4BA1DB01D.png"
+  },
+  "answer": {
+   "src": "/art/you-blues-night-before-christmas/answer.webp",
+   "w": 720,
+   "h": 405,
+   "file": "Christmas Time with Blue.png"
+  }
+ },
+ "you-blues-rainy-day-rainbow": {
+  "clues": [
+   {
+    "src": "/art/you-blues-rainy-day-rainbow/clue1.webp",
+    "w": 264,
+    "h": 298,
+    "color": true,
+    "file": "3 Clues From Blues Rainy Day Rainbow (colored).png"
+   },
+   {
+    "src": "/art/you-blues-rainy-day-rainbow/clue2.webp",
+    "w": 240,
+    "h": 183,
+    "color": true,
+    "file": "3 Clues From Blues Rainy Day Rainbow (colored).png"
+   },
+   {
+    "src": "/art/you-blues-rainy-day-rainbow/clue3.webp",
+    "w": 243,
+    "h": 179,
+    "color": true,
+    "file": "3 Clues From Blues Rainy Day Rainbow (colored).png"
+   }
+  ],
+  "notebook": {
+   "src": "/art/you-blues-rainy-day-rainbow/notebook.webp",
+   "w": 320,
+   "h": 180,
+   "file": "Raining Notebook.jpg"
+  }
+ },
+ "you-blues-show-and-tell-surprise": {
+  "clues": [
+   null,
+   null,
+   {
+    "src": "/art/you-blues-show-and-tell-surprise/clue3.webp",
+    "w": 175,
+    "h": 182,
+    "color": false,
+    "file": "Blue's Show and Tell Surprise 3rd Clue Wheels B.png"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-blues-show-and-tell-surprise/answer.webp",
+   "w": 720,
+   "h": 408,
+   "file": "Wrong answer from BSATS.png"
+  }
+ },
+ "you-blues-snowy-day-surprise": {
+  "clues": [
+   null,
+   null,
+   {
+    "src": "/art/you-blues-snowy-day-surprise/clue3.webp",
+    "w": 401,
+    "h": 396,
+    "color": false,
+    "file": "Hill.jpeg"
+   }
+  ],
+  "notebook": {
+   "src": "/art/you-blues-snowy-day-surprise/notebook.webp",
+   "w": 320,
+   "h": 180,
+   "file": "Josh its Handy Dandy Snow Notebook.jpg"
+  },
+  "answer": {
+   "src": "/art/you-blues-snowy-day-surprise/answer.webp",
+   "w": 720,
+   "h": 402,
+   "file": "Sledding.jpg"
+  }
+ },
+ "you-blues-storytime-with-camila": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "you-blues-treasure-hunt": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "notebook": {
+   "src": "/art/you-blues-treasure-hunt/notebook.webp",
+   "w": 320,
+   "h": 240,
+   "file": "Treasure Notebook.jpeg"
+  },
+  "answer": {
+   "src": "/art/you-blues-treasure-hunt/answer.webp",
+   "w": 720,
+   "h": 540,
+   "file": "Sandbox answer.jpeg"
+  }
+ },
+ "you-blues-treasure-of-clue-lagoon": {
+  "clues": [
+   {
+    "src": "/art/you-blues-treasure-of-clue-lagoon/clue1.webp",
+    "w": 346,
+    "h": 240,
+    "color": true,
+    "file": "3 Clues From Blue's Treasure of Clue Lagoon.png"
+   },
+   {
+    "src": "/art/you-blues-treasure-of-clue-lagoon/clue2.webp",
+    "w": 342,
+    "h": 244,
+    "color": true,
+    "file": "3 Clues From Blue's Treasure of Clue Lagoon.png"
+   },
+   {
+    "src": "/art/you-blues-treasure-of-clue-lagoon/clue3.webp",
+    "w": 303,
+    "h": 244,
+    "color": true,
+    "file": "3 Clues From Blue's Treasure of Clue Lagoon.png"
+   }
+  ]
+ },
+ "you-blues-wish-comes-true": {
+  "clues": [
+   {
+    "src": "/art/you-blues-wish-comes-true/clue1.webp",
+    "w": 231,
+    "h": 223,
+    "color": true,
+    "file": "3 Clues From Blue's Wish Comes True.png"
+   },
+   {
+    "src": "/art/you-blues-wish-comes-true/clue2.webp",
+    "w": 201,
+    "h": 283,
+    "color": true,
+    "file": "3 Clues From Blue's Wish Comes True.png"
+   },
+   {
+    "src": "/art/you-blues-wish-comes-true/clue3.webp",
+    "w": 162,
+    "h": 299,
+    "color": true,
+    "file": "3 Clues From Blue's Wish Comes True.png"
+   }
+  ]
+ },
+ "you-bluestock-blues-clues-you": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "you-building-with-blue": {
+  "clues": [
+   null,
+   null,
+   {
+    "src": "/art/you-building-with-blue/clue3.webp",
+    "w": 419,
+    "h": 388,
+    "color": false,
+    "file": "Tree drawn 3rd clue.png"
+   }
+  ]
+ },
+ "you-camp-clue-hits-the-trail": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "you-colors-everywhere-with-blue": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "you-feelin-filipino": {
+  "clues": [
+   {
+    "src": "/art/you-feelin-filipino/clue1.webp",
+    "w": 231,
+    "h": 207,
+    "color": true,
+    "file": "3 Clues From Feelin' Filipino.png"
+   },
+   {
+    "src": "/art/you-feelin-filipino/clue2.webp",
+    "w": 126,
+    "h": 303,
+    "color": true,
+    "file": "3 Clues From Feelin' Filipino.png"
+   },
+   {
+    "src": "/art/you-feelin-filipino/clue3.webp",
+    "w": 224,
+    "h": 229,
+    "color": true,
+    "file": "3 Clues From Feelin' Filipino.png"
+   }
+  ]
+ },
+ "you-firefighter-blue-to-the-rescue": {
+  "clues": [
+   {
+    "src": "/art/you-firefighter-blue-to-the-rescue/clue1.webp",
+    "w": 223,
+    "h": 208,
+    "color": true,
+    "file": "3 Clues From Firefighter Blue To The Rescue.png"
+   },
+   {
+    "src": "/art/you-firefighter-blue-to-the-rescue/clue2.webp",
+    "w": 190,
+    "h": 245,
+    "color": true,
+    "file": "3 Clues From Firefighter Blue To The Rescue.png"
+   },
+   {
+    "src": "/art/you-firefighter-blue-to-the-rescue/clue3.webp",
+    "w": 226,
+    "h": 260,
+    "color": true,
+    "file": "3 Clues From Firefighter Blue To The Rescue.png"
+   }
+  ]
+ },
+ "you-getting-glasses-with-magenta": {
+  "clues": [
+   null,
+   {
+    "src": "/art/you-getting-glasses-with-magenta/clue2.webp",
+    "w": 460,
+    "h": 452,
+    "color": false,
+    "file": "Blue\u2019s Clues & You - Window.jpeg"
+   },
+   null
+  ]
+ },
+ "you-getting-healthy-with-blue": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "you-growing-with-blue": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "you-happy-birthday-blue": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "answer": {
+   "src": "/art/you-happy-birthday-blue/answer.webp",
+   "w": 720,
+   "h": 399,
+   "file": "Happy Birthday Blue incorrect answer.jpeg"
+  }
+ },
+ "you-happy-birthday-sage-ginger": {
+  "clues": [
+   null,
+   null,
+   {
+    "src": "/art/you-happy-birthday-sage-ginger/clue3.webp",
+    "w": 448,
+    "h": 394,
+    "color": false,
+    "file": "Third Clue of Happy Birthday, Sage & Ginger.jpeg"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-happy-birthday-sage-ginger/answer.webp",
+   "w": 720,
+   "h": 401,
+   "file": "Answer to Blue's Clues of Happy Birthday, Sage & Ginger.jpeg"
+  }
+ },
+ "you-hide-and-seek-with-blue": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "answer": {
+   "src": "/art/you-hide-and-seek-with-blue/answer.webp",
+   "w": 720,
+   "h": 540,
+   "file": "Answer is Thinking Chair.jpeg"
+  }
+ },
+ "you-hola-mexico-city": {
+  "clues": [
+   {
+    "src": "/art/you-hola-mexico-city/clue1.webp",
+    "w": 213,
+    "h": 226,
+    "color": true,
+    "file": "3 Clues From Hola Mexico City.png"
+   },
+   {
+    "src": "/art/you-hola-mexico-city/clue2.webp",
+    "w": 234,
+    "h": 166,
+    "color": true,
+    "file": "3 Clues From Hola Mexico City.png"
+   },
+   {
+    "src": "/art/you-hola-mexico-city/clue3.webp",
+    "w": 223,
+    "h": 245,
+    "color": true,
+    "file": "3 Clues From Hola Mexico City.png"
+   }
+  ],
+  "notebook": {
+   "src": "/art/you-hola-mexico-city/notebook.webp",
+   "w": 320,
+   "h": 178,
+   "file": "Josh Has His Handy Dandy Notebook (Hola, Mexico City!).jpeg"
+  },
+  "answer": {
+   "src": "/art/you-hola-mexico-city/answer.webp",
+   "w": 720,
+   "h": 400,
+   "file": "Answer to Blue's Clues of Hola, Mexico City! 2.jpeg"
+  }
+ },
+ "you-hotel-blue": {
+  "clues": [
+   {
+    "src": "/art/you-hotel-blue/clue1.webp",
+    "w": 422,
+    "h": 382,
+    "color": false,
+    "file": "Soft Clue.jpeg"
+   },
+   {
+    "src": "/art/you-hotel-blue/clue2.webp",
+    "w": 460,
+    "h": 403,
+    "color": false,
+    "file": "Squeeze Clue.jpeg"
+   },
+   {
+    "src": "/art/you-hotel-blue/clue3.webp",
+    "w": 414,
+    "h": 431,
+    "color": false,
+    "file": "Animal Clue.jpeg"
+   }
+  ]
+ },
+ "you-if-you-dont-see-it-be-it": {
+  "clues": [
+   {
+    "src": "/art/you-if-you-dont-see-it-be-it/clue1.webp",
+    "w": 227,
+    "h": 213,
+    "color": true,
+    "file": "3 Clues From If You Don't See It Be It.png"
+   },
+   {
+    "src": "/art/you-if-you-dont-see-it-be-it/clue2.webp",
+    "w": 241,
+    "h": 129,
+    "color": true,
+    "file": "3 Clues From If You Don't See It Be It.png"
+   },
+   {
+    "src": "/art/you-if-you-dont-see-it-be-it/clue3.webp",
+    "w": 185,
+    "h": 281,
+    "color": true,
+    "file": "3 Clues From If You Don't See It Be It.png"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-if-you-dont-see-it-be-it/answer.webp",
+   "w": 720,
+   "h": 416,
+   "file": "Answer to Blue's Clues of If You Don't See It, Be It!.jpeg"
+  }
+ },
+ "you-into-the-blueniverse": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "you-its-your-birthday": {
+  "clues": [
+   {
+    "src": "/art/you-its-your-birthday/clue1.webp",
+    "w": 249,
+    "h": 196,
+    "color": true,
+    "file": "3 Clues From It\u2019s YOUR Birthday .png"
+   },
+   {
+    "src": "/art/you-its-your-birthday/clue2.webp",
+    "w": 233,
+    "h": 237,
+    "color": true,
+    "file": "3 Clues From It\u2019s YOUR Birthday .png"
+   },
+   {
+    "src": "/art/you-its-your-birthday/clue3.webp",
+    "w": 220,
+    "h": 236,
+    "color": true,
+    "file": "3 Clues From It\u2019s YOUR Birthday .png"
+   }
+  ],
+  "notebook": {
+   "src": "/art/you-its-your-birthday/notebook.webp",
+   "w": 240,
+   "h": 320,
+   "file": "Josh s 2nd birthday notebook.png"
+  }
+ },
+ "you-josh-and-blues-ice-cream-shop": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "answer": {
+   "src": "/art/you-josh-and-blues-ice-cream-shop/answer.webp",
+   "w": 720,
+   "h": 402,
+   "file": "Answer to Blue's Clues of Josh and Blue's Ice Cream Shop.jpeg"
+  }
+ },
+ "you-josh-visits-the-philippines": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "answer": {
+   "src": "/art/you-josh-visits-the-philippines/answer.webp",
+   "w": 720,
+   "h": 400,
+   "file": "Answer to Blue's Clues (Josh Visits the Philippines!).jpeg"
+  }
+ },
+ "you-joshini-the-amazing": {
+  "clues": [
+   {
+    "src": "/art/you-joshini-the-amazing/clue1.webp",
+    "w": 84,
+    "h": 295,
+    "color": true,
+    "file": "3 Clues From Joshini The Amazing.png"
+   },
+   {
+    "src": "/art/you-joshini-the-amazing/clue2.webp",
+    "w": 233,
+    "h": 208,
+    "color": true,
+    "file": "3 Clues From Joshini The Amazing.png"
+   },
+   {
+    "src": "/art/you-joshini-the-amazing/clue3.webp",
+    "w": 232,
+    "h": 237,
+    "color": true,
+    "file": "3 Clues From Joshini The Amazing.png"
+   }
+  ]
+ },
+ "you-joshs-crummy-day": {
+  "clues": [
+   {
+    "src": "/art/you-joshs-crummy-day/clue1.webp",
+    "w": 215,
+    "h": 218,
+    "color": false,
+    "file": "First Clue of Josh's Crummy Day.png"
+   },
+   null,
+   {
+    "src": "/art/you-joshs-crummy-day/clue3.webp",
+    "w": 340,
+    "h": 326,
+    "color": false,
+    "file": "Start Clue.jpeg"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-joshs-crummy-day/answer.webp",
+   "w": 720,
+   "h": 402,
+   "file": "Answer to Blue's Clues of Josh's Crummy Day.jpeg"
+  }
+ },
+ "you-knights-of-the-snack-table-blues-clues-you": {
+  "clues": [
+   {
+    "src": "/art/you-knights-of-the-snack-table-blues-clues-you/clue1.webp",
+    "w": 225,
+    "h": 271,
+    "color": true,
+    "file": "3 Clues From Knights Of The Snack Table.png"
+   },
+   {
+    "src": "/art/you-knights-of-the-snack-table-blues-clues-you/clue2.webp",
+    "w": 236,
+    "h": 250,
+    "color": true,
+    "file": "3 Clues From Knights Of The Snack Table.png"
+   },
+   {
+    "src": "/art/you-knights-of-the-snack-table-blues-clues-you/clue3.webp",
+    "w": 242,
+    "h": 143,
+    "color": true,
+    "file": "3 Clues From Knights Of The Snack Table.png"
+   }
+  ]
+ },
+ "you-laugh-with-blue": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "you-magentas-case-of-the-giggles": {
+  "clues": [
+   {
+    "src": "/art/you-magentas-case-of-the-giggles/clue1.webp",
+    "w": 460,
+    "h": 308,
+    "color": false,
+    "file": "Smiley face clue (Magenta's Case of the Giggles).jpeg"
+   },
+   {
+    "src": "/art/you-magentas-case-of-the-giggles/clue2.webp",
+    "w": 460,
+    "h": 401,
+    "color": false,
+    "file": "Mouth clue (Blue's Clues & You!).jpeg"
+   },
+   {
+    "src": "/art/you-magentas-case-of-the-giggles/clue3.webp",
+    "w": 460,
+    "h": 427,
+    "color": false,
+    "file": "Noise clue (Magenta's Case of the Giggles).jpeg"
+   }
+  ]
+ },
+ "you-magentas-thank-you-day-surprise": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "answer": {
+   "src": "/art/you-magentas-thank-you-day-surprise/answer.webp",
+   "w": 720,
+   "h": 405,
+   "file": "Answer to Magenta's Clues.png"
+  }
+ },
+ "you-mailtime-mystery": {
+  "clues": [
+   {
+    "src": "/art/you-mailtime-mystery/clue1.webp",
+    "w": 146,
+    "h": 279,
+    "color": true,
+    "file": "3 Clues From The Mailtime Mystery .png"
+   },
+   {
+    "src": "/art/you-mailtime-mystery/clue2.webp",
+    "w": 223,
+    "h": 214,
+    "color": true,
+    "file": "3 Clues From The Mailtime Mystery .png"
+   },
+   {
+    "src": "/art/you-mailtime-mystery/clue3.webp",
+    "w": 219,
+    "h": 143,
+    "color": true,
+    "file": "3 Clues From The Mailtime Mystery .png"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-mailtime-mystery/answer.webp",
+   "w": 720,
+   "h": 407,
+   "file": "Party for Mailbox.jpg"
+  }
+ },
+ "you-meet-josh": {
+  "clues": [
+   {
+    "src": "/art/you-meet-josh/clue1.webp",
+    "w": 416,
+    "h": 433,
+    "color": false,
+    "file": "Meet Josh! Cup Clue Drawing.png"
+   },
+   {
+    "src": "/art/you-meet-josh/clue2.webp",
+    "w": 460,
+    "h": 291,
+    "color": false,
+    "file": "Meet Josh! Straw Clue Drawing.png"
+   },
+   {
+    "src": "/art/you-meet-josh/clue3.webp",
+    "w": 329,
+    "h": 460,
+    "color": false,
+    "file": "Meet Josh! Cow Clue Drawing.png"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-meet-josh/answer.webp",
+   "w": 720,
+   "h": 405,
+   "file": "Meet Josh! Wrong Answer.png"
+  }
+ },
+ "you-mystery-of-the-missing-pies": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "you-night-at-the-blueseum": {
+  "clues": [
+   {
+    "src": "/art/you-night-at-the-blueseum/clue1.webp",
+    "w": 388,
+    "h": 429,
+    "color": false,
+    "file": "EP407-PIC4.jpg"
+   },
+   {
+    "src": "/art/you-night-at-the-blueseum/clue2.webp",
+    "w": 348,
+    "h": 376,
+    "color": false,
+    "file": "EP407-PIC3.jpg"
+   },
+   {
+    "src": "/art/you-night-at-the-blueseum/clue3.webp",
+    "w": 213,
+    "h": 460,
+    "color": false,
+    "file": "EP407-PIC2.jpg"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-night-at-the-blueseum/answer.webp",
+   "w": 720,
+   "h": 540,
+   "file": "Josh Is The Answer To Blue\u2019s Clues .png"
+  }
+ },
+ "you-our-new-neighbor": {
+  "clues": [
+   {
+    "src": "/art/you-our-new-neighbor/clue1.webp",
+    "w": 236,
+    "h": 169,
+    "color": true,
+    "file": "3 Clues From Our New Neighbor 8.png"
+   },
+   {
+    "src": "/art/you-our-new-neighbor/clue2.webp",
+    "w": 238,
+    "h": 181,
+    "color": true,
+    "file": "3 Clues From Our New Neighbor 8.png"
+   },
+   {
+    "src": "/art/you-our-new-neighbor/clue3.webp",
+    "w": 228,
+    "h": 279,
+    "color": true,
+    "file": "3 Clues From Our New Neighbor 8.png"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-our-new-neighbor/answer.webp",
+   "w": 720,
+   "h": 400,
+   "file": "BCAY Our New Neighbor Wrong Answer.jpeg"
+  }
+ },
+ "you-pajama-party-with-blue": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "notebook": {
+   "src": "/art/you-pajama-party-with-blue/notebook.webp",
+   "w": 320,
+   "h": 180,
+   "file": "Nighttime Notebook.jpg"
+  }
+ },
+ "you-pearls-kickball-championship": {
+  "clues": [
+   null,
+   {
+    "src": "/art/you-pearls-kickball-championship/clue2.webp",
+    "w": 391,
+    "h": 378,
+    "color": false,
+    "file": "Bells Clue (Pearl's Kickball Championship).jpeg"
+   },
+   {
+    "src": "/art/you-pearls-kickball-championship/clue3.webp",
+    "w": 406,
+    "h": 405,
+    "color": false,
+    "file": "Ball Clue (Pearl's Kickball Championship).jpeg"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-pearls-kickball-championship/answer.webp",
+   "w": 720,
+   "h": 403,
+   "file": "Answer to Blue's Clues in Pearl's Kickball Championship.jpeg"
+  }
+ },
+ "you-playdate-with-magenta": {
+  "clues": [
+   null,
+   {
+    "src": "/art/you-playdate-with-magenta/clue2.webp",
+    "w": 344,
+    "h": 325,
+    "color": false,
+    "file": "Smile - Blue\u2019s Clues & You.jpeg"
+   },
+   {
+    "src": "/art/you-playdate-with-magenta/clue3.webp",
+    "w": 368,
+    "h": 460,
+    "color": false,
+    "file": "Phone - Blue\u2019s Clues & You.jpeg"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-playdate-with-magenta/answer.webp",
+   "w": 720,
+   "h": 405,
+   "file": "Blues-Clues-and-You-photo-answer.png"
+  }
+ },
+ "you-rainbow-puppys-big-farm-fair": {
+  "clues": [
+   {
+    "src": "/art/you-rainbow-puppys-big-farm-fair/clue1.webp",
+    "w": 460,
+    "h": 442,
+    "color": true,
+    "file": "3 Clues From Rainbow Puppy's Big Farm Fair.jpeg"
+   },
+   {
+    "src": "/art/you-rainbow-puppys-big-farm-fair/clue2.webp",
+    "w": 285,
+    "h": 460,
+    "color": true,
+    "file": "3 Clues From Rainbow Puppy's Big Farm Fair.jpeg"
+   },
+   {
+    "src": "/art/you-rainbow-puppys-big-farm-fair/clue3.webp",
+    "w": 446,
+    "h": 460,
+    "color": true,
+    "file": "3 Clues From Rainbow Puppy's Big Farm Fair.jpeg"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-rainbow-puppys-big-farm-fair/answer.webp",
+   "w": 720,
+   "h": 398,
+   "file": "Rainbow Puppy's Big Farm Fair Video Letter Segment.jpeg"
+  }
+ },
+ "you-rainbow-puppys-skidoo-adventure": {
+  "clues": [
+   {
+    "src": "/art/you-rainbow-puppys-skidoo-adventure/clue1.webp",
+    "w": 460,
+    "h": 312,
+    "color": false,
+    "file": "Rainbow Puppy's Skidoo Adventure first clue.jpeg"
+   },
+   null,
+   null
+  ],
+  "answer": {
+   "src": "/art/you-rainbow-puppys-skidoo-adventure/answer.webp",
+   "w": 720,
+   "h": 410,
+   "file": "Rainbow World.jpg"
+  }
+ },
+ "you-return-of-the-thinking-squad": {
+  "clues": [
+   null,
+   {
+    "src": "/art/you-return-of-the-thinking-squad/clue2.webp",
+    "w": 127,
+    "h": 373,
+    "color": false,
+    "file": "Return of the Thinking Squad Second Clue- Hot.jpeg"
+   },
+   {
+    "src": "/art/you-return-of-the-thinking-squad/clue3.webp",
+    "w": 460,
+    "h": 450,
+    "color": false,
+    "file": "Sky Clue (Return of the Thinking Squad).jpeg"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-return-of-the-thinking-squad/answer.webp",
+   "w": 720,
+   "h": 540,
+   "file": "The Sun Is The Answer To Blues Clues.png"
+  }
+ },
+ "you-rock-on-rainbow-puppy": {
+  "clues": [
+   {
+    "src": "/art/you-rock-on-rainbow-puppy/clue1.webp",
+    "w": 243,
+    "h": 240,
+    "color": true,
+    "file": "3 Clues From Rock On Rainbow Puppy.png"
+   },
+   {
+    "src": "/art/you-rock-on-rainbow-puppy/clue2.webp",
+    "w": 202,
+    "h": 237,
+    "color": true,
+    "file": "3 Clues From Rock On Rainbow Puppy.png"
+   },
+   {
+    "src": "/art/you-rock-on-rainbow-puppy/clue3.webp",
+    "w": 242,
+    "h": 157,
+    "color": true,
+    "file": "3 Clues From Rock On Rainbow Puppy.png"
+   }
+  ],
+  "notebook": {
+   "src": "/art/you-rock-on-rainbow-puppy/notebook.webp",
+   "w": 320,
+   "h": 180,
+   "file": "Handy Dandy Rock and Rollin' Notebook (Rock On, Rainbow Puppy!).jpeg"
+  },
+  "answer": {
+   "src": "/art/you-rock-on-rainbow-puppy/answer.webp",
+   "w": 720,
+   "h": 401,
+   "file": "Answer to Blue's Clues of Rock On, Rainbow Puppy!.jpeg"
+  }
+ },
+ "you-sad-day-with-blue": {
+  "clues": [
+   {
+    "src": "/art/you-sad-day-with-blue/clue1.webp",
+    "w": 428,
+    "h": 427,
+    "color": false,
+    "file": "Tower of Blocks - Blue\u2019s Clues & You.jpeg"
+   },
+   null,
+   {
+    "src": "/art/you-sad-day-with-blue/clue3.webp",
+    "w": 428,
+    "h": 427,
+    "color": false,
+    "file": "Tower of Blocks - Blue\u2019s Clues & You.jpeg"
+   }
+  ]
+ },
+ "you-sage-gingers-baby-book": {
+  "clues": [
+   null,
+   {
+    "src": "/art/you-sage-gingers-baby-book/clue2.webp",
+    "w": 460,
+    "h": 336,
+    "color": false,
+    "file": "Hands.jpeg"
+   },
+   null
+  ]
+ },
+ "you-science-with-blue": {
+  "clues": [
+   {
+    "src": "/art/you-science-with-blue/clue1.webp",
+    "w": 356,
+    "h": 387,
+    "color": false,
+    "file": "Bluescluesandyouwater.PNG"
+   },
+   {
+    "src": "/art/you-science-with-blue/clue2.webp",
+    "w": 447,
+    "h": 273,
+    "color": false,
+    "file": "Bluescluesandyoutape.PNG"
+   },
+   null
+  ]
+ },
+ "you-sleepy-singalong-with-blue": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "notebook": {
+   "src": "/art/you-sleepy-singalong-with-blue/notebook.webp",
+   "w": 320,
+   "h": 180,
+   "file": "Bedtime Notebook.jpg"
+  }
+ },
+ "you-something-new-at-blues-school": {
+  "clues": [
+   null,
+   null,
+   {
+    "src": "/art/you-something-new-at-blues-school/clue3.webp",
+    "w": 244,
+    "h": 460,
+    "color": false,
+    "file": "Spiral clue (Blue's Clues & You!).jpeg"
+   }
+  ]
+ },
+ "you-song-time-with-blue": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "you-spooky-costume-party-with-blue": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "you-spring-is-here": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "notebook": {
+   "src": "/art/you-spring-is-here/notebook.webp",
+   "w": 320,
+   "h": 320,
+   "file": "A970CB0A-01DA-42EA-8469-C973796B4987.png"
+  },
+  "answer": {
+   "src": "/art/you-spring-is-here/answer.webp",
+   "w": 720,
+   "h": 405,
+   "file": "Vlcsnap-2021-09-11-13h38m38s039.png"
+  }
+ },
+ "you-story-time-with-blue": {
+  "clues": [
+   {
+    "src": "/art/you-story-time-with-blue/clue1.webp",
+    "w": 460,
+    "h": 279,
+    "color": false,
+    "file": "Blue's Clues & You - Bricks.png"
+   },
+   null,
+   {
+    "src": "/art/you-story-time-with-blue/clue3.webp",
+    "w": 384,
+    "h": 289,
+    "color": false,
+    "file": "Blue's Clues & You - Pig.png"
+   }
+  ]
+ },
+ "you-thankful-with-blue": {
+  "clues": [
+   {
+    "src": "/art/you-thankful-with-blue/clue1.webp",
+    "w": 204,
+    "h": 177,
+    "color": false,
+    "file": "Blue is thankful for Fall-Autumn.png"
+   },
+   {
+    "src": "/art/you-thankful-with-blue/clue2.webp",
+    "w": 90,
+    "h": 59,
+    "color": false,
+    "file": "Blue is thankful for Fall-Autumn.png"
+   },
+   {
+    "src": "/art/you-thankful-with-blue/clue3.webp",
+    "w": 282,
+    "h": 184,
+    "color": false,
+    "file": "Blue is thankful for Fall-Autumn.png"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-thankful-with-blue/answer.webp",
+   "w": 720,
+   "h": 405,
+   "file": "Blue is thankful for Fall-Autumn.png"
+  }
+ },
+ "you-the-big-blue-derby": {
+  "clues": [
+   {
+    "src": "/art/you-the-big-blue-derby/clue1.webp",
+    "w": 460,
+    "h": 418,
+    "color": true,
+    "file": "3 Clues From The Big Blue Derby.jpeg"
+   },
+   {
+    "src": "/art/you-the-big-blue-derby/clue2.webp",
+    "w": 436,
+    "h": 460,
+    "color": true,
+    "file": "3 Clues From The Big Blue Derby.jpeg"
+   },
+   {
+    "src": "/art/you-the-big-blue-derby/clue3.webp",
+    "w": 422,
+    "h": 460,
+    "color": true,
+    "file": "3 Clues From The Big Blue Derby.jpeg"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-the-big-blue-derby/answer.webp",
+   "w": 720,
+   "h": 402,
+   "file": "Answer to Blue's Clues of The Big Blue Derby.jpeg"
+  }
+ },
+ "you-the-case-of-the-missing-thinking-chair": {
+  "clues": [
+   {
+    "src": "/art/you-the-case-of-the-missing-thinking-chair/clue1.webp",
+    "w": 373,
+    "h": 388,
+    "color": false,
+    "file": "House clue (Blue's Clues & You!).jpeg"
+   },
+   {
+    "src": "/art/you-the-case-of-the-missing-thinking-chair/clue2.webp",
+    "w": 433,
+    "h": 337,
+    "color": false,
+    "file": "Grass clue (The Case of the Missing Thinking Chair).jpeg"
+   },
+   {
+    "src": "/art/you-the-case-of-the-missing-thinking-chair/clue3.webp",
+    "w": 318,
+    "h": 460,
+    "color": false,
+    "file": "Tree clue (The Case of the Missing Thinking Chair).jpeg"
+   }
+  ]
+ },
+ "you-the-ghost-of-the-living-room": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "notebook": {
+   "src": "/art/you-the-ghost-of-the-living-room/notebook.webp",
+   "w": 230,
+   "h": 229,
+   "file": "Bandicam 2021-10-13 12-52-16-997.jpg"
+  }
+ },
+ "you-the-legend-of-the-jack-olantern": {
+  "clues": [
+   {
+    "src": "/art/you-the-legend-of-the-jack-olantern/clue1.webp",
+    "w": 220,
+    "h": 227,
+    "color": true,
+    "file": "3 Clues From The Legend of the Jack O'Lantern.png"
+   },
+   {
+    "src": "/art/you-the-legend-of-the-jack-olantern/clue2.webp",
+    "w": 217,
+    "h": 302,
+    "color": true,
+    "file": "3 Clues From The Legend of the Jack O'Lantern.png"
+   },
+   {
+    "src": "/art/you-the-legend-of-the-jack-olantern/clue3.webp",
+    "w": 238,
+    "h": 175,
+    "color": true,
+    "file": "3 Clues From The Legend of the Jack O'Lantern.png"
+   }
+  ],
+  "notebook": {
+   "src": "/art/you-the-legend-of-the-jack-olantern/notebook.webp",
+   "w": 207,
+   "h": 313,
+   "file": "Handy dandy Very scary notebook.png"
+  }
+ },
+ "you-the-silly-smelly-smell": {
+  "clues": [
+   {
+    "src": "/art/you-the-silly-smelly-smell/clue1.webp",
+    "w": 460,
+    "h": 426,
+    "color": false,
+    "file": "Door Clue (The Silly Smelly Smell).jpeg"
+   },
+   null,
+   null
+  ],
+  "answer": {
+   "src": "/art/you-the-silly-smelly-smell/answer.webp",
+   "w": 720,
+   "h": 407,
+   "file": "Answer to Blue's Clues of The Silly Smelly Smell.jpeg"
+  }
+ },
+ "you-the-thinking-squad": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "notebook": {
+   "src": "/art/you-the-thinking-squad/notebook.webp",
+   "w": 320,
+   "h": 299,
+   "file": "E5DD6F70-DCB6-4303-B445-4E2CBAB6DB83.webp"
+  }
+ },
+ "you-the-wizard-of-skidoo": {
+  "clues": [
+   null,
+   null,
+   null
+  ],
+  "answer": {
+   "src": "/art/you-the-wizard-of-skidoo/answer.webp",
+   "w": 720,
+   "h": 400,
+   "file": "Answer to Rainbow Puppy's Clues 5 (The Wizard of Skidoo).jpeg"
+  }
+ },
+ "you-ticketys-big-musical-morning": {
+  "clues": [
+   {
+    "src": "/art/you-ticketys-big-musical-morning/clue1.webp",
+    "w": 224,
+    "h": 275,
+    "color": true,
+    "file": "3 Clues From Tickety's Big Musical Morning (colored).png"
+   },
+   {
+    "src": "/art/you-ticketys-big-musical-morning/clue2.webp",
+    "w": 209,
+    "h": 310,
+    "color": true,
+    "file": "3 Clues From Tickety's Big Musical Morning (colored).png"
+   },
+   {
+    "src": "/art/you-ticketys-big-musical-morning/clue3.webp",
+    "w": 234,
+    "h": 233,
+    "color": true,
+    "file": "3 Clues From Tickety's Big Musical Morning (colored).png"
+   }
+  ]
+ },
+ "you-welcome-to-blues-bistro": {
+  "clues": [
+   {
+    "src": "/art/you-welcome-to-blues-bistro/clue1.webp",
+    "w": 167,
+    "h": 264,
+    "color": false,
+    "file": "Welcome to Blue's Bistro Wrong Answer.png"
+   },
+   {
+    "src": "/art/you-welcome-to-blues-bistro/clue2.webp",
+    "w": 255,
+    "h": 264,
+    "color": false,
+    "file": "Welcome to Blue's Bistro Wrong Answer.png"
+   },
+   {
+    "src": "/art/you-welcome-to-blues-bistro/clue3.webp",
+    "w": 168,
+    "h": 137,
+    "color": false,
+    "file": "Welcome to Blue's Bistro Wrong Answer.png"
+   }
+  ],
+  "answer": {
+   "src": "/art/you-welcome-to-blues-bistro/answer.webp",
+   "w": 720,
+   "h": 405,
+   "file": "Welcome to Blue's Bistro Wrong Answer.png"
+  }
+ },
+ "you-welcome-to-camp-clue": {
+  "clues": [
+   null,
+   null,
+   null
+  ]
+ },
+ "you-what-i-like-about-blue": {
+  "clues": [
+   {
+    "src": "/art/you-what-i-like-about-blue/clue1.webp",
+    "w": 219,
+    "h": 212,
+    "color": true,
+    "file": "3 Clues From What I Like About Blue.png"
+   },
+   {
+    "src": "/art/you-what-i-like-about-blue/clue2.webp",
+    "w": 243,
+    "h": 174,
+    "color": true,
+    "file": "3 Clues From What I Like About Blue.png"
+   },
+   {
+    "src": "/art/you-what-i-like-about-blue/clue3.webp",
+    "w": 199,
+    "h": 276,
+    "color": true,
+    "file": "3 Clues From What I Like About Blue.png"
+   }
+  ],
+  "notebook": {
+   "src": "/art/you-what-i-like-about-blue/notebook.webp",
+   "w": 320,
+   "h": 180,
+   "file": "Love Day Notebook.jpg"
+  }
+ }
+}

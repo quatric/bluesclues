@@ -1,33 +1,30 @@
 ---
 import '@materializecss/materialize/dist/css/materialize.min.css';
-import '@fortawesome/fontawesome-free/css/fontawesome.min.css';
-import '@fortawesome/fontawesome-free/css/solid.min.css';
-import '@fontsource/fredoka/latin-600.css';
-import '@fontsource/m-plus-rounded-1c/latin-400.css';
-import '@fontsource/m-plus-rounded-1c/latin-700.css';
 import '../styles/site.css';
 interface Props { title: string; description: string; show?: string; ld?: object; noindex?: boolean }
 const { title, description, show = 'classic', ld, noindex } = Astro.props;
 const url = new URL(Astro.url.pathname, Astro.site).href;
 const image = new URL('/banner.png', Astro.site).href;
+const nav = [['/', 'Episodes'], ['/wardrobe/', 'Shirts & crayons'], ['/games/', 'Game clues'], ['/about/', 'About']];
 ---
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>{title}</title><meta name="description" content={description} />
-<link rel="canonical" href={url} /><link rel="icon" href="/favicon.svg" type="image/svg+xml" /><link rel="sitemap" href="/sitemap-index.xml" />
+<link rel="canonical" href={url} /><link rel="icon" href="/favicon.png" type="image/png" /><link rel="apple-touch-icon" href="/apple-touch-icon.png" /><link rel="sitemap" href="/sitemap-index.xml" />
+<link rel="preload" href="/fonts/blues-clues.woff2" as="font" type="font/woff2" crossorigin /><link rel="preload" href="/fonts/rodin-ntlg-B.woff2" as="font" type="font/woff2" crossorigin />
 {noindex && <meta name="robots" content="noindex" />}
-<meta name="theme-color" content="#0d86b8" />
+<meta name="theme-color" content="#0398f0" />
 <meta property="og:type" content="website" /><meta property="og:site_name" content="Blue's Clues Index" /><meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:url" content={url} />
-<meta property="og:image" content={image} /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:image:alt" content="Blue's Clues Index, an unofficial episode guide" /><meta name="twitter:card" content="summary_large_image" />
+<meta property="og:image" content={image} /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="1200" /><meta property="og:image:alt" content="Blue's pawprint" /><meta name="twitter:card" content="summary" />
 {ld && <script type="application/ld+json" is:inline set:html={JSON.stringify(ld).replace(/</g, '\\u003c')} />}
 <script is:inline>(()=>{let t;try{t=localStorage.getItem('theme')}catch{}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})()</script>
 </head>
 <body data-show={show}>
-<header class="bar"><div><a class="brand" href="/"><img src="/favicon.svg" width="40" height="40" alt="" />Blue's Clues Index</a><a href="/">Episodes</a><a href="/games/">Game clues</a><a href="/about/">Sources</a><button id="theme" type="button" aria-label="Switch light or dark mode"><i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i></button></div></header>
+<header class="bar"><div><a class="brand" href="/"><img class="pawlogo" src="/img/paw.png" width="45" height="49" alt="" />Blue's Clues Index</a>{nav.map(([href, label]) => <a href={href} aria-current={Astro.url.pathname === href ? 'page' : undefined}>{label}</a>)}<button id="theme" type="button" aria-label="Switch light or dark mode"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="2" /><path d="M10 2a8 8 0 0 1 0 16Z" fill="currentColor" /></svg></button></div></header>
 <main><slot /></main>
-<footer class="foot">An unofficial fan reference, not affiliated with or endorsed by Paramount or Nickelodeon. Facts compiled from the <a href="https://bluesclues.fandom.com/">Blue's Clues Wiki</a> (<a href="https://www.fandom.com/licensing">CC BY-SA</a>) and broadcast logs. <a href="/about/">How dates are checked</a>.</footer>
+<footer class="foot">An unofficial fan reference, not affiliated with or endorsed by Paramount or Nickelodeon. The show and its characters belong to their owners. <a href="/about/">Dates and artists</a>.</footer>
 <script>
 document.getElementById('theme')!.addEventListener('click', () => { const r = document.documentElement; const t = r.dataset.theme === 'dark' ? 'light' : 'dark'; r.dataset.theme = t; try { localStorage.setItem('theme', t); } catch {} });
 for (const el of document.querySelectorAll<HTMLTimeElement>('time[data-local]')) el.textContent = new Intl.DateTimeFormat(undefined, { dateStyle: 'long', timeStyle: 'short' }).format(new Date(el.dateTime)) + ` (${Intl.DateTimeFormat().resolvedOptions().timeZone.replace(/_/g, ' ')})`;
