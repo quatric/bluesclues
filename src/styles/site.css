@@ -83,3 +83,4 @@ nav.actions,div.actions{justify-content:space-between}
 @media(max-width:36rem){table.wardrobe td,table.wardrobe th{padding:.4rem .2rem}table.wardrobe .swatch{margin-right:.15rem;font-size:0}}table.wardrobe td,table.wardrobe th{padding:.4rem .6rem}
 [hidden]{display:none!important}
 @media(max-width:36rem){.bar>div{position:relative}.bar .brand{flex-basis:100%;padding-right:3rem}.bar button{position:absolute;right:0;top:.85rem}}
+.facts dt{white-space:nowrap}
