@@ -13,9 +13,14 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DONE = ROOT / 'src/data/art-video.json'
 
 
+def deint(name):
+    """DVD rips are interlaced, which leaves combed edges on stills."""
+    return ['-vf', 'yadif=mode=send_frame'] if '/dvd/' in name else []
+
+
 def frame(base, cut, out):
     url = base.rstrip('/') + '/' + urllib.parse.quote(cut['file'])
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(cut['time']), '-i', url, '-frames:v', '1', str(out)], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(cut['time']), '-i', url, *deint(cut['file']), '-frames:v', '1', str(out)], check=True)
     img = Image.open(out).convert('RGBA')
     if 'polygon' in cut:
         mask = Image.new('L', img.size, 0)
@@ -30,16 +35,19 @@ def frame(base, cut, out):
         return img.crop(img.getbbox())
     if mode == 'drawing':
         return lift(img, cut.get('speck'))
-    if mode == 'outline':
-        return outline(img)
+    if mode == 'line':
+        # Small drawings from 480p video are enlarged first so the cut edge is smooth.
+        img = img.resize((img.width * 4, img.height * 4), Image.BICUBIC)
+    if mode in ('outline', 'line'):
+        return outline(img, red=mode == 'outline')
     return scribble(img) if mode == 'scribble' else img
 
 
-def outline(img):
-    """Keep the one shape closed by a black or red line, with everything inside it."""
+def outline(img, red=True):
+    """Keep the one shape closed by a black (or, if asked, red) line, with everything inside it."""
     a = np.array(img)
     r, g, b = (a[..., i].astype(int) for i in range(3))
-    ink = ((r + g + b) < 300) | ((r - g > 105) & (r - b > 90))
+    ink = ((r + g + b) < 300) | (red & (r - g > 105) & (r - b > 90))
     shape = ndimage.binary_fill_holes(ndimage.binary_closing(np.pad(ink, 6), iterations=3))[6:-6, 6:-6]
     shape = ndimage.binary_opening(shape, iterations=3)  # crumbs of wall stripe
     labels, n = ndimage.label(shape)

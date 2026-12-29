@@ -366,5 +366,40 @@
    ],
    "cut": "outline"
   }
+ },
+ "blues-big-musical": {
+  "clue1": {
+   "file": "Blue's Clues/dvd/Blues.Clues.S03E19.Blues.Big.Musical.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+   "time": 3401.698,
+   "box": [
+    68,
+    46,
+    216,
+    178
+   ],
+   "cut": "line"
+  },
+  "clue2": {
+   "file": "Blue's Clues/dvd/Blues.Clues.S03E19.Blues.Big.Musical.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+   "time": 3401.698,
+   "box": [
+    302,
+    34,
+    439,
+    122
+   ],
+   "cut": "line"
+  },
+  "clue3": {
+   "file": "Blue's Clues/dvd/Blues.Clues.S03E19.Blues.Big.Musical.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+   "time": 3401.698,
+   "box": [
+    504,
+    58,
+    670,
+    161
+   ],
+   "cut": "line"
+  }
  }
 }

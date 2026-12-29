@@ -770,25 +770,25 @@
  "blues-big-musical": {
   "clues": [
    {
-    "src": "/art/blues-big-musical/clue1.webp",
-    "w": 245,
-    "h": 231,
-    "color": true,
-    "file": "3 clues from blues big musical by alexanderbex dd4t749-fullview.jpg"
+    "src": "/art/blues-big-musical/clue1-video.webp",
+    "w": 559,
+    "h": 497,
+    "file": "Blue's Clues/dvd/Blues.Clues.S03E19.Blues.Big.Musical.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "color": true
    },
    {
-    "src": "/art/blues-big-musical/clue2.webp",
-    "w": 231,
-    "h": 213,
-    "color": true,
-    "file": "3 clues from blues big musical by alexanderbex dd4t749-fullview.jpg"
+    "src": "/art/blues-big-musical/clue2-video.webp",
+    "w": 396,
+    "h": 280,
+    "file": "Blue's Clues/dvd/Blues.Clues.S03E19.Blues.Big.Musical.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "color": true
    },
    {
-    "src": "/art/blues-big-musical/clue3.webp",
-    "w": 282,
-    "h": 207,
-    "color": true,
-    "file": "3 clues from blues big musical by alexanderbex dd4t749-fullview.jpg"
+    "src": "/art/blues-big-musical/clue3-video.webp",
+    "w": 535,
+    "h": 372,
+    "file": "Blue's Clues/dvd/Blues.Clues.S03E19.Blues.Big.Musical.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "color": true
    }
   ],
   "answer": {

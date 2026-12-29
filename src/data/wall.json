@@ -341,6 +341,18 @@
     "w": 179,
     "h": 131
    }
+  ],
+  "picture": [
+   {
+    "src": "/art/blues-big-musical/picture1.webp",
+    "w": 173,
+    "h": 133
+   },
+   {
+    "src": "/art/blues-big-musical/picture2.webp",
+    "w": 173,
+    "h": 133
+   }
   ]
  },
  "blues-big-mystery": {

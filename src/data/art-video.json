@@ -222,5 +222,28 @@
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E06_Welcome to Blue's Bistro.mp4",
    "color": true
   }
+ },
+ "blues-big-musical": {
+  "clue1": {
+   "src": "/art/blues-big-musical/clue1-video.webp",
+   "w": 559,
+   "h": 497,
+   "file": "Blue's Clues/dvd/Blues.Clues.S03E19.Blues.Big.Musical.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blues-big-musical/clue2-video.webp",
+   "w": 396,
+   "h": 280,
+   "file": "Blue's Clues/dvd/Blues.Clues.S03E19.Blues.Big.Musical.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-big-musical/clue3-video.webp",
+   "w": 535,
+   "h": 372,
+   "file": "Blue's Clues/dvd/Blues.Clues.S03E19.Blues.Big.Musical.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+   "color": true
+  }
  }
 }

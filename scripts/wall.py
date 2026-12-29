@@ -6,6 +6,7 @@ fractions of the video size. VIDEO_BASE is an HTTP address serving the episode f
 Writes public/art/<slug>/ and src/data/wall.json. Name slugs to redo only those."""
 import concurrent.futures, json, os, pathlib, subprocess, sys, tempfile, urllib.parse
 from PIL import Image, ImageDraw
+from video import deint
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DONE = ROOT / 'src/data/wall.json'
@@ -14,7 +15,7 @@ DONE = ROOT / 'src/data/wall.json'
 def cut(base, slug, kind, n, spot, tmp):
     frame = pathlib.Path(tmp) / f'{slug}-{kind}{n}.png'
     url = base.rstrip('/') + '/' + urllib.parse.quote(spot['file'])
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(spot['time']), '-i', url, '-frames:v', '1', str(frame)],
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(spot['time']), '-i', url, *deint(spot['file']), '-frames:v', '1', str(frame)],
                    check=True, timeout=300)
     img = Image.open(frame).convert('RGBA')
     x0, y0, x1, y1 = spot['box']
