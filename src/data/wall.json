@@ -11,6 +11,18 @@
     "w": 166,
     "h": 146
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/100th-episode-celebration/bedroom1.webp",
+    "w": 172,
+    "h": 160
+   },
+   {
+    "src": "/art/100th-episode-celebration/bedroom2.webp",
+    "w": 172,
+    "h": 160
+   }
   ]
  },
  "a-brand-new-game": {
@@ -29,6 +41,11 @@
   "felt": [
    {
     "src": "/art/a-brand-new-game/felt1.webp",
+    "w": 151,
+    "h": 119
+   },
+   {
+    "src": "/art/a-brand-new-game/felt2.webp",
     "w": 151,
     "h": 119
    }
@@ -80,6 +97,13 @@
     "src": "/art/a-surprise-guest/felt2.webp",
     "w": 178,
     "h": 142
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/a-surprise-guest/bedroom1.webp",
+    "w": 166,
+    "h": 162
    }
   ]
  },
@@ -148,6 +172,13 @@
     "w": 168,
     "h": 147
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/animal-behavior/bedroom1.webp",
+    "w": 193,
+    "h": 187
+   }
   ]
  },
  "animals-in-our-house": {
@@ -173,6 +204,13 @@
     "src": "/art/animals-in-our-house/felt1.webp",
     "w": 164,
     "h": 131
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/animals-in-our-house/bedroom1.webp",
+    "w": 193,
+    "h": 187
    }
   ]
  },
@@ -202,6 +240,13 @@
     "w": 440,
     "h": 330
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/art-appreciation/bedroom1.webp",
+    "w": 193,
+    "h": 180
+   }
   ]
  },
  "bedtime-business": {
@@ -225,6 +270,13 @@
     "src": "/art/bedtime-business/picture4.webp",
     "w": 168,
     "h": 146
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/bedtime-business/bedroom1.webp",
+    "w": 167,
+    "h": 162
    }
   ]
  },
@@ -372,6 +424,13 @@
     "w": 194,
     "h": 153
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/blue-wants-to-play-a-game/bedroom1.webp",
+    "w": 167,
+    "h": 156
+   }
   ]
  },
  "blue-wants-to-play-a-song-game": {
@@ -410,6 +469,13 @@
     "src": "/art/blues-abcs/letter1.webp",
     "w": 440,
     "h": 330
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/blues-abcs/bedroom1.webp",
+    "w": 166,
+    "h": 162
    }
   ]
  },
@@ -453,6 +519,13 @@
     "w": 165,
     "h": 130
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/blues-big-band/bedroom1.webp",
+    "w": 194,
+    "h": 187
+   }
   ]
  },
  "blues-big-costume-party": {
@@ -461,6 +534,11 @@
     "src": "/art/blues-big-costume-party/felt1.webp",
     "w": 140,
     "h": 111
+   },
+   {
+    "src": "/art/blues-big-costume-party/felt2.webp",
+    "w": 194,
+    "h": 153
    }
   ],
   "letter": [
@@ -485,6 +563,13 @@
     "src": "/art/blues-big-costume-party/picture3.webp",
     "w": 187,
     "h": 180
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/blues-big-costume-party/bedroom1.webp",
+    "w": 194,
+    "h": 181
    }
   ]
  },
@@ -567,6 +652,13 @@
     "w": 440,
     "h": 330
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/blues-big-pajama-party/bedroom1.webp",
+    "w": 193,
+    "h": 180
+   }
   ]
  },
  "blues-big-treasure-hunt": {
@@ -587,6 +679,13 @@
     "src": "/art/blues-big-treasure-hunt/felt1.webp",
     "w": 180,
     "h": 148
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/blues-big-treasure-hunt/bedroom1.webp",
+    "w": 193,
+    "h": 186
    }
   ]
  },
@@ -629,6 +728,13 @@
     "src": "/art/blues-book-nook/letter1.webp",
     "w": 440,
     "h": 330
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/blues-book-nook/bedroom1.webp",
+    "w": 167,
+    "h": 162
    }
   ]
  },
@@ -681,6 +787,13 @@
     "w": 157,
     "h": 153
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/blues-first-holiday/bedroom1.webp",
+    "w": 193,
+    "h": 186
+   }
   ]
  },
  "blues-new-place": {
@@ -703,6 +816,13 @@
     "src": "/art/blues-new-place/letter1.webp",
     "w": 440,
     "h": 330
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/blues-new-place/bedroom1.webp",
+    "w": 144,
+    "h": 139
    }
   ]
  },
@@ -795,6 +915,13 @@
     "w": 193,
     "h": 153
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/blues-sad-day/bedroom1.webp",
+    "w": 194,
+    "h": 186
+   }
   ]
  },
  "blues-school": {
@@ -838,6 +965,13 @@
     "w": 440,
     "h": 330
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/blues-school/bedroom1.webp",
+    "w": 167,
+    "h": 162
+   }
   ]
  },
  "blues-senses": {
@@ -858,6 +992,13 @@
     "src": "/art/blues-senses/felt2.webp",
     "w": 194,
     "h": 153
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/blues-senses/bedroom1.webp",
+    "w": 167,
+    "h": 162
    }
   ]
  },
@@ -966,6 +1107,13 @@
     "w": 151,
     "h": 119
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/body-language/bedroom1.webp",
+    "w": 167,
+    "h": 162
+   }
   ]
  },
  "bugs": {
@@ -1028,6 +1176,13 @@
     "w": 164,
     "h": 131
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/cafe-blue/bedroom1.webp",
+    "w": 193,
+    "h": 186
+   }
   ]
  },
  "can-you-help": {
@@ -1043,6 +1198,13 @@
     "src": "/art/can-you-help/letter1.webp",
     "w": 440,
     "h": 330
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/can-you-help/bedroom1.webp",
+    "w": 194,
+    "h": 180
    }
   ]
  },
@@ -1173,6 +1335,13 @@
     "w": 440,
     "h": 330
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/environments/bedroom1.webp",
+    "w": 193,
+    "h": 180
+   }
   ]
  },
  "geography": {
@@ -1188,6 +1357,13 @@
     "src": "/art/geography/letter1.webp",
     "w": 440,
     "h": 330
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/geography/bedroom1.webp",
+    "w": 193,
+    "h": 180
    }
   ]
  },
@@ -1212,6 +1388,11 @@
     "src": "/art/hide-and-seek/picture4.webp",
     "w": 168,
     "h": 146
+   },
+   {
+    "src": "/art/hide-and-seek/picture5.webp",
+    "w": 185,
+    "h": 159
    }
   ],
   "felt": [
@@ -1231,6 +1412,13 @@
     "src": "/art/hide-and-seek/letter1.webp",
     "w": 440,
     "h": 330
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/hide-and-seek/bedroom1.webp",
+    "w": 194,
+    "h": 187
    }
   ]
  },
@@ -1264,6 +1452,13 @@
     "src": "/art/i-did-that/felt1.webp",
     "w": 148,
     "h": 121
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/i-did-that/bedroom1.webp",
+    "w": 166,
+    "h": 162
    }
   ]
  },
@@ -1395,6 +1590,13 @@
     "w": 440,
     "h": 330
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/joe-gets-a-clue/bedroom1.webp",
+    "w": 144,
+    "h": 135
+   }
   ]
  },
  "joes-clues": {
@@ -1424,6 +1626,16 @@
     "src": "/art/joes-first-day/picture1.webp",
     "w": 171,
     "h": 153
+   },
+   {
+    "src": "/art/joes-first-day/picture2.webp",
+    "w": 178,
+    "h": 154
+   },
+   {
+    "src": "/art/joes-first-day/picture3.webp",
+    "w": 178,
+    "h": 154
    }
   ]
  },
@@ -1514,6 +1726,13 @@
     "src": "/art/lets-plant/felt1.webp",
     "w": 180,
     "h": 148
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/lets-plant/bedroom1.webp",
+    "w": 194,
+    "h": 181
    }
   ]
  },
@@ -1628,6 +1847,13 @@
     "src": "/art/magentas-messages/picture2.webp",
     "w": 157,
     "h": 135
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/magentas-messages/bedroom1.webp",
+    "w": 194,
+    "h": 180
    }
   ]
  },
@@ -1781,6 +2007,13 @@
     "src": "/art/morning-music/letter1.webp",
     "w": 440,
     "h": 330
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/morning-music/bedroom1.webp",
+    "w": 194,
+    "h": 180
    }
   ]
  },
@@ -1995,6 +2228,13 @@
     "w": 440,
     "h": 330
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/playing-store/bedroom1.webp",
+    "w": 193,
+    "h": 187
+   }
   ]
  },
  "pool-party": {
@@ -2025,6 +2265,13 @@
     "src": "/art/pool-party/felt1.webp",
     "w": 164,
     "h": 131
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/pool-party/bedroom1.webp",
+    "w": 193,
+    "h": 180
    }
   ]
  },
@@ -2096,6 +2343,13 @@
     "w": 440,
     "h": 330
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/puppets/bedroom1.webp",
+    "w": 194,
+    "h": 180
+   }
   ]
  },
  "rhyme-time": {
@@ -2111,6 +2365,13 @@
     "src": "/art/rhyme-time/letter1.webp",
     "w": 440,
     "h": 330
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/rhyme-time/bedroom1.webp",
+    "w": 193,
+    "h": 180
    }
   ]
  },
@@ -2231,6 +2492,13 @@
     "w": 440,
     "h": 330
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/snack-time/bedroom1.webp",
+    "w": 194,
+    "h": 180
+   }
   ]
  },
  "something-to-do-blue": {
@@ -2303,6 +2571,11 @@
     "src": "/art/steve-goes-to-college/picture3.webp",
     "w": 221,
     "h": 171
+   },
+   {
+    "src": "/art/steve-goes-to-college/picture4.webp",
+    "w": 184,
+    "h": 160
    }
   ],
   "letter": [
@@ -2318,6 +2591,13 @@
     "w": 169,
     "h": 135
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/steve-goes-to-college/bedroom1.webp",
+    "w": 193,
+    "h": 180
+   }
   ]
  },
  "stormy-weather": {
@@ -2332,6 +2612,11 @@
    {
     "src": "/art/stormy-weather/picture1.webp",
     "w": 185,
+    "h": 160
+   },
+   {
+    "src": "/art/stormy-weather/picture2.webp",
+    "w": 184,
     "h": 160
    }
   ]
@@ -2376,6 +2661,13 @@
     "w": 440,
     "h": 330
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/superfriends/bedroom1.webp",
+    "w": 193,
+    "h": 180
+   }
   ]
  },
  "thankful": {
@@ -2408,6 +2700,13 @@
     "src": "/art/thankful/letter1.webp",
     "w": 440,
     "h": 330
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/thankful/bedroom1.webp",
+    "w": 193,
+    "h": 187
    }
   ]
  },
@@ -2490,8 +2789,8 @@
    },
    {
     "src": "/art/the-big-book-about-us/picture3.webp",
-    "w": 200,
-    "h": 140
+    "w": 157,
+    "h": 135
    }
   ],
   "felt": [
@@ -2672,6 +2971,13 @@
     "w": 182,
     "h": 149
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/the-trying-game/bedroom1.webp",
+    "w": 194,
+    "h": 180
+   }
   ]
  },
  "the-wrong-shirt": {
@@ -2701,6 +3007,18 @@
     "w": 164,
     "h": 142
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/the-wrong-shirt/bedroom1.webp",
+    "w": 172,
+    "h": 160
+   },
+   {
+    "src": "/art/the-wrong-shirt/bedroom2.webp",
+    "w": 172,
+    "h": 160
+   }
   ]
  },
  "ticketys-favorite-nursery-rhyme": {
@@ -2709,6 +3027,13 @@
     "src": "/art/ticketys-favorite-nursery-rhyme/picture1.webp",
     "w": 185,
     "h": 160
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/ticketys-favorite-nursery-rhyme/bedroom1.webp",
+    "w": 167,
+    "h": 155
    }
   ]
  },
@@ -2876,6 +3201,13 @@
     "w": 440,
     "h": 330
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/what-does-blue-want-to-build/bedroom1.webp",
+    "w": 167,
+    "h": 162
+   }
   ]
  },
  "what-does-blue-want-to-do-on-a-rainy-day": {
@@ -2924,6 +3256,18 @@
     "src": "/art/what-does-blue-want-to-do-with-her-picture/felt1.webp",
     "w": 193,
     "h": 153
+   },
+   {
+    "src": "/art/what-does-blue-want-to-do-with-her-picture/felt2.webp",
+    "w": 193,
+    "h": 153
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/what-does-blue-want-to-do-with-her-picture/bedroom1.webp",
+    "w": 193,
+    "h": 180
    }
   ]
  },
@@ -2943,6 +3287,11 @@
    },
    {
     "src": "/art/what-does-blue-want-to-make/felt2.webp",
+    "w": 194,
+    "h": 153
+   },
+   {
+    "src": "/art/what-does-blue-want-to-make/felt3.webp",
     "w": 194,
     "h": 153
    }
@@ -2973,6 +3322,13 @@
     "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/letter1.webp",
     "w": 440,
     "h": 330
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/bedroom1.webp",
+    "w": 166,
+    "h": 162
    }
   ]
  },
@@ -3077,6 +3433,13 @@
     "w": 440,
     "h": 330
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/what-is-blue-trying-to-do/bedroom1.webp",
+    "w": 194,
+    "h": 180
+   }
   ]
  },
  "what-story-does-blue-want-to-play": {
@@ -3160,6 +3523,13 @@
     "w": 440,
     "h": 330
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/whats-inside/bedroom1.webp",
+    "w": 193,
+    "h": 180
+   }
   ]
  },
  "whats-new-blue": {
@@ -3219,6 +3589,13 @@
     "w": 177,
     "h": 142
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/whats-so-funny/bedroom1.webp",
+    "w": 193,
+    "h": 180
+   }
   ]
  },
  "whats-that-sound": {
@@ -3251,6 +3628,13 @@
     "src": "/art/whats-that-sound/felt1.webp",
     "w": 180,
     "h": 149
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/whats-that-sound/bedroom1.webp",
+    "w": 193,
+    "h": 180
    }
   ]
  },
@@ -3290,6 +3674,13 @@
     "w": 440,
     "h": 330
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/words/bedroom1.webp",
+    "w": 193,
+    "h": 180
+   }
   ]
  },
  "you-123s-with-blue": {
@@ -3310,6 +3701,16 @@
     "src": "/art/you-123s-with-blue/felt1.webp",
     "w": 384,
     "h": 288
+   },
+   {
+    "src": "/art/you-123s-with-blue/felt2.webp",
+    "w": 414,
+    "h": 312
+   },
+   {
+    "src": "/art/you-123s-with-blue/felt3.webp",
+    "w": 414,
+    "h": 312
    }
   ],
   "letter": [
@@ -3359,6 +3760,23 @@
     "src": "/art/you-a-blues-clues-festival-of-lights/felt1.webp",
     "w": 288,
     "h": 216
+   },
+   {
+    "src": "/art/you-a-blues-clues-festival-of-lights/felt2.webp",
+    "w": 354,
+    "h": 264
+   },
+   {
+    "src": "/art/you-a-blues-clues-festival-of-lights/felt3.webp",
+    "w": 288,
+    "h": 216
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/you-a-blues-clues-festival-of-lights/bedroom1.webp",
+    "w": 240,
+    "h": 222
    }
   ]
  },
@@ -3375,6 +3793,11 @@
     "src": "/art/you-a-tale-of-shovel-pail/felt1.webp",
     "w": 413,
     "h": 310
+   },
+   {
+    "src": "/art/you-a-tale-of-shovel-pail/felt2.webp",
+    "w": 353,
+    "h": 263
    }
   ]
  },
@@ -3620,6 +4043,16 @@
     "src": "/art/you-blues-big-baking-show/felt1.webp",
     "w": 384,
     "h": 288
+   },
+   {
+    "src": "/art/you-blues-big-baking-show/felt2.webp",
+    "w": 324,
+    "h": 246
+   },
+   {
+    "src": "/art/you-blues-big-baking-show/felt3.webp",
+    "w": 384,
+    "h": 288
    }
   ]
  },
@@ -3777,6 +4210,11 @@
     "src": "/art/you-blues-breaking-news/felt1.webp",
     "w": 353,
     "h": 263
+   },
+   {
+    "src": "/art/you-blues-breaking-news/felt2.webp",
+    "w": 353,
+    "h": 263
    }
   ],
   "letter": [
@@ -3814,6 +4252,11 @@
     "src": "/art/you-blues-dino-clues/picture2.webp",
     "w": 348,
     "h": 282
+   },
+   {
+    "src": "/art/you-blues-dino-clues/picture3.webp",
+    "w": 324,
+    "h": 258
    }
   ],
   "felt": [
@@ -3863,6 +4306,16 @@
     "src": "/art/you-blues-new-pet/felt1.webp",
     "w": 353,
     "h": 263
+   },
+   {
+    "src": "/art/you-blues-new-pet/felt2.webp",
+    "w": 353,
+    "h": 263
+   },
+   {
+    "src": "/art/you-blues-new-pet/felt3.webp",
+    "w": 383,
+    "h": 287
    }
   ],
   "letter": [
@@ -3912,6 +4365,11 @@
     "src": "/art/you-blues-rainy-day-rainbow/felt1.webp",
     "w": 384,
     "h": 288
+   },
+   {
+    "src": "/art/you-blues-rainy-day-rainbow/felt2.webp",
+    "w": 354,
+    "h": 264
    }
   ]
  },
@@ -4155,6 +4613,11 @@
     "src": "/art/you-colors-everywhere-with-blue/felt1.webp",
     "w": 384,
     "h": 288
+   },
+   {
+    "src": "/art/you-colors-everywhere-with-blue/felt2.webp",
+    "w": 384,
+    "h": 288
    }
   ]
  },
@@ -4213,6 +4676,11 @@
     "src": "/art/you-getting-glasses-with-magenta/felt1.webp",
     "w": 384,
     "h": 288
+   },
+   {
+    "src": "/art/you-getting-glasses-with-magenta/felt2.webp",
+    "w": 384,
+    "h": 288
    }
   ]
  },
@@ -4255,6 +4723,21 @@
     "src": "/art/you-growing-with-blue/felt1.webp",
     "w": 384,
     "h": 288
+   },
+   {
+    "src": "/art/you-growing-with-blue/felt2.webp",
+    "w": 354,
+    "h": 264
+   },
+   {
+    "src": "/art/you-growing-with-blue/felt3.webp",
+    "w": 384,
+    "h": 288
+   },
+   {
+    "src": "/art/you-growing-with-blue/felt4.webp",
+    "w": 440,
+    "h": 330
    }
   ]
  },
@@ -4311,6 +4794,11 @@
     "src": "/art/you-hide-and-seek-with-blue/picture3.webp",
     "w": 378,
     "h": 306
+   },
+   {
+    "src": "/art/you-hide-and-seek-with-blue/picture4.webp",
+    "w": 408,
+    "h": 330
    }
   ],
   "felt": [
@@ -4323,6 +4811,11 @@
     "src": "/art/you-hide-and-seek-with-blue/felt2.webp",
     "w": 348,
     "h": 246
+   },
+   {
+    "src": "/art/you-hide-and-seek-with-blue/felt3.webp",
+    "w": 414,
+    "h": 312
    }
   ],
   "letter": [
@@ -4381,6 +4874,16 @@
   "felt": [
    {
     "src": "/art/you-if-you-dont-see-it-be-it/felt1.webp",
+    "w": 353,
+    "h": 263
+   },
+   {
+    "src": "/art/you-if-you-dont-see-it-be-it/felt2.webp",
+    "w": 353,
+    "h": 264
+   },
+   {
+    "src": "/art/you-if-you-dont-see-it-be-it/felt3.webp",
     "w": 353,
     "h": 263
    }
@@ -4502,6 +5005,11 @@
     "src": "/art/you-joshini-the-amazing/felt2.webp",
     "w": 354,
     "h": 264
+   },
+   {
+    "src": "/art/you-joshini-the-amazing/felt3.webp",
+    "w": 354,
+    "h": 264
    }
   ],
   "letter": [
@@ -4558,6 +5066,11 @@
   "picture": [
    {
     "src": "/art/you-laugh-with-blue/picture1.webp",
+    "w": 378,
+    "h": 306
+   },
+   {
+    "src": "/art/you-laugh-with-blue/picture2.webp",
     "w": 378,
     "h": 306
    }
@@ -4633,6 +5146,11 @@
     "src": "/art/you-magentas-thank-you-day-surprise/felt1.webp",
     "w": 354,
     "h": 264
+   },
+   {
+    "src": "/art/you-magentas-thank-you-day-surprise/felt2.webp",
+    "w": 384,
+    "h": 288
    }
   ],
   "letter": [
@@ -4668,6 +5186,18 @@
     "src": "/art/you-mailtime-mystery/felt2.webp",
     "w": 354,
     "h": 264
+   },
+   {
+    "src": "/art/you-mailtime-mystery/felt3.webp",
+    "w": 440,
+    "h": 330
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/you-mailtime-mystery/bedroom1.webp",
+    "w": 288,
+    "h": 234
    }
   ]
  },
@@ -4684,6 +5214,11 @@
     "src": "/art/you-meet-josh/felt1.webp",
     "w": 354,
     "h": 264
+   },
+   {
+    "src": "/art/you-meet-josh/felt2.webp",
+    "w": 384,
+    "h": 288
    }
   ],
   "bedroom": [
@@ -4707,6 +5242,16 @@
     "src": "/art/you-mystery-of-the-missing-pies/felt1.webp",
     "w": 320,
     "h": 236
+   },
+   {
+    "src": "/art/you-mystery-of-the-missing-pies/felt2.webp",
+    "w": 354,
+    "h": 264
+   },
+   {
+    "src": "/art/you-mystery-of-the-missing-pies/felt3.webp",
+    "w": 384,
+    "h": 288
    }
   ],
   "bedroom": [
@@ -4751,6 +5296,11 @@
     "src": "/art/you-our-new-neighbor/felt1.webp",
     "w": 354,
     "h": 264
+   },
+   {
+    "src": "/art/you-our-new-neighbor/felt2.webp",
+    "w": 354,
+    "h": 264
    }
   ],
   "letter": [
@@ -4772,6 +5322,13 @@
     "src": "/art/you-pajama-party-with-blue/felt2.webp",
     "w": 336,
     "h": 247
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/you-pajama-party-with-blue/bedroom1.webp",
+    "w": 288,
+    "h": 234
    }
   ]
  },
@@ -4848,6 +5405,26 @@
     "src": "/art/you-rainbow-puppys-skidoo-adventure/picture7.webp",
     "w": 348,
     "h": 282
+   },
+   {
+    "src": "/art/you-rainbow-puppys-skidoo-adventure/picture8.webp",
+    "w": 348,
+    "h": 282
+   },
+   {
+    "src": "/art/you-rainbow-puppys-skidoo-adventure/picture9.webp",
+    "w": 348,
+    "h": 282
+   },
+   {
+    "src": "/art/you-rainbow-puppys-skidoo-adventure/picture10.webp",
+    "w": 348,
+    "h": 282
+   },
+   {
+    "src": "/art/you-rainbow-puppys-skidoo-adventure/picture11.webp",
+    "w": 378,
+    "h": 306
    }
   ],
   "felt": [
@@ -4984,6 +5561,11 @@
     "src": "/art/you-science-with-blue/picture1.webp",
     "w": 378,
     "h": 306
+   },
+   {
+    "src": "/art/you-science-with-blue/picture2.webp",
+    "w": 378,
+    "h": 306
    }
   ],
   "felt": [
@@ -5017,6 +5599,13 @@
     "src": "/art/you-sleepy-singalong-with-blue/felt1.webp",
     "w": 323,
     "h": 228
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/you-sleepy-singalong-with-blue/bedroom1.webp",
+    "w": 288,
+    "h": 234
    }
   ]
  },
@@ -5076,6 +5665,11 @@
     "src": "/art/you-song-time-with-blue/felt4.webp",
     "w": 354,
     "h": 264
+   },
+   {
+    "src": "/art/you-song-time-with-blue/felt5.webp",
+    "w": 384,
+    "h": 288
    }
   ],
   "letter": [
@@ -5163,6 +5757,16 @@
     "src": "/art/you-story-time-with-blue/felt1.webp",
     "w": 384,
     "h": 288
+   },
+   {
+    "src": "/art/you-story-time-with-blue/felt2.webp",
+    "w": 384,
+    "h": 288
+   },
+   {
+    "src": "/art/you-story-time-with-blue/felt3.webp",
+    "w": 384,
+    "h": 288
    }
   ]
  },
@@ -5184,6 +5788,11 @@
     "src": "/art/you-thankful-with-blue/felt1.webp",
     "w": 354,
     "h": 264
+   },
+   {
+    "src": "/art/you-thankful-with-blue/felt2.webp",
+    "w": 384,
+    "h": 288
    }
   ],
   "letter": [
@@ -5242,6 +5851,11 @@
   "felt": [
    {
     "src": "/art/you-the-ghost-of-the-living-room/felt1.webp",
+    "w": 354,
+    "h": 264
+   },
+   {
+    "src": "/art/you-the-ghost-of-the-living-room/felt2.webp",
     "w": 354,
     "h": 264
    }
@@ -5350,6 +5964,11 @@
     "src": "/art/you-the-wizard-of-skidoo/picture4.webp",
     "w": 440,
     "h": 365
+   },
+   {
+    "src": "/art/you-the-wizard-of-skidoo/picture5.webp",
+    "w": 210,
+    "h": 167
    }
   ],
   "felt": [
@@ -5405,6 +6024,11 @@
     "src": "/art/you-ticketys-big-musical-morning/felt5.webp",
     "w": 354,
     "h": 264
+   },
+   {
+    "src": "/art/you-ticketys-big-musical-morning/felt6.webp",
+    "w": 440,
+    "h": 330
    }
   ]
  },
@@ -5426,6 +6050,16 @@
     "src": "/art/you-welcome-to-blues-bistro/felt1.webp",
     "w": 324,
     "h": 246
+   },
+   {
+    "src": "/art/you-welcome-to-blues-bistro/felt2.webp",
+    "w": 354,
+    "h": 264
+   },
+   {
+    "src": "/art/you-welcome-to-blues-bistro/felt3.webp",
+    "w": 354,
+    "h": 264
    }
   ]
  },
