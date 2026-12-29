@@ -1,12 +1,4 @@
 {
- "100th-episode-celebration": [
-  {
-   "src": "/art/100th-episode-celebration/snail1.webp",
-   "w": 640,
-   "h": 487,
-   "n": 0
-  }
- ],
  "a-snowy-day": [
   {
    "src": "/art/a-snowy-day/snail1.webp",
@@ -19,15 +11,10 @@
   {
    "src": "/art/a-surprise-guest/snail1.webp",
    "w": 640,
-   "h": 521
+   "h": 518
   },
   {
    "src": "/art/a-surprise-guest/snail2.webp",
-   "w": 640,
-   "h": 484
-  },
-  {
-   "src": "/art/a-surprise-guest/snail3.webp",
    "w": 640,
    "h": 521
   }
@@ -157,8 +144,8 @@
  "blues-big-band": [
   {
    "src": "/art/blues-big-band/snail1.webp",
-   "w": 616,
-   "h": 469,
+   "w": 640,
+   "h": 488,
    "n": 0
   }
  ],
@@ -198,7 +185,7 @@
   {
    "src": "/art/blues-new-place/snail1.webp",
    "w": 640,
-   "h": 488,
+   "h": 486,
    "n": 2
   }
  ],
@@ -336,16 +323,10 @@
    "src": "/art/lets-plant/snail1.webp",
    "w": 640,
    "h": 486,
-   "n": 0
-  },
-  {
-   "src": "/art/lets-plant/snail2.webp",
-   "w": 640,
-   "h": 486,
    "n": 2
   },
   {
-   "src": "/art/lets-plant/snail3.webp",
+   "src": "/art/lets-plant/snail2.webp",
    "w": 640,
    "h": 487,
    "n": 1
@@ -438,7 +419,7 @@
   {
    "src": "/art/mr-salt-and-mrs-pepper-day/snail1.webp",
    "w": 640,
-   "h": 482
+   "h": 487
   },
   {
    "src": "/art/mr-salt-and-mrs-pepper-day/snail2.webp",
@@ -665,7 +646,8 @@
   {
    "src": "/art/up-down-all-around/snail1.webp",
    "w": 640,
-   "h": 487
+   "h": 487,
+   "n": 2
   }
  ],
  "weight-and-balance": [

@@ -1,15 +1,4 @@
 {
- "100th-episode-celebration": [
-  {
-   "wiki": "Joe, Blue, Snail, and a Purple Felt Cow in a Felt Farm.png",
-   "at": [
-    0.1977,
-    0.8743,
-    0.104
-   ],
-   "n": 0
-  }
- ],
  "a-snowy-day": [
   {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E09.A.Snowy.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -26,15 +15,7 @@
  "a-surprise-guest": [
   {
    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 5/Blues.Clues.S05E16.A.Surprise.Guest.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
-   "time": 161.694867,
-   "at": [
-    0.8811,
-    0.6995,
-    0.0922
-   ]
-  },
-  {
-   "wiki": "BCASGsnail2.png",
+   "time": 624.0,
    "at": [
     0.7623,
     0.7923,
@@ -259,7 +240,8 @@
  ],
  "blues-big-band": [
   {
-   "wiki": "Snail in Blue's Big Band.png",
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E13.Blues.Big.Band.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 307.5,
    "at": [
     0.5594,
     0.7596,
@@ -322,7 +304,7 @@
  "blues-new-place": [
   {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E07.Blues.New.Place.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-   "time": 280.28,
+   "time": 1285.284,
    "at": [
     0.6179,
     0.6513,
@@ -542,16 +524,6 @@
  "lets-plant": [
   {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E17.Lets.Plant.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-   "time": 892.892,
-   "at": [
-    0.1605,
-    0.7322,
-    0.1029
-   ],
-   "n": 0
-  },
-  {
-   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E17.Lets.Plant.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
    "time": 1205.204,
    "at": [
     0.7377,
@@ -714,7 +686,8 @@
  ],
  "mr-salt-and-mrs-pepper-day": [
   {
-   "wiki": "Paper snail.png",
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E08.Mr.Salt.and.Mrs.Pepper.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 53.5,
    "at": [
     0.8339,
     0.6557,
@@ -735,7 +708,7 @@
  "nurture": [
   {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E17.Nurture.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-   "time": 258.258,
+   "time": 1283.282,
    "at": [
     0.229,
     0.6721,
@@ -1092,7 +1065,8 @@
     0.3892,
     0.6831,
     0.1024
-   ]
+   ],
+   "n": 2
   }
  ],
  "weight-and-balance": [
