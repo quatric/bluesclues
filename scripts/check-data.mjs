@@ -4,7 +4,10 @@ const eps = read('../src/data/episodes.json'); const games = read('../src/data/g
 if (new Set(eps.map((e) => e.slug)).size !== eps.length) errs.push('duplicate slug');
 for (const e of eps) {
   if (!e.title || !e.slug) errs.push(`missing title: ${JSON.stringify(e).slice(0, 80)}`);
-  if (e.date && Number.isNaN(Date.parse(e.date))) errs.push(`${e.slug}: bad date`);
+  if (e.date) {
+    const d = new Date(e.date + 'T00:00:00Z');
+    if (Number.isNaN(d.getTime()) || (/^\d{4}-\d{2}-\d{2}$/.test(e.date) && d.toISOString().slice(0, 10) !== e.date)) errs.push(`${e.slug}: bad date`);
+  }
   const colors = ['Red', 'Orange', 'Yellow', 'Green', 'Blue', 'Purple', 'Pink', 'Brown', 'Black', 'White', 'Gray', 'Magenta'];
   for (const c of [...(e.shirt ? e.shirt.split(', ') : [])]) if (!colors.includes(c)) errs.push(`${e.slug}: not a color: ${c}`);
   for (const s of e.snails) if (/\b(a|an|the|of|on|in|to|by|and|with|behind|under|near|at|from)$/i.test(s)) errs.push(`${e.slug}: cut-off snail sighting: ${s}`);
@@ -13,7 +16,7 @@ for (const e of eps) {
   if (/[[\]{}<>|]/.test(e.question + e.answer + e.skidoo + e.clues.map((c) => c.name) + e.writer + e.director + e.snails + (e.wrong ?? []))) errs.push(`${e.slug}: leftover markup`);
 }
 for (const [slug, a] of Object.entries(read('../src/data/art.json'))) {
-  for (const p of [...a.clues, a.answer, a.map]) if (p && !existsSync(new URL(`../public${p.src}`, import.meta.url))) errs.push(`${slug}: missing ${p.src}`);
+  for (const p of [...a.clues, a.answer, a.map, a.notebook]) if (p && !existsSync(new URL(`../public${p.src}`, import.meta.url))) errs.push(`${slug}: missing ${p.src}`);
 }
 if (errs.length) { console.error(errs.join('\n')); process.exit(1); }
 console.log(`${eps.length} episodes and ${games.length} game clue sets OK`);

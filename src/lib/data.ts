@@ -35,5 +35,5 @@ export function summary(e: Episode) {
   return `${where}${e.date ? `, first aired ${longDate(e.date)}` : ''}.${c}${s}`;
 }
 
-type Pic = { src: string; w: number; h: number };
-export const wall = (slug: string) => (frames as Record<string, { picture?: Pic[]; felt?: Pic[]; bedroom?: Pic[]; letter?: Pic[] }>)[slug] ?? {};
+type WallPic = { src: string; w: number; h: number };
+export const wall = (slug: string) => (frames as Record<string, { picture?: WallPic[]; felt?: WallPic[]; bedroom?: WallPic[]; letter?: WallPic[] }>)[slug] ?? {};
