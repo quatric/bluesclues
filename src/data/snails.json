@@ -2,906 +2,906 @@
  "100th-episode-celebration": [
   {
    "src": "/art/100th-episode-celebration/snail1.webp",
-   "w": 320,
-   "h": 239,
+   "w": 640,
+   "h": 487,
    "n": 0
   }
  ],
  "a-snowy-day": [
   {
    "src": "/art/a-snowy-day/snail1.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 485,
    "n": 2
   }
  ],
  "a-surprise-guest": [
   {
    "src": "/art/a-surprise-guest/snail1.webp",
-   "w": 320,
-   "h": 242
+   "w": 630,
+   "h": 476
   },
   {
    "src": "/art/a-surprise-guest/snail2.webp",
-   "w": 320,
-   "h": 241
+   "w": 630,
+   "h": 476
   },
   {
    "src": "/art/a-surprise-guest/snail3.webp",
-   "w": 320,
-   "h": 242
+   "w": 630,
+   "h": 476
   }
  ],
  "adventures-in-art": [
   {
    "src": "/art/adventures-in-art/snail1.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 486,
    "n": 0
   },
   {
    "src": "/art/adventures-in-art/snail2.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 486,
    "n": 2
   },
   {
    "src": "/art/adventures-in-art/snail3.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 486,
    "n": 1
   }
  ],
  "anatomy": [
   {
    "src": "/art/anatomy/snail1.webp",
-   "w": 320,
-   "h": 239
+   "w": 639,
+   "h": 479
   },
   {
    "src": "/art/anatomy/snail2.webp",
-   "w": 320,
-   "h": 241,
+   "w": 640,
+   "h": 487,
    "n": 1
   },
   {
    "src": "/art/anatomy/snail3.webp",
-   "w": 320,
-   "h": 241,
+   "w": 640,
+   "h": 487,
    "n": 2
   }
  ],
  "animal-behavior": [
   {
    "src": "/art/animal-behavior/snail1.webp",
-   "w": 320,
-   "h": 239,
+   "w": 640,
+   "h": 483,
    "n": 0
   },
   {
    "src": "/art/animal-behavior/snail2.webp",
-   "w": 320,
-   "h": 238
+   "w": 638,
+   "h": 478
   },
   {
    "src": "/art/animal-behavior/snail3.webp",
-   "w": 320,
-   "h": 238
+   "w": 638,
+   "h": 478
   },
   {
    "src": "/art/animal-behavior/snail4.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 488,
    "n": 1
   }
  ],
  "animals-in-our-house": [
   {
    "src": "/art/animals-in-our-house/snail1.webp",
-   "w": 320,
-   "h": 241,
+   "w": 640,
+   "h": 478,
    "n": 1
   }
  ],
  "art-appreciation": [
   {
    "src": "/art/art-appreciation/snail1.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 486,
    "n": 1
   }
  ],
  "blue-goes-to-the-beach": [
   {
    "src": "/art/blue-goes-to-the-beach/snail1.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 485,
    "n": 2
   },
   {
    "src": "/art/blue-goes-to-the-beach/snail2.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 485,
    "n": 1
   }
  ],
  "blue-is-frustrated": [
   {
    "src": "/art/blue-is-frustrated/snail1.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 487,
    "n": 2
   }
  ],
  "blue-wants-to-play-a-song-game": [
   {
    "src": "/art/blue-wants-to-play-a-song-game/snail1.webp",
-   "w": 320,
-   "h": 240
+   "w": 640,
+   "h": 360
   }
  ],
  "blues-abcs": [
   {
    "src": "/art/blues-abcs/snail1.webp",
-   "w": 320,
-   "h": 244,
+   "w": 640,
+   "h": 487,
    "n": 2
   },
   {
    "src": "/art/blues-abcs/snail2.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 487,
    "n": 1
   }
  ],
  "blues-big-band": [
   {
    "src": "/art/blues-big-band/snail1.webp",
-   "w": 320,
-   "h": 241,
+   "w": 616,
+   "h": 469,
    "n": 0
   }
  ],
  "blues-big-costume-party": [
   {
    "src": "/art/blues-big-costume-party/snail1.webp",
-   "w": 320,
-   "h": 241,
+   "w": 618,
+   "h": 460,
    "n": 2
   }
  ],
  "blues-big-mystery": [
   {
    "src": "/art/blues-big-mystery/snail1.webp",
-   "w": 320,
-   "h": 239
+   "w": 480,
+   "h": 360
   },
   {
    "src": "/art/blues-big-mystery/snail2.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 488,
    "n": 0
   }
  ],
  "blues-big-treasure-hunt": [
   {
    "src": "/art/blues-big-treasure-hunt/snail1.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 486,
    "n": 0
   }
  ],
  "blues-favorite-song": [
   {
    "src": "/art/blues-favorite-song/snail1.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 485,
    "n": 0
   }
  ],
  "blues-new-place": [
   {
    "src": "/art/blues-new-place/snail1.webp",
-   "w": 320,
-   "h": 240,
+   "w": 480,
+   "h": 360,
    "n": 2
   }
  ],
  "blues-news": [
   {
    "src": "/art/blues-news/snail1.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 485,
    "n": 1
   }
  ],
  "blues-play": [
   {
    "src": "/art/blues-play/snail1.webp",
-   "w": 320,
-   "h": 240,
+   "w": 640,
+   "h": 488,
    "n": 2
   },
   {
    "src": "/art/blues-play/snail2.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 486,
    "n": 1
   }
  ],
  "blues-school": [
   {
    "src": "/art/blues-school/snail1.webp",
-   "w": 320,
-   "h": 241,
+   "w": 640,
+   "h": 487,
    "n": 0
   }
  ],
  "blues-story-time": [
   {
    "src": "/art/blues-story-time/snail1.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 486,
    "n": 1
   },
   {
    "src": "/art/blues-story-time/snail2.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 486,
    "n": 0
   }
  ],
  "blues-surprise-at-two-oclock": [
   {
    "src": "/art/blues-surprise-at-two-oclock/snail1.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 486,
    "n": 1
   }
  ],
  "blues-wishes": [
   {
    "src": "/art/blues-wishes/snail1.webp",
-   "w": 320,
-   "h": 241,
+   "w": 640,
+   "h": 433,
    "n": 0
   }
  ],
  "bugs": [
   {
    "src": "/art/bugs/snail1.webp",
-   "w": 320,
-   "h": 240,
+   "w": 481,
+   "h": 360,
    "n": 2
   }
  ],
  "contraptions": [
   {
    "src": "/art/contraptions/snail1.webp",
-   "w": 320,
-   "h": 241,
+   "w": 640,
+   "h": 488,
    "n": 0
   }
  ],
  "draw-along-with-blue": [
   {
    "src": "/art/draw-along-with-blue/snail1.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 485,
    "n": 2
   }
  ],
  "environments": [
   {
    "src": "/art/environments/snail1.webp",
-   "w": 320,
-   "h": 241
+   "w": 616,
+   "h": 469
   },
   {
    "src": "/art/environments/snail2.webp",
-   "w": 320,
-   "h": 241,
+   "w": 640,
+   "h": 487,
    "n": 2
   },
   {
    "src": "/art/environments/snail3.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 488,
    "n": 1
   }
  ],
  "hide-and-seek": [
   {
    "src": "/art/hide-and-seek/snail1.webp",
-   "w": 320,
-   "h": 241,
+   "w": 640,
+   "h": 360,
    "n": 1
   }
  ],
  "i-did-that": [
   {
    "src": "/art/i-did-that/snail1.webp",
-   "w": 320,
-   "h": 240
+   "w": 640,
+   "h": 466
   }
  ],
  "imagine-nation": [
   {
    "src": "/art/imagine-nation/snail1.webp",
-   "w": 320,
-   "h": 239,
+   "w": 629,
+   "h": 481,
    "n": 0
   }
  ],
  "lets-boogie": [
   {
    "src": "/art/lets-boogie/snail1.webp",
-   "w": 320,
-   "h": 241,
+   "w": 640,
+   "h": 480,
    "n": 1
   }
  ],
  "lets-plant": [
   {
    "src": "/art/lets-plant/snail1.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 482,
    "n": 0
   },
   {
    "src": "/art/lets-plant/snail2.webp",
-   "w": 320,
-   "h": 241,
+   "w": 638,
+   "h": 470,
    "n": 2
   },
   {
    "src": "/art/lets-plant/snail3.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 487,
    "n": 1
   }
  ],
  "love-day": [
   {
    "src": "/art/love-day/snail1.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 487,
    "n": 2
   },
   {
    "src": "/art/love-day/snail2.webp",
-   "w": 320,
-   "h": 244,
+   "w": 640,
+   "h": 487,
    "n": 1
   }
  ],
  "magenta-comes-over": [
   {
    "src": "/art/magenta-comes-over/snail1.webp",
-   "w": 320,
-   "h": 242
+   "w": 605,
+   "h": 449
   },
   {
    "src": "/art/magenta-comes-over/snail2.webp",
-   "w": 320,
-   "h": 242,
+   "w": 600,
+   "h": 449,
    "n": 2
   },
   {
    "src": "/art/magenta-comes-over/snail3.webp",
-   "w": 320,
-   "h": 239,
+   "w": 640,
+   "h": 485,
    "n": 0
   }
  ],
  "magenta-gets-glasses": [
   {
    "src": "/art/magenta-gets-glasses/snail1.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 485,
    "n": 1
   }
  ],
  "mailboxs-birthday": [
   {
    "src": "/art/mailboxs-birthday/snail1.webp",
-   "w": 320,
-   "h": 245,
+   "w": 640,
+   "h": 485,
    "n": 2
   },
   {
    "src": "/art/mailboxs-birthday/snail2.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 485,
    "n": 0
   },
   {
    "src": "/art/mailboxs-birthday/snail3.webp",
-   "w": 320,
-   "h": 241,
+   "w": 640,
+   "h": 485,
    "n": 1
   }
  ],
  "making-changes": [
   {
    "src": "/art/making-changes/snail1.webp",
-   "w": 320,
-   "h": 244,
+   "w": 638,
+   "h": 487,
    "n": 1
   }
  ],
  "mechanics": [
   {
    "src": "/art/mechanics/snail1.webp",
-   "w": 320,
-   "h": 211,
+   "w": 640,
+   "h": 486,
    "n": 2
   },
   {
    "src": "/art/mechanics/snail2.webp",
-   "w": 320,
-   "h": 239,
+   "w": 480,
+   "h": 360,
    "n": 0
   }
  ],
  "mr-salt-and-mrs-pepper-day": [
   {
    "src": "/art/mr-salt-and-mrs-pepper-day/snail1.webp",
-   "w": 320,
-   "h": 241
+   "w": 640,
+   "h": 482
   },
   {
    "src": "/art/mr-salt-and-mrs-pepper-day/snail2.webp",
-   "w": 320,
-   "h": 241,
+   "w": 480,
+   "h": 360,
    "n": 2
   }
  ],
  "nurture": [
   {
    "src": "/art/nurture/snail1.webp",
-   "w": 320,
-   "h": 238,
+   "w": 600,
+   "h": 450,
    "n": 2
   },
   {
    "src": "/art/nurture/snail2.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 486,
    "n": 0
   }
  ],
  "prehistoric-blue": [
   {
    "src": "/art/prehistoric-blue/snail1.webp",
-   "w": 320,
-   "h": 238,
+   "w": 638,
+   "h": 486,
    "n": 1
   }
  ],
  "puppets": [
   {
    "src": "/art/puppets/snail1.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 487,
    "n": 2
   }
  ],
  "rhyme-time": [
   {
    "src": "/art/rhyme-time/snail1.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 487,
    "n": 1
   }
  ],
  "signs": [
   {
    "src": "/art/signs/snail1.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 480,
    "n": 0
   },
   {
    "src": "/art/signs/snail2.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 480,
    "n": 1
   }
  ],
  "snack-time": [
   {
    "src": "/art/snack-time/snail1.webp",
-   "w": 320,
-   "h": 241,
+   "w": 640,
+   "h": 485,
    "n": 2
   },
   {
    "src": "/art/snack-time/snail2.webp",
-   "w": 320,
-   "h": 244,
+   "w": 640,
+   "h": 486,
    "n": 0
   }
  ],
  "something-to-do-blue": [
   {
    "src": "/art/something-to-do-blue/snail1.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 486,
    "n": 2
   },
   {
    "src": "/art/something-to-do-blue/snail2.webp",
-   "w": 320,
-   "h": 241,
+   "w": 639,
+   "h": 487,
    "n": 1
   }
  ],
  "steve-gets-the-sniffles": [
   {
    "src": "/art/steve-gets-the-sniffles/snail1.webp",
-   "w": 320,
-   "h": 245,
+   "w": 640,
+   "h": 485,
    "n": 1
   }
  ],
  "stormy-weather": [
   {
    "src": "/art/stormy-weather/snail1.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 488,
    "n": 2
   },
   {
    "src": "/art/stormy-weather/snail2.webp",
-   "w": 320,
-   "h": 238,
+   "w": 639,
+   "h": 487,
    "n": 0
   }
  ],
  "superfriends": [
   {
    "src": "/art/superfriends/snail1.webp",
-   "w": 320,
-   "h": 241
+   "w": 639,
+   "h": 475
   },
   {
    "src": "/art/superfriends/snail2.webp",
-   "w": 320,
-   "h": 241,
+   "w": 638,
+   "h": 486,
    "n": 1
   }
  ],
  "the-alphabet-train": [
   {
    "src": "/art/the-alphabet-train/snail1.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 487,
    "n": 2
   }
  ],
  "the-babys-here": [
   {
    "src": "/art/the-babys-here/snail1.webp",
-   "w": 320,
-   "h": 241,
+   "w": 640,
+   "h": 480,
    "n": 2
   }
  ],
  "the-boat-float": [
   {
    "src": "/art/the-boat-float/snail1.webp",
-   "w": 320,
-   "h": 243,
+   "w": 640,
+   "h": 488,
    "n": 0
   },
   {
    "src": "/art/the-boat-float/snail2.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 487,
    "n": 1
   }
  ],
  "the-fairy-tale-ball": [
   {
    "src": "/art/the-fairy-tale-ball/snail1.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 488,
    "n": 0
   }
  ],
  "the-legend-of-the-blue-puppy": [
   {
    "src": "/art/the-legend-of-the-blue-puppy/snail1.webp",
-   "w": 320,
-   "h": 239,
+   "w": 640,
+   "h": 478,
    "n": 1
   }
  ],
  "the-scavenger-hunt": [
   {
    "src": "/art/the-scavenger-hunt/snail1.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 488,
    "n": 1
   }
  ],
  "the-snack-chart": [
   {
    "src": "/art/the-snack-chart/snail1.webp",
-   "w": 320,
-   "h": 240
+   "w": 640,
+   "h": 487
   }
  ],
  "the-trying-game": [
   {
    "src": "/art/the-trying-game/snail1.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 487,
    "n": 0
   }
  ],
  "the-wrong-shirt": [
   {
    "src": "/art/the-wrong-shirt/snail1.webp",
-   "w": 320,
-   "h": 241,
+   "w": 640,
+   "h": 480,
    "n": 1
   }
  ],
  "ticketys-favorite-nursery-rhyme": [
   {
    "src": "/art/ticketys-favorite-nursery-rhyme/snail1.webp",
-   "w": 320,
-   "h": 241,
+   "w": 640,
+   "h": 486,
    "n": 1
   },
   {
    "src": "/art/ticketys-favorite-nursery-rhyme/snail2.webp",
-   "w": 320,
-   "h": 241,
+   "w": 640,
+   "h": 486,
    "n": 0
   }
  ],
  "un-d-a-con-plum": [
   {
    "src": "/art/un-d-a-con-plum/snail1.webp",
-   "w": 320,
-   "h": 241
+   "w": 640,
+   "h": 480
   },
   {
    "src": "/art/un-d-a-con-plum/snail2.webp",
-   "w": 320,
-   "h": 238
+   "w": 634,
+   "h": 473
   },
   {
    "src": "/art/un-d-a-con-plum/snail3.webp",
-   "w": 320,
-   "h": 241,
+   "w": 638,
+   "h": 479,
    "n": 2
   }
  ],
  "up-down-all-around": [
   {
    "src": "/art/up-down-all-around/snail1.webp",
-   "w": 320,
-   "h": 238
+   "w": 639,
+   "h": 479
   }
  ],
  "weight-and-balance": [
   {
    "src": "/art/weight-and-balance/snail1.webp",
-   "w": 320,
-   "h": 241,
+   "w": 639,
+   "h": 476,
    "n": 1
   },
   {
    "src": "/art/weight-and-balance/snail2.webp",
-   "w": 320,
-   "h": 240
+   "w": 639,
+   "h": 477
   },
   {
    "src": "/art/weight-and-balance/snail3.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 487,
    "n": 0
   }
  ],
  "what-did-blue-see": [
   {
    "src": "/art/what-did-blue-see/snail1.webp",
-   "w": 320,
-   "h": 239
+   "w": 640,
+   "h": 474
   },
   {
    "src": "/art/what-did-blue-see/snail2.webp",
-   "w": 320,
-   "h": 240
+   "w": 480,
+   "h": 360
   },
   {
    "src": "/art/what-did-blue-see/snail3.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 486,
    "n": 2
   },
   {
    "src": "/art/what-did-blue-see/snail4.webp",
-   "w": 320,
-   "h": 245,
+   "w": 640,
+   "h": 486,
    "n": 0
   }
  ],
  "what-does-blue-need": [
   {
    "src": "/art/what-does-blue-need/snail1.webp",
-   "w": 320,
-   "h": 157,
+   "w": 640,
+   "h": 485,
    "n": 0
   },
   {
    "src": "/art/what-does-blue-need/snail2.webp",
-   "w": 320,
-   "h": 239,
+   "w": 640,
+   "h": 479,
    "n": 1
   },
   {
    "src": "/art/what-does-blue-need/snail3.webp",
-   "w": 320,
-   "h": 239,
+   "w": 604,
+   "h": 450,
    "n": 2
   }
  ],
  "what-does-blue-want-to-make": [
   {
    "src": "/art/what-does-blue-want-to-make/snail1.webp",
-   "w": 320,
-   "h": 241,
+   "w": 640,
+   "h": 487,
    "n": 2
   }
  ],
  "what-does-blue-want-to-make-out-of-recycled-things": [
   {
    "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/snail1.webp",
-   "w": 320,
-   "h": 240,
+   "w": 639,
+   "h": 482,
    "n": 2
   },
   {
    "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/snail2.webp",
-   "w": 320,
-   "h": 240
+   "w": 640,
+   "h": 481
   }
  ],
  "what-is-blue-afraid-of": [
   {
    "src": "/art/what-is-blue-afraid-of/snail1.webp",
-   "w": 320,
-   "h": 239,
+   "w": 640,
+   "h": 479,
    "n": 0
   },
   {
    "src": "/art/what-is-blue-afraid-of/snail2.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 487,
    "n": 2
   }
  ],
  "what-is-blue-trying-to-do": [
   {
    "src": "/art/what-is-blue-trying-to-do/snail1.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 485,
    "n": 0
   }
  ],
  "what-time-is-it-for-blue": [
   {
    "src": "/art/what-time-is-it-for-blue/snail1.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 486,
    "n": 1
   },
   {
    "src": "/art/what-time-is-it-for-blue/snail2.webp",
-   "w": 320,
-   "h": 242,
+   "w": 640,
+   "h": 484,
    "n": 2
   }
  ],
  "whats-inside": [
   {
    "src": "/art/whats-inside/snail1.webp",
-   "w": 320,
-   "h": 239
+   "w": 480,
+   "h": 360
   },
   {
    "src": "/art/whats-inside/snail2.webp",
-   "w": 320,
-   "h": 239
+   "w": 480,
+   "h": 360
   }
  ],
  "whats-that-sound": [
   {
    "src": "/art/whats-that-sound/snail1.webp",
-   "w": 320,
-   "h": 240,
+   "w": 640,
+   "h": 479,
    "n": 0
   }
  ],
  "you-blues-new-pet": [
   {
    "src": "/art/you-blues-new-pet/snail1.webp",
-   "w": 320,
-   "h": 241
+   "w": 640,
+   "h": 356
   },
   {
    "src": "/art/you-blues-new-pet/snail2.webp",
-   "w": 320,
-   "h": 240
+   "w": 640,
+   "h": 358
   }
  ],
  "you-blues-show-and-tell-surprise": [
   {
    "src": "/art/you-blues-show-and-tell-surprise/snail1.webp",
-   "w": 320,
-   "h": 241
+   "w": 640,
+   "h": 359
   }
  ],
  "you-building-with-blue": [
   {
    "src": "/art/you-building-with-blue/snail1.webp",
-   "w": 320,
-   "h": 241
+   "w": 640,
+   "h": 361
   }
  ],
  "you-getting-healthy-with-blue": [
   {
    "src": "/art/you-getting-healthy-with-blue/snail1.webp",
-   "w": 320,
-   "h": 240
+   "w": 640,
+   "h": 359
   }
  ],
  "you-happy-birthday-sage-ginger": [
   {
    "src": "/art/you-happy-birthday-sage-ginger/snail1.webp",
-   "w": 320,
-   "h": 240
+   "w": 640,
+   "h": 358
   }
  ],
  "you-laugh-with-blue": [
   {
    "src": "/art/you-laugh-with-blue/snail1.webp",
-   "w": 320,
-   "h": 239
+   "w": 640,
+   "h": 360
   }
  ],
  "you-night-at-the-blueseum": [
   {
    "src": "/art/you-night-at-the-blueseum/snail1.webp",
-   "w": 320,
-   "h": 238
+   "w": 640,
+   "h": 360
   }
  ],
  "you-our-new-neighbor": [
   {
    "src": "/art/you-our-new-neighbor/snail1.webp",
-   "w": 320,
-   "h": 238,
+   "w": 640,
+   "h": 358,
    "n": 0
   }
  ],
  "you-playdate-with-magenta": [
   {
    "src": "/art/you-playdate-with-magenta/snail1.webp",
-   "w": 320,
-   "h": 239
+   "w": 640,
+   "h": 360
   }
  ],
  "you-spooky-costume-party-with-blue": [
   {
    "src": "/art/you-spooky-costume-party-with-blue/snail1.webp",
-   "w": 320,
-   "h": 241
+   "w": 640,
+   "h": 360
   }
  ]
 }
