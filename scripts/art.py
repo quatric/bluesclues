@@ -84,7 +84,7 @@ def key(a, bg, loose=46, tight=16):
     return out
 
 
-def split_flat(a, bg):
+def split_flat(a, bg, at=None):
     keyed = key(a, bg)
     solid = keyed[..., 3] > 60
     cols = ndimage.binary_dilation(solid.any(0), iterations=4)
@@ -97,8 +97,9 @@ def split_flat(a, bg):
             if start > 0:
                 gaps.append((start + x) // 2)
             start = None
-    cuts = []
-    for target in (w / 3, 2 * w / 3):
+    # Words are uneven, so thirds can fall inside one: cuts picked by hand are fractions of the width.
+    cuts = [round(f * w) for f in at or []]
+    for target in () if at else (w / 3, 2 * w / 3):
         near = [g for g in gaps if abs(g - target) < w * 0.12]
         cuts.append(min(near, key=lambda g: abs(g - target)) if near else int(target))
     parts = [trim(keyed[:, s:t]) for s, t in zip([0] + cuts, cuts + [w])]
@@ -135,7 +136,7 @@ def split_cards(a):
     return parts if all(parts) else None
 
 
-def composite(img):
+def composite(img, cuts=None):
     img.thumbnail((2400, 2400))
     # Some of these have a transparent surround, which reads as black until flattened.
     img = Image.alpha_composite(Image.new('RGBA', img.size, 'white'), img)
@@ -147,7 +148,7 @@ def composite(img):
     if bg.min() > 225:
         return split_cards(a)
     if img.width > img.height * 1.8:
-        return split_flat(a, bg)
+        return split_flat(a, bg, cuts)
     return None
 
 
@@ -303,7 +304,7 @@ def build(e):
         # A three-card picture picked by hand comes before the ones found by file name.
         for name in ([fix['composite']] if 'composite' in fix else []) + comp:
             img = fetch(name)
-            parts = img and composite(img)
+            parts = img and composite(img, fix.get('cuts'))
             if parts:
                 clues = [{**save(x, f'{slug}/clue{n + 1}.webp', (460, 460)), 'color': True, 'file': name}
                          for n, x in enumerate(parts)]
