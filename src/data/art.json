@@ -4195,7 +4195,7 @@
    "src": "/art/un-d-a-con-plum/map.webp",
    "w": 2549,
    "h": 313,
-   "file": "Blue's clues un d\u00eda con plum! background by jjmunden deviantart.png"
+   "file": "Blue's clues un día con plum! background by jjmunden deviantart.png"
   }
  },
  "up-down-all-around": {
@@ -4918,25 +4918,25 @@
  "you-123s-with-blue": {
   "clues": [
    {
-    "src": "/art/you-123s-with-blue/clue1.webp",
-    "w": 251,
-    "h": 182,
-    "color": false,
-    "file": "Josh said first clue is ice cubes..jpg"
+    "src": "/art/you-123s-with-blue/clue1-video.webp",
+    "w": 289,
+    "h": 188,
+    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E05_123's with Blue.mp4",
+    "color": true
    },
    {
-    "src": "/art/you-123s-with-blue/clue2.webp",
-    "w": 344,
-    "h": 437,
-    "color": false,
-    "file": "Cup - Blue\u2019s Clues & You.jpeg"
+    "src": "/art/you-123s-with-blue/clue2-video.webp",
+    "w": 162,
+    "h": 208,
+    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E05_123's with Blue.mp4",
+    "color": true
    },
    {
-    "src": "/art/you-123s-with-blue/clue3.webp",
-    "w": 460,
-    "h": 350,
-    "color": false,
-    "file": "Lemons - Blue\u2019s Clues & You.jpeg"
+    "src": "/art/you-123s-with-blue/clue3-video.webp",
+    "w": 287,
+    "h": 211,
+    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E05_123's with Blue.mp4",
+    "color": true
    }
   ],
   "answer": {
@@ -5046,21 +5046,21 @@
     "w": 343,
     "h": 460,
     "color": false,
-    "file": "Moon - Blue\u2019s Clues & You.jpeg"
+    "file": "Moon - Blue’s Clues & You.jpeg"
    },
    {
     "src": "/art/you-abcs-with-blue/clue2.webp",
     "w": 460,
     "h": 408,
     "color": false,
-    "file": "Cow - Blue\u2019s Clues & You.jpeg"
+    "file": "Cow - Blue’s Clues & You.jpeg"
    },
    {
     "src": "/art/you-abcs-with-blue/clue3.webp",
     "w": 372,
     "h": 213,
     "color": false,
-    "file": "The Word Jump - Blue\u2019s Clues & You.jpeg"
+    "file": "The Word Jump - Blue’s Clues & You.jpeg"
    }
   ],
   "answer": {
@@ -5575,21 +5575,21 @@
     "w": 460,
     "h": 459,
     "color": true,
-    "file": "3 Clues From Blue\u2019s New Pet.jpeg"
+    "file": "3 Clues From Blue’s New Pet.jpeg"
    },
    {
     "src": "/art/you-blues-new-pet/clue2.webp",
     "w": 460,
     "h": 274,
     "color": true,
-    "file": "3 Clues From Blue\u2019s New Pet.jpeg"
+    "file": "3 Clues From Blue’s New Pet.jpeg"
    },
    {
     "src": "/art/you-blues-new-pet/clue3.webp",
     "w": 460,
     "h": 447,
     "color": true,
-    "file": "3 Clues From Blue\u2019s New Pet.jpeg"
+    "file": "3 Clues From Blue’s New Pet.jpeg"
    }
   ],
   "answer": {
@@ -5891,21 +5891,21 @@
     "w": 195,
     "h": 287,
     "color": true,
-    "file": "3 Clues From Blue\u2019s Big Construction Adventure.png"
+    "file": "3 Clues From Blue’s Big Construction Adventure.png"
    },
    {
     "src": "/art/you-building-with-blue/clue2.webp",
     "w": 210,
     "h": 249,
     "color": true,
-    "file": "3 Clues From Blue\u2019s Big Construction Adventure.png"
+    "file": "3 Clues From Blue’s Big Construction Adventure.png"
    },
    {
     "src": "/art/you-building-with-blue/clue3.webp",
     "w": 222,
     "h": 302,
     "color": true,
-    "file": "3 Clues From Blue\u2019s Big Construction Adventure.png"
+    "file": "3 Clues From Blue’s Big Construction Adventure.png"
    }
   ]
  },
@@ -6338,21 +6338,21 @@
     "w": 249,
     "h": 196,
     "color": true,
-    "file": "3 Clues From It\u2019s YOUR Birthday .png"
+    "file": "3 Clues From It’s YOUR Birthday .png"
    },
    {
     "src": "/art/you-its-your-birthday/clue2.webp",
     "w": 233,
     "h": 237,
     "color": true,
-    "file": "3 Clues From It\u2019s YOUR Birthday .png"
+    "file": "3 Clues From It’s YOUR Birthday .png"
    },
    {
     "src": "/art/you-its-your-birthday/clue3.webp",
     "w": 220,
     "h": 236,
     "color": true,
-    "file": "3 Clues From It\u2019s YOUR Birthday .png"
+    "file": "3 Clues From It’s YOUR Birthday .png"
    }
   ],
   "notebook": {
@@ -7150,21 +7150,21 @@
     "w": 460,
     "h": 240,
     "color": false,
-    "file": "Duck - Blue\u2019s Clues & You.jpeg"
+    "file": "Duck - Blue’s Clues & You.jpeg"
    },
    {
     "src": "/art/you-song-time-with-blue/clue2.webp",
     "w": 425,
     "h": 355,
     "color": false,
-    "file": "Barn - Blue\u2019s Clues & You.jpeg"
+    "file": "Barn - Blue’s Clues & You.jpeg"
    },
    {
     "src": "/art/you-song-time-with-blue/clue3.webp",
     "w": 447,
     "h": 255,
     "color": false,
-    "file": "Tune - Blue\u2019s Clues & You.jpeg"
+    "file": "Tune - Blue’s Clues & You.jpeg"
    }
   ],
   "answer": {

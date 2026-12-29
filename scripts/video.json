@@ -1010,6 +1010,39 @@
   "answer": {
    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E05_123's with Blue.mp4",
    "time": 1185.184
+  },
+  "clue1": {
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E05_123's with Blue.mp4",
+   "time": 1121.1,
+   "box": [
+    350,
+    172,
+    655,
+    375
+   ],
+   "cut": "drawing"
+  },
+  "clue2": {
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E05_123's with Blue.mp4",
+   "time": 1121.1,
+   "box": [
+    828,
+    20,
+    1008,
+    244
+   ],
+   "cut": "drawing"
+  },
+  "clue3": {
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E05_123's with Blue.mp4",
+   "time": 1121.1,
+   "box": [
+    1275,
+    188,
+    1580,
+    415
+   ],
+   "cut": "drawing"
   }
  },
  "you-sad-day-with-blue": {
