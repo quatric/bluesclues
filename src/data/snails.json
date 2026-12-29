@@ -63,6 +63,12 @@
    "w": 320,
    "h": 241,
    "n": 1
+  },
+  {
+   "src": "/art/anatomy/snail3.webp",
+   "w": 320,
+   "h": 241,
+   "n": 2
   }
  ],
  "animal-behavior": [
@@ -81,6 +87,12 @@
    "src": "/art/animal-behavior/snail3.webp",
    "w": 320,
    "h": 238
+  },
+  {
+   "src": "/art/animal-behavior/snail4.webp",
+   "w": 320,
+   "h": 238,
+   "n": 1
   }
  ],
  "animals-in-our-house": [
@@ -163,6 +175,12 @@
    "src": "/art/blues-big-mystery/snail1.webp",
    "w": 320,
    "h": 239
+  },
+  {
+   "src": "/art/blues-big-mystery/snail2.webp",
+   "w": 320,
+   "h": 242,
+   "n": 0
   }
  ],
  "blues-big-treasure-hunt": [
@@ -211,6 +229,44 @@
    "n": 1
   }
  ],
+ "blues-school": [
+  {
+   "src": "/art/blues-school/snail1.webp",
+   "w": 320,
+   "h": 241,
+   "n": 0
+  }
+ ],
+ "blues-story-time": [
+  {
+   "src": "/art/blues-story-time/snail1.webp",
+   "w": 320,
+   "h": 238,
+   "n": 1
+  },
+  {
+   "src": "/art/blues-story-time/snail2.webp",
+   "w": 320,
+   "h": 242,
+   "n": 0
+  }
+ ],
+ "blues-surprise-at-two-oclock": [
+  {
+   "src": "/art/blues-surprise-at-two-oclock/snail1.webp",
+   "w": 320,
+   "h": 242,
+   "n": 1
+  }
+ ],
+ "blues-wishes": [
+  {
+   "src": "/art/blues-wishes/snail1.webp",
+   "w": 320,
+   "h": 241,
+   "n": 0
+  }
+ ],
  "bugs": [
   {
    "src": "/art/bugs/snail1.webp",
@@ -246,6 +302,12 @@
    "w": 320,
    "h": 241,
    "n": 2
+  },
+  {
+   "src": "/art/environments/snail3.webp",
+   "w": 320,
+   "h": 238,
+   "n": 1
   }
  ],
  "hide-and-seek": [
@@ -352,6 +414,20 @@
    "w": 320,
    "h": 242,
    "n": 0
+  },
+  {
+   "src": "/art/mailboxs-birthday/snail3.webp",
+   "w": 320,
+   "h": 241,
+   "n": 1
+  }
+ ],
+ "making-changes": [
+  {
+   "src": "/art/making-changes/snail1.webp",
+   "w": 320,
+   "h": 244,
+   "n": 1
   }
  ],
  "mechanics": [
@@ -387,6 +463,12 @@
    "w": 320,
    "h": 238,
    "n": 2
+  },
+  {
+   "src": "/art/nurture/snail2.webp",
+   "w": 320,
+   "h": 238,
+   "n": 0
   }
  ],
  "prehistoric-blue": [
@@ -395,6 +477,14 @@
    "w": 320,
    "h": 238,
    "n": 1
+  }
+ ],
+ "puppets": [
+  {
+   "src": "/art/puppets/snail1.webp",
+   "w": 320,
+   "h": 242,
+   "n": 2
   }
  ],
  "rhyme-time": [
@@ -461,6 +551,12 @@
    "w": 320,
    "h": 242,
    "n": 2
+  },
+  {
+   "src": "/art/stormy-weather/snail2.webp",
+   "w": 320,
+   "h": 238,
+   "n": 0
   }
  ],
  "superfriends": [
@@ -468,6 +564,12 @@
    "src": "/art/superfriends/snail1.webp",
    "w": 320,
    "h": 241
+  },
+  {
+   "src": "/art/superfriends/snail2.webp",
+   "w": 320,
+   "h": 241,
+   "n": 1
   }
  ],
  "the-alphabet-train": [
@@ -492,6 +594,12 @@
    "w": 320,
    "h": 243,
    "n": 0
+  },
+  {
+   "src": "/art/the-boat-float/snail2.webp",
+   "w": 320,
+   "h": 242,
+   "n": 1
   }
  ],
  "the-fairy-tale-ball": [
@@ -507,6 +615,14 @@
    "src": "/art/the-legend-of-the-blue-puppy/snail1.webp",
    "w": 320,
    "h": 239,
+   "n": 1
+  }
+ ],
+ "the-scavenger-hunt": [
+  {
+   "src": "/art/the-scavenger-hunt/snail1.webp",
+   "w": 320,
+   "h": 238,
    "n": 1
   }
  ],
@@ -583,6 +699,12 @@
    "src": "/art/weight-and-balance/snail2.webp",
    "w": 320,
    "h": 240
+  },
+  {
+   "src": "/art/weight-and-balance/snail3.webp",
+   "w": 320,
+   "h": 242,
+   "n": 0
   }
  ],
  "what-did-blue-see": [
@@ -601,6 +723,12 @@
    "w": 320,
    "h": 238,
    "n": 2
+  },
+  {
+   "src": "/art/what-did-blue-see/snail4.webp",
+   "w": 320,
+   "h": 245,
+   "n": 0
   }
  ],
  "what-does-blue-need": [
@@ -620,6 +748,14 @@
    "src": "/art/what-does-blue-need/snail3.webp",
    "w": 320,
    "h": 239,
+   "n": 2
+  }
+ ],
+ "what-does-blue-want-to-make": [
+  {
+   "src": "/art/what-does-blue-want-to-make/snail1.webp",
+   "w": 320,
+   "h": 241,
    "n": 2
   }
  ],
