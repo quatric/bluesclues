@@ -52,6 +52,33 @@ def cut(path):
     out = out.crop(out.getbbox()); out.thumbnail((360, 360))
     return out
 
+# Hue of each shirt color, as drawn by src/lib/data.ts.
+SHIRT = {'red': '#d8262c', 'orange': '#f28c28', 'yellow': '#f5d020', 'green': '#3f9b3a', 'blue': '#1f5fd0', 'purple': '#7b3fa8'}
+
+def recolor(im, color):
+    """The crayon in the host's shirt color; None if it already is, or no loose crayon can be told apart."""
+    a = np.array(im.convert('RGBA'))
+    lab, n = ndimage.label(a[..., 3] > 128)
+    boxes = ndimage.find_objects(lab)
+    size = [int((lab[b] == i + 1).sum()) for i, b in enumerate(boxes)]
+    long = lambda b: max(s.stop - s.start for s in b) / min(s.stop - s.start for s in b)
+    crayons = [i for i, b in enumerate(boxes) if i != int(np.argmax(size)) and long(b) > 3.5 and size[i] > 0.1 * max(size)]
+    if not crayons:
+        return None
+    mask = ndimage.binary_dilation(lab == crayons[0] + 1, iterations=1) & (a[..., 3] > 0)
+    hsv = np.array(Image.fromarray(a[..., :3]).convert('HSV')).astype(float)
+    paint = mask & (hsv[..., 1] > 60) & (hsv[..., 2] > 60)    # leaves the black tip and end alone
+    want = np.array(Image.new('RGB', (1, 1), SHIRT[color]).convert('HSV'))[0, 0].astype(float)
+    now = np.median(hsv[..., 0][paint])
+    if min(abs(now - want[0]), 256 - abs(now - want[0])) < 14:
+        return None
+    hsv[..., 0][paint] = want[0]
+    for c in (1, 2):    # scaled around the middle, so the stripes keep their light and dark
+        hsv[..., c][paint] = np.clip(hsv[..., c][paint] * want[c] / np.median(hsv[..., c][paint]), 0, 255)
+    rgb = np.array(Image.fromarray(hsv.round().astype(np.uint8), 'HSV').convert('RGB'))
+    a[..., :3][paint] = rgb[paint]
+    return Image.fromarray(a)
+
 HOST = {'Steve': 'steve-notebook-crayon', 'Joe': 'joe-handy-dandy-reboot', 'Josh': 'josh-handy-dandy-notebook'}
 SPECIAL = {
     'blues-birthday': 'steve-birthday-notebook', 'blues-big-holiday': 'steve-holiday-notebook',
@@ -87,6 +114,13 @@ if __name__ == '__main__':
         f = find(key); name = re.sub(r'^handcrafted-|handy-dandy-|-handcrafted', '', pathlib.Path(f).stem)
         if name not in made:
             im = cut(f); im.save(OUT / f'{name}.webp', quality=88); made[name] = im.size
+        color = e['shirt'].split(', ')[0].lower()
+        if color in SHIRT:
+            tinted = f'{name}-{color}'
+            if tinted not in made:
+                im = recolor(Image.open(OUT / f'{name}.webp'), color)
+                if im: im.save(OUT / f'{tinted}.webp', quality=88); made[tinted] = im.size
+            if tinted in made: name = tinted
         out[s] = {'src': f'/art/notebooks/{name}.webp', 'w': made[name][0], 'h': made[name][1]}
     json.dump(out, open('src/data/notebooks.json', 'w'), indent=1)
     print(len(out), 'episodes,', len(made), 'pictures; hosts', sorted({str(e.get('host')) for e in E}))

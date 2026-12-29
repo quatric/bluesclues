@@ -91,7 +91,7 @@ nav.actions,div.actions{justify-content:space-between}
 .cols .details{grid-column:1/-1}
 .facts .guess{display:block}
 .mail{margin:0;text-align:center}.mail img{width:min(28rem,100%);height:auto;border-radius:.6rem}
-.facts .credit{display:block;font-size:.8rem;opacity:.75}
+.facts .credit{display:block;width:min(11rem,100%);text-align:center;font-size:.8rem;opacity:.75}.facts .credit a{display:block}
 .notebook{width:11rem}
 .snails{display:flex;flex-wrap:wrap;gap:.75rem}.snails img{width:min(12rem,100%);height:auto;border-radius:10px}
 @media(max-width:36rem){.facts{display:block}.facts dt{float:left;clear:left;margin-right:.4rem}.facts dt::after{content:":"}.facts dd{margin-bottom:.35rem;overflow-wrap:normal}}
