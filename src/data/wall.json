@@ -513,6 +513,13 @@
     "w": 173,
     "h": 127
    }
+  ],
+  "letter": [
+   {
+    "src": "/art/blues-book-nook/letter1.webp",
+    "w": 440,
+    "h": 330
+   }
   ]
  },
  "blues-collection": {
@@ -542,6 +549,15 @@
     "src": "/art/blues-favorite-song/felt2.webp",
     "w": 193,
     "h": 153
+   }
+  ]
+ },
+ "blues-first-holiday": {
+  "letter": [
+   {
+    "src": "/art/blues-first-holiday/letter1.webp",
+    "w": 440,
+    "h": 330
    }
   ]
  },
@@ -683,6 +699,13 @@
     "w": 193,
     "h": 153
    }
+  ],
+  "letter": [
+   {
+    "src": "/art/blues-school/letter1.webp",
+    "w": 440,
+    "h": 330
+   }
   ]
  },
  "blues-senses": {
@@ -751,6 +774,13 @@
     "src": "/art/blues-wishes/felt1.webp",
     "w": 163,
     "h": 117
+   }
+  ],
+  "letter": [
+   {
+    "src": "/art/blues-wishes/letter1.webp",
+    "w": 440,
+    "h": 293
    }
   ]
  },
@@ -1132,6 +1162,13 @@
     "w": 164,
     "h": 131
    }
+  ],
+  "letter": [
+   {
+    "src": "/art/joe-gets-a-clue/letter1.webp",
+    "w": 440,
+    "h": 330
+   }
   ]
  },
  "joes-clues": {
@@ -1269,6 +1306,13 @@
     "src": "/art/love-day/felt1.webp",
     "w": 165,
     "h": 130
+   }
+  ],
+  "letter": [
+   {
+    "src": "/art/love-day/letter1.webp",
+    "w": 440,
+    "h": 330
    }
   ]
  },
@@ -1741,6 +1785,13 @@
     "w": 185,
     "h": 160
    }
+  ],
+  "letter": [
+   {
+    "src": "/art/rhyme-time/letter1.webp",
+    "w": 440,
+    "h": 330
+   }
   ]
  },
  "shape-searchers": {
@@ -1870,6 +1921,13 @@
     "src": "/art/something-to-do-blue/felt1.webp",
     "w": 164,
     "h": 131
+   }
+  ],
+  "letter": [
+   {
+    "src": "/art/something-to-do-blue/letter1.webp",
+    "w": 440,
+    "h": 330
    }
   ]
  },
@@ -2789,6 +2847,13 @@
     "w": 384,
     "h": 288
    }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-123s-with-blue/letter1.webp",
+    "w": 440,
+    "h": 248
+   }
   ]
  },
  "you-a-blue-christmas-with-you": {
@@ -2951,6 +3016,13 @@
     "w": 354,
     "h": 264
    }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-blues-anywhere-box-surprise/letter1.webp",
+    "w": 440,
+    "h": 248
+   }
   ]
  },
  "you-blues-backyard-sports-spectacular": {
@@ -2988,6 +3060,13 @@
     "w": 384,
     "h": 288
    }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-blues-beach-bonanza/letter1.webp",
+    "w": 440,
+    "h": 248
+   }
   ]
  },
  "you-blues-big-backyard-carnival": {
@@ -3013,6 +3092,13 @@
     "src": "/art/you-blues-big-backyard-carnival/felt2.webp",
     "w": 353,
     "h": 263
+   }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-blues-big-backyard-carnival/letter1.webp",
+    "w": 440,
+    "h": 247
    }
   ]
  },
@@ -3072,6 +3158,13 @@
     "w": 384,
     "h": 288
    }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-blues-big-costume-parade/letter1.webp",
+    "w": 440,
+    "h": 248
+   }
   ]
  },
  "you-blues-big-dance-party": {
@@ -3114,6 +3207,13 @@
     "w": 384,
     "h": 288
    }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-blues-big-imagination/letter1.webp",
+    "w": 440,
+    "h": 248
+   }
   ]
  },
  "you-blues-big-neighborhood-adventure": {
@@ -3130,6 +3230,13 @@
     "w": 296,
     "h": 218
    }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-blues-big-neighborhood-adventure/letter1.webp",
+    "w": 440,
+    "h": 248
+   }
   ]
  },
  "you-blues-breaking-news": {
@@ -3145,6 +3252,13 @@
     "src": "/art/you-blues-breaking-news/felt1.webp",
     "w": 353,
     "h": 263
+   }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-blues-breaking-news/letter1.webp",
+    "w": 440,
+    "h": 247
    }
   ]
  },
@@ -3220,6 +3334,13 @@
     "w": 353,
     "h": 263
    }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-blues-new-pet/letter1.webp",
+    "w": 440,
+    "h": 247
+   }
   ]
  },
  "you-blues-night-before-christmas": {
@@ -3273,6 +3394,13 @@
     "w": 317,
     "h": 233
    }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-blues-show-and-tell-surprise/letter1.webp",
+    "w": 440,
+    "h": 248
+   }
   ]
  },
  "you-blues-snowy-day-surprise": {
@@ -3309,6 +3437,13 @@
     "src": "/art/you-blues-storytime-with-camila/felt2.webp",
     "w": 384,
     "h": 288
+   }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-blues-storytime-with-camila/letter1.webp",
+    "w": 440,
+    "h": 248
    }
   ]
  },
@@ -3393,6 +3528,13 @@
     "src": "/art/you-bluestock-blues-clues-you/felt1.webp",
     "w": 384,
     "h": 288
+   }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-bluestock-blues-clues-you/letter1.webp",
+    "w": 440,
+    "h": 248
    }
   ]
  },
@@ -3608,6 +3750,13 @@
     "w": 348,
     "h": 246
    }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-hide-and-seek-with-blue/letter1.webp",
+    "w": 440,
+    "h": 248
+   }
   ]
  },
  "you-hola-mexico-city": {
@@ -3703,6 +3852,13 @@
     "w": 384,
     "h": 288
    }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-its-your-birthday/letter1.webp",
+    "w": 440,
+    "h": 248
+   }
   ]
  },
  "you-josh-and-blues-ice-cream-shop": {
@@ -3735,6 +3891,13 @@
     "w": 353,
     "h": 263
    }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-josh-visits-the-philippines/letter1.webp",
+    "w": 440,
+    "h": 247
+   }
   ]
  },
  "you-joshini-the-amazing": {
@@ -3755,6 +3918,13 @@
     "src": "/art/you-joshini-the-amazing/felt2.webp",
     "w": 354,
     "h": 264
+   }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-joshini-the-amazing/letter1.webp",
+    "w": 440,
+    "h": 248
    }
   ]
  },
@@ -3840,6 +4010,13 @@
     "w": 354,
     "h": 264
    }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-magentas-case-of-the-giggles/letter1.webp",
+    "w": 440,
+    "h": 248
+   }
   ]
  },
  "you-magentas-thank-you-day-surprise": {
@@ -3860,6 +4037,13 @@
     "src": "/art/you-magentas-thank-you-day-surprise/felt1.webp",
     "w": 354,
     "h": 264
+   }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-magentas-thank-you-day-surprise/letter1.webp",
+    "w": 440,
+    "h": 248
    }
   ]
  },
@@ -3941,6 +4125,13 @@
     "w": 354,
     "h": 264
    }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-our-new-neighbor/letter1.webp",
+    "w": 440,
+    "h": 248
+   }
   ]
  },
  "you-pajama-party-with-blue": {
@@ -4017,6 +4208,13 @@
     "src": "/art/you-rainbow-puppys-skidoo-adventure/felt2.webp",
     "w": 354,
     "h": 264
+   }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-rainbow-puppys-skidoo-adventure/letter1.webp",
+    "w": 440,
+    "h": 248
    }
   ]
  },
@@ -4165,6 +4363,13 @@
     "w": 354,
     "h": 264
    }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-something-new-at-blues-school/letter1.webp",
+    "w": 440,
+    "h": 248
+   }
   ]
  },
  "you-song-time-with-blue": {
@@ -4195,6 +4400,13 @@
     "src": "/art/you-song-time-with-blue/felt4.webp",
     "w": 354,
     "h": 264
+   }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-song-time-with-blue/letter1.webp",
+    "w": 440,
+    "h": 248
    }
   ]
  },
@@ -4275,6 +4487,13 @@
     "w": 354,
     "h": 264
    }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-thankful-with-blue/letter1.webp",
+    "w": 440,
+    "h": 248
+   }
   ]
  },
  "you-the-big-blue-derby": {
@@ -4315,6 +4534,13 @@
     "src": "/art/you-the-ghost-of-the-living-room/felt1.webp",
     "w": 354,
     "h": 264
+   }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-the-ghost-of-the-living-room/letter1.webp",
+    "w": 440,
+    "h": 248
    }
   ]
  },
@@ -4378,6 +4604,13 @@
     "src": "/art/you-the-wizard-of-skidoo/felt1.webp",
     "w": 353,
     "h": 263
+   }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-the-wizard-of-skidoo/letter1.webp",
+    "w": 440,
+    "h": 247
    }
   ]
  },
@@ -4467,6 +4700,13 @@
     "src": "/art/you-what-i-like-about-blue/felt1.webp",
     "w": 384,
     "h": 288
+   }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-what-i-like-about-blue/letter1.webp",
+    "w": 440,
+    "h": 248
    }
   ]
  }
