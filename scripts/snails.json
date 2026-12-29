@@ -1,57 +1,4 @@
 {
- "mechanics": [
-  {
-   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E20.Mechanics.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-   "time": 576.576,
-   "box": [
-    0.1453,
-    0.6146,
-    0.175,
-    0.6458
-   ],
-   "n": 2
-  },
-  {
-   "wiki": "Mechanics Snail.png",
-   "at": [
-    0.3302,
-    0.7044,
-    0.0865
-   ],
-   "n": 0
-  }
- ],
- "what-does-blue-need": [
-  {
-   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E06.What.Does.Blue.Need.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-   "time": 88.088,
-   "box": [
-    0.8187,
-    0.3854,
-    0.85,
-    0.4104
-   ],
-   "n": 0
-  },
-  {
-   "wiki": "Beach skidoo snail.jpg",
-   "at": [
-    0.1532,
-    0.3825,
-    0.0919
-   ],
-   "n": 1
-  },
-  {
-   "wiki": "We just figured out Blue's Clues snail.png",
-   "at": [
-    0.8387,
-    0.071,
-    0.0916
-   ],
-   "n": 2
-  }
- ],
  "100th-episode-celebration": [
   {
    "wiki": "Joe, Blue, Snail, and a Purple Felt Cow in a Felt Farm.png",
@@ -61,6 +8,19 @@
     0.104
    ],
    "n": 0
+  }
+ ],
+ "a-snowy-day": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E09.A.Snowy.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 820.82,
+   "box": [
+    0.3688,
+    0.297,
+    0.4125,
+    0.3489
+   ],
+   "n": 2
   }
  ],
  "a-surprise-guest": [
@@ -89,6 +49,41 @@
    ]
   }
  ],
+ "adventures-in-art": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E07.Adventures.in.Art.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 248.248,
+   "box": [
+    0.0578,
+    0.2115,
+    0.1016,
+    0.2635
+   ],
+   "n": 0
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E07.Adventures.in.Art.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 1243.242,
+   "box": [
+    0.6391,
+    0.6761,
+    0.6828,
+    0.728
+   ],
+   "n": 2
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E07.Adventures.in.Art.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 560.56,
+   "box": [
+    0.2344,
+    0.372,
+    0.2781,
+    0.4239
+   ],
+   "n": 1
+  }
+ ],
  "anatomy": [
   {
    "wiki": "Snail Anatomy 1.png",
@@ -99,12 +94,15 @@
    ]
   },
   {
-   "wiki": "Snail Anatomy 2.png",
-   "at": [
-    0.2819,
-    0.8689,
-    0.1226
-   ]
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E09.Anatomy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 620.62,
+   "box": [
+    0.8047,
+    0.8208,
+    0.8609,
+    0.8875
+   ],
+   "n": 1
   }
  ],
  "animal-behavior": [
@@ -145,6 +143,56 @@
    "n": 1
   }
  ],
+ "art-appreciation": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E01.Art.Appreciation.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 954.954,
+   "box": [
+    0.2844,
+    0.697,
+    0.3281,
+    0.7489
+   ],
+   "n": 1
+  }
+ ],
+ "blue-goes-to-the-beach": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E08.Blue.Goes.to.the.Beach.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 1337.336,
+   "box": [
+    0.7125,
+    0.2386,
+    0.7562,
+    0.2905
+   ],
+   "n": 2
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E08.Blue.Goes.to.the.Beach.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 778.778,
+   "box": [
+    0.2391,
+    0.8282,
+    0.2828,
+    0.8801
+   ],
+   "n": 1
+  }
+ ],
+ "blue-is-frustrated": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E18.Blue.is.Frustrated.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 1125.124,
+   "box": [
+    0.6766,
+    0.2761,
+    0.7203,
+    0.328
+   ],
+   "n": 2
+  }
+ ],
  "blue-wants-to-play-a-song-game": [
   {
    "wiki": "Snail in Blue Wants to Play a Song Game.png",
@@ -153,6 +201,30 @@
     0.6709,
     0.0708
    ]
+  }
+ ],
+ "blues-abcs": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E03.Blues.ABCs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 1337.336,
+   "box": [
+    0.5422,
+    0.2062,
+    0.5984,
+    0.273
+   ],
+   "n": 2
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E03.Blues.ABCs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 722.722,
+   "box": [
+    0.225,
+    0.049,
+    0.2687,
+    0.101
+   ],
+   "n": 1
   }
  ],
  "blues-big-band": [
@@ -187,6 +259,32 @@
    ]
   }
  ],
+ "blues-big-treasure-hunt": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E10.Blues.Big.Treasure.Hunt.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 912.912,
+   "box": [
+    0.5109,
+    0.7949,
+    0.5547,
+    0.8468
+   ],
+   "n": 0
+  }
+ ],
+ "blues-favorite-song": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E05.Blues.Favorite.Song.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 726.726,
+   "box": [
+    0.7859,
+    0.397,
+    0.8297,
+    0.4489
+   ],
+   "n": 0
+  }
+ ],
  "blues-new-place": [
   {
    "wiki": "Blue's New Place Snail Appearance.png",
@@ -198,6 +296,19 @@
    "n": 2
   }
  ],
+ "blues-news": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E18.Blues.News.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 1393.392,
+   "box": [
+    0.8844,
+    0.0375,
+    0.9406,
+    0.1042
+   ],
+   "n": 1
+  }
+ ],
  "blues-play": [
   {
    "wiki": "Steve and Snail in Blue's Collage.png",
@@ -207,6 +318,17 @@
     0.1146
    ],
    "n": 2
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E19.Blues.Play.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 334.334,
+   "box": [
+    0.593,
+    0.073,
+    0.6648,
+    0.1583
+   ],
+   "n": 1
   }
  ],
  "bugs": [
@@ -220,6 +342,32 @@
    "n": 2
   }
  ],
+ "contraptions": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E09.Contraptions.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 310.31,
+   "box": [
+    0.8063,
+    0.7708,
+    0.8625,
+    0.8375
+   ],
+   "n": 0
+  }
+ ],
+ "draw-along-with-blue": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E12.Draw.Along.With.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 1277.276,
+   "box": [
+    0.6969,
+    0.6282,
+    0.7406,
+    0.6801
+   ],
+   "n": 2
+  }
+ ],
  "environments": [
   {
    "wiki": "Snail in Enviorments.png",
@@ -228,6 +376,17 @@
     0.8689,
     0.1127
    ]
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E16.Environments.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 1237.236,
+   "box": [
+    0.0938,
+    0.4229,
+    0.15,
+    0.4896
+   ],
+   "n": 2
   }
  ],
  "hide-and-seek": [
@@ -260,14 +419,6 @@
     0.094
    ],
    "n": 0
-  },
-  {
-   "wiki": "Snail in Imagine Nation.png",
-   "at": [
-    0.7882,
-    0.7322,
-    0.0825
-   ]
   }
  ],
  "lets-boogie": [
@@ -282,14 +433,6 @@
   }
  ],
  "lets-plant": [
-  {
-   "wiki": "Snail in Let's Plant 1.jpg",
-   "at": [
-    0.4817,
-    0.3087,
-    0.0922
-   ]
-  },
   {
    "wiki": "Snail in Let's Plant 2.jpg",
    "at": [
@@ -307,6 +450,41 @@
     0.0717
    ],
    "n": 2
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E17.Lets.Plant.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 890.89,
+   "box": [
+    0.2953,
+    0.6865,
+    0.3391,
+    0.7385
+   ],
+   "n": 1
+  }
+ ],
+ "love-day": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E02.Love.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 1091.09,
+   "box": [
+    0.1938,
+    0.3886,
+    0.2375,
+    0.4405
+   ],
+   "n": 2
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E02.Love.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 808.808,
+   "box": [
+    0.1094,
+    0.7937,
+    0.1656,
+    0.8605
+   ],
+   "n": 1
   }
  ],
  "magenta-comes-over": [
@@ -326,6 +504,76 @@
     0.0814
    ],
    "n": 2
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E15.Magenta.Comes.Over.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 512.512,
+   "box": [
+    0.6336,
+    0.5292,
+    0.7055,
+    0.6145
+   ],
+   "n": 0
+  }
+ ],
+ "magenta-gets-glasses": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E01.Magenta.Gets.Glasses.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 916.916,
+   "box": [
+    0.1391,
+    0.6428,
+    0.1828,
+    0.6947
+   ],
+   "n": 1
+  }
+ ],
+ "mailboxs-birthday": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E03.Mailboxs.Birthday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 794.794,
+   "box": [
+    0.2281,
+    0.1157,
+    0.2719,
+    0.1676
+   ],
+   "n": 2
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E03.Mailboxs.Birthday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 100.1,
+   "box": [
+    0.3266,
+    0.8532,
+    0.3703,
+    0.9051
+   ],
+   "n": 0
+  }
+ ],
+ "mechanics": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E20.Mechanics.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 576.576,
+   "box": [
+    0.1453,
+    0.6146,
+    0.175,
+    0.6458
+   ],
+   "n": 2
+  },
+  {
+   "wiki": "Mechanics Snail.png",
+   "at": [
+    0.3302,
+    0.7044,
+    0.0865
+   ],
+   "n": 0
   }
  ],
  "mr-salt-and-mrs-pepper-day": [
@@ -358,6 +606,32 @@
    "n": 2
   }
  ],
+ "prehistoric-blue": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E20.Prehistoric.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 824.824,
+   "box": [
+    0.7797,
+    0.8261,
+    0.8234,
+    0.878
+   ],
+   "n": 1
+  }
+ ],
+ "rhyme-time": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E18.Rhyme.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 1115.114,
+   "box": [
+    0.5234,
+    0.1574,
+    0.5672,
+    0.2093
+   ],
+   "n": 1
+  }
+ ],
  "signs": [
   {
    "wiki": "Snail Signs 1.png",
@@ -378,6 +652,80 @@
    "n": 1
   }
  ],
+ "snack-time": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E01.Snack.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 958.958,
+   "box": [
+    0.5359,
+    0.1208,
+    0.5922,
+    0.1875
+   ],
+   "n": 2
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E01.Snack.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 222.222,
+   "box": [
+    0.3172,
+    0.325,
+    0.3734,
+    0.3917
+   ],
+   "n": 0
+  }
+ ],
+ "something-to-do-blue": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E30.Something.To.Do.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 1209.208,
+   "box": [
+    0.8187,
+    0.3886,
+    0.8625,
+    0.4405
+   ],
+   "n": 2
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E30.Something.To.Do.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 946.946,
+   "box": [
+    0.5188,
+    0.7375,
+    0.575,
+    0.8042
+   ],
+   "n": 1
+  }
+ ],
+ "steve-gets-the-sniffles": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E01.Steve.Gets.the.Sniffles.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 546.546,
+   "box": [
+    0.0297,
+    0.4345,
+    0.0734,
+    0.4864
+   ],
+   "n": 1
+  }
+ ],
+ "stormy-weather": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E24.Stormy.Weather.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 1087.086,
+   "box": [
+    0.7125,
+    0.7803,
+    0.7562,
+    0.8322
+   ],
+   "n": 2
+  }
+ ],
  "superfriends": [
   {
    "wiki": "Bcsuperfriends snail.png",
@@ -386,6 +734,58 @@
     0.888,
     0.0912
    ]
+  }
+ ],
+ "the-alphabet-train": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E16.Alphabet.Train.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 1373.372,
+   "box": [
+    0.7766,
+    0.5574,
+    0.8203,
+    0.6093
+   ],
+   "n": 2
+  }
+ ],
+ "the-babys-here": [
+  {
+   "file": "Blue's Clues/apple/S04 E08 - The Baby's Here.mp4",
+   "time": 1115.114,
+   "box": [
+    0.1078,
+    0.7761,
+    0.1516,
+    0.828
+   ],
+   "n": 2
+  }
+ ],
+ "the-boat-float": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E27.The.Boat.Float.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 294.294,
+   "box": [
+    0.0297,
+    0.7541,
+    0.0859,
+    0.8209
+   ],
+   "n": 0
+  }
+ ],
+ "the-fairy-tale-ball": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E07.The.Fairy.Tale.Ball.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 310.31,
+   "box": [
+    0.2047,
+    0.5386,
+    0.2484,
+    0.5905
+   ],
+   "n": 0
   }
  ],
  "the-legend-of-the-blue-puppy": [
@@ -407,6 +807,56 @@
     0.8743,
     0.0936
    ]
+  }
+ ],
+ "the-trying-game": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E10.The.Trying.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 268.268,
+   "box": [
+    0.4953,
+    0.347,
+    0.5391,
+    0.3989
+   ],
+   "n": 0
+  }
+ ],
+ "the-wrong-shirt": [
+  {
+   "file": "Blue's Clues/apple/S03 E25 - The Wrong Shirt.mp4",
+   "time": 1133.398933,
+   "box": [
+    0.3594,
+    0.4303,
+    0.4031,
+    0.4822
+   ],
+   "n": 1
+  }
+ ],
+ "ticketys-favorite-nursery-rhyme": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E16.Ticketys.Favorite.Nursery.Rhyme.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 912.912,
+   "box": [
+    0.2344,
+    0.2854,
+    0.2906,
+    0.3521
+   ],
+   "n": 1
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E16.Ticketys.Favorite.Nursery.Rhyme.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 50.05,
+   "box": [
+    0.2625,
+    0.6979,
+    0.3187,
+    0.7646
+   ],
+   "n": 0
   }
  ],
  "un-d-a-con-plum": [
@@ -481,6 +931,48 @@
     0.6597,
     0.0708
    ]
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E16.What.Did.Blue.See.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 1227.226,
+   "box": [
+    0.1437,
+    0.4428,
+    0.1875,
+    0.4947
+   ],
+   "n": 2
+  }
+ ],
+ "what-does-blue-need": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E06.What.Does.Blue.Need.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 88.088,
+   "box": [
+    0.8187,
+    0.3854,
+    0.85,
+    0.4104
+   ],
+   "n": 0
+  },
+  {
+   "wiki": "Beach skidoo snail.jpg",
+   "at": [
+    0.1532,
+    0.3825,
+    0.0919
+   ],
+   "n": 1
+  },
+  {
+   "wiki": "We just figured out Blue's Clues snail.png",
+   "at": [
+    0.8387,
+    0.071,
+    0.0916
+   ],
+   "n": 2
   }
  ],
  "what-does-blue-want-to-make-out-of-recycled-things": [
@@ -511,6 +1003,54 @@
     0.092
    ],
    "n": 0
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E19.What.Is.Blue.Afraid.Of.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 1081.08,
+   "box": [
+    0.1938,
+    0.0615,
+    0.2375,
+    0.1135
+   ],
+   "n": 2
+  }
+ ],
+ "what-is-blue-trying-to-do": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E19.What.Is.Blue.Trying.To.Do.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 50.05,
+   "box": [
+    0.7859,
+    0.5303,
+    0.8297,
+    0.5822
+   ],
+   "n": 0
+  }
+ ],
+ "what-time-is-it-for-blue": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E02.What.Time.Is.It.for.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 814.814,
+   "box": [
+    0.7484,
+    0.2074,
+    0.7922,
+    0.2593
+   ],
+   "n": 1
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E02.What.Time.Is.It.for.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 1223.222,
+   "box": [
+    0.1469,
+    0.0532,
+    0.1906,
+    0.1051
+   ],
+   "n": 2
   }
  ],
  "whats-inside": [
