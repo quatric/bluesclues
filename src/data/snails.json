@@ -1254,6 +1254,74 @@
    "n": 1
   }
  ],
+ "you-abcs-with-blue": [
+  {
+   "src": "/art/you-abcs-with-blue/snail1.webp",
+   "w": 640,
+   "h": 359,
+   "n": 1
+  }
+ ],
+ "you-big-news-with-blue": [
+  {
+   "src": "/art/you-big-news-with-blue/snail1.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "src": "/art/you-big-news-with-blue/snail2.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
+ "you-blue-makes-a-movie-with-you": [
+  {
+   "src": "/art/you-blue-makes-a-movie-with-you/snail1.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
+ "you-blues-beach-bonanza": [
+  {
+   "src": "/art/you-blues-beach-bonanza/snail1.webp",
+   "w": 640,
+   "h": 360,
+   "n": 0
+  }
+ ],
+ "you-blues-big-baking-show": [
+  {
+   "src": "/art/you-blues-big-baking-show/snail1.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
+ "you-blues-big-beat-band": [
+  {
+   "src": "/art/you-blues-big-beat-band/snail1.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "src": "/art/you-blues-big-beat-band/snail2.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
+ "you-blues-big-costume-parade": [
+  {
+   "src": "/art/you-blues-big-costume-parade/snail1.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
+ "you-blues-mystery-present": [
+  {
+   "src": "/art/you-blues-mystery-present/snail1.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
  "you-blues-new-pet": [
   {
    "src": "/art/you-blues-new-pet/snail1.webp",
@@ -1266,6 +1334,13 @@
    "h": 359
   }
  ],
+ "you-blues-rainy-day-rainbow": [
+  {
+   "src": "/art/you-blues-rainy-day-rainbow/snail1.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
  "you-blues-show-and-tell-surprise": [
   {
    "src": "/art/you-blues-show-and-tell-surprise/snail1.webp",
@@ -1273,9 +1348,62 @@
    "h": 360
   }
  ],
+ "you-blues-treasure-hunt": [
+  {
+   "src": "/art/you-blues-treasure-hunt/snail1.webp",
+   "w": 640,
+   "h": 360,
+   "n": 0
+  },
+  {
+   "src": "/art/you-blues-treasure-hunt/snail2.webp",
+   "w": 640,
+   "h": 360,
+   "n": 2
+  }
+ ],
+ "you-blues-treasure-of-clue-lagoon": [
+  {
+   "src": "/art/you-blues-treasure-of-clue-lagoon/snail1.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
+ "you-blues-wish-comes-true": [
+  {
+   "src": "/art/you-blues-wish-comes-true/snail1.webp",
+   "w": 640,
+   "h": 359
+  },
+  {
+   "src": "/art/you-blues-wish-comes-true/snail2.webp",
+   "w": 640,
+   "h": 359
+  }
+ ],
  "you-building-with-blue": [
   {
    "src": "/art/you-building-with-blue/snail1.webp",
+   "w": 640,
+   "h": 360,
+   "n": 0
+  },
+  {
+   "src": "/art/you-building-with-blue/snail2.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
+ "you-camp-clue-hits-the-trail": [
+  {
+   "src": "/art/you-camp-clue-hits-the-trail/snail1.webp",
+   "w": 640,
+   "h": 359
+  }
+ ],
+ "you-getting-glasses-with-magenta": [
+  {
+   "src": "/art/you-getting-glasses-with-magenta/snail1.webp",
    "w": 640,
    "h": 360
   }
@@ -1285,6 +1413,33 @@
    "src": "/art/you-getting-healthy-with-blue/snail1.webp",
    "w": 640,
    "h": 359
+  },
+  {
+   "src": "/art/you-getting-healthy-with-blue/snail2.webp",
+   "w": 640,
+   "h": 359
+  }
+ ],
+ "you-growing-with-blue": [
+  {
+   "src": "/art/you-growing-with-blue/snail1.webp",
+   "w": 640,
+   "h": 360,
+   "n": 1
+  }
+ ],
+ "you-if-you-dont-see-it-be-it": [
+  {
+   "src": "/art/you-if-you-dont-see-it-be-it/snail1.webp",
+   "w": 640,
+   "h": 359
+  }
+ ],
+ "you-joshini-the-amazing": [
+  {
+   "src": "/art/you-joshini-the-amazing/snail1.webp",
+   "w": 640,
+   "h": 360
   }
  ],
  "you-laugh-with-blue": [
@@ -1294,9 +1449,21 @@
    "h": 360
   }
  ],
+ "you-magentas-thank-you-day-surprise": [
+  {
+   "src": "/art/you-magentas-thank-you-day-surprise/snail1.webp",
+   "w": 640,
+   "h": 359
+  }
+ ],
  "you-night-at-the-blueseum": [
   {
    "src": "/art/you-night-at-the-blueseum/snail1.webp",
+   "w": 640,
+   "h": 359
+  },
+  {
+   "src": "/art/you-night-at-the-blueseum/snail2.webp",
    "w": 640,
    "h": 359
   }
@@ -1309,6 +1476,14 @@
    "n": 0
   }
  ],
+ "you-pajama-party-with-blue": [
+  {
+   "src": "/art/you-pajama-party-with-blue/snail1.webp",
+   "w": 640,
+   "h": 360,
+   "n": 2
+  }
+ ],
  "you-playdate-with-magenta": [
   {
    "src": "/art/you-playdate-with-magenta/snail1.webp",
@@ -1316,9 +1491,64 @@
    "h": 359
   }
  ],
+ "you-science-with-blue": [
+  {
+   "src": "/art/you-science-with-blue/snail1.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "src": "/art/you-science-with-blue/snail2.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
+ "you-song-time-with-blue": [
+  {
+   "src": "/art/you-song-time-with-blue/snail1.webp",
+   "w": 640,
+   "h": 360,
+   "n": 0
+  },
+  {
+   "src": "/art/you-song-time-with-blue/snail2.webp",
+   "w": 640,
+   "h": 360,
+   "n": 1
+  }
+ ],
  "you-spooky-costume-party-with-blue": [
   {
    "src": "/art/you-spooky-costume-party-with-blue/snail1.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "src": "/art/you-spooky-costume-party-with-blue/snail2.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
+ "you-the-case-of-the-missing-thinking-chair": [
+  {
+   "src": "/art/you-the-case-of-the-missing-thinking-chair/snail1.webp",
+   "w": 640,
+   "h": 359
+  },
+  {
+   "src": "/art/you-the-case-of-the-missing-thinking-chair/snail2.webp",
+   "w": 640,
+   "h": 359
+  },
+  {
+   "src": "/art/you-the-case-of-the-missing-thinking-chair/snail3.webp",
+   "w": 640,
+   "h": 359
+  }
+ ],
+ "you-welcome-to-blues-bistro": [
+  {
+   "src": "/art/you-welcome-to-blues-bistro/snail1.webp",
    "w": 640,
    "h": 360
   }
