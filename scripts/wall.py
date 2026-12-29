@@ -6,7 +6,7 @@
 fractions of the video size. VIDEO_BASE is an HTTP address serving the episode files.
 Writes public/art/<slug>/ and src/data/wall.json. Name slugs to redo only those."""
 import concurrent.futures, json, os, pathlib, subprocess, sys, tempfile, urllib.parse
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFilter
 from video import deint
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -38,6 +38,24 @@ def cut(base, slug, kind, n, spot, tmp):
     return {'src': src, 'w': img.width, 'h': img.height}
 
 
+def compose(slug, kind, n, spot):
+    """Where something always overlaps the frame: put this picture ("inner") into the clear frame of spot "donor" ("into").
+    "donor" is a spot number in the same episode, or the address of another cut picture of the same frame."""
+    own = ROOT / f'public/art/{slug}/{kind}{n}.webp'
+    d = spot['donor']
+    donor = ROOT / f'public/art/{slug}/{kind}{d}.webp' if isinstance(d, int) else ROOT / ('public' + d)
+    img, frame = Image.open(own).convert('RGBA'), Image.open(donor).convert('RGBA').resize(Image.open(own).size, Image.LANCZOS)
+    pixels = lambda box: tuple(round(v * s) for v, s in zip(box, img.size * 2))
+    into = pixels(spot['into'])
+    size = (into[2] - into[0], into[3] - into[1])
+    mask = Image.new('L', size, 0 if kind == 'felt' else 255)
+    if kind == 'felt':
+        ImageDraw.Draw(mask).ellipse((4, 4, size[0] - 5, size[1] - 5), fill=255)
+        mask = mask.filter(ImageFilter.GaussianBlur(3))
+    frame.paste(img.crop(pixels(spot['inner'])).resize(size, Image.LANCZOS), into[:2], mask)
+    frame.save(own, quality=86, method=6)
+
+
 def main():
     base = os.environ['VIDEO_BASE']
     spots = json.loads((ROOT / 'scripts/wall.json').read_text())
@@ -51,6 +69,9 @@ def main():
         for job in concurrent.futures.as_completed(running):
             slug, kind, n, _ = running[job]
             done[slug][kind][n - 1] = job.result()
+    for slug, kind, n, spot in jobs:
+        if 'donor' in spot:
+            compose(slug, kind, n, spot)
     DONE.write_text(json.dumps(dict(sorted(done.items())), indent=1) + '\n')
     print(len(jobs), 'pictures')
 

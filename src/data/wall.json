@@ -8,8 +8,8 @@
    },
    {
     "src": "/art/100th-episode-celebration/picture2.webp",
-    "w": 167,
-    "h": 147
+    "w": 166,
+    "h": 146
    }
   ]
  },
@@ -92,8 +92,8 @@
    },
    {
     "src": "/art/adventure/picture2.webp",
-    "w": 175,
-    "h": 155
+    "w": 173,
+    "h": 154
    },
    {
     "src": "/art/adventure/picture3.webp",
@@ -113,8 +113,8 @@
   "picture": [
    {
     "src": "/art/adventures-in-art/picture1.webp",
-    "w": 227,
-    "h": 213
+    "w": 225,
+    "h": 211
    }
   ]
  },
@@ -329,7 +329,7 @@
   "picture": [
    {
     "src": "/art/blue-is-frustrated/picture1.webp",
-    "w": 382,
+    "w": 372,
     "h": 344
    },
    {
@@ -393,7 +393,7 @@
    {
     "src": "/art/blue-wants-to-play-a-song-game/bedroom1.webp",
     "w": 157,
-    "h": 148
+    "h": 146
    }
   ]
  },
@@ -537,6 +537,13 @@
     "w": 440,
     "h": 330
    }
+  ],
+  "felt": [
+   {
+    "src": "/art/blues-big-mystery/felt1.webp",
+    "w": 180,
+    "h": 148
+   }
   ]
  },
  "blues-big-pajama-party": {
@@ -571,15 +578,24 @@
    },
    {
     "src": "/art/blues-big-treasure-hunt/picture2.webp",
-    "w": 224,
-    "h": 217
+    "w": 222,
+    "h": 216
    }
   ],
   "felt": [
    {
     "src": "/art/blues-big-treasure-hunt/felt1.webp",
+    "w": 180,
+    "h": 148
+   }
+  ]
+ },
+ "blues-birthday": {
+  "felt": [
+   {
+    "src": "/art/blues-birthday/felt1.webp",
     "w": 181,
-    "h": 150
+    "h": 146
    }
   ]
  },
@@ -604,8 +620,8 @@
   "felt": [
    {
     "src": "/art/blues-book-nook/felt1.webp",
-    "w": 173,
-    "h": 127
+    "w": 171,
+    "h": 126
    }
   ],
   "letter": [
@@ -694,8 +710,8 @@
   "picture": [
    {
     "src": "/art/blues-news/picture1.webp",
-    "w": 185,
-    "h": 160
+    "w": 184,
+    "h": 158
    }
   ],
   "felt": [
@@ -765,7 +781,7 @@
    {
     "src": "/art/blues-sad-day/picture1.webp",
     "w": 223,
-    "h": 202
+    "h": 201
    },
    {
     "src": "/art/blues-sad-day/picture2.webp",
@@ -856,7 +872,7 @@
   "felt": [
    {
     "src": "/art/blues-story-time/felt1.webp",
-    "w": 183,
+    "w": 182,
     "h": 149
    }
   ]
@@ -888,7 +904,7 @@
   "felt": [
    {
     "src": "/art/blues-wishes/felt1.webp",
-    "w": 163,
+    "w": 162,
     "h": 117
    }
   ],
@@ -997,8 +1013,8 @@
    },
    {
     "src": "/art/cafe-blue/picture4.webp",
-    "w": 210,
-    "h": 212
+    "w": 209,
+    "h": 210
    },
    {
     "src": "/art/cafe-blue/picture5.webp",
@@ -1179,18 +1195,18 @@
   "picture": [
    {
     "src": "/art/hide-and-seek/picture1.webp",
-    "w": 215,
-    "h": 166
+    "w": 214,
+    "h": 164
    },
    {
     "src": "/art/hide-and-seek/picture2.webp",
-    "w": 176,
+    "w": 175,
     "h": 156
    },
    {
     "src": "/art/hide-and-seek/picture3.webp",
     "w": 194,
-    "h": 158
+    "h": 156
    },
    {
     "src": "/art/hide-and-seek/picture4.webp",
@@ -1241,6 +1257,13 @@
     "src": "/art/i-did-that/letter1.webp",
     "w": 440,
     "h": 330
+   }
+  ],
+  "felt": [
+   {
+    "src": "/art/i-did-that/felt1.webp",
+    "w": 148,
+    "h": 121
    }
   ]
  },
@@ -1317,8 +1340,8 @@
    },
    {
     "src": "/art/inventions/picture4.webp",
-    "w": 224,
-    "h": 188
+    "w": 223,
+    "h": 187
    }
   ],
   "felt": [
@@ -1350,8 +1373,8 @@
    },
    {
     "src": "/art/joe-gets-a-clue/picture3.webp",
-    "w": 188,
-    "h": 147
+    "w": 187,
+    "h": 146
    },
    {
     "src": "/art/joe-gets-a-clue/picture4.webp",
@@ -1485,6 +1508,13 @@
     "w": 182,
     "h": 158
    }
+  ],
+  "felt": [
+   {
+    "src": "/art/lets-plant/felt1.webp",
+    "w": 180,
+    "h": 148
+   }
   ]
  },
  "lets-write": {
@@ -1605,14 +1635,14 @@
   "felt": [
    {
     "src": "/art/mailboxs-birthday/felt1.webp",
-    "w": 185,
+    "w": 184,
     "h": 144
    }
   ],
   "picture": [
    {
     "src": "/art/mailboxs-birthday/picture1.webp",
-    "w": 177,
+    "w": 175,
     "h": 155
    }
   ]
@@ -1662,8 +1692,8 @@
    },
    {
     "src": "/art/math/picture2.webp",
-    "w": 222,
-    "h": 191
+    "w": 221,
+    "h": 189
    }
   ]
  },
@@ -1908,8 +1938,8 @@
   "felt": [
    {
     "src": "/art/periwinkle-misses-his-friend/felt1.webp",
-    "w": 179,
-    "h": 145
+    "w": 185,
+    "h": 150
    }
   ],
   "picture": [
@@ -2213,7 +2243,7 @@
    {
     "src": "/art/something-to-do-blue/picture2.webp",
     "w": 184,
-    "h": 157
+    "h": 156
    },
    {
     "src": "/art/something-to-do-blue/picture3.webp",
@@ -2248,6 +2278,13 @@
     "w": 185,
     "h": 160
    }
+  ],
+  "felt": [
+   {
+    "src": "/art/steve-gets-the-sniffles/felt1.webp",
+    "w": 180,
+    "h": 149
+   }
   ]
  },
  "steve-goes-to-college": {
@@ -2264,8 +2301,8 @@
    },
    {
     "src": "/art/steve-goes-to-college/picture3.webp",
-    "w": 222,
-    "h": 172
+    "w": 221,
+    "h": 171
    }
   ],
   "letter": [
@@ -2278,8 +2315,8 @@
   "felt": [
    {
     "src": "/art/steve-goes-to-college/felt1.webp",
-    "w": 170,
-    "h": 136
+    "w": 169,
+    "h": 135
    }
   ]
  },
@@ -2443,23 +2480,18 @@
   "picture": [
    {
     "src": "/art/the-big-book-about-us/picture1.webp",
-    "w": 204,
-    "h": 151
-   },
-   {
-    "src": "/art/the-big-book-about-us/picture2.webp",
     "w": 158,
     "h": 135
    },
    {
-    "src": "/art/the-big-book-about-us/picture3.webp",
+    "src": "/art/the-big-book-about-us/picture2.webp",
     "w": 182,
     "h": 159
    },
    {
-    "src": "/art/the-big-book-about-us/picture4.webp",
-    "w": 201,
-    "h": 142
+    "src": "/art/the-big-book-about-us/picture3.webp",
+    "w": 200,
+    "h": 140
    }
   ],
   "felt": [
@@ -2480,7 +2512,7 @@
    {
     "src": "/art/the-boat-float/picture2.webp",
     "w": 162,
-    "h": 142
+    "h": 140
    }
   ],
   "felt": [
@@ -2597,8 +2629,8 @@
    },
    {
     "src": "/art/the-snack-chart/picture3.webp",
-    "w": 212,
-    "h": 143
+    "w": 211,
+    "h": 142
    },
    {
     "src": "/art/the-snack-chart/picture4.webp",
@@ -2637,8 +2669,8 @@
   "felt": [
    {
     "src": "/art/the-trying-game/felt1.webp",
-    "w": 183,
-    "h": 150
+    "w": 182,
+    "h": 149
    }
   ]
  },
@@ -2712,8 +2744,8 @@
    },
    {
     "src": "/art/up-down-all-around/picture2.webp",
-    "w": 160,
-    "h": 143
+    "w": 159,
+    "h": 142
    },
    {
     "src": "/art/up-down-all-around/picture3.webp",
@@ -2860,6 +2892,13 @@
     "w": 186,
     "h": 140
    }
+  ],
+  "felt": [
+   {
+    "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/felt1.webp",
+    "w": 179,
+    "h": 148
+   }
   ]
  },
  "what-does-blue-want-to-do-with-her-picture": {
@@ -2918,8 +2957,8 @@
    },
    {
     "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/picture2.webp",
-    "w": 214,
-    "h": 167
+    "w": 212,
+    "h": 164
    }
   ],
   "felt": [
@@ -2948,8 +2987,8 @@
   "felt": [
    {
     "src": "/art/what-experiment-does-blue-want-to-try/felt1.webp",
-    "w": 180,
-    "h": 145
+    "w": 188,
+    "h": 153
    }
   ],
   "letter": [
@@ -3111,8 +3150,8 @@
   "felt": [
    {
     "src": "/art/whats-inside/felt1.webp",
-    "w": 154,
-    "h": 144
+    "w": 169,
+    "h": 157
    }
   ],
   "letter": [
@@ -3205,6 +3244,13 @@
     "src": "/art/whats-that-sound/letter1.webp",
     "w": 440,
     "h": 330
+   }
+  ],
+  "felt": [
+   {
+    "src": "/art/whats-that-sound/felt1.webp",
+    "w": 180,
+    "h": 149
    }
   ]
  },
