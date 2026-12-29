@@ -10616,5 +10616,31 @@
     ]
    }
   ]
+ },
+ "you-rainbow-puppys-big-farm-fair": {
+  "picture": [
+   {
+    "file": "Blue's Clues & You!/Skyshowtime/S04/¡Pistas de Blue y tú!_S04E09_Rainbow Puppy's Big Farm Fair.mkv",
+    "time": 108.066,
+    "box": [
+     0.172,
+     0.055,
+     0.383,
+     0.375
+    ]
+   }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues & You!/Skyshowtime/S04/¡Pistas de Blue y tú!_S04E09_Rainbow Puppy's Big Farm Fair.mkv",
+    "time": 722.68,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ]
+   }
+  ]
  }
 }

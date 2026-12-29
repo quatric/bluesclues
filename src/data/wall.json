@@ -5352,6 +5352,22 @@
    }
   ]
  },
+ "you-rainbow-puppys-big-farm-fair": {
+  "picture": [
+   {
+    "src": "/art/you-rainbow-puppys-big-farm-fair/picture1.webp",
+    "w": 405,
+    "h": 346
+   }
+  ],
+  "letter": [
+   {
+    "src": "/art/you-rainbow-puppys-big-farm-fair/letter1.webp",
+    "w": 440,
+    "h": 248
+   }
+  ]
+ },
  "you-rainbow-puppys-skidoo-adventure": {
   "picture": [
    {
