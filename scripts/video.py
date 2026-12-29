@@ -26,7 +26,8 @@ def frame(base, cut, out):
         mask = Image.new('L', img.size, 0)
         ImageDraw.Draw(mask).polygon([tuple(p) for p in cut['polygon']], fill=255)
         img.putalpha(mask)
-    img = img.crop(cut['box'])
+    if 'box' in cut:  # otherwise the whole frame
+        img = img.crop(cut['box'])
     mode = cut.get('cut')
     if mode == 'ink':
         a = np.array(img)
