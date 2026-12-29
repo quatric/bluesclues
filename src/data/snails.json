@@ -1,0 +1,16 @@
+{
+ "mechanics": [
+  {
+   "src": "/art/mechanics/snail1.webp",
+   "w": 320,
+   "h": 211
+  }
+ ],
+ "what-does-blue-need": [
+  {
+   "src": "/art/what-does-blue-need/snail1.webp",
+   "w": 320,
+   "h": 157
+  }
+ ]
+}

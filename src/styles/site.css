@@ -90,3 +90,4 @@ nav.actions,div.actions{justify-content:space-between}
 .mail{margin:0;text-align:center}.mail img{width:min(28rem,100%);height:auto;border-radius:.6rem}
 .facts .credit{display:block;font-size:.8rem;opacity:.75}
 .notebook{width:11rem}
+.snails{display:flex;flex-wrap:wrap;gap:.75rem}.snails img{width:min(12rem,100%);height:auto;border-radius:10px}

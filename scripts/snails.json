@@ -1,0 +1,26 @@
+{
+ "mechanics": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E20.Mechanics.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 576.576,
+   "box": [
+    0.1453,
+    0.6146,
+    0.175,
+    0.6458
+   ]
+  }
+ ],
+ "what-does-blue-need": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E06.What.Does.Blue.Need.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 88.088,
+   "box": [
+    0.8187,
+    0.3854,
+    0.85,
+    0.4104
+   ]
+  }
+ ]
+}
