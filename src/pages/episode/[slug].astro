@@ -1,7 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Shirt from '../../components/Shirt.astro';
-// Official synopses supplied by the site owner, by slug; an entry replaces the generated summary.
+// Synopses by slug: one in synopses.json (text the site owner supplies) wins over our own in blurbs.json.
+import blurbs from '../../data/blurbs.json';
 import synopses from '../../data/synopses.json';
 import credits from '../../data/credits.json';
 import { episodes, SHOWS, summary, longDate, easternISO, art, shirts, wall, type Episode } from '../../lib/data';
@@ -15,7 +16,7 @@ const full = (credits as Record<string, { rev: number; list: string[][] }>)[e.sl
 const links = ([['YouTube', e.watch.youtube], ['Paramount+', e.watch.paramount], ['Apple TV', e.watch.apple]] as const).filter(([, u]) => u);
 ---
 <Base title={`${e.title} | ${show.name} clues and answer`} description={text.slice(0, 300)} show={e.show} ld={ld}>
-<div class="card title"><span class:list={['tag', e.show]}>{show.name}</span><br /><h1>{e.title}</h1><p>{(synopses as Record<string, string>)[e.slug] ?? text}</p></div>
+<div class="card title"><span class:list={['tag', e.show]}>{show.name}</span><br /><h1>{e.title}</h1><p>{(synopses as Record<string, string>)[e.slug] ?? (blurbs as Record<string, string>)[e.slug] ?? text}</p></div>
 {e.clues.length === 0 && <section class="card"><h2>No clues this time</h2><p>This episode doesn't have a Blue's Clues game with three clues.</p></section>}
 {e.clues.length > 0 && e.question && <section class="card"><h2>{e.question}</h2>{e.clues.length > 0 && <ol class="clues">{e.clues.map((c, i) => { const p = pics.clues[i]; return <li><span class="pawnum"><img src="/img/paw.png" width="48" height="48" alt="Clue " /><b>{i + 1}</b></span><span class="art">{p ? <img src={p.src} width={p.w} height={p.h} alt={c.name} title={c.name} /> : <img class="paw" src="/img/paw.png" width="120" height="120" alt={`${c.name} (no picture yet)`} title={c.name} />}</span><strong>{c.name}</strong></li>; })}</ol>}</section>}
 {e.clues.length > 0 && e.answer && <details class="card"><summary>Reveal the answer to Blue's Clues</summary><div class="answer">{pics.answer && <img src={pics.answer.src} width={pics.answer.w} height={pics.answer.h} alt={e.answer} title={e.answer} loading="lazy" />}<p>{e.answer}</p></div></details>}
