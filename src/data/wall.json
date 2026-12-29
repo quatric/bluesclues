@@ -5127,39 +5127,27 @@
   "picture": [
    {
     "src": "/art/you-magentas-thank-you-day-surprise/picture1.webp",
-    "w": 348,
-    "h": 282
-   },
-   {
-    "src": "/art/you-magentas-thank-you-day-surprise/picture2.webp",
-    "w": 408,
-    "h": 330
+    "w": 379,
+    "h": 309
    }
   ],
   "felt": [
    {
     "src": "/art/you-magentas-thank-you-day-surprise/felt1.webp",
-    "w": 354,
-    "h": 264
+    "w": 383,
+    "h": 288
    },
    {
     "src": "/art/you-magentas-thank-you-day-surprise/felt2.webp",
-    "w": 384,
-    "h": 288
+    "w": 381,
+    "h": 293
    }
   ],
   "letter": [
    {
     "src": "/art/you-magentas-thank-you-day-surprise/letter1.webp",
     "w": 440,
-    "h": 248
-   }
-  ],
-  "bedroom": [
-   {
-    "src": "/art/you-magentas-thank-you-day-surprise/bedroom1.webp",
-    "w": 309,
-    "h": 255
+    "h": 247
    }
   ]
  },

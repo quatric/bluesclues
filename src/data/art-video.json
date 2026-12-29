@@ -31,8 +31,8 @@
  "making-changes": {
   "clue3": {
    "src": "/art/making-changes/clue3-video.webp",
-   "w": 105,
-   "h": 105,
+   "w": 435,
+   "h": 435,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E10.Making.Changes.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
    "color": true
   },
@@ -41,20 +41,41 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E10.Making.Changes.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue2": {
+   "src": "/art/making-changes/clue2-video.webp",
+   "w": 488,
+   "h": 508,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E10.Making.Changes.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/making-changes/clue1-video.webp",
+   "w": 559,
+   "h": 534,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E10.Making.Changes.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "the-fairy-tale-ball": {
   "clue1": {
    "src": "/art/the-fairy-tale-ball/clue1-video.webp",
-   "w": 246,
-   "h": 245,
+   "w": 557,
+   "h": 546,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E07.The.Fairy.Tale.Ball.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
    "color": true
   },
   "clue2": {
    "src": "/art/the-fairy-tale-ball/clue2-video.webp",
-   "w": 233,
-   "h": 172,
+   "w": 472,
+   "h": 340,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E07.The.Fairy.Tale.Ball.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/the-fairy-tale-ball/clue3-video.webp",
+   "w": 542,
+   "h": 690,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E07.The.Fairy.Tale.Ball.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
    "color": true
   }
@@ -62,8 +83,22 @@
  "whats-inside": {
   "clue1": {
    "src": "/art/whats-inside/clue1-video.webp",
-   "w": 151,
-   "h": 138,
+   "w": 623,
+   "h": 572,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E13.Whats.Inside.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/whats-inside/clue2-video.webp",
+   "w": 517,
+   "h": 416,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E13.Whats.Inside.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/whats-inside/clue3-video.webp",
+   "w": 525,
+   "h": 478,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E13.Whats.Inside.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
    "color": true
   }
@@ -71,22 +106,22 @@
  "you-growing-with-blue": {
   "clue1": {
    "src": "/art/you-growing-with-blue/clue1-video.webp",
-   "w": 512,
-   "h": 251,
+   "w": 720,
+   "h": 354,
    "file": "Blue's Clues & You!/Amazon Prime (Paramount+ USA)/Season 1/Blue's Clues & You_S01E10_Growing with Blue.mp4",
    "color": true
   },
   "clue2": {
    "src": "/art/you-growing-with-blue/clue2-video.webp",
-   "w": 313,
-   "h": 269,
+   "w": 631,
+   "h": 543,
    "file": "Blue's Clues & You!/Amazon Prime (Paramount+ USA)/Season 1/Blue's Clues & You_S01E10_Growing with Blue.mp4",
    "color": true
   },
   "clue3": {
    "src": "/art/you-growing-with-blue/clue3-video.webp",
-   "w": 260,
-   "h": 109,
+   "w": 524,
+   "h": 223,
    "file": "Blue's Clues & You!/Amazon Prime (Paramount+ USA)/Season 1/Blue's Clues & You_S01E10_Growing with Blue.mp4",
    "color": true
   },
@@ -100,22 +135,22 @@
  "you-colors-everywhere-with-blue": {
   "clue1": {
    "src": "/art/you-colors-everywhere-with-blue/clue1-video.webp",
-   "w": 273,
-   "h": 264,
+   "w": 504,
+   "h": 474,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E15_Colors Everywhere with Blue.mp4",
    "color": true
   },
   "clue2": {
    "src": "/art/you-colors-everywhere-with-blue/clue2-video.webp",
-   "w": 280,
-   "h": 276,
+   "w": 528,
+   "h": 489,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E15_Colors Everywhere with Blue.mp4",
    "color": true
   },
   "clue3": {
    "src": "/art/you-colors-everywhere-with-blue/clue3-video.webp",
-   "w": 327,
-   "h": 292,
+   "w": 659,
+   "h": 624,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E15_Colors Everywhere with Blue.mp4",
    "color": true
   },
@@ -129,22 +164,22 @@
  "you-blues-anywhere-box-surprise": {
   "clue1": {
    "src": "/art/you-blues-anywhere-box-surprise/clue1-video.webp",
-   "w": 240,
-   "h": 248,
+   "w": 486,
+   "h": 501,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E16_Blue's Anywhere Box Surprise.mp4",
    "color": true
   },
   "clue2": {
    "src": "/art/you-blues-anywhere-box-surprise/clue2-video.webp",
-   "w": 274,
-   "h": 274,
+   "w": 554,
+   "h": 554,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E16_Blue's Anywhere Box Surprise.mp4",
    "color": true
   },
   "clue3": {
    "src": "/art/you-blues-anywhere-box-surprise/clue3-video.webp",
-   "w": 246,
-   "h": 251,
+   "w": 498,
+   "h": 508,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E16_Blue's Anywhere Box Surprise.mp4",
    "color": true
   },
@@ -158,22 +193,22 @@
  "you-spooky-costume-party-with-blue": {
   "clue1": {
    "src": "/art/you-spooky-costume-party-with-blue/clue1-video.webp",
-   "w": 378,
-   "h": 356,
+   "w": 720,
+   "h": 679,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E18_Spooky Costume Party with Blue.mp4",
    "color": true
   },
   "clue2": {
    "src": "/art/you-spooky-costume-party-with-blue/clue2-video.webp",
-   "w": 419,
-   "h": 178,
+   "w": 720,
+   "h": 307,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E18_Spooky Costume Party with Blue.mp4",
    "color": true
   },
   "clue3": {
    "src": "/art/you-spooky-costume-party-with-blue/clue3-video.webp",
-   "w": 305,
-   "h": 291,
+   "w": 598,
+   "h": 566,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E18_Spooky Costume Party with Blue.mp4",
    "color": true
   }
@@ -181,22 +216,22 @@
  "you-bluestock-blues-clues-you": {
   "clue1": {
    "src": "/art/you-bluestock-blues-clues-you/clue1-video.webp",
-   "w": 307,
-   "h": 226,
+   "w": 617,
+   "h": 456,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E17_Bluestock.mp4",
    "color": true
   },
   "clue2": {
    "src": "/art/you-bluestock-blues-clues-you/clue2-video.webp",
-   "w": 233,
-   "h": 178,
+   "w": 469,
+   "h": 360,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E17_Bluestock.mp4",
    "color": true
   },
   "clue3": {
    "src": "/art/you-bluestock-blues-clues-you/clue3-video.webp",
-   "w": 450,
-   "h": 219,
+   "w": 720,
+   "h": 354,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E17_Bluestock.mp4",
    "color": true
   }
@@ -204,22 +239,22 @@
  "you-blues-big-beat-band": {
   "clue1": {
    "src": "/art/you-blues-big-beat-band/clue1-video.webp",
-   "w": 246,
-   "h": 229,
+   "w": 502,
+   "h": 466,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E01_Blue's Big Beat Band.mp4",
    "color": true
   },
   "clue2": {
    "src": "/art/you-blues-big-beat-band/clue2-video.webp",
-   "w": 303,
-   "h": 282,
+   "w": 500,
+   "h": 468,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E01_Blue's Big Beat Band.mp4",
    "color": true
   },
   "clue3": {
    "src": "/art/you-blues-big-beat-band/clue3-video.webp",
-   "w": 275,
-   "h": 260,
+   "w": 557,
+   "h": 524,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E01_Blue's Big Beat Band.mp4",
    "color": true
   },
@@ -233,22 +268,22 @@
  "you-welcome-to-blues-bistro": {
   "clue1": {
    "src": "/art/you-welcome-to-blues-bistro/clue1-video.webp",
-   "w": 286,
-   "h": 312,
+   "w": 578,
+   "h": 632,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E06_Welcome to Blue's Bistro.mp4",
    "color": true
   },
   "clue2": {
    "src": "/art/you-welcome-to-blues-bistro/clue2-video.webp",
-   "w": 205,
-   "h": 205,
+   "w": 538,
+   "h": 548,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E06_Welcome to Blue's Bistro.mp4",
    "color": true
   },
   "clue3": {
    "src": "/art/you-welcome-to-blues-bistro/clue3-video.webp",
-   "w": 237,
-   "h": 227,
+   "w": 480,
+   "h": 461,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E06_Welcome to Blue's Bistro.mp4",
    "color": true
   },
@@ -262,22 +297,22 @@
  "blues-big-musical": {
   "clue1": {
    "src": "/art/blues-big-musical/clue1-video.webp",
-   "w": 559,
-   "h": 497,
+   "w": 584,
+   "h": 510,
    "file": "Blue's Clues/dvd/Blues.Clues.S03E19.Blues.Big.Musical.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
    "color": true
   },
   "clue2": {
    "src": "/art/blues-big-musical/clue2-video.webp",
-   "w": 396,
-   "h": 280,
+   "w": 421,
+   "h": 293,
    "file": "Blue's Clues/dvd/Blues.Clues.S03E19.Blues.Big.Musical.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
    "color": true
   },
   "clue3": {
    "src": "/art/blues-big-musical/clue3-video.webp",
-   "w": 535,
-   "h": 372,
+   "w": 557,
+   "h": 392,
    "file": "Blue's Clues/dvd/Blues.Clues.S03E19.Blues.Big.Musical.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
    "color": true
   },
@@ -294,6 +329,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E01.Snack.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/snack-time/clue1-video.webp",
+   "w": 509,
+   "h": 638,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E01.Snack.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/snack-time/clue2-video.webp",
+   "w": 720,
+   "h": 440,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E01.Snack.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/snack-time/clue3-video.webp",
+   "w": 720,
+   "h": 559,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E01.Snack.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "what-time-is-it-for-blue": {
@@ -302,6 +358,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E02.What.Time.Is.It.for.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue3": {
+   "src": "/art/what-time-is-it-for-blue/clue3-video.webp",
+   "w": 705,
+   "h": 623,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E02.What.Time.Is.It.for.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/what-time-is-it-for-blue/clue1-video.webp",
+   "w": 720,
+   "h": 521,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E02.What.Time.Is.It.for.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/what-time-is-it-for-blue/clue2-video.webp",
+   "w": 399,
+   "h": 628,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E02.What.Time.Is.It.for.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "mailboxs-birthday": {
@@ -310,6 +387,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E03.Mailboxs.Birthday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/mailboxs-birthday/clue1-video.webp",
+   "w": 720,
+   "h": 592,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E03.Mailboxs.Birthday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/mailboxs-birthday/clue2-video.webp",
+   "w": 538,
+   "h": 441,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E03.Mailboxs.Birthday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/mailboxs-birthday/clue3-video.webp",
+   "w": 581,
+   "h": 720,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E03.Mailboxs.Birthday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blues-story-time": {
@@ -318,6 +416,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E04.Blues.Story.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/blues-story-time/clue1-video.webp",
+   "w": 578,
+   "h": 328,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E04.Blues.Story.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blues-story-time/clue2-video.webp",
+   "w": 494,
+   "h": 488,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E04.Blues.Story.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-story-time/clue3-video.webp",
+   "w": 539,
+   "h": 440,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E04.Blues.Story.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blues-favorite-song": {
@@ -326,6 +445,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E05.Blues.Favorite.Song.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/blues-favorite-song/clue1-video.webp",
+   "w": 720,
+   "h": 539,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E05.Blues.Favorite.Song.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blues-favorite-song/clue2-video.webp",
+   "w": 703,
+   "h": 660,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E05.Blues.Favorite.Song.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-favorite-song/clue3-video.webp",
+   "w": 702,
+   "h": 706,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E05.Blues.Favorite.Song.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "what-does-blue-need": {
@@ -334,6 +474,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E06.What.Does.Blue.Need.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/what-does-blue-need/clue1-video.webp",
+   "w": 683,
+   "h": 619,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E06.What.Does.Blue.Need.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/what-does-blue-need/clue2-video.webp",
+   "w": 665,
+   "h": 563,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E06.What.Does.Blue.Need.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/what-does-blue-need/clue3-video.webp",
+   "w": 466,
+   "h": 339,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E06.What.Does.Blue.Need.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "adventures-in-art": {
@@ -342,6 +503,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E07.Adventures.in.Art.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/adventures-in-art/clue1-video.webp",
+   "w": 423,
+   "h": 585,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E07.Adventures.in.Art.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/adventures-in-art/clue2-video.webp",
+   "w": 457,
+   "h": 545,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E07.Adventures.in.Art.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/adventures-in-art/clue3-video.webp",
+   "w": 720,
+   "h": 419,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E07.Adventures.in.Art.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blue-goes-to-the-beach": {
@@ -350,6 +532,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E08.Blue.Goes.to.the.Beach.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/blue-goes-to-the-beach/clue1-video.webp",
+   "w": 552,
+   "h": 514,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E08.Blue.Goes.to.the.Beach.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blue-goes-to-the-beach/clue2-video.webp",
+   "w": 512,
+   "h": 372,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E08.Blue.Goes.to.the.Beach.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blue-goes-to-the-beach/clue3-video.webp",
+   "w": 575,
+   "h": 422,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E08.Blue.Goes.to.the.Beach.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "a-snowy-day": {
@@ -358,6 +561,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E09.A.Snowy.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/a-snowy-day/clue1-video.webp",
+   "w": 637,
+   "h": 608,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E09.A.Snowy.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/a-snowy-day/clue3-video.webp",
+   "w": 379,
+   "h": 384,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E09.A.Snowy.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/a-snowy-day/clue2-video.webp",
+   "w": 380,
+   "h": 378,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E09.A.Snowy.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "the-trying-game": {
@@ -366,6 +590,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E10.The.Trying.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/the-trying-game/clue1-video.webp",
+   "w": 505,
+   "h": 312,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E10.The.Trying.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/the-trying-game/clue2-video.webp",
+   "w": 374,
+   "h": 345,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E10.The.Trying.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/the-trying-game/clue3-video.webp",
+   "w": 454,
+   "h": 457,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E10.The.Trying.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "pretend-time": {
@@ -374,6 +619,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E11.Pretend.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/pretend-time/clue1-video.webp",
+   "w": 484,
+   "h": 365,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E11.Pretend.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/pretend-time/clue2-video.webp",
+   "w": 516,
+   "h": 458,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E11.Pretend.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/pretend-time/clue3-video.webp",
+   "w": 488,
+   "h": 592,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E11.Pretend.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blue-wants-to-play-a-game": {
@@ -382,6 +648,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E12.Blue.Wants.To.Play.a.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/blue-wants-to-play-a-game/clue1-video.webp",
+   "w": 677,
+   "h": 510,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E12.Blue.Wants.To.Play.a.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blue-wants-to-play-a-game/clue2-video.webp",
+   "w": 529,
+   "h": 386,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E12.Blue.Wants.To.Play.a.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blue-wants-to-play-a-game/clue3-video.webp",
+   "w": 438,
+   "h": 709,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E12.Blue.Wants.To.Play.a.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blue-wants-to-play-a-song-game": {
@@ -390,6 +677,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E14.Blue.Wants.To.Play.a.Song.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/blue-wants-to-play-a-song-game/clue1-video.webp",
+   "w": 720,
+   "h": 626,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E14.Blue.Wants.To.Play.a.Song.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blue-wants-to-play-a-song-game/clue2-video.webp",
+   "w": 450,
+   "h": 464,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E14.Blue.Wants.To.Play.a.Song.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blue-wants-to-play-a-song-game/clue3-video.webp",
+   "w": 289,
+   "h": 210,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E14.Blue.Wants.To.Play.a.Song.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "magenta-comes-over": {
@@ -398,6 +706,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E15.Magenta.Comes.Over.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/magenta-comes-over/clue1-video.webp",
+   "w": 594,
+   "h": 622,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E15.Magenta.Comes.Over.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/magenta-comes-over/clue2-video.webp",
+   "w": 409,
+   "h": 410,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E15.Magenta.Comes.Over.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/magenta-comes-over/clue3-video.webp",
+   "w": 594,
+   "h": 440,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E15.Magenta.Comes.Over.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "ticketys-favorite-nursery-rhyme": {
@@ -406,6 +735,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E16.Ticketys.Favorite.Nursery.Rhyme.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/ticketys-favorite-nursery-rhyme/clue1-video.webp",
+   "w": 341,
+   "h": 516,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E16.Ticketys.Favorite.Nursery.Rhyme.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/ticketys-favorite-nursery-rhyme/clue2-video.webp",
+   "w": 214,
+   "h": 513,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E16.Ticketys.Favorite.Nursery.Rhyme.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/ticketys-favorite-nursery-rhyme/clue3-video.webp",
+   "w": 495,
+   "h": 286,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E16.Ticketys.Favorite.Nursery.Rhyme.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blues-news": {
@@ -414,6 +764,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E18.Blues.News.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/blues-news/clue1-video.webp",
+   "w": 536,
+   "h": 478,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E18.Blues.News.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-news/clue3-video.webp",
+   "w": 261,
+   "h": 470,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E18.Blues.News.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blues-news/clue2-video.webp",
+   "w": 652,
+   "h": 614,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E18.Blues.News.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "what-is-blue-afraid-of": {
@@ -422,6 +793,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E19.What.Is.Blue.Afraid.Of.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue2": {
+   "src": "/art/what-is-blue-afraid-of/clue2-video.webp",
+   "w": 365,
+   "h": 565,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E19.What.Is.Blue.Afraid.Of.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/what-is-blue-afraid-of/clue1-video.webp",
+   "w": 180,
+   "h": 537,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E19.What.Is.Blue.Afraid.Of.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/what-is-blue-afraid-of/clue3-video.webp",
+   "w": 429,
+   "h": 479,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E19.What.Is.Blue.Afraid.Of.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "steve-gets-the-sniffles": {
@@ -430,6 +822,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E01.Steve.Gets.the.Sniffles.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/steve-gets-the-sniffles/clue1-video.webp",
+   "w": 313,
+   "h": 699,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E01.Steve.Gets.the.Sniffles.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/steve-gets-the-sniffles/clue2-video.webp",
+   "w": 589,
+   "h": 505,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E01.Steve.Gets.the.Sniffles.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/steve-gets-the-sniffles/clue3-video.webp",
+   "w": 516,
+   "h": 633,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E01.Steve.Gets.the.Sniffles.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "what-does-blue-want-to-build": {
@@ -438,6 +851,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E02.What.Does.Blue.Want.To.Build.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/what-does-blue-want-to-build/clue1-video.webp",
+   "w": 544,
+   "h": 502,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E02.What.Does.Blue.Want.To.Build.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/what-does-blue-want-to-build/clue2-video.webp",
+   "w": 720,
+   "h": 691,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E02.What.Does.Blue.Want.To.Build.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/what-does-blue-want-to-build/clue3-video.webp",
+   "w": 508,
+   "h": 404,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E02.What.Does.Blue.Want.To.Build.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blues-abcs": {
@@ -446,6 +880,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E03.Blues.ABCs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/blues-abcs/clue1-video.webp",
+   "w": 296,
+   "h": 357,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E03.Blues.ABCs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blues-abcs/clue2-video.webp",
+   "w": 583,
+   "h": 538,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E03.Blues.ABCs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-abcs/clue3-video.webp",
+   "w": 602,
+   "h": 330,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E03.Blues.ABCs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "math": {
@@ -454,6 +909,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E04.Math.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/math/clue1-video.webp",
+   "w": 700,
+   "h": 492,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E04.Math.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/math/clue2-video.webp",
+   "w": 483,
+   "h": 612,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E04.Math.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/math/clue3-video.webp",
+   "w": 598,
+   "h": 567,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E04.Math.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "what-experiment-does-blue-want-to-try": {
@@ -462,6 +938,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E05.What.Experiment.Does.Blue.Want.To.Try.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/what-experiment-does-blue-want-to-try/clue1-video.webp",
+   "w": 613,
+   "h": 564,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E05.What.Experiment.Does.Blue.Want.To.Try.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/what-experiment-does-blue-want-to-try/clue2-video.webp",
+   "w": 720,
+   "h": 365,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E05.What.Experiment.Does.Blue.Want.To.Try.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/what-experiment-does-blue-want-to-try/clue3-video.webp",
+   "w": 678,
+   "h": 720,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E05.What.Experiment.Does.Blue.Want.To.Try.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blues-senses": {
@@ -470,6 +967,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E06.Blues.Senses.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/blues-senses/clue1-video.webp",
+   "w": 702,
+   "h": 678,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E06.Blues.Senses.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blues-senses/clue2-video.webp",
+   "w": 527,
+   "h": 468,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E06.Blues.Senses.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-senses/clue3-video.webp",
+   "w": 336,
+   "h": 363,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E06.Blues.Senses.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "what-does-blue-want-to-make-out-of-recycled-things": {
@@ -478,6 +996,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E07.What.Does.Blue.Want.To.Make.Out.of.Recycled.Things.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/clue1-video.webp",
+   "w": 375,
+   "h": 457,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E07.What.Does.Blue.Want.To.Make.Out.of.Recycled.Things.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/clue3-video.webp",
+   "w": 720,
+   "h": 477,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E07.What.Does.Blue.Want.To.Make.Out.of.Recycled.Things.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/clue2-video.webp",
+   "w": 630,
+   "h": 634,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E07.What.Does.Blue.Want.To.Make.Out.of.Recycled.Things.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blues-birthday": {
@@ -486,6 +1025,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E08.Blues.Birthday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue2": {
+   "src": "/art/blues-birthday/clue2-video.webp",
+   "w": 720,
+   "h": 552,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E08.Blues.Birthday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-birthday/clue3-video.webp",
+   "w": 670,
+   "h": 418,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E08.Blues.Birthday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/blues-birthday/clue1-video.webp",
+   "w": 324,
+   "h": 492,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E08.Blues.Birthday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "what-was-blues-dream-about": {
@@ -494,6 +1054,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E09.What.Was.Blues.Dream.About.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/what-was-blues-dream-about/clue1-video.webp",
+   "w": 544,
+   "h": 469,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E09.What.Was.Blues.Dream.About.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/what-was-blues-dream-about/clue2-video.webp",
+   "w": 632,
+   "h": 287,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E09.What.Was.Blues.Dream.About.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/what-was-blues-dream-about/clue3-video.webp",
+   "w": 557,
+   "h": 321,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E09.What.Was.Blues.Dream.About.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blues-sad-day": {
@@ -502,6 +1083,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E11.Blues.Sad.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/blues-sad-day/clue1-video.webp",
+   "w": 720,
+   "h": 646,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E11.Blues.Sad.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blues-sad-day/clue2-video.webp",
+   "w": 434,
+   "h": 329,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E11.Blues.Sad.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-sad-day/clue3-video.webp",
+   "w": 664,
+   "h": 527,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E11.Blues.Sad.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "what-does-blue-want-to-do-on-a-rainy-day": {
@@ -510,6 +1112,27 @@
    "w": 720,
    "h": 480,
    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 2/Blues.Clues.S02E12.What.Does.Blue.Want.to.Do.on.a.Rainy.Day.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4"
+  },
+  "clue2": {
+   "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/clue2-video.webp",
+   "w": 519,
+   "h": 329,
+   "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 2/Blues.Clues.S02E12.What.Does.Blue.Want.to.Do.on.a.Rainy.Day.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/clue3-video.webp",
+   "w": 526,
+   "h": 643,
+   "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 2/Blues.Clues.S02E12.What.Does.Blue.Want.to.Do.on.a.Rainy.Day.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/clue1-video.webp",
+   "w": 575,
+   "h": 440,
+   "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 2/Blues.Clues.S02E12.What.Does.Blue.Want.to.Do.on.a.Rainy.Day.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
+   "color": true
   }
  },
  "blues-surprise-at-two-oclock": {
@@ -518,6 +1141,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E13.Blues.Surprise.at.Two.OClock.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/blues-surprise-at-two-oclock/clue1-video.webp",
+   "w": 344,
+   "h": 509,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E13.Blues.Surprise.at.Two.OClock.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blues-surprise-at-two-oclock/clue2-video.webp",
+   "w": 406,
+   "h": 506,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E13.Blues.Surprise.at.Two.OClock.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-surprise-at-two-oclock/clue3-video.webp",
+   "w": 488,
+   "h": 354,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E13.Blues.Surprise.at.Two.OClock.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "the-lost-episode": {
@@ -526,6 +1170,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E14.The.Lost.Episode.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/the-lost-episode/clue1-video.webp",
+   "w": 720,
+   "h": 571,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E14.The.Lost.Episode.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/the-lost-episode/clue2-video.webp",
+   "w": 683,
+   "h": 261,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E14.The.Lost.Episode.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/the-lost-episode/clue3-video.webp",
+   "w": 450,
+   "h": 539,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E14.The.Lost.Episode.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "what-game-does-blue-want-to-learn": {
@@ -534,6 +1199,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E15.What.Game.Does.Blue.Want.to.Learn.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/what-game-does-blue-want-to-learn/clue1-video.webp",
+   "w": 450,
+   "h": 516,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E15.What.Game.Does.Blue.Want.to.Learn.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/what-game-does-blue-want-to-learn/clue2-video.webp",
+   "w": 594,
+   "h": 426,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E15.What.Game.Does.Blue.Want.to.Learn.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/what-game-does-blue-want-to-learn/clue3-video.webp",
+   "w": 331,
+   "h": 583,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E15.What.Game.Does.Blue.Want.to.Learn.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "what-story-does-blue-want-to-play": {
@@ -542,6 +1228,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E20.What.Story.Does.Blue.Want.To.Play.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/what-story-does-blue-want-to-play/clue1-video.webp",
+   "w": 430,
+   "h": 324,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E20.What.Story.Does.Blue.Want.To.Play.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/what-story-does-blue-want-to-play/clue2-video.webp",
+   "w": 422,
+   "h": 524,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E20.What.Story.Does.Blue.Want.To.Play.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/what-story-does-blue-want-to-play/clue3-video.webp",
+   "w": 429,
+   "h": 453,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E20.What.Story.Does.Blue.Want.To.Play.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "nurture": {
@@ -550,6 +1257,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E17.Nurture.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/nurture/clue1-video.webp",
+   "w": 427,
+   "h": 258,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E17.Nurture.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/nurture/clue2-video.webp",
+   "w": 688,
+   "h": 720,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E17.Nurture.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/nurture/clue3-video.webp",
+   "w": 569,
+   "h": 334,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E17.Nurture.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "what-is-blue-trying-to-do": {
@@ -558,6 +1286,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E19.What.Is.Blue.Trying.To.Do.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/what-is-blue-trying-to-do/clue1-video.webp",
+   "w": 720,
+   "h": 663,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E19.What.Is.Blue.Trying.To.Do.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/what-is-blue-trying-to-do/clue2-video.webp",
+   "w": 496,
+   "h": 605,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E19.What.Is.Blue.Trying.To.Do.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/what-is-blue-trying-to-do/clue3-video.webp",
+   "w": 609,
+   "h": 578,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E19.What.Is.Blue.Trying.To.Do.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "mechanics": {
@@ -566,6 +1315,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E20.Mechanics.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/mechanics/clue1-video.webp",
+   "w": 619,
+   "h": 492,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E20.Mechanics.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/mechanics/clue2-video.webp",
+   "w": 622,
+   "h": 552,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E20.Mechanics.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/mechanics/clue3-video.webp",
+   "w": 687,
+   "h": 448,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E20.Mechanics.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "art-appreciation": {
@@ -574,6 +1344,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E01.Art.Appreciation.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/art-appreciation/clue1-video.webp",
+   "w": 688,
+   "h": 370,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E01.Art.Appreciation.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/art-appreciation/clue2-video.webp",
+   "w": 602,
+   "h": 470,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E01.Art.Appreciation.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/art-appreciation/clue3-video.webp",
+   "w": 463,
+   "h": 512,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E01.Art.Appreciation.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "weight-and-balance": {
@@ -582,6 +1373,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E02.Weight.and.Balance.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/weight-and-balance/clue1-video.webp",
+   "w": 628,
+   "h": 599,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E02.Weight.and.Balance.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/weight-and-balance/clue2-video.webp",
+   "w": 654,
+   "h": 535,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E02.Weight.and.Balance.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/weight-and-balance/clue3-video.webp",
+   "w": 345,
+   "h": 585,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E02.Weight.and.Balance.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "whats-that-sound": {
@@ -590,6 +1402,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E04.Whats.that.Sound.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/whats-that-sound/clue1-video.webp",
+   "w": 359,
+   "h": 648,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E04.Whats.that.Sound.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/whats-that-sound/clue2-video.webp",
+   "w": 622,
+   "h": 445,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E04.Whats.that.Sound.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/whats-that-sound/clue3-video.webp",
+   "w": 310,
+   "h": 255,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E04.Whats.that.Sound.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "animal-behavior": {
@@ -598,6 +1431,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E07.Animal.Behavior.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue2": {
+   "src": "/art/animal-behavior/clue2-video.webp",
+   "w": 582,
+   "h": 661,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E07.Animal.Behavior.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/animal-behavior/clue3-video.webp",
+   "w": 663,
+   "h": 720,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E07.Animal.Behavior.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/animal-behavior/clue1-video.webp",
+   "w": 712,
+   "h": 720,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E07.Animal.Behavior.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blues-big-pajama-party": {
@@ -606,6 +1460,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E17.Blues.Big.Pajama.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/blues-big-pajama-party/clue1-video.webp",
+   "w": 671,
+   "h": 686,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E17.Blues.Big.Pajama.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blues-big-pajama-party/clue2-video.webp",
+   "w": 367,
+   "h": 465,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E17.Blues.Big.Pajama.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-big-pajama-party/clue3-video.webp",
+   "w": 348,
+   "h": 495,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E17.Blues.Big.Pajama.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "hide-and-seek": {
@@ -614,6 +1489,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E06.Hide.and.Seek.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/hide-and-seek/clue1-video.webp",
+   "w": 641,
+   "h": 640,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E06.Hide.and.Seek.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/hide-and-seek/clue2-video.webp",
+   "w": 373,
+   "h": 275,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E06.Hide.and.Seek.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/hide-and-seek/clue3-video.webp",
+   "w": 720,
+   "h": 671,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E06.Hide.and.Seek.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "thankful": {
@@ -622,6 +1518,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E29.Thankful.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/thankful/clue1-video.webp",
+   "w": 546,
+   "h": 594,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E29.Thankful.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/thankful/clue3-video.webp",
+   "w": 720,
+   "h": 639,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E29.Thankful.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/thankful/clue2-video.webp",
+   "w": 435,
+   "h": 309,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E29.Thankful.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blues-big-holiday": {
@@ -630,6 +1547,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E30.Blues.Big.Holiday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/blues-big-holiday/clue1-video.webp",
+   "w": 707,
+   "h": 531,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E30.Blues.Big.Holiday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blues-big-holiday/clue2-video.webp",
+   "w": 720,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E30.Blues.Big.Holiday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-big-holiday/clue3-video.webp",
+   "w": 431,
+   "h": 653,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E30.Blues.Big.Holiday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "pool-party": {
@@ -638,6 +1576,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E11.Pool.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/pool-party/clue1-video.webp",
+   "w": 399,
+   "h": 623,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E11.Pool.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/pool-party/clue2-video.webp",
+   "w": 716,
+   "h": 668,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E11.Pool.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/pool-party/clue3-video.webp",
+   "w": 367,
+   "h": 354,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E11.Pool.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "anatomy": {
@@ -646,6 +1605,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E09.Anatomy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/anatomy/clue1-video.webp",
+   "w": 618,
+   "h": 283,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E09.Anatomy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/anatomy/clue2-video.webp",
+   "w": 176,
+   "h": 533,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E09.Anatomy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/anatomy/clue3-video.webp",
+   "w": 370,
+   "h": 506,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E09.Anatomy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "signs": {
@@ -654,6 +1634,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E05.Signs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue2": {
+   "src": "/art/signs/clue2-video.webp",
+   "w": 650,
+   "h": 664,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E05.Signs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/signs/clue3-video.webp",
+   "w": 492,
+   "h": 363,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E05.Signs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/signs/clue1-video.webp",
+   "w": 427,
+   "h": 404,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E05.Signs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "geography": {
@@ -662,6 +1663,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E03.Geography.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/geography/clue1-video.webp",
+   "w": 448,
+   "h": 720,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E03.Geography.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/geography/clue2-video.webp",
+   "w": 621,
+   "h": 339,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E03.Geography.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/geography/clue3-video.webp",
+   "w": 401,
+   "h": 516,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E03.Geography.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blues-big-mystery": {
@@ -670,6 +1692,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E21.Blues.Big.Mystery.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue2": {
+   "src": "/art/blues-big-mystery/clue2-video.webp",
+   "w": 395,
+   "h": 578,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E21.Blues.Big.Mystery.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/blues-big-mystery/clue1-video.webp",
+   "w": 382,
+   "h": 317,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E21.Blues.Big.Mystery.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-big-mystery/clue3-video.webp",
+   "w": 196,
+   "h": 337,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E21.Blues.Big.Mystery.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "whats-so-funny": {
@@ -678,6 +1721,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E15.Whats.So.Funny.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/whats-so-funny/clue1-video.webp",
+   "w": 385,
+   "h": 388,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E15.Whats.So.Funny.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/whats-so-funny/clue2-video.webp",
+   "w": 496,
+   "h": 513,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E15.Whats.So.Funny.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/whats-so-funny/clue3-video.webp",
+   "w": 374,
+   "h": 382,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E15.Whats.So.Funny.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "inventions": {
@@ -686,6 +1750,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E14.Inventions.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue3": {
+   "src": "/art/inventions/clue3-video.webp",
+   "w": 675,
+   "h": 524,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E14.Inventions.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/inventions/clue1-video.webp",
+   "w": 468,
+   "h": 497,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E14.Inventions.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/inventions/clue2-video.webp",
+   "w": 471,
+   "h": 449,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E14.Inventions.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blues-play": {
@@ -694,6 +1779,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E19.Blues.Play.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/blues-play/clue1-video.webp",
+   "w": 545,
+   "h": 463,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E19.Blues.Play.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blues-play/clue2-video.webp",
+   "w": 264,
+   "h": 371,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E19.Blues.Play.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-play/clue3-video.webp",
+   "w": 494,
+   "h": 532,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E19.Blues.Play.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "the-wrong-shirt": {
@@ -702,6 +1808,27 @@
    "w": 640,
    "h": 480,
    "file": "Blue's Clues/apple/S03 E25 - The Wrong Shirt.mp4"
+  },
+  "clue1": {
+   "src": "/art/the-wrong-shirt/clue1-video.webp",
+   "w": 460,
+   "h": 639,
+   "file": "Blue's Clues/apple/S03 E25 - The Wrong Shirt.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/the-wrong-shirt/clue2-video.webp",
+   "w": 277,
+   "h": 470,
+   "file": "Blue's Clues/apple/S03 E25 - The Wrong Shirt.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/the-wrong-shirt/clue3-video.webp",
+   "w": 236,
+   "h": 367,
+   "file": "Blue's Clues/apple/S03 E25 - The Wrong Shirt.mp4",
+   "color": true
   }
  },
  "words": {
@@ -710,6 +1837,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E22.Words.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/words/clue1-video.webp",
+   "w": 577,
+   "h": 247,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E22.Words.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/words/clue3-video.webp",
+   "w": 626,
+   "h": 302,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E22.Words.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/words/clue2-video.webp",
+   "w": 153,
+   "h": 172,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E22.Words.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "shy": {
@@ -718,6 +1866,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E18.Shy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue2": {
+   "src": "/art/shy/clue2-video.webp",
+   "w": 436,
+   "h": 414,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E18.Shy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/shy/clue1-video.webp",
+   "w": 516,
+   "h": 601,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E18.Shy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/shy/clue3-video.webp",
+   "w": 582,
+   "h": 462,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E18.Shy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "environments": {
@@ -726,6 +1895,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E16.Environments.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/environments/clue1-video.webp",
+   "w": 598,
+   "h": 643,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E16.Environments.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/environments/clue3-video.webp",
+   "w": 541,
+   "h": 651,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E16.Environments.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/environments/clue2-video.webp",
+   "w": 653,
+   "h": 261,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E16.Environments.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blues-collection": {
@@ -734,6 +1924,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E25.Blues.Collection.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue3": {
+   "src": "/art/blues-collection/clue3-video.webp",
+   "w": 588,
+   "h": 296,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E25.Blues.Collection.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/blues-collection/clue1-video.webp",
+   "w": 515,
+   "h": 417,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E25.Blues.Collection.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blues-collection/clue2-video.webp",
+   "w": 559,
+   "h": 453,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E25.Blues.Collection.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "cafe-blue": {
@@ -742,6 +1953,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E27.Cafe.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/cafe-blue/clue1-video.webp",
+   "w": 369,
+   "h": 279,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E27.Cafe.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/cafe-blue/clue2-video.webp",
+   "w": 345,
+   "h": 392,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E27.Cafe.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/cafe-blue/clue3-video.webp",
+   "w": 355,
+   "h": 264,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E27.Cafe.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "adventure": {
@@ -750,6 +1982,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E03.Adventure.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/adventure/clue1-video.webp",
+   "w": 236,
+   "h": 493,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E03.Adventure.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/adventure/clue2-video.webp",
+   "w": 432,
+   "h": 395,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E03.Adventure.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/adventure/clue3-video.webp",
+   "w": 720,
+   "h": 518,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E03.Adventure.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "imagine-nation": {
@@ -758,6 +2011,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E02.Imagine.Nation.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue2": {
+   "src": "/art/imagine-nation/clue2-video.webp",
+   "w": 401,
+   "h": 383,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E02.Imagine.Nation.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/imagine-nation/clue3-video.webp",
+   "w": 279,
+   "h": 401,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E02.Imagine.Nation.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/imagine-nation/clue1-video.webp",
+   "w": 466,
+   "h": 454,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E02.Imagine.Nation.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "the-anything-box": {
@@ -766,6 +2040,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E04.The.Anything.Box.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/the-anything-box/clue1-video.webp",
+   "w": 512,
+   "h": 417,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E04.The.Anything.Box.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/the-anything-box/clue2-video.webp",
+   "w": 720,
+   "h": 289,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E04.The.Anything.Box.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/the-anything-box/clue3-video.webp",
+   "w": 581,
+   "h": 438,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E04.The.Anything.Box.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "superfriends": {
@@ -774,6 +2069,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E05.Superfriends.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/superfriends/clue1-video.webp",
+   "w": 671,
+   "h": 487,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E05.Superfriends.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/superfriends/clue2-video.webp",
+   "w": 662,
+   "h": 297,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E05.Superfriends.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/superfriends/clue3-video.webp",
+   "w": 720,
+   "h": 574,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E05.Superfriends.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "whats-new-blue": {
@@ -782,6 +2098,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E06.Whats.New.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/whats-new-blue/clue1-video.webp",
+   "w": 535,
+   "h": 423,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E06.Whats.New.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/whats-new-blue/clue3-video.webp",
+   "w": 596,
+   "h": 720,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E06.Whats.New.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/whats-new-blue/clue2-video.webp",
+   "w": 392,
+   "h": 411,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E06.Whats.New.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blues-new-place": {
@@ -790,6 +2127,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E07.Blues.New.Place.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/blues-new-place/clue1-video.webp",
+   "w": 556,
+   "h": 632,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E07.Blues.New.Place.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blues-new-place/clue2-video.webp",
+   "w": 401,
+   "h": 372,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E07.Blues.New.Place.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-new-place/clue3-video.webp",
+   "w": 720,
+   "h": 593,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E07.Blues.New.Place.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blocks": {
@@ -798,6 +2156,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E14.Blocks.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue2": {
+   "src": "/art/blocks/clue2-video.webp",
+   "w": 393,
+   "h": 269,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E14.Blocks.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blocks/clue3-video.webp",
+   "w": 428,
+   "h": 263,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E14.Blocks.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/blocks/clue1-video.webp",
+   "w": 398,
+   "h": 277,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E14.Blocks.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "lets-boogie": {
@@ -806,6 +2185,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E15.Lets.Boogie.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/lets-boogie/clue1-video.webp",
+   "w": 456,
+   "h": 265,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E15.Lets.Boogie.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/lets-boogie/clue2-video.webp",
+   "w": 495,
+   "h": 285,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E15.Lets.Boogie.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/lets-boogie/clue3-video.webp",
+   "w": 449,
+   "h": 406,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E15.Lets.Boogie.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "lets-plant": {
@@ -814,6 +2214,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E17.Lets.Plant.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue2": {
+   "src": "/art/lets-plant/clue2-video.webp",
+   "w": 490,
+   "h": 418,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E17.Lets.Plant.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/lets-plant/clue3-video.webp",
+   "w": 720,
+   "h": 700,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E17.Lets.Plant.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/lets-plant/clue1-video.webp",
+   "w": 547,
+   "h": 567,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E17.Lets.Plant.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "steve-goes-to-college": {
@@ -822,6 +2243,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E23.Steve.Goes.to.College.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/steve-goes-to-college/clue1-video.webp",
+   "w": 435,
+   "h": 458,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E23.Steve.Goes.to.College.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/steve-goes-to-college/clue2-video.webp",
+   "w": 557,
+   "h": 403,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E23.Steve.Goes.to.College.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/steve-goes-to-college/clue3-video.webp",
+   "w": 395,
+   "h": 614,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E23.Steve.Goes.to.College.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "can-you-help": {
@@ -830,6 +2272,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E24.Can.You.Help.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/can-you-help/clue1-video.webp",
+   "w": 705,
+   "h": 527,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E24.Can.You.Help.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/can-you-help/clue2-video.webp",
+   "w": 328,
+   "h": 475,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E24.Can.You.Help.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/can-you-help/clue3-video.webp",
+   "w": 484,
+   "h": 578,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E24.Can.You.Help.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "colors-everywhere": {
@@ -838,6 +2301,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E01.Colors.Everywhere.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/colors-everywhere/clue1-video.webp",
+   "w": 523,
+   "h": 576,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E01.Colors.Everywhere.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/colors-everywhere/clue3-video.webp",
+   "w": 620,
+   "h": 547,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E01.Colors.Everywhere.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/colors-everywhere/clue2-video.webp",
+   "w": 440,
+   "h": 503,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E01.Colors.Everywhere.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "the-big-book-about-us": {
@@ -846,6 +2330,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E25.The.Big.Book.About.Us.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/the-big-book-about-us/clue1-video.webp",
+   "w": 617,
+   "h": 462,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E25.The.Big.Book.About.Us.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/the-big-book-about-us/clue2-video.webp",
+   "w": 633,
+   "h": 640,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E25.The.Big.Book.About.Us.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/the-big-book-about-us/clue3-video.webp",
+   "w": 547,
+   "h": 680,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E25.The.Big.Book.About.Us.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "playing-store": {
@@ -854,6 +2359,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E03.Playing.Store.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue2": {
+   "src": "/art/playing-store/clue2-video.webp",
+   "w": 247,
+   "h": 478,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E03.Playing.Store.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/playing-store/clue3-video.webp",
+   "w": 485,
+   "h": 371,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E03.Playing.Store.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/playing-store/clue1-video.webp",
+   "w": 332,
+   "h": 541,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E03.Playing.Store.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "im-so-happy": {
@@ -862,6 +2388,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E26.Im.So.Happy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/im-so-happy/clue1-video.webp",
+   "w": 720,
+   "h": 646,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E26.Im.So.Happy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/im-so-happy/clue2-video.webp",
+   "w": 567,
+   "h": 720,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E26.Im.So.Happy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/im-so-happy/clue3-video.webp",
+   "w": 377,
+   "h": 398,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E26.Im.So.Happy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "the-boat-float": {
@@ -870,6 +2417,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E27.The.Boat.Float.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/the-boat-float/clue1-video.webp",
+   "w": 569,
+   "h": 533,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E27.The.Boat.Float.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/the-boat-float/clue2-video.webp",
+   "w": 563,
+   "h": 530,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E27.The.Boat.Float.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/the-boat-float/clue3-video.webp",
+   "w": 417,
+   "h": 493,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E27.The.Boat.Float.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "bedtime-business": {
@@ -878,6 +2446,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E06.Bedtime.Business.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/bedtime-business/clue1-video.webp",
+   "w": 340,
+   "h": 457,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E06.Bedtime.Business.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/bedtime-business/clue2-video.webp",
+   "w": 425,
+   "h": 397,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E06.Bedtime.Business.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/bedtime-business/clue3-video.webp",
+   "w": 200,
+   "h": 463,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E06.Bedtime.Business.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "shape-searchers": {
@@ -886,6 +2475,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E07.Shape.Searchers.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/shape-searchers/clue1-video.webp",
+   "w": 393,
+   "h": 535,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E07.Shape.Searchers.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/shape-searchers/clue2-video.webp",
+   "w": 486,
+   "h": 554,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E07.Shape.Searchers.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/shape-searchers/clue3-video.webp",
+   "w": 471,
+   "h": 516,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E07.Shape.Searchers.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "dress-up-day": {
@@ -894,6 +2504,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E12.Dress.Up.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue2": {
+   "src": "/art/dress-up-day/clue2-video.webp",
+   "w": 572,
+   "h": 317,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E12.Dress.Up.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/dress-up-day/clue3-video.webp",
+   "w": 720,
+   "h": 360,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E12.Dress.Up.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/dress-up-day/clue1-video.webp",
+   "w": 672,
+   "h": 650,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E12.Dress.Up.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blues-big-band": {
@@ -902,6 +2533,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E13.Blues.Big.Band.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/blues-big-band/clue1-video.webp",
+   "w": 476,
+   "h": 251,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E13.Blues.Big.Band.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blues-big-band/clue2-video.webp",
+   "w": 437,
+   "h": 416,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E13.Blues.Big.Band.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-big-band/clue3-video.webp",
+   "w": 410,
+   "h": 506,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E13.Blues.Big.Band.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "story-wall": {
@@ -910,6 +2562,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E15.The.Story.Wall.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/story-wall/clue1-video.webp",
+   "w": 569,
+   "h": 720,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E15.The.Story.Wall.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/story-wall/clue2-video.webp",
+   "w": 717,
+   "h": 257,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E15.The.Story.Wall.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/story-wall/clue3-video.webp",
+   "w": 447,
+   "h": 377,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E15.The.Story.Wall.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blues-predictions": {
@@ -918,6 +2591,27 @@
    "w": 720,
    "h": 576,
    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 5/Blues.Clues.S05E23.Blues.Predictions.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4"
+  },
+  "clue1": {
+   "src": "/art/blues-predictions/clue1-video.webp",
+   "w": 659,
+   "h": 440,
+   "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 5/Blues.Clues.S05E23.Blues.Predictions.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blues-predictions/clue2-video.webp",
+   "w": 533,
+   "h": 668,
+   "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 5/Blues.Clues.S05E23.Blues.Predictions.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-predictions/clue3-video.webp",
+   "w": 403,
+   "h": 489,
+   "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 5/Blues.Clues.S05E23.Blues.Predictions.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
+   "color": true
   }
  },
  "our-neighborhood-festival": {
@@ -926,6 +2620,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E21.Our.Neighborhood.Festival.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue2": {
+   "src": "/art/our-neighborhood-festival/clue2-video.webp",
+   "w": 525,
+   "h": 491,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E21.Our.Neighborhood.Festival.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/our-neighborhood-festival/clue1-video.webp",
+   "w": 642,
+   "h": 419,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E21.Our.Neighborhood.Festival.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/our-neighborhood-festival/clue3-video.webp",
+   "w": 574,
+   "h": 525,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E21.Our.Neighborhood.Festival.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blue-takes-you-to-school": {
@@ -934,6 +2649,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E19.Blue.Takes.You.To.School.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/blue-takes-you-to-school/clue1-video.webp",
+   "w": 567,
+   "h": 306,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E19.Blue.Takes.You.To.School.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blue-takes-you-to-school/clue2-video.webp",
+   "w": 612,
+   "h": 443,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E19.Blue.Takes.You.To.School.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blue-takes-you-to-school/clue3-video.webp",
+   "w": 720,
+   "h": 664,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E19.Blue.Takes.You.To.School.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "meet-polka-dots": {
@@ -942,6 +2678,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E20.Meet.Polka.Dots.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/meet-polka-dots/clue1-video.webp",
+   "w": 654,
+   "h": 720,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E20.Meet.Polka.Dots.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/meet-polka-dots/clue2-video.webp",
+   "w": 490,
+   "h": 306,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E20.Meet.Polka.Dots.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/meet-polka-dots/clue3-video.webp",
+   "w": 700,
+   "h": 493,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E20.Meet.Polka.Dots.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "the-scavenger-hunt": {
@@ -950,6 +2707,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E28.The.Scavenger.Hunt.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/the-scavenger-hunt/clue1-video.webp",
+   "w": 466,
+   "h": 552,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E28.The.Scavenger.Hunt.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/the-scavenger-hunt/clue2-video.webp",
+   "w": 652,
+   "h": 610,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E28.The.Scavenger.Hunt.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/the-scavenger-hunt/clue3-video.webp",
+   "w": 274,
+   "h": 706,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E28.The.Scavenger.Hunt.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "lets-write": {
@@ -958,6 +2736,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E22.Lets.Write.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/lets-write/clue1-video.webp",
+   "w": 241,
+   "h": 416,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E22.Lets.Write.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/lets-write/clue2-video.webp",
+   "w": 462,
+   "h": 443,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E22.Lets.Write.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/lets-write/clue3-video.webp",
+   "w": 353,
+   "h": 407,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E22.Lets.Write.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "i-did-that": {
@@ -966,6 +2765,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E27.I.Did.That.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/i-did-that/clue1-video.webp",
+   "w": 434,
+   "h": 279,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E27.I.Did.That.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/i-did-that/clue2-video.webp",
+   "w": 565,
+   "h": 591,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E27.I.Did.That.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/i-did-that/clue3-video.webp",
+   "w": 705,
+   "h": 683,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E27.I.Did.That.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "animals-in-our-house": {
@@ -974,6 +2794,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E28.Animals.in.our.House.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue3": {
+   "src": "/art/animals-in-our-house/clue3-video.webp",
+   "w": 577,
+   "h": 633,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E28.Animals.in.our.House.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/animals-in-our-house/clue1-video.webp",
+   "w": 442,
+   "h": 255,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E28.Animals.in.our.House.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/animals-in-our-house/clue2-video.webp",
+   "w": 458,
+   "h": 171,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E28.Animals.in.our.House.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "morning-music": {
@@ -982,6 +2823,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E29.Morning.Music.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue2": {
+   "src": "/art/morning-music/clue2-video.webp",
+   "w": 493,
+   "h": 470,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E29.Morning.Music.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/morning-music/clue3-video.webp",
+   "w": 568,
+   "h": 552,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E29.Morning.Music.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/morning-music/clue1-video.webp",
+   "w": 703,
+   "h": 278,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E29.Morning.Music.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "rhyme-time": {
@@ -990,6 +2852,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E18.Rhyme.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/rhyme-time/clue1-video.webp",
+   "w": 415,
+   "h": 593,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E18.Rhyme.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/rhyme-time/clue2-video.webp",
+   "w": 356,
+   "h": 582,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E18.Rhyme.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/rhyme-time/clue3-video.webp",
+   "w": 599,
+   "h": 467,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E18.Rhyme.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "puppets": {
@@ -998,6 +2881,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E19.Puppets.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/puppets/clue1-video.webp",
+   "w": 303,
+   "h": 446,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E19.Puppets.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/puppets/clue2-video.webp",
+   "w": 233,
+   "h": 468,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E19.Puppets.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/puppets/clue3-video.webp",
+   "w": 708,
+   "h": 720,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E19.Puppets.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blues-first-holiday": {
@@ -1006,6 +2910,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E30.Blues.First.Holiday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/blues-first-holiday/clue1-video.webp",
+   "w": 551,
+   "h": 500,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E30.Blues.First.Holiday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blues-first-holiday/clue2-video.webp",
+   "w": 496,
+   "h": 528,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E30.Blues.First.Holiday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-first-holiday/clue3-video.webp",
+   "w": 547,
+   "h": 512,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E30.Blues.First.Holiday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "blues-wishes": {
@@ -1014,6 +2939,27 @@
    "w": 720,
    "h": 480,
    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 6/Blues.Clues.S06E03.Blues.Wishes.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4"
+  },
+  "clue2": {
+   "src": "/art/blues-wishes/clue2-video.webp",
+   "w": 506,
+   "h": 383,
+   "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 6/Blues.Clues.S06E03.Blues.Wishes.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/blues-wishes/clue1-video.webp",
+   "w": 720,
+   "h": 594,
+   "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 6/Blues.Clues.S06E03.Blues.Wishes.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-wishes/clue3-video.webp",
+   "w": 621,
+   "h": 143,
+   "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 6/Blues.Clues.S06E03.Blues.Wishes.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
+   "color": true
   }
  },
  "blues-school": {
@@ -1022,6 +2968,27 @@
    "w": 720,
    "h": 540,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E29.Blues.School.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  },
+  "clue1": {
+   "src": "/art/blues-school/clue1-video.webp",
+   "w": 513,
+   "h": 483,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E29.Blues.School.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blues-school/clue2-video.webp",
+   "w": 399,
+   "h": 428,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E29.Blues.School.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-school/clue3-video.webp",
+   "w": 449,
+   "h": 538,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E29.Blues.School.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
   }
  },
  "joes-first-day": {
@@ -1030,6 +2997,20 @@
    "w": 640,
    "h": 480,
    "file": "Blue's Clues/apple/S04 E22 - Joe's First Day.mp4"
+  },
+  "clue2": {
+   "src": "/art/joes-first-day/clue2-video.webp",
+   "w": 348,
+   "h": 548,
+   "file": "Blue's Clues/apple/S04 E22 - Joe's First Day.mp4",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/joes-first-day/clue1-video.webp",
+   "w": 672,
+   "h": 385,
+   "file": "Blue's Clues/apple/S04 E22 - Joe's First Day.mp4",
+   "color": true
   }
  },
  "you-meet-josh": {
@@ -1038,6 +3019,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E01_Meet Josh!.mp4"
+  },
+  "clue1": {
+   "src": "/art/you-meet-josh/clue1-video.webp",
+   "w": 594,
+   "h": 614,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E01_Meet Josh!.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-meet-josh/clue2-video.webp",
+   "w": 664,
+   "h": 244,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E01_Meet Josh!.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-meet-josh/clue3-video.webp",
+   "w": 720,
+   "h": 494,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E01_Meet Josh!.mp4",
+   "color": true
   }
  },
  "you-playdate-with-magenta": {
@@ -1046,6 +3048,27 @@
    "w": 720,
    "h": 404,
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E02.Playdate.with.Magenta.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  },
+  "clue1": {
+   "src": "/art/you-playdate-with-magenta/clue1-video.webp",
+   "w": 409,
+   "h": 720,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E02.Playdate.with.Magenta.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-playdate-with-magenta/clue2-video.webp",
+   "w": 507,
+   "h": 496,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E02.Playdate.with.Magenta.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-playdate-with-magenta/clue3-video.webp",
+   "w": 518,
+   "h": 720,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E02.Playdate.with.Magenta.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
   }
  },
  "you-abcs-with-blue": {
@@ -1054,6 +3077,27 @@
    "w": 720,
    "h": 404,
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E04.ABCs.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  },
+  "clue1": {
+   "src": "/art/you-abcs-with-blue/clue1-video.webp",
+   "w": 473,
+   "h": 664,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E04.ABCs.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-abcs-with-blue/clue2-video.webp",
+   "w": 486,
+   "h": 537,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E04.ABCs.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-abcs-with-blue/clue3-video.webp",
+   "w": 483,
+   "h": 312,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E04.ABCs.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
   }
  },
  "you-123s-with-blue": {
@@ -1091,6 +3135,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E06_Sad Day with Blue.mp4"
+  },
+  "clue2": {
+   "src": "/art/you-sad-day-with-blue/clue2-video.webp",
+   "w": 720,
+   "h": 533,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E06_Sad Day with Blue.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-sad-day-with-blue/clue3-video.webp",
+   "w": 676,
+   "h": 720,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E06_Sad Day with Blue.mp4",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/you-sad-day-with-blue/clue1-video.webp",
+   "w": 720,
+   "h": 660,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E06_Sad Day with Blue.mp4",
+   "color": true
   }
  },
  "you-laugh-with-blue": {
@@ -1099,6 +3164,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E07_Laugh with Blue.mp4"
+  },
+  "clue2": {
+   "src": "/art/you-laugh-with-blue/clue2-video.webp",
+   "w": 572,
+   "h": 576,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E07_Laugh with Blue.mp4",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/you-laugh-with-blue/clue1-video.webp",
+   "w": 586,
+   "h": 587,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E07_Laugh with Blue.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-laugh-with-blue/clue3-video.webp",
+   "w": 300,
+   "h": 322,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E07_Laugh with Blue.mp4",
+   "color": true
   }
  },
  "you-getting-glasses-with-magenta": {
@@ -1107,6 +3193,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E09_Getting Glasses with Magenta.mp4"
+  },
+  "clue1": {
+   "src": "/art/you-getting-glasses-with-magenta/clue1-video.webp",
+   "w": 589,
+   "h": 720,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E09_Getting Glasses with Magenta.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-getting-glasses-with-magenta/clue2-video.webp",
+   "w": 492,
+   "h": 460,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E09_Getting Glasses with Magenta.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-getting-glasses-with-magenta/clue3-video.webp",
+   "w": 631,
+   "h": 539,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E09_Getting Glasses with Magenta.mp4",
+   "color": true
   }
  },
  "you-hide-and-seek-with-blue": {
@@ -1115,6 +3222,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E02_Hide and Seek with Blue.mp4"
+  },
+  "clue1": {
+   "src": "/art/you-hide-and-seek-with-blue/clue1-video.webp",
+   "w": 636,
+   "h": 669,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E02_Hide and Seek with Blue.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-hide-and-seek-with-blue/clue3-video.webp",
+   "w": 414,
+   "h": 468,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E02_Hide and Seek with Blue.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-hide-and-seek-with-blue/clue2-video.webp",
+   "w": 405,
+   "h": 557,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E02_Hide and Seek with Blue.mp4",
+   "color": true
   }
  },
  "you-blues-treasure-hunt": {
@@ -1123,6 +3251,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E03_Blue's Treasure Hunt.mp4"
+  },
+  "clue1": {
+   "src": "/art/you-blues-treasure-hunt/clue1-video.webp",
+   "w": 666,
+   "h": 680,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E03_Blue's Treasure Hunt.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blues-treasure-hunt/clue2-video.webp",
+   "w": 296,
+   "h": 581,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E03_Blue's Treasure Hunt.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blues-treasure-hunt/clue3-video.webp",
+   "w": 507,
+   "h": 217,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E03_Blue's Treasure Hunt.mp4",
+   "color": true
   }
  },
  "you-getting-healthy-with-blue": {
@@ -1131,6 +3280,27 @@
    "w": 720,
    "h": 404,
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E05.Getting.Healthy.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  },
+  "clue3": {
+   "src": "/art/you-getting-healthy-with-blue/clue3-video.webp",
+   "w": 645,
+   "h": 720,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E05.Getting.Healthy.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/you-getting-healthy-with-blue/clue1-video.webp",
+   "w": 375,
+   "h": 678,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E05.Getting.Healthy.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-getting-healthy-with-blue/clue2-video.webp",
+   "w": 479,
+   "h": 452,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E05.Getting.Healthy.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
   }
  },
  "you-blues-night-before-christmas": {
@@ -1139,6 +3309,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E08_Blue's Night Before Christmas.mp4"
+  },
+  "clue1": {
+   "src": "/art/you-blues-night-before-christmas/clue1-video.webp",
+   "w": 625,
+   "h": 444,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E08_Blue's Night Before Christmas.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blues-night-before-christmas/clue2-video.webp",
+   "w": 497,
+   "h": 361,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E08_Blue's Night Before Christmas.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blues-night-before-christmas/clue3-video.webp",
+   "w": 448,
+   "h": 466,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E08_Blue's Night Before Christmas.mp4",
+   "color": true
   }
  },
  "you-sleepy-singalong-with-blue": {
@@ -1147,6 +3338,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E07_Sleepy Singalong with Blue.mp4"
+  },
+  "clue3": {
+   "src": "/art/you-sleepy-singalong-with-blue/clue3-video.webp",
+   "w": 641,
+   "h": 561,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E07_Sleepy Singalong with Blue.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-sleepy-singalong-with-blue/clue2-video.webp",
+   "w": 720,
+   "h": 323,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E07_Sleepy Singalong with Blue.mp4",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/you-sleepy-singalong-with-blue/clue1-video.webp",
+   "w": 623,
+   "h": 630,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E07_Sleepy Singalong with Blue.mp4",
+   "color": true
   }
  },
  "you-blues-big-imagination": {
@@ -1155,6 +3367,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E09_Blue's Big Imagination.mp4"
+  },
+  "clue1": {
+   "src": "/art/you-blues-big-imagination/clue1-video.webp",
+   "w": 551,
+   "h": 562,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E09_Blue's Big Imagination.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blues-big-imagination/clue2-video.webp",
+   "w": 338,
+   "h": 523,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E09_Blue's Big Imagination.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blues-big-imagination/clue3-video.webp",
+   "w": 411,
+   "h": 562,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E09_Blue's Big Imagination.mp4",
+   "color": true
   }
  },
  "you-what-i-like-about-blue": {
@@ -1163,6 +3396,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E10_What I Like About Blue.mp4"
+  },
+  "clue1": {
+   "src": "/art/you-what-i-like-about-blue/clue1-video.webp",
+   "w": 720,
+   "h": 715,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E10_What I Like About Blue.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-what-i-like-about-blue/clue2-video.webp",
+   "w": 720,
+   "h": 531,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E10_What I Like About Blue.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-what-i-like-about-blue/clue3-video.webp",
+   "w": 388,
+   "h": 547,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E10_What I Like About Blue.mp4",
+   "color": true
   }
  },
  "you-blues-show-and-tell-surprise": {
@@ -1171,6 +3425,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E11_Blue's Show and Tell Surprise.mp4"
+  },
+  "clue1": {
+   "src": "/art/you-blues-show-and-tell-surprise/clue1-video.webp",
+   "w": 668,
+   "h": 449,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E11_Blue's Show and Tell Surprise.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blues-show-and-tell-surprise/clue2-video.webp",
+   "w": 627,
+   "h": 654,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E11_Blue's Show and Tell Surprise.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blues-show-and-tell-surprise/clue3-video.webp",
+   "w": 687,
+   "h": 394,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E11_Blue's Show and Tell Surprise.mp4",
+   "color": true
   }
  },
  "you-blues-rainy-day-rainbow": {
@@ -1179,6 +3454,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E12_Blue's Rainy Day Rainbow.mp4"
+  },
+  "clue1": {
+   "src": "/art/you-blues-rainy-day-rainbow/clue1-video.webp",
+   "w": 618,
+   "h": 720,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E12_Blue's Rainy Day Rainbow.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blues-rainy-day-rainbow/clue2-video.webp",
+   "w": 632,
+   "h": 434,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E12_Blue's Rainy Day Rainbow.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blues-rainy-day-rainbow/clue3-video.webp",
+   "w": 623,
+   "h": 490,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E12_Blue's Rainy Day Rainbow.mp4",
+   "color": true
   }
  },
  "you-blues-big-neighborhood-adventure": {
@@ -1187,6 +3483,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E14_Blue's Big Neighborhood Adventure.mp4"
+  },
+  "clue3": {
+   "src": "/art/you-blues-big-neighborhood-adventure/clue3-video.webp",
+   "w": 441,
+   "h": 568,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E14_Blue's Big Neighborhood Adventure.mp4",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/you-blues-big-neighborhood-adventure/clue1-video.webp",
+   "w": 575,
+   "h": 373,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E14_Blue's Big Neighborhood Adventure.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blues-big-neighborhood-adventure/clue2-video.webp",
+   "w": 455,
+   "h": 686,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E14_Blue's Big Neighborhood Adventure.mp4",
+   "color": true
   }
  },
  "you-blues-beach-bonanza": {
@@ -1195,6 +3512,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E15_Blue's Beach Bonanza.mp4"
+  },
+  "clue2": {
+   "src": "/art/you-blues-beach-bonanza/clue2-video.webp",
+   "w": 494,
+   "h": 297,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E15_Blue's Beach Bonanza.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blues-beach-bonanza/clue3-video.webp",
+   "w": 720,
+   "h": 509,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E15_Blue's Beach Bonanza.mp4",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/you-blues-beach-bonanza/clue1-video.webp",
+   "w": 507,
+   "h": 356,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E15_Blue's Beach Bonanza.mp4",
+   "color": true
   }
  },
  "you-mystery-of-the-missing-pies": {
@@ -1203,6 +3541,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E17_Mystery of the Missing Pies.mp4"
+  },
+  "clue1": {
+   "src": "/art/you-mystery-of-the-missing-pies/clue1-video.webp",
+   "w": 720,
+   "h": 414,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E17_Mystery of the Missing Pies.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-mystery-of-the-missing-pies/clue2-video.webp",
+   "w": 720,
+   "h": 635,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E17_Mystery of the Missing Pies.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-mystery-of-the-missing-pies/clue3-video.webp",
+   "w": 720,
+   "h": 660,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E17_Mystery of the Missing Pies.mp4",
+   "color": true
   }
  },
  "you-its-your-birthday": {
@@ -1211,6 +3570,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E19_It's YOUR Birthday!.mp4"
+  },
+  "clue1": {
+   "src": "/art/you-its-your-birthday/clue1-video.webp",
+   "w": 675,
+   "h": 409,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E19_It's YOUR Birthday!.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-its-your-birthday/clue2-video.webp",
+   "w": 418,
+   "h": 404,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E19_It's YOUR Birthday!.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-its-your-birthday/clue3-video.webp",
+   "w": 568,
+   "h": 562,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E19_It's YOUR Birthday!.mp4",
+   "color": true
   }
  },
  "you-blue-makes-a-movie-with-you": {
@@ -1219,6 +3599,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E18_Blue Makes a Movie with YOU!.mp4"
+  },
+  "clue1": {
+   "src": "/art/you-blue-makes-a-movie-with-you/clue1-video.webp",
+   "w": 696,
+   "h": 518,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E18_Blue Makes a Movie with YOU!.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blue-makes-a-movie-with-you/clue2-video.webp",
+   "w": 521,
+   "h": 527,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E18_Blue Makes a Movie with YOU!.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blue-makes-a-movie-with-you/clue3-video.webp",
+   "w": 415,
+   "h": 436,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E18_Blue Makes a Movie with YOU!.mp4",
+   "color": true
   }
  },
  "you-blues-big-costume-parade": {
@@ -1227,6 +3628,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E20_Blue's Big Costume Parade.mp4"
+  },
+  "clue1": {
+   "src": "/art/you-blues-big-costume-parade/clue1-video.webp",
+   "w": 583,
+   "h": 629,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E20_Blue's Big Costume Parade.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blues-big-costume-parade/clue2-video.webp",
+   "w": 494,
+   "h": 458,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E20_Blue's Big Costume Parade.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blues-big-costume-parade/clue3-video.webp",
+   "w": 377,
+   "h": 562,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E20_Blue's Big Costume Parade.mp4",
+   "color": true
   }
  },
  "you-blues-backyard-sports-spectacular": {
@@ -1235,6 +3657,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E07_Blue's Backyard Sports Spectacular.mp4"
+  },
+  "clue1": {
+   "src": "/art/you-blues-backyard-sports-spectacular/clue1-video.webp",
+   "w": 624,
+   "h": 580,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E07_Blue's Backyard Sports Spectacular.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blues-backyard-sports-spectacular/clue3-video.webp",
+   "w": 720,
+   "h": 459,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E07_Blue's Backyard Sports Spectacular.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blues-backyard-sports-spectacular/clue2-video.webp",
+   "w": 569,
+   "h": 656,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E07_Blue's Backyard Sports Spectacular.mp4",
+   "color": true
   }
  },
  "you-magentas-case-of-the-giggles": {
@@ -1243,6 +3686,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E10_Magenta's Case of the Giggles.mp4"
+  },
+  "clue1": {
+   "src": "/art/you-magentas-case-of-the-giggles/clue1-video.webp",
+   "w": 604,
+   "h": 606,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E10_Magenta's Case of the Giggles.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-magentas-case-of-the-giggles/clue2-video.webp",
+   "w": 525,
+   "h": 338,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E10_Magenta's Case of the Giggles.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-magentas-case-of-the-giggles/clue3-video.webp",
+   "w": 503,
+   "h": 467,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E10_Magenta's Case of the Giggles.mp4",
+   "color": true
   }
  },
  "you-joshini-the-amazing": {
@@ -1251,6 +3715,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E20_Joshini the Amazing.mp4"
+  },
+  "clue3": {
+   "src": "/art/you-joshini-the-amazing/clue3-video.webp",
+   "w": 516,
+   "h": 542,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E20_Joshini the Amazing.mp4",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/you-joshini-the-amazing/clue1-video.webp",
+   "w": 464,
+   "h": 399,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E20_Joshini the Amazing.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-joshini-the-amazing/clue2-video.webp",
+   "w": 668,
+   "h": 559,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E20_Joshini the Amazing.mp4",
+   "color": true
   }
  },
  "you-something-new-at-blues-school": {
@@ -1259,6 +3744,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E16_Something New at Blue's School.mp4"
+  },
+  "clue1": {
+   "src": "/art/you-something-new-at-blues-school/clue1-video.webp",
+   "w": 453,
+   "h": 512,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E16_Something New at Blue's School.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-something-new-at-blues-school/clue2-video.webp",
+   "w": 488,
+   "h": 536,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E16_Something New at Blue's School.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-something-new-at-blues-school/clue3-video.webp",
+   "w": 308,
+   "h": 670,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E16_Something New at Blue's School.mp4",
+   "color": true
   }
  },
  "you-rainbow-puppys-skidoo-adventure": {
@@ -1267,6 +3773,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E11_Rainbow Puppy's Skidoo Adventure.mp4"
+  },
+  "clue3": {
+   "src": "/art/you-rainbow-puppys-skidoo-adventure/clue3-video.webp",
+   "w": 493,
+   "h": 477,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E11_Rainbow Puppy's Skidoo Adventure.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-rainbow-puppys-skidoo-adventure/clue2-video.webp",
+   "w": 425,
+   "h": 611,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E11_Rainbow Puppy's Skidoo Adventure.mp4",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/you-rainbow-puppys-skidoo-adventure/clue1-video.webp",
+   "w": 720,
+   "h": 479,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E11_Rainbow Puppy's Skidoo Adventure.mp4",
+   "color": true
   }
  },
  "you-the-legend-of-the-jack-olantern": {
@@ -1275,6 +3802,27 @@
    "w": 720,
    "h": 404,
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E01.The.Legend.of.the.Jack.OLantern.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  },
+  "clue2": {
+   "src": "/art/you-the-legend-of-the-jack-olantern/clue2-video.webp",
+   "w": 443,
+   "h": 598,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E01.The.Legend.of.the.Jack.OLantern.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-the-legend-of-the-jack-olantern/clue3-video.webp",
+   "w": 647,
+   "h": 504,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E01.The.Legend.of.the.Jack.OLantern.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/you-the-legend-of-the-jack-olantern/clue1-video.webp",
+   "w": 551,
+   "h": 524,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E01.The.Legend.of.the.Jack.OLantern.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
   }
  },
  "you-into-the-blueniverse": {
@@ -1283,6 +3831,27 @@
    "w": 720,
    "h": 405,
    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E18_Into the Blueniverse.mp4"
+  },
+  "clue1": {
+   "src": "/art/you-into-the-blueniverse/clue1-video.webp",
+   "w": 560,
+   "h": 555,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E18_Into the Blueniverse.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-into-the-blueniverse/clue2-video.webp",
+   "w": 539,
+   "h": 396,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E18_Into the Blueniverse.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-into-the-blueniverse/clue3-video.webp",
+   "w": 575,
+   "h": 595,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E18_Into the Blueniverse.mp4",
+   "color": true
   }
  },
  "you-a-blue-christmas-with-you": {
@@ -1291,6 +3860,27 @@
    "w": 720,
    "h": 404,
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E06.A.Blue.Christmas.with.You.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  },
+  "clue1": {
+   "src": "/art/you-a-blue-christmas-with-you/clue1-video.webp",
+   "w": 672,
+   "h": 692,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E06.A.Blue.Christmas.with.You.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-a-blue-christmas-with-you/clue2-video.webp",
+   "w": 643,
+   "h": 571,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E06.A.Blue.Christmas.with.You.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-a-blue-christmas-with-you/clue3-video.webp",
+   "w": 573,
+   "h": 506,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E06.A.Blue.Christmas.with.You.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
   }
  },
  "you-knights-of-the-snack-table-blues-clues-you": {
@@ -1299,6 +3889,27 @@
    "w": 720,
    "h": 404,
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E10.Knights.of.the.Snack.Table.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  },
+  "clue2": {
+   "src": "/art/you-knights-of-the-snack-table-blues-clues-you/clue2-video.webp",
+   "w": 513,
+   "h": 520,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E10.Knights.of.the.Snack.Table.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-knights-of-the-snack-table-blues-clues-you/clue3-video.webp",
+   "w": 556,
+   "h": 324,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E10.Knights.of.the.Snack.Table.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/you-knights-of-the-snack-table-blues-clues-you/clue1-video.webp",
+   "w": 443,
+   "h": 488,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E10.Knights.of.the.Snack.Table.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
   }
  },
  "you-night-at-the-blueseum": {
@@ -1307,6 +3918,27 @@
    "w": 720,
    "h": 404,
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E11.Night.at.the.Blueseum.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  },
+  "clue1": {
+   "src": "/art/you-night-at-the-blueseum/clue1-video.webp",
+   "w": 445,
+   "h": 476,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E11.Night.at.the.Blueseum.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-night-at-the-blueseum/clue2-video.webp",
+   "w": 399,
+   "h": 430,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E11.Night.at.the.Blueseum.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-night-at-the-blueseum/clue3-video.webp",
+   "w": 312,
+   "h": 669,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E11.Night.at.the.Blueseum.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
   }
  },
  "you-a-tale-of-shovel-pail": {
@@ -1315,6 +3947,27 @@
    "w": 720,
    "h": 404,
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E12.A.Tale.of.Shovel.and.Pail.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  },
+  "clue1": {
+   "src": "/art/you-a-tale-of-shovel-pail/clue1-video.webp",
+   "w": 720,
+   "h": 362,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E12.A.Tale.of.Shovel.and.Pail.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-a-tale-of-shovel-pail/clue2-video.webp",
+   "w": 553,
+   "h": 615,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E12.A.Tale.of.Shovel.and.Pail.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-a-tale-of-shovel-pail/clue3-video.webp",
+   "w": 453,
+   "h": 591,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E12.A.Tale.of.Shovel.and.Pail.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
   }
  },
  "you-pearls-kickball-championship": {
@@ -1323,6 +3976,27 @@
    "w": 720,
    "h": 404,
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E16.Pearls.Kickball.Championship.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  },
+  "clue1": {
+   "src": "/art/you-pearls-kickball-championship/clue1-video.webp",
+   "w": 492,
+   "h": 599,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E16.Pearls.Kickball.Championship.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-pearls-kickball-championship/clue2-video.webp",
+   "w": 585,
+   "h": 513,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E16.Pearls.Kickball.Championship.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-pearls-kickball-championship/clue3-video.webp",
+   "w": 592,
+   "h": 608,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E16.Pearls.Kickball.Championship.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
   }
  },
  "you-the-big-blue-derby": {
@@ -1331,6 +4005,27 @@
    "w": 720,
    "h": 404,
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E17.The.Big.Blue.Derby.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  },
+  "clue1": {
+   "src": "/art/you-the-big-blue-derby/clue1-video.webp",
+   "w": 524,
+   "h": 481,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E17.The.Big.Blue.Derby.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-the-big-blue-derby/clue2-video.webp",
+   "w": 472,
+   "h": 508,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E17.The.Big.Blue.Derby.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-the-big-blue-derby/clue3-video.webp",
+   "w": 485,
+   "h": 526,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E17.The.Big.Blue.Derby.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
   }
  },
  "you-blues-new-pet": {
@@ -1339,6 +4034,27 @@
    "w": 720,
    "h": 404,
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E18.Blues.New.Pet.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  },
+  "clue1": {
+   "src": "/art/you-blues-new-pet/clue1-video.webp",
+   "w": 513,
+   "h": 538,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E18.Blues.New.Pet.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blues-new-pet/clue2-video.webp",
+   "w": 629,
+   "h": 345,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E18.Blues.New.Pet.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blues-new-pet/clue3-video.webp",
+   "w": 503,
+   "h": 476,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E18.Blues.New.Pet.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
   }
  },
  "you-the-wizard-of-skidoo": {
@@ -1347,6 +4063,27 @@
    "w": 720,
    "h": 404,
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E19.The.Wizard.of.Skidoo.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  },
+  "clue1": {
+   "src": "/art/you-the-wizard-of-skidoo/clue1-video.webp",
+   "w": 529,
+   "h": 266,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E19.The.Wizard.of.Skidoo.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-the-wizard-of-skidoo/clue2-video.webp",
+   "w": 517,
+   "h": 412,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E19.The.Wizard.of.Skidoo.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-the-wizard-of-skidoo/clue3-video.webp",
+   "w": 533,
+   "h": 597,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E19.The.Wizard.of.Skidoo.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
   }
  },
  "you-joshs-crummy-day": {
@@ -1355,6 +4092,27 @@
    "w": 720,
    "h": 404,
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E20.Joshs.Crummy.Day.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  },
+  "clue2": {
+   "src": "/art/you-joshs-crummy-day/clue2-video.webp",
+   "w": 720,
+   "h": 446,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E20.Joshs.Crummy.Day.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-joshs-crummy-day/clue3-video.webp",
+   "w": 485,
+   "h": 505,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E20.Joshs.Crummy.Day.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/you-joshs-crummy-day/clue1-video.webp",
+   "w": 495,
+   "h": 496,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E20.Joshs.Crummy.Day.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
   }
  },
  "you-josh-and-blues-ice-cream-shop": {
@@ -1363,6 +4121,27 @@
    "w": 720,
    "h": 404,
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E21.Josh.and.Blues.Ice.Cream.Shoppe.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  },
+  "clue1": {
+   "src": "/art/you-josh-and-blues-ice-cream-shop/clue1-video.webp",
+   "w": 720,
+   "h": 433,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E21.Josh.and.Blues.Ice.Cream.Shoppe.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-josh-and-blues-ice-cream-shop/clue3-video.webp",
+   "w": 569,
+   "h": 437,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E21.Josh.and.Blues.Ice.Cream.Shoppe.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-josh-and-blues-ice-cream-shop/clue2-video.webp",
+   "w": 621,
+   "h": 522,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E21.Josh.and.Blues.Ice.Cream.Shoppe.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
   }
  },
  "you-the-silly-smelly-smell": {
@@ -1371,6 +4150,27 @@
    "w": 720,
    "h": 404,
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E22.The.Smelly.Smell.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  },
+  "clue2": {
+   "src": "/art/you-the-silly-smelly-smell/clue2-video.webp",
+   "w": 488,
+   "h": 576,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E22.The.Smelly.Smell.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-the-silly-smelly-smell/clue3-video.webp",
+   "w": 361,
+   "h": 481,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E22.The.Smelly.Smell.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/you-the-silly-smelly-smell/clue1-video.webp",
+   "w": 479,
+   "h": 653,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E22.The.Smelly.Smell.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
   }
  },
  "you-josh-visits-the-philippines": {
@@ -1379,6 +4179,27 @@
    "w": 720,
    "h": 404,
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E25.Kamusta.Philippines.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  },
+  "clue1": {
+   "src": "/art/you-josh-visits-the-philippines/clue1-video.webp",
+   "w": 450,
+   "h": 440,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E25.Kamusta.Philippines.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-josh-visits-the-philippines/clue2-video.webp",
+   "w": 720,
+   "h": 479,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E25.Kamusta.Philippines.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-josh-visits-the-philippines/clue3-video.webp",
+   "w": 633,
+   "h": 566,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E25.Kamusta.Philippines.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
   }
  },
  "you-happy-birthday-sage-ginger": {
@@ -1387,6 +4208,27 @@
    "w": 720,
    "h": 404,
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E26.Happy.Birthday.Sage.and.Ginger.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  },
+  "clue1": {
+   "src": "/art/you-happy-birthday-sage-ginger/clue1-video.webp",
+   "w": 575,
+   "h": 426,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E26.Happy.Birthday.Sage.and.Ginger.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-happy-birthday-sage-ginger/clue2-video.webp",
+   "w": 483,
+   "h": 469,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E26.Happy.Birthday.Sage.and.Ginger.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-happy-birthday-sage-ginger/clue3-video.webp",
+   "w": 594,
+   "h": 432,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E26.Happy.Birthday.Sage.and.Ginger.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
   }
  },
  "you-hotel-blue": {
@@ -1395,6 +4237,1844 @@
    "w": 720,
    "h": 404,
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E28.Hotel.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  },
+  "clue2": {
+   "src": "/art/you-hotel-blue/clue2-video.webp",
+   "w": 608,
+   "h": 572,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E28.Hotel.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/you-hotel-blue/clue1-video.webp",
+   "w": 668,
+   "h": 659,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E28.Hotel.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-hotel-blue/clue3-video.webp",
+   "w": 599,
+   "h": 510,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E28.Hotel.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  }
+ },
+ "a-brand-new-game": {
+  "clue1": {
+   "src": "/art/a-brand-new-game/clue1-video.webp",
+   "w": 658,
+   "h": 496,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E10.A.Brand.New.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/a-brand-new-game/clue2-video.webp",
+   "w": 434,
+   "h": 398,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E10.A.Brand.New.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/a-brand-new-game/clue3-video.webp",
+   "w": 307,
+   "h": 369,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E10.A.Brand.New.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "a-surprise-guest": {
+  "clue2": {
+   "src": "/art/a-surprise-guest/clue2-video.webp",
+   "w": 296,
+   "h": 549,
+   "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 5/Blues.Clues.S05E16.A.Surprise.Guest.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/a-surprise-guest/clue1-video.webp",
+   "w": 246,
+   "h": 399,
+   "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 5/Blues.Clues.S05E16.A.Surprise.Guest.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/a-surprise-guest/clue3-video.webp",
+   "w": 125,
+   "h": 427,
+   "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 5/Blues.Clues.S05E16.A.Surprise.Guest.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
+   "color": true
+  }
+ },
+ "blue-goes-to-the-doctor": {
+  "clue2": {
+   "src": "/art/blue-goes-to-the-doctor/clue2-video.webp",
+   "w": 558,
+   "h": 554,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E08.Blue.Goes.to.the.Doctor.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blue-goes-to-the-doctor/clue3-video.webp",
+   "w": 641,
+   "h": 720,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E08.Blue.Goes.to.the.Doctor.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/blue-goes-to-the-doctor/clue1-video.webp",
+   "w": 537,
+   "h": 419,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E08.Blue.Goes.to.the.Doctor.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "blue-is-frustrated": {
+  "clue1": {
+   "src": "/art/blue-is-frustrated/clue1-video.webp",
+   "w": 715,
+   "h": 610,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E18.Blue.is.Frustrated.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blue-is-frustrated/clue2-video.webp",
+   "w": 337,
+   "h": 610,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E18.Blue.is.Frustrated.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blue-is-frustrated/clue3-video.webp",
+   "w": 252,
+   "h": 680,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E18.Blue.is.Frustrated.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "blues-backyard-ballgame-bonanza": {
+  "clue1": {
+   "src": "/art/blues-backyard-ballgame-bonanza/clue1-video.webp",
+   "w": 709,
+   "h": 526,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E16.Blues.Backyard.Ballgame.Bonanza.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-backyard-ballgame-bonanza/clue3-video.webp",
+   "w": 603,
+   "h": 409,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E16.Blues.Backyard.Ballgame.Bonanza.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blues-backyard-ballgame-bonanza/clue2-video.webp",
+   "w": 509,
+   "h": 488,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E16.Blues.Backyard.Ballgame.Bonanza.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "blues-big-car-trip": {
+  "clue1": {
+   "src": "/art/blues-big-car-trip/clue1-video.webp",
+   "w": 684,
+   "h": 498,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E25.Blues.Big.Car.Trip.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blues-big-car-trip/clue2-video.webp",
+   "w": 606,
+   "h": 392,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E25.Blues.Big.Car.Trip.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-big-car-trip/clue3-video.webp",
+   "w": 616,
+   "h": 495,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E25.Blues.Big.Car.Trip.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "blues-big-costume-party": {
+  "clue1": {
+   "src": "/art/blues-big-costume-party/clue1-video.webp",
+   "w": 720,
+   "h": 638,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E28.Blues.Big.Costume.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blues-big-costume-party/clue2-video.webp",
+   "w": 720,
+   "h": 334,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E28.Blues.Big.Costume.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-big-costume-party/clue3-video.webp",
+   "w": 341,
+   "h": 460,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E28.Blues.Big.Costume.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "blues-big-treasure-hunt": {
+  "clue1": {
+   "src": "/art/blues-big-treasure-hunt/clue1-video.webp",
+   "w": 688,
+   "h": 347,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E10.Blues.Big.Treasure.Hunt.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/blues-big-treasure-hunt/clue2-video.webp",
+   "w": 463,
+   "h": 444,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E10.Blues.Big.Treasure.Hunt.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-big-treasure-hunt/clue3-video.webp",
+   "w": 459,
+   "h": 455,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E10.Blues.Big.Treasure.Hunt.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "blues-book-nook": {
+  "clue2": {
+   "src": "/art/blues-book-nook/clue2-video.webp",
+   "w": 412,
+   "h": 395,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E20.Blues.Book.Nook.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/blues-book-nook/clue3-video.webp",
+   "w": 637,
+   "h": 461,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E20.Blues.Book.Nook.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/blues-book-nook/clue1-video.webp",
+   "w": 628,
+   "h": 610,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E20.Blues.Book.Nook.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "bluestock": {
+  "clue1": {
+   "src": "/art/bluestock/clue1-video.webp",
+   "w": 708,
+   "h": 425,
+   "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 6/Blues.Clues.S06E09.Bluestock.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/bluestock/clue2-video.webp",
+   "w": 561,
+   "h": 365,
+   "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 6/Blues.Clues.S06E09.Bluestock.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/bluestock/clue3-video.webp",
+   "w": 601,
+   "h": 287,
+   "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 6/Blues.Clues.S06E09.Bluestock.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
+   "color": true
+  }
+ },
+ "body-language": {
+  "clue1": {
+   "src": "/art/body-language/clue1-video.webp",
+   "w": 648,
+   "h": 580,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E24.Body.Language.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/body-language/clue2-video.webp",
+   "w": 692,
+   "h": 461,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E24.Body.Language.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/body-language/clue3-video.webp",
+   "w": 478,
+   "h": 102,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E24.Body.Language.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "bugs": {
+  "clue1": {
+   "src": "/art/bugs/clue1-video.webp",
+   "w": 720,
+   "h": 331,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E11.Bugs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/bugs/clue2-video.webp",
+   "w": 474,
+   "h": 565,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E11.Bugs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/bugs/clue3-video.webp",
+   "w": 319,
+   "h": 709,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E11.Bugs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "contraptions": {
+  "clue2": {
+   "src": "/art/contraptions/clue2-video.webp",
+   "w": 360,
+   "h": 417,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E09.Contraptions.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/contraptions/clue3-video.webp",
+   "w": 577,
+   "h": 490,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E09.Contraptions.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/contraptions/clue1-video.webp",
+   "w": 379,
+   "h": 439,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E09.Contraptions.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "draw-along-with-blue": {
+  "clue1": {
+   "src": "/art/draw-along-with-blue/clue1-video.webp",
+   "w": 366,
+   "h": 394,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E12.Draw.Along.With.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/draw-along-with-blue/clue2-video.webp",
+   "w": 610,
+   "h": 652,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E12.Draw.Along.With.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/draw-along-with-blue/clue3-video.webp",
+   "w": 305,
+   "h": 447,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E12.Draw.Along.With.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "joes-clues": {
+  "clue1": {
+   "src": "/art/joes-clues/clue1-video.webp",
+   "w": 666,
+   "h": 720,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E04.Joes.Clues.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/joes-clues/clue2-video.webp",
+   "w": 598,
+   "h": 534,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E04.Joes.Clues.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/joes-clues/clue3-video.webp",
+   "w": 655,
+   "h": 422,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E04.Joes.Clues.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "joes-surprise-party": {
+  "clue1": {
+   "src": "/art/joes-surprise-party/clue1-video.webp",
+   "w": 699,
+   "h": 527,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E05.Joes.Surprise.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/joes-surprise-party/clue3-video.webp",
+   "w": 507,
+   "h": 516,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E05.Joes.Surprise.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/joes-surprise-party/clue2-video.webp",
+   "w": 562,
+   "h": 538,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E05.Joes.Surprise.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "look-carefully": {
+  "clue1": {
+   "src": "/art/look-carefully/clue1-video.webp",
+   "w": 503,
+   "h": 673,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E26.Look.Carefully.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/look-carefully/clue3-video.webp",
+   "w": 420,
+   "h": 470,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E26.Look.Carefully.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/look-carefully/clue2-video.webp",
+   "w": 483,
+   "h": 251,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E26.Look.Carefully.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "love-day": {
+  "clue1": {
+   "src": "/art/love-day/clue1-video.webp",
+   "w": 290,
+   "h": 720,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E02.Love.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/love-day/clue2-video.webp",
+   "w": 720,
+   "h": 681,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E02.Love.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/love-day/clue3-video.webp",
+   "w": 617,
+   "h": 561,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E02.Love.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "magenta-gets-glasses": {
+  "clue1": {
+   "src": "/art/magenta-gets-glasses/clue1-video.webp",
+   "w": 588,
+   "h": 651,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E01.Magenta.Gets.Glasses.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/magenta-gets-glasses/clue2-video.webp",
+   "w": 659,
+   "h": 666,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E01.Magenta.Gets.Glasses.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/magenta-gets-glasses/clue3-video.webp",
+   "w": 562,
+   "h": 506,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E01.Magenta.Gets.Glasses.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "magentas-messages": {
+  "clue1": {
+   "src": "/art/magentas-messages/clue1-video.webp",
+   "w": 418,
+   "h": 472,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E23.Magentas.Messages.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/magentas-messages/clue2-video.webp",
+   "w": 385,
+   "h": 321,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E23.Magentas.Messages.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/magentas-messages/clue3-video.webp",
+   "w": 462,
+   "h": 506,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E23.Magentas.Messages.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "mr-salt-and-mrs-pepper-day": {
+  "clue1": {
+   "src": "/art/mr-salt-and-mrs-pepper-day/clue1-video.webp",
+   "w": 611,
+   "h": 410,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E08.Mr.Salt.and.Mrs.Pepper.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/mr-salt-and-mrs-pepper-day/clue2-video.webp",
+   "w": 720,
+   "h": 406,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E08.Mr.Salt.and.Mrs.Pepper.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/mr-salt-and-mrs-pepper-day/clue3-video.webp",
+   "w": 407,
+   "h": 346,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E08.Mr.Salt.and.Mrs.Pepper.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "nature": {
+  "clue1": {
+   "src": "/art/nature/clue1-video.webp",
+   "w": 593,
+   "h": 585,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E13.Nature.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/nature/clue2-video.webp",
+   "w": 702,
+   "h": 253,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E13.Nature.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/nature/clue3-video.webp",
+   "w": 585,
+   "h": 514,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E13.Nature.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "numbers-everywhere": {
+  "clue1": {
+   "src": "/art/numbers-everywhere/clue1-video.webp",
+   "w": 323,
+   "h": 379,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E17.Numbers.Everywhere.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/numbers-everywhere/clue2-video.webp",
+   "w": 229,
+   "h": 407,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E17.Numbers.Everywhere.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/numbers-everywhere/clue3-video.webp",
+   "w": 298,
+   "h": 384,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E17.Numbers.Everywhere.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "occupations": {
+  "clue2": {
+   "src": "/art/occupations/clue2-video.webp",
+   "w": 438,
+   "h": 492,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E08.Occupations.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/occupations/clue3-video.webp",
+   "w": 338,
+   "h": 555,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E08.Occupations.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/occupations/clue1-video.webp",
+   "w": 379,
+   "h": 358,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E08.Occupations.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "patience": {
+  "clue1": {
+   "src": "/art/patience/clue1-video.webp",
+   "w": 599,
+   "h": 611,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E04.Patience.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/patience/clue2-video.webp",
+   "w": 574,
+   "h": 374,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E04.Patience.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/patience/clue3-video.webp",
+   "w": 363,
+   "h": 516,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E04.Patience.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "periwinkle-misses-his-friend": {
+  "clue1": {
+   "src": "/art/periwinkle-misses-his-friend/clue1-video.webp",
+   "w": 360,
+   "h": 410,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E23.Periwinkle.Misses.His.Friend.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/periwinkle-misses-his-friend/clue2-video.webp",
+   "w": 298,
+   "h": 509,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E23.Periwinkle.Misses.His.Friend.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/periwinkle-misses-his-friend/clue3-video.webp",
+   "w": 554,
+   "h": 344,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E23.Periwinkle.Misses.His.Friend.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "playdates": {
+  "clue2": {
+   "src": "/art/playdates/clue2-video.webp",
+   "w": 661,
+   "h": 720,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E06.Playdates.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/playdates/clue3-video.webp",
+   "w": 233,
+   "h": 458,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E06.Playdates.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/playdates/clue1-video.webp",
+   "w": 720,
+   "h": 389,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E06.Playdates.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "prehistoric-blue": {
+  "clue1": {
+   "src": "/art/prehistoric-blue/clue1-video.webp",
+   "w": 720,
+   "h": 395,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E20.Prehistoric.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/prehistoric-blue/clue2-video.webp",
+   "w": 649,
+   "h": 309,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E20.Prehistoric.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/prehistoric-blue/clue3-video.webp",
+   "w": 524,
+   "h": 452,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E20.Prehistoric.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "room-meet-blues-baby-brother": {
+  "clue1": {
+   "src": "/art/room-meet-blues-baby-brother/clue1-video.webp",
+   "w": 650,
+   "h": 177,
+   "file": "Blue's Room/dvd/Blues.Room.S01E06.Meet.Blues.Baby.Brother.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/room-meet-blues-baby-brother/clue2-video.webp",
+   "w": 361,
+   "h": 298,
+   "file": "Blue's Room/dvd/Blues.Room.S01E06.Meet.Blues.Baby.Brother.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/room-meet-blues-baby-brother/clue3-video.webp",
+   "w": 435,
+   "h": 495,
+   "file": "Blue's Room/dvd/Blues.Room.S01E06.Meet.Blues.Baby.Brother.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+   "color": true
+  }
+ },
+ "soccer-practice": {
+  "clue1": {
+   "src": "/art/soccer-practice/clue1-video.webp",
+   "w": 720,
+   "h": 663,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E08.Soccer.Practice.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/soccer-practice/clue2-video.webp",
+   "w": 438,
+   "h": 490,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E08.Soccer.Practice.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/soccer-practice/clue3-video.webp",
+   "w": 489,
+   "h": 263,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E08.Soccer.Practice.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "something-to-do-blue": {
+  "clue1": {
+   "src": "/art/something-to-do-blue/clue1-video.webp",
+   "w": 532,
+   "h": 395,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E30.Something.To.Do.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/something-to-do-blue/clue2-video.webp",
+   "w": 460,
+   "h": 421,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E30.Something.To.Do.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/something-to-do-blue/clue3-video.webp",
+   "w": 434,
+   "h": 401,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E30.Something.To.Do.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "stormy-weather": {
+  "clue1": {
+   "src": "/art/stormy-weather/clue1-video.webp",
+   "w": 484,
+   "h": 342,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E24.Stormy.Weather.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/stormy-weather/clue2-video.webp",
+   "w": 245,
+   "h": 390,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E24.Stormy.Weather.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/stormy-weather/clue3-video.webp",
+   "w": 612,
+   "h": 414,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E24.Stormy.Weather.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "the-alphabet-train": {
+  "clue1": {
+   "src": "/art/the-alphabet-train/clue1-video.webp",
+   "w": 652,
+   "h": 720,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E16.Alphabet.Train.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/the-alphabet-train/clue2-video.webp",
+   "w": 631,
+   "h": 634,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E16.Alphabet.Train.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/the-alphabet-train/clue3-video.webp",
+   "w": 437,
+   "h": 478,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E16.Alphabet.Train.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "the-babys-here": {
+  "clue3": {
+   "src": "/art/the-babys-here/clue3-video.webp",
+   "w": 350,
+   "h": 283,
+   "file": "Blue's Clues/apple/S04 E08 - The Baby's Here.mp4",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/the-babys-here/clue1-video.webp",
+   "w": 313,
+   "h": 389,
+   "file": "Blue's Clues/apple/S04 E08 - The Baby's Here.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/the-babys-here/clue2-video.webp",
+   "w": 511,
+   "h": 381,
+   "file": "Blue's Clues/apple/S04 E08 - The Baby's Here.mp4",
+   "color": true
+  }
+ },
+ "the-grow-show": {
+  "clue1": {
+   "src": "/art/the-grow-show/clue1-video.webp",
+   "w": 711,
+   "h": 262,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E13.The.Grow.Show.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/the-grow-show/clue2-video.webp",
+   "w": 562,
+   "h": 473,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E13.The.Grow.Show.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/the-grow-show/clue3-video.webp",
+   "w": 423,
+   "h": 173,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E13.The.Grow.Show.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "the-snack-chart": {
+  "clue1": {
+   "src": "/art/the-snack-chart/clue1-video.webp",
+   "w": 603,
+   "h": 463,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E02.The.Snack.Chart.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/the-snack-chart/clue2-video.webp",
+   "w": 275,
+   "h": 454,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E02.The.Snack.Chart.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/the-snack-chart/clue3-video.webp",
+   "w": 309,
+   "h": 635,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E02.The.Snack.Chart.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "un-d-a-con-plum": {
+  "clue1": {
+   "src": "/art/un-d-a-con-plum/clue1-video.webp",
+   "w": 518,
+   "h": 517,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E12.Un.Dia.Con.Plum.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/un-d-a-con-plum/clue3-video.webp",
+   "w": 505,
+   "h": 465,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E12.Un.Dia.Con.Plum.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/un-d-a-con-plum/clue2-video.webp",
+   "w": 527,
+   "h": 510,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E12.Un.Dia.Con.Plum.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "up-down-all-around": {
+  "clue1": {
+   "src": "/art/up-down-all-around/clue1-video.webp",
+   "w": 720,
+   "h": 470,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E14.Up.Down.All.Around.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/up-down-all-around/clue3-video.webp",
+   "w": 323,
+   "h": 525,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E14.Up.Down.All.Around.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/up-down-all-around/clue2-video.webp",
+   "w": 592,
+   "h": 512,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E14.Up.Down.All.Around.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "what-did-blue-see": {
+  "clue1": {
+   "src": "/art/what-did-blue-see/clue1-video.webp",
+   "w": 504,
+   "h": 452,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E16.What.Did.Blue.See.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/what-did-blue-see/clue2-video.webp",
+   "w": 496,
+   "h": 701,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E16.What.Did.Blue.See.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/what-did-blue-see/clue3-video.webp",
+   "w": 512,
+   "h": 472,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E16.What.Did.Blue.See.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "what-does-blue-want-to-do-with-her-picture": {
+  "clue1": {
+   "src": "/art/what-does-blue-want-to-do-with-her-picture/clue1-video.webp",
+   "w": 503,
+   "h": 573,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E10.What.Does.Blue.Want.To.Do.With.Her.Picture.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/what-does-blue-want-to-do-with-her-picture/clue2-video.webp",
+   "w": 695,
+   "h": 416,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E10.What.Does.Blue.Want.To.Do.With.Her.Picture.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/what-does-blue-want-to-do-with-her-picture/clue3-video.webp",
+   "w": 515,
+   "h": 716,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E10.What.Does.Blue.Want.To.Do.With.Her.Picture.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "what-does-blue-want-to-make": {
+  "clue1": {
+   "src": "/art/what-does-blue-want-to-make/clue1-video.webp",
+   "w": 608,
+   "h": 475,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E17.What.Does.Blue.Want.To.Make.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/what-does-blue-want-to-make/clue2-video.webp",
+   "w": 380,
+   "h": 348,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E17.What.Does.Blue.Want.To.Make.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/what-does-blue-want-to-make/clue3-video.webp",
+   "w": 429,
+   "h": 467,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E17.What.Does.Blue.Want.To.Make.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "you-a-blues-clues-festival-of-lights": {
+  "clue1": {
+   "src": "/art/you-a-blues-clues-festival-of-lights/clue1-video.webp",
+   "w": 720,
+   "h": 580,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E03_A Blue's Clues Festival of Lights.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-a-blues-clues-festival-of-lights/clue2-video.webp",
+   "w": 648,
+   "h": 396,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E03_A Blue's Clues Festival of Lights.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-a-blues-clues-festival-of-lights/clue3-video.webp",
+   "w": 479,
+   "h": 546,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E03_A Blue's Clues Festival of Lights.mp4",
+   "color": true
+  }
+ },
+ "you-big-news-with-blue": {
+  "clue1": {
+   "src": "/art/you-big-news-with-blue/clue1-video.webp",
+   "w": 548,
+   "h": 558,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E03_Big News with Blue.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-big-news-with-blue/clue2-video.webp",
+   "w": 548,
+   "h": 557,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E03_Big News with Blue.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-big-news-with-blue/clue3-video.webp",
+   "w": 407,
+   "h": 586,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E03_Big News with Blue.mp4",
+   "color": true
+  }
+ },
+ "you-blue-and-little-rainbow-riding-hood": {
+  "clue1": {
+   "src": "/art/you-blue-and-little-rainbow-riding-hood/clue1-video.webp",
+   "w": 623,
+   "h": 720,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E13_Blue and Little Rainbow Riding Hood.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blue-and-little-rainbow-riding-hood/clue2-video.webp",
+   "w": 351,
+   "h": 476,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E13_Blue and Little Rainbow Riding Hood.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blue-and-little-rainbow-riding-hood/clue3-video.webp",
+   "w": 411,
+   "h": 425,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E13_Blue and Little Rainbow Riding Hood.mp4",
+   "color": true
+  }
+ },
+ "you-blue-goes-green": {
+  "clue1": {
+   "src": "/art/you-blue-goes-green/clue1-video.webp",
+   "w": 471,
+   "h": 558,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E01.Blue.Goes.Green.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blue-goes-green/clue2-video.webp",
+   "w": 423,
+   "h": 450,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E01.Blue.Goes.Green.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blue-goes-green/clue3-video.webp",
+   "w": 432,
+   "h": 483,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E01.Blue.Goes.Green.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  }
+ },
+ "you-blues-big-backyard-carnival": {
+  "clue3": {
+   "src": "/art/you-blues-big-backyard-carnival/clue3-video.webp",
+   "w": 536,
+   "h": 633,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E04.Blue.Big.Carnival.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/you-blues-big-backyard-carnival/clue1-video.webp",
+   "w": 650,
+   "h": 238,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E04.Blue.Big.Carnival.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blues-big-backyard-carnival/clue2-video.webp",
+   "w": 449,
+   "h": 493,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E04.Blue.Big.Carnival.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  }
+ },
+ "you-blues-big-baking-show": {
+  "clue1": {
+   "src": "/art/you-blues-big-baking-show/clue1-video.webp",
+   "w": 635,
+   "h": 627,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E04_Blue's Big Baking Show.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blues-big-baking-show/clue2-video.webp",
+   "w": 720,
+   "h": 455,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E04_Blue's Big Baking Show.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blues-big-baking-show/clue3-video.webp",
+   "w": 451,
+   "h": 468,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E04_Blue's Big Baking Show.mp4",
+   "color": true
+  }
+ },
+ "you-blues-big-dance-party": {
+  "clue1": {
+   "src": "/art/you-blues-big-dance-party/clue1-video.webp",
+   "w": 371,
+   "h": 720,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E05_Blue's Big Dance Party.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blues-big-dance-party/clue3-video.webp",
+   "w": 510,
+   "h": 362,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E05_Blue's Big Dance Party.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blues-big-dance-party/clue2-video.webp",
+   "w": 451,
+   "h": 350,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E05_Blue's Big Dance Party.mp4",
+   "color": true
+  }
+ },
+ "you-blues-breaking-news": {
+  "clue1": {
+   "src": "/art/you-blues-breaking-news/clue1-video.webp",
+   "w": 567,
+   "h": 599,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E29.Blues.Breaking.News.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blues-breaking-news/clue2-video.webp",
+   "w": 509,
+   "h": 513,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E29.Blues.Breaking.News.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blues-breaking-news/clue3-video.webp",
+   "w": 710,
+   "h": 613,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E29.Blues.Breaking.News.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  }
+ },
+ "you-blues-dino-clues": {
+  "clue3": {
+   "src": "/art/you-blues-dino-clues/clue3-video.webp",
+   "w": 357,
+   "h": 533,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E05_Blue's Dino Clues.mp4",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/you-blues-dino-clues/clue1-video.webp",
+   "w": 521,
+   "h": 638,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E05_Blue's Dino Clues.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blues-dino-clues/clue2-video.webp",
+   "w": 507,
+   "h": 431,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E05_Blue's Dino Clues.mp4",
+   "color": true
+  }
+ },
+ "you-blues-mystery-present": {
+  "clue1": {
+   "src": "/art/you-blues-mystery-present/clue1-video.webp",
+   "w": 444,
+   "h": 720,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E08_Blue's Mystery Present.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blues-mystery-present/clue2-video.webp",
+   "w": 489,
+   "h": 521,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E08_Blue's Mystery Present.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blues-mystery-present/clue3-video.webp",
+   "w": 629,
+   "h": 536,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E08_Blue's Mystery Present.mp4",
+   "color": true
+  }
+ },
+ "you-blues-snowy-day-surprise": {
+  "clue1": {
+   "src": "/art/you-blues-snowy-day-surprise/clue1-video.webp",
+   "w": 375,
+   "h": 504,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E04_Blue's Snowy Day Surprise.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blues-snowy-day-surprise/clue2-video.webp",
+   "w": 252,
+   "h": 563,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E04_Blue's Snowy Day Surprise.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blues-snowy-day-surprise/clue3-video.webp",
+   "w": 566,
+   "h": 427,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E04_Blue's Snowy Day Surprise.mp4",
+   "color": true
+  }
+ },
+ "you-blues-treasure-of-clue-lagoon": {
+  "clue1": {
+   "src": "/art/you-blues-treasure-of-clue-lagoon/clue1-video.webp",
+   "w": 537,
+   "h": 266,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E12_Blue's Treasure of Clue Lagoon.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blues-treasure-of-clue-lagoon/clue2-video.webp",
+   "w": 563,
+   "h": 476,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E12_Blue's Treasure of Clue Lagoon.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blues-treasure-of-clue-lagoon/clue3-video.webp",
+   "w": 361,
+   "h": 388,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E12_Blue's Treasure of Clue Lagoon.mp4",
+   "color": true
+  }
+ },
+ "you-blues-wish-comes-true": {
+  "clue1": {
+   "src": "/art/you-blues-wish-comes-true/clue1-video.webp",
+   "w": 547,
+   "h": 427,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E07.Blues.Wish.Comes.True.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-blues-wish-comes-true/clue2-video.webp",
+   "w": 452,
+   "h": 613,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E07.Blues.Wish.Comes.True.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-blues-wish-comes-true/clue3-video.webp",
+   "w": 275,
+   "h": 556,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E07.Blues.Wish.Comes.True.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  }
+ },
+ "you-building-with-blue": {
+  "clue2": {
+   "src": "/art/you-building-with-blue/clue2-video.webp",
+   "w": 349,
+   "h": 455,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E06_Building with Blue.mp4",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/you-building-with-blue/clue1-video.webp",
+   "w": 444,
+   "h": 592,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E06_Building with Blue.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-building-with-blue/clue3-video.webp",
+   "w": 484,
+   "h": 700,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E06_Building with Blue.mp4",
+   "color": true
+  }
+ },
+ "you-camp-clue-hits-the-trail": {
+  "clue1": {
+   "src": "/art/you-camp-clue-hits-the-trail/clue1-video.webp",
+   "w": 467,
+   "h": 448,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E03.Camp.Clue.Hits.the.Trail.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-camp-clue-hits-the-trail/clue2-video.webp",
+   "w": 440,
+   "h": 459,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E03.Camp.Clue.Hits.the.Trail.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-camp-clue-hits-the-trail/clue3-video.webp",
+   "w": 358,
+   "h": 580,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E03.Camp.Clue.Hits.the.Trail.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  }
+ },
+ "you-feelin-filipino": {
+  "clue2": {
+   "src": "/art/you-feelin-filipino/clue2-video.webp",
+   "w": 158,
+   "h": 462,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E17_Feelin' Filipino.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-feelin-filipino/clue3-video.webp",
+   "w": 571,
+   "h": 644,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E17_Feelin' Filipino.mp4",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/you-feelin-filipino/clue1-video.webp",
+   "w": 565,
+   "h": 517,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E17_Feelin' Filipino.mp4",
+   "color": true
+  }
+ },
+ "you-firefighter-blue-to-the-rescue": {
+  "clue1": {
+   "src": "/art/you-firefighter-blue-to-the-rescue/clue1-video.webp",
+   "w": 643,
+   "h": 579,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E09.Firefighter.Blue.to.the.Rescue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-firefighter-blue-to-the-rescue/clue2-video.webp",
+   "w": 370,
+   "h": 449,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E09.Firefighter.Blue.to.the.Rescue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-firefighter-blue-to-the-rescue/clue3-video.webp",
+   "w": 286,
+   "h": 303,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E09.Firefighter.Blue.to.the.Rescue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  }
+ },
+ "you-happy-birthday-blue": {
+  "clue1": {
+   "src": "/art/you-happy-birthday-blue/clue1-video.webp",
+   "w": 594,
+   "h": 560,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E11_Happy Birthday Blue.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-happy-birthday-blue/clue2-video.webp",
+   "w": 720,
+   "h": 656,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E11_Happy Birthday Blue.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-happy-birthday-blue/clue3-video.webp",
+   "w": 720,
+   "h": 476,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E11_Happy Birthday Blue.mp4",
+   "color": true
+  }
+ },
+ "you-hola-mexico-city": {
+  "clue1": {
+   "src": "/art/you-hola-mexico-city/clue1-video.webp",
+   "w": 574,
+   "h": 564,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E24.Hola.Mexico.City.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-hola-mexico-city/clue2-video.webp",
+   "w": 599,
+   "h": 374,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E24.Hola.Mexico.City.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-hola-mexico-city/clue3-video.webp",
+   "w": 525,
+   "h": 375,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E24.Hola.Mexico.City.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  }
+ },
+ "you-if-you-dont-see-it-be-it": {
+  "clue1": {
+   "src": "/art/you-if-you-dont-see-it-be-it/clue1-video.webp",
+   "w": 720,
+   "h": 663,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E27.If.You.Dont.See.It.Be.It.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-if-you-dont-see-it-be-it/clue2-video.webp",
+   "w": 699,
+   "h": 467,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E27.If.You.Dont.See.It.Be.It.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-if-you-dont-see-it-be-it/clue3-video.webp",
+   "w": 393,
+   "h": 601,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E27.If.You.Dont.See.It.Be.It.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  }
+ },
+ "you-mailtime-mystery": {
+  "clue1": {
+   "src": "/art/you-mailtime-mystery/clue1-video.webp",
+   "w": 383,
+   "h": 720,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E09_Mailtime Mystery.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-mailtime-mystery/clue2-video.webp",
+   "w": 528,
+   "h": 530,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E09_Mailtime Mystery.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-mailtime-mystery/clue3-video.webp",
+   "w": 683,
+   "h": 413,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E09_Mailtime Mystery.mp4",
+   "color": true
+  }
+ },
+ "you-our-new-neighbor": {
+  "clue1": {
+   "src": "/art/you-our-new-neighbor/clue1-video.webp",
+   "w": 720,
+   "h": 523,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E01_Our New Neighbor!.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-our-new-neighbor/clue2-video.webp",
+   "w": 720,
+   "h": 556,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E01_Our New Neighbor!.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-our-new-neighbor/clue3-video.webp",
+   "w": 600,
+   "h": 720,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E01_Our New Neighbor!.mp4",
+   "color": true
+  }
+ },
+ "you-pajama-party-with-blue": {
+  "clue1": {
+   "src": "/art/you-pajama-party-with-blue/clue1-video.webp",
+   "w": 720,
+   "h": 630,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E16_Pajama Party with Blue.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-pajama-party-with-blue/clue2-video.webp",
+   "w": 388,
+   "h": 503,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E16_Pajama Party with Blue.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-pajama-party-with-blue/clue3-video.webp",
+   "w": 472,
+   "h": 616,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E16_Pajama Party with Blue.mp4",
+   "color": true
+  }
+ },
+ "you-return-of-the-thinking-squad": {
+  "clue1": {
+   "src": "/art/you-return-of-the-thinking-squad/clue1-video.webp",
+   "w": 487,
+   "h": 492,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E14.Return.of.the.Thinking.Squad.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-return-of-the-thinking-squad/clue3-video.webp",
+   "w": 576,
+   "h": 520,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E14.Return.of.the.Thinking.Squad.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-return-of-the-thinking-squad/clue2-video.webp",
+   "w": 349,
+   "h": 497,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E14.Return.of.the.Thinking.Squad.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  }
+ },
+ "you-rock-on-rainbow-puppy": {
+  "clue1": {
+   "src": "/art/you-rock-on-rainbow-puppy/clue1-video.webp",
+   "w": 444,
+   "h": 460,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E23.Rock.On.Rainbow.Puppy.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-rock-on-rainbow-puppy/clue3-video.webp",
+   "w": 618,
+   "h": 403,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E23.Rock.On.Rainbow.Puppy.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-rock-on-rainbow-puppy/clue2-video.webp",
+   "w": 434,
+   "h": 535,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E23.Rock.On.Rainbow.Puppy.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  }
+ },
+ "you-sage-gingers-baby-book": {
+  "clue1": {
+   "src": "/art/you-sage-gingers-baby-book/clue1-video.webp",
+   "w": 672,
+   "h": 680,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E19_Sage and Ginger's Baby Book.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-sage-gingers-baby-book/clue2-video.webp",
+   "w": 720,
+   "h": 397,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E19_Sage and Ginger's Baby Book.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-sage-gingers-baby-book/clue3-video.webp",
+   "w": 315,
+   "h": 647,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E19_Sage and Ginger's Baby Book.mp4",
+   "color": true
+  }
+ },
+ "you-science-with-blue": {
+  "clue1": {
+   "src": "/art/you-science-with-blue/clue1-video.webp",
+   "w": 620,
+   "h": 675,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E14_Science with Blue.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-science-with-blue/clue2-video.webp",
+   "w": 563,
+   "h": 338,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E14_Science with Blue.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-science-with-blue/clue3-video.webp",
+   "w": 620,
+   "h": 720,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E14_Science with Blue.mp4",
+   "color": true
+  }
+ },
+ "you-song-time-with-blue": {
+  "clue2": {
+   "src": "/art/you-song-time-with-blue/clue2-video.webp",
+   "w": 720,
+   "h": 662,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E08_Song Time with Blue.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-song-time-with-blue/clue3-video.webp",
+   "w": 720,
+   "h": 418,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E08_Song Time with Blue.mp4",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/you-song-time-with-blue/clue1-video.webp",
+   "w": 720,
+   "h": 496,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E08_Song Time with Blue.mp4",
+   "color": true
+  }
+ },
+ "you-spring-is-here": {
+  "clue2": {
+   "src": "/art/you-spring-is-here/clue2-video.webp",
+   "w": 611,
+   "h": 720,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E13_Spring is Here!.mp4",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/you-spring-is-here/clue1-video.webp",
+   "w": 591,
+   "h": 340,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E13_Spring is Here!.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-spring-is-here/clue3-video.webp",
+   "w": 548,
+   "h": 575,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E13_Spring is Here!.mp4",
+   "color": true
+  }
+ },
+ "you-story-time-with-blue": {
+  "clue1": {
+   "src": "/art/you-story-time-with-blue/clue1-video.webp",
+   "w": 720,
+   "h": 496,
+   "file": "Blue's Clues & You!/Amazon Prime (Paramount+ USA)/Season 2/Blue's Clues & You_S02E02_Story Time with Blue.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-story-time-with-blue/clue3-video.webp",
+   "w": 720,
+   "h": 509,
+   "file": "Blue's Clues & You!/Amazon Prime (Paramount+ USA)/Season 2/Blue's Clues & You_S02E02_Story Time with Blue.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-story-time-with-blue/clue2-video.webp",
+   "w": 547,
+   "h": 658,
+   "file": "Blue's Clues & You!/Amazon Prime (Paramount+ USA)/Season 2/Blue's Clues & You_S02E02_Story Time with Blue.mp4",
+   "color": true
+  }
+ },
+ "you-thankful-with-blue": {
+  "clue1": {
+   "src": "/art/you-thankful-with-blue/clue1-video.webp",
+   "w": 375,
+   "h": 345,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E19_Thankful with Blue.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-thankful-with-blue/clue2-video.webp",
+   "w": 258,
+   "h": 484,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E19_Thankful with Blue.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-thankful-with-blue/clue3-video.webp",
+   "w": 489,
+   "h": 317,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E19_Thankful with Blue.mp4",
+   "color": true
+  }
+ },
+ "you-the-case-of-the-missing-thinking-chair": {
+  "clue1": {
+   "src": "/art/you-the-case-of-the-missing-thinking-chair/clue1-video.webp",
+   "w": 580,
+   "h": 566,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E13.The.Case.of.the.Missing.Thinking.Chair.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-the-case-of-the-missing-thinking-chair/clue3-video.webp",
+   "w": 377,
+   "h": 563,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E13.The.Case.of.the.Missing.Thinking.Chair.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-the-case-of-the-missing-thinking-chair/clue2-video.webp",
+   "w": 610,
+   "h": 416,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E13.The.Case.of.the.Missing.Thinking.Chair.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  }
+ },
+ "you-the-ghost-of-the-living-room": {
+  "clue1": {
+   "src": "/art/you-the-ghost-of-the-living-room/clue1-video.webp",
+   "w": 363,
+   "h": 441,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E02_The Ghost of the Living Room.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-the-ghost-of-the-living-room/clue2-video.webp",
+   "w": 588,
+   "h": 615,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E02_The Ghost of the Living Room.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-the-ghost-of-the-living-room/clue3-video.webp",
+   "w": 720,
+   "h": 376,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E02_The Ghost of the Living Room.mp4",
+   "color": true
+  }
+ },
+ "you-the-thinking-squad": {
+  "clue1": {
+   "src": "/art/you-the-thinking-squad/clue1-video.webp",
+   "w": 707,
+   "h": 488,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E13_The Thinking Squad.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-the-thinking-squad/clue3-video.webp",
+   "w": 720,
+   "h": 607,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E13_The Thinking Squad.mp4",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-the-thinking-squad/clue2-video.webp",
+   "w": 534,
+   "h": 270,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E13_The Thinking Squad.mp4",
+   "color": true
+  }
+ },
+ "you-ticketys-big-musical-morning": {
+  "clue2": {
+   "src": "/art/you-ticketys-big-musical-morning/clue2-video.webp",
+   "w": 553,
+   "h": 720,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E15_Tickety's Big Musical Morning.mp4",
+   "color": true
+  },
+  "clue1": {
+   "src": "/art/you-ticketys-big-musical-morning/clue1-video.webp",
+   "w": 720,
+   "h": 632,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E15_Tickety's Big Musical Morning.mp4",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-ticketys-big-musical-morning/clue3-video.webp",
+   "w": 596,
+   "h": 569,
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E15_Tickety's Big Musical Morning.mp4",
+   "color": true
+  }
+ },
+ "you-welcome-to-camp-clue": {
+  "clue1": {
+   "src": "/art/you-welcome-to-camp-clue/clue1-video.webp",
+   "w": 590,
+   "h": 494,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E02.Welcome.to.Camp.Clue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-welcome-to-camp-clue/clue3-video.webp",
+   "w": 508,
+   "h": 627,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E02.Welcome.to.Camp.Clue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-welcome-to-camp-clue/clue2-video.webp",
+   "w": 439,
+   "h": 445,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E02.Welcome.to.Camp.Clue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  }
+ },
+ "joe-gets-a-clue": {
+  "clue1": {
+   "src": "/art/joe-gets-a-clue/clue1-video.webp",
+   "w": 675,
+   "h": 440,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E22.Joe.Gets.a.Clue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/joe-gets-a-clue/clue2-video.webp",
+   "w": 519,
+   "h": 266,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E22.Joe.Gets.a.Clue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/joe-gets-a-clue/clue3-video.webp",
+   "w": 547,
+   "h": 315,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E22.Joe.Gets.a.Clue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "color": true
+  }
+ },
+ "you-magentas-thank-you-day-surprise": {
+  "clue1": {
+   "src": "/art/you-magentas-thank-you-day-surprise/clue1-video.webp",
+   "w": 476,
+   "h": 510,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E08.Thank.You.Day.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue2": {
+   "src": "/art/you-magentas-thank-you-day-surprise/clue2-video.webp",
+   "w": 469,
+   "h": 478,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E08.Thank.You.Day.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
+  },
+  "clue3": {
+   "src": "/art/you-magentas-thank-you-day-surprise/clue3-video.webp",
+   "w": 517,
+   "h": 507,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E08.Thank.You.Day.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "color": true
   }
  }
 }
