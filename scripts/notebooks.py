@@ -53,10 +53,33 @@ def cut(path):
     return out
 
 HOST = {'Steve': 'steve-notebook-crayon', 'Joe': 'joe-handy-dandy-reboot', 'Josh': 'josh-handy-dandy-notebook'}
-# Joe's crayon matches his shirt, which the shop photographs one color at a time: the chair in green and purple
-# (the latter is HOST['Joe']), the other colors only with a notebook shaped like the shirt.
-JOE = {'green': 'joe-chair-green-crayon', 'blue': 'joe-shirt-blue', 'orange': 'joe-shirt-orange',
-       'red': 'joe-shirt-red', 'yellow': 'joe-shirt-yellow'}
+# Joe's crayon matches his shirt. His chair notebook keeps it on its left, as in the shop's green photo; the other
+# colors' crayons come from the shop's photos of those colors, where they lie below a notebook shaped like the shirt.
+# Purple is HOST['Joe'], the shop's chair with a purple crayon.
+CHAIR = 'joe-chair-green-crayon'
+CRAYONS = {'blue': 'joe-shirt-blue', 'orange': 'joe-shirt-orange', 'red': 'joe-shirt-red', 'yellow': 'joe-shirt-yellow'}
+
+def pieces(im):
+    """The loose parts of a cut-out, largest first."""
+    a = np.array(im.convert('RGBA'))
+    lab, n = ndimage.label(a[..., 3] > 128)
+    out = []
+    for i in sorted(range(n), key=lambda i: -(lab == i + 1).sum()):
+        part = a.copy(); part[..., 3][~ndimage.binary_dilation(lab == i + 1, iterations=1)] = 0
+        part = Image.fromarray(part); out.append((part.getbbox(), part.crop(part.getbbox())))
+    return out
+
+def with_crayon(chair, shirt):
+    """The chair notebook with its green crayon swapped for the one in a shirt notebook's photo."""
+    (box, book), (spot, green) = pieces(chair)[:2]
+    lying = next(p for _, p in pieces(shirt)[1:] if p.width > 4 * p.height)
+    crayon = lying.rotate(-90, expand=True)    # the tip, on its left, goes to the top
+    crayon = crayon.resize((round(crayon.width * green.height / crayon.height), green.height), Image.LANCZOS)
+    out = Image.new('RGBA', chair.size)
+    out.alpha_composite(book, box[:2])
+    out.alpha_composite(crayon, (spot[0] + (green.width - crayon.width) // 2, spot[1]))
+    return out
+
 SPECIAL = {
     'blues-birthday': 'steve-birthday-notebook', 'blues-big-holiday': 'steve-holiday-notebook',
     'blues-big-pajama-party': 'steve-pajama-party-notebook', 'cafe-blue': 'notebook-cafe', 'nature': 'notebook-nature',
@@ -87,11 +110,19 @@ if __name__ == '__main__':
             # Keep the existing screenshot where the shop sells no replica of that episode's notebook.
             if A.get(s, {}).get('notebook') or e['show'] == 'room' or not e['clues']: continue
             key = HOST.get(e.get('host'))
-            if e.get('host') == 'Joe': key = JOE.get(e['shirt'].split(', ')[0].lower(), key)
         if not key: continue
+        color = e['shirt'].split(', ')[0].lower()
+        joe = key == HOST['Joe']    # not one of his special notebooks
+        if joe and (color == 'green' or color in CRAYONS): key = CHAIR
         f = find(key); name = re.sub(r'^handcrafted-|handy-dandy-|-handcrafted', '', pathlib.Path(f).stem)
         if name not in made:
             im = cut(f); im.save(OUT / f'{name}.webp', quality=88); made[name] = im.size
+        if joe and color in CRAYONS:
+            tinted = f'joe-chair-{color}-crayon'
+            if tinted not in made:
+                im = with_crayon(Image.open(OUT / f'{name}.webp'), cut(find(CRAYONS[color])))
+                im.save(OUT / f'{tinted}.webp', quality=88); made[tinted] = im.size
+            name = tinted
         out[s] = {'src': f'/art/notebooks/{name}.webp', 'w': made[name][0], 'h': made[name][1]}
     json.dump(out, open('src/data/notebooks.json', 'w'), indent=1)
     print(len(out), 'episodes,', len(made), 'pictures; hosts', sorted({str(e.get('host')) for e in E}))
