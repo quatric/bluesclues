@@ -8,7 +8,7 @@ import { episodes, SHOWS, summary, longDate, easternISO, art, shirts, wall, type
 export const getStaticPaths = () => episodes.map((e, i) => ({ params: { slug: e.slug }, props: { e, prev: episodes[i - 1]?.show === e.show ? episodes[i - 1] : null, next: episodes[i + 1]?.show === e.show ? episodes[i + 1] : null } }));
 const { e, prev, next } = Astro.props as { e: Episode; prev: Episode | null; next: Episode | null };
 const show = SHOWS[e.show]; const pics = art(e.slug); const hung = wall(e.slug);
-const frames = [['Living room picture', hung.picture ?? []], ['Felt Friends picture', hung.felt ?? []]] as const; const iso = e.date && e.time ? easternISO(e.date, e.time) : null; const text = summary(e);
+const frames = [['Living room picture', hung.picture ?? []], ['Felt Friends picture', hung.felt ?? []], ['Bedroom picture', hung.bedroom ?? []]] as const; const iso = e.date && e.time ? easternISO(e.date, e.time) : null; const text = summary(e);
 const person = (name: string) => ({ '@type': 'Person', name });
 const ld = { '@context': 'https://schema.org', '@type': 'TVEpisode', name: e.title, description: text, url: new URL(Astro.url.pathname, Astro.site), partOfSeries: { '@type': 'TVSeries', name: show.name }, ...(e.season && { partOfSeason: { '@type': 'TVSeason', seasonNumber: e.season } }), ...(e.episode && { episodeNumber: e.episode }), ...(e.date && { datePublished: iso ?? e.date }), ...(e.writer.length && { author: e.writer.map(person) }), ...(e.director.length && { director: e.director.map(person) }) };
 const full = (credits as Record<string, { rev: number; list: string[][] }>)[e.slug];

@@ -487,6 +487,18 @@
      0.3625
     ]
    }
+  ],
+  "bedroom": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E14.Blue.Wants.To.Play.a.Song.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 690.69,
+    "box": [
+     0.0609,
+     0.0417,
+     0.2797,
+     0.3167
+    ]
+   }
   ]
  },
  "blues-abcs": {
@@ -825,6 +837,18 @@
      0.075,
      0.3094,
      0.3583
+    ]
+   }
+  ],
+  "bedroom": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E18.Blues.News.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 120.12,
+    "box": [
+     0.6562,
+     0.0604,
+     0.9328,
+     0.4208
     ]
    }
   ]
@@ -3649,6 +3673,18 @@
      0.0792,
      0.3312,
      0.3417
+    ]
+   }
+  ],
+  "bedroom": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E02.What.Time.Is.It.for.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 310.31,
+    "box": [
+     0.075,
+     0.1187,
+     0.275,
+     0.3729
     ]
    }
   ]

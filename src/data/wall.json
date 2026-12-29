@@ -282,6 +282,13 @@
     "w": 194,
     "h": 153
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/blue-wants-to-play-a-song-game/bedroom1.webp",
+    "w": 157,
+    "h": 148
+   }
   ]
  },
  "blues-abcs": {
@@ -486,6 +493,13 @@
     "src": "/art/blues-news/felt1.webp",
     "w": 194,
     "h": 153
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/blues-news/bedroom1.webp",
+    "w": 200,
+    "h": 194
    }
   ]
  },
@@ -2145,6 +2159,13 @@
     "src": "/art/what-time-is-it-for-blue/felt1.webp",
     "w": 177,
     "h": 142
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/what-time-is-it-for-blue/bedroom1.webp",
+    "w": 144,
+    "h": 137
    }
   ]
  },

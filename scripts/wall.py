@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Cut the two living room frames out of episode video, as listed in scripts/wall.json.
+"""Cut the framed pictures out of episode video, as listed in scripts/wall.json.
 
-"picture" is the yellow clay frame and "felt" the oval Felt Friends frame. Boxes are
+"picture" is the yellow clay frame in the living room, "felt" the oval Felt Friends frame
+and "bedroom" the purple frame in Blue's bedroom. Boxes are
 fractions of the video size. VIDEO_BASE is an HTTP address serving the episode files.
 Writes public/art/<slug>/ and src/data/wall.json. Name slugs to redo only those."""
 import concurrent.futures, json, os, pathlib, subprocess, sys, tempfile, urllib.parse
