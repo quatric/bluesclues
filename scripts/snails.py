@@ -1,7 +1,7 @@
 """Crop the snail sightings listed in snails.json into public/art and src/data/snails.json.
 
 A spot is a time and box (fractions) in the episode video, which needs VIDEO_BASE, or a wiki screenshot with "at":
-the snail's middle and the width to keep, as fractions of the picture. Name slugs to redo only those."""
+the snail's middle and the width to keep, as fractions of the picture. "n" is which of the episode's sightings (from 0) it shows. Name slugs to redo only those."""
 import io, json, os, pathlib, subprocess, sys, urllib.parse
 from PIL import Image
 from video import deint
@@ -38,7 +38,7 @@ def main():
             im = im.resize((320, round(320 * im.height / im.width)), Image.LANCZOS)
             (ROOT / 'public/art' / slug).mkdir(parents=True, exist_ok=True)
             im.save(ROOT / f'public/art/{slug}/snail{n}.webp', quality=88)
-            out[slug].append({'src': f'/art/{slug}/snail{n}.webp', 'w': im.width, 'h': im.height})
+            out[slug].append({'src': f'/art/{slug}/snail{n}.webp', 'w': im.width, 'h': im.height} | ({'n': s['n']} if 'n' in s else {}))
     DONE.write_text(json.dumps(dict(sorted(out.items())), indent=1) + '\n')
     print(sum(map(len, out.values())), 'snails')
 
