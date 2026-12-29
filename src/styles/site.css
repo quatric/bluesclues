@@ -87,3 +87,4 @@ nav.actions,div.actions{justify-content:space-between}
 .wall{display:flex;flex-wrap:wrap;gap:.8rem;margin:0 0 .5rem}.wall img{width:min(11rem,44%);height:auto;align-self:center}
 .cols .details{grid-column:1/-1}
 .facts .guess{display:block}
+.mail{margin:0;text-align:center}.mail img{width:min(28rem,100%);height:auto;border-radius:.6rem}

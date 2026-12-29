@@ -2,7 +2,7 @@
 """Cut the framed pictures out of episode video, as listed in scripts/wall.json.
 
 "picture" is the yellow clay frame in the living room, "felt" the oval Felt Friends frame
-and "bedroom" the purple frame in Blue's bedroom. Boxes are
+"bedroom" the purple frame in Blue's bedroom and "letter" the whole shot of the host with the mail. Boxes are
 fractions of the video size. VIDEO_BASE is an HTTP address serving the episode files.
 Writes public/art/<slug>/ and src/data/wall.json. Name slugs to redo only those."""
 import concurrent.futures, json, os, pathlib, subprocess, sys, tempfile, urllib.parse
@@ -27,7 +27,8 @@ def cut(base, slug, kind, n, spot, tmp):
     if kind == 'felt':
         draw.ellipse((0, 0, mask.width - 1, mask.height - 1), fill=255)
     else:
-        draw.rounded_rectangle((0, 0, mask.width - 1, mask.height - 1), radius=mask.width // 8, fill=255)
+        radius = mask.width // (30 if kind == 'letter' else 8)
+        draw.rounded_rectangle((0, 0, mask.width - 1, mask.height - 1), radius=radius, fill=255)
     img.putalpha(mask.resize(img.size, Image.LANCZOS))
     img.thumbnail((440, 440))
     src = f'/art/{slug}/{kind}{n}.webp'
