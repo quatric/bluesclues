@@ -210,6 +210,12 @@
    "src": "/art/blue-goes-to-the-doctor/snail2.webp",
    "w": 640,
    "h": 487,
+   "caption": "Next to the toys in the waiting room"
+  },
+  {
+   "src": "/art/blue-goes-to-the-doctor/snail3.webp",
+   "w": 640,
+   "h": 487,
    "caption": "Behind the mailbox post"
   }
  ],
@@ -301,6 +307,12 @@
    "w": 640,
    "h": 487,
    "n": 0
+  },
+  {
+   "src": "/art/blues-backyard-ballgame-bonanza/snail2.webp",
+   "w": 640,
+   "h": 487,
+   "caption": "Behind the left side of the toy chest"
   }
  ],
  "blues-big-band": [
@@ -421,11 +433,17 @@
   {
    "src": "/art/blues-book-nook/snail1.webp",
    "w": 640,
+   "h": 484,
+   "caption": "Behind the right side of the bookcase"
+  },
+  {
+   "src": "/art/blues-book-nook/snail2.webp",
+   "w": 640,
    "h": 489,
    "caption": "Behind the leg of the fruit stand"
   },
   {
-   "src": "/art/blues-book-nook/snail2.webp",
+   "src": "/art/blues-book-nook/snail3.webp",
    "w": 640,
    "h": 488,
    "caption": "Behind the right side of the lamp"
@@ -451,6 +469,14 @@
    "w": 640,
    "h": 485,
    "n": 0
+  }
+ ],
+ "blues-first-holiday": [
+  {
+   "src": "/art/blues-first-holiday/snail1.webp",
+   "w": 640,
+   "h": 487,
+   "caption": "Behind the VCR on top of the TV"
   }
  ],
  "blues-new-place": [
@@ -759,8 +785,20 @@
   {
    "src": "/art/im-so-happy/snail1.webp",
    "w": 640,
+   "h": 487,
+   "caption": "In the flowers outside the kitchen door"
+  },
+  {
+   "src": "/art/im-so-happy/snail2.webp",
+   "w": 640,
    "h": 488,
    "caption": "Behind the red bouncy seat"
+  },
+  {
+   "src": "/art/im-so-happy/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "caption": "Behind the small bush by the tree picture"
   }
  ],
  "imagine-nation": [
@@ -819,6 +857,14 @@
    "n": 2
   }
  ],
+ "joes-first-day": [
+  {
+   "src": "/art/joes-first-day/snail1.webp",
+   "w": 640,
+   "h": 480,
+   "caption": "Behind the right side of the bedroom lamp"
+  }
+ ],
  "joes-surprise-party": [
   {
    "src": "/art/joes-surprise-party/snail1.webp",
@@ -870,6 +916,12 @@
   },
   {
    "src": "/art/lets-write/snail2.webp",
+   "w": 640,
+   "h": 488,
+   "caption": "On the living room floor holding its name card"
+  },
+  {
+   "src": "/art/lets-write/snail3.webp",
    "w": 640,
    "h": 485,
    "caption": "Behind the box of toys"
@@ -1103,6 +1155,12 @@
    "src": "/art/our-neighborhood-festival/snail1.webp",
    "w": 640,
    "h": 487,
+   "caption": "Behind the post of the festival sign board"
+  },
+  {
+   "src": "/art/our-neighborhood-festival/snail2.webp",
+   "w": 640,
+   "h": 487,
    "caption": "Behind the leg of the festival bench"
   }
  ],
@@ -1112,6 +1170,14 @@
    "w": 640,
    "h": 489,
    "n": 0
+  }
+ ],
+ "playdates": [
+  {
+   "src": "/art/playdates/snail1.webp",
+   "w": 640,
+   "h": 487,
+   "caption": "Behind the right side of Sidetable Drawer"
   }
  ],
  "playing-store": [
@@ -1237,7 +1303,25 @@
    "src": "/art/shy/snail1.webp",
    "w": 640,
    "h": 486,
+   "caption": "Behind the left side of the flower vase"
+  },
+  {
+   "src": "/art/shy/snail2.webp",
+   "w": 640,
+   "h": 485,
+   "caption": "Behind the right side of the Thinking Chair"
+  },
+  {
+   "src": "/art/shy/snail3.webp",
+   "w": 640,
+   "h": 486,
    "caption": "Behind the right side of the drinking fountain"
+  },
+  {
+   "src": "/art/shy/snail4.webp",
+   "w": 640,
+   "h": 486,
+   "caption": "As a drawing on the line at the school"
   }
  ],
  "signs": [
@@ -1405,6 +1489,12 @@
  "thankful": [
   {
    "src": "/art/thankful/snail1.webp",
+   "w": 640,
+   "h": 486,
+   "caption": "Behind the left side of the lamp"
+  },
+  {
+   "src": "/art/thankful/snail2.webp",
    "w": 640,
    "h": 487,
    "caption": "Next to the pumpkins under the scarecrow"
@@ -2094,6 +2184,12 @@
    "w": 640,
    "h": 359,
    "n": 0
+  },
+  {
+   "src": "/art/you-blues-beach-bonanza/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "n": 1
   }
  ],
  "you-blues-big-baking-show": [
@@ -2102,6 +2198,12 @@
    "w": 640,
    "h": 359,
    "caption": "Behind the left side of the stone table"
+  },
+  {
+   "src": "/art/you-blues-big-baking-show/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the big leaf in the jungle"
   }
  ],
  "you-blues-big-beat-band": [
@@ -2126,6 +2228,20 @@
    "caption": "Inside the rolled-up rug"
   }
  ],
+ "you-blues-big-dance-party": [
+  {
+   "src": "/art/you-blues-big-dance-party/snail1.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "On top of the disco ball"
+  },
+  {
+   "src": "/art/you-blues-big-dance-party/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "On top of the speaker"
+  }
+ ],
  "you-blues-big-imagination": [
   {
    "src": "/art/you-blues-big-imagination/snail1.webp",
@@ -2138,6 +2254,14 @@
    "w": 640,
    "h": 359,
    "caption": "Behind the right side of the house"
+  }
+ ],
+ "you-blues-big-neighborhood-adventure": [
+  {
+   "src": "/art/you-blues-big-neighborhood-adventure/snail1.webp",
+   "w": 640,
+   "h": 359,
+   "n": 0
   }
  ],
  "you-blues-countdown-celebration": [
@@ -2238,6 +2362,12 @@
    "w": 640,
    "h": 359,
    "caption": "On top of the palm tree"
+  },
+  {
+   "src": "/art/you-blues-treasure-of-clue-lagoon/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "On the ledge of the stone ruins"
   }
  ],
  "you-blues-wish-comes-true": [
@@ -2260,6 +2390,12 @@
    "w": 640,
    "h": 359,
    "caption": "In front of the flower bush"
+  },
+  {
+   "src": "/art/you-bluestock-blues-clues-you/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "On the pink picnic blanket"
   }
  ],
  "you-building-with-blue": [
@@ -2434,6 +2570,12 @@
    "w": 640,
    "h": 359,
    "caption": "Behind the fire hydrant"
+  },
+  {
+   "src": "/art/you-joshs-crummy-day/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the leg of the picnic table"
   }
  ],
  "you-laugh-with-blue": [
@@ -2466,12 +2608,26 @@
    "caption": "On the left tree trunk"
   }
  ],
+ "you-mailtime-mystery": [
+  {
+   "src": "/art/you-mailtime-mystery/snail1.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the bedroom curtain"
+  }
+ ],
  "you-meet-josh": [
   {
    "src": "/art/you-meet-josh/snail1.webp",
    "w": 640,
    "h": 359,
    "n": 1
+  },
+  {
+   "src": "/art/you-meet-josh/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "On the living room window sill"
   }
  ],
  "you-night-at-the-blueseum": [
@@ -2594,6 +2750,14 @@
    "w": 640,
    "h": 359,
    "caption": "Behind the right side of Sidetable Drawer"
+  }
+ ],
+ "you-something-new-at-blues-school": [
+  {
+   "src": "/art/you-something-new-at-blues-school/snail1.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "On the grass by the swings"
   }
  ],
  "you-song-time-with-blue": [
