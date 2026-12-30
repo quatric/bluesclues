@@ -31,6 +31,12 @@
    "w": 640,
    "h": 487,
    "n": 0
+  },
+  {
+   "src": "/art/a-brand-new-game/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "n": 1
   }
  ],
  "a-snowy-day": [
@@ -57,14 +63,20 @@
   {
    "src": "/art/a-surprise-guest/snail1.webp",
    "w": 640,
-   "h": 518,
+   "h": 488,
    "caption": "Behind the left side of the lamp"
   },
   {
    "src": "/art/a-surprise-guest/snail2.webp",
    "w": 640,
-   "h": 521,
+   "h": 488,
    "caption": "Among the blue and yellow shapes on the table"
+  },
+  {
+   "src": "/art/a-surprise-guest/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "caption": "Behind the right leg of the purple table"
   }
  ],
  "adventure": [
@@ -193,6 +205,12 @@
    "w": 640,
    "h": 488,
    "n": 2
+  },
+  {
+   "src": "/art/bedtime-business/snail3.webp",
+   "w": 640,
+   "h": 488,
+   "n": 0
   }
  ],
  "blocks": [
@@ -281,6 +299,12 @@
    "w": 640,
    "h": 487,
    "caption": "On the classroom window sill"
+  },
+  {
+   "src": "/art/blue-takes-you-to-school/snail3.webp",
+   "w": 640,
+   "h": 488,
+   "caption": "Behind the white picket fence"
   }
  ],
  "blue-wants-to-play-a-game": [
@@ -561,6 +585,12 @@
    "w": 640,
    "h": 487,
    "caption": "Behind the VCR on top of the TV"
+  },
+  {
+   "src": "/art/blues-first-holiday/snail2.webp",
+   "w": 640,
+   "h": 488,
+   "caption": "Behind the picture on the fireplace mantel"
   }
  ],
  "blues-new-place": [
@@ -629,6 +659,12 @@
    "w": 640,
    "h": 487,
    "n": 2
+  },
+  {
+   "src": "/art/blues-predictions/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "n": 0
   }
  ],
  "blues-sad-day": [
@@ -777,6 +813,12 @@
    "w": 640,
    "h": 487,
    "n": 2
+  },
+  {
+   "src": "/art/body-language/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "n": 1
   }
  ],
  "bugs": [
@@ -1095,6 +1137,12 @@
    "w": 640,
    "h": 487,
    "n": 2
+  },
+  {
+   "src": "/art/joes-surprise-party/snail3.webp",
+   "w": 640,
+   "h": 488,
+   "n": 0
   }
  ],
  "lets-boogie": [
@@ -1243,6 +1291,12 @@
    "w": 640,
    "h": 488,
    "n": 2
+  },
+  {
+   "src": "/art/magentas-messages/snail3.webp",
+   "w": 640,
+   "h": 488,
+   "n": 1
   }
  ],
  "mailboxs-birthday": [
@@ -1337,6 +1391,12 @@
    "w": 640,
    "h": 487,
    "caption": "Behind the post of the cardboard house"
+  },
+  {
+   "src": "/art/meet-polka-dots/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "caption": "Behind the telephone"
   }
  ],
  "morning-music": [
@@ -1345,6 +1405,18 @@
    "w": 640,
    "h": 488,
    "n": 0
+  },
+  {
+   "src": "/art/morning-music/snail2.webp",
+   "w": 640,
+   "h": 487,
+   "n": 2
+  },
+  {
+   "src": "/art/morning-music/snail3.webp",
+   "w": 640,
+   "h": 488,
+   "n": 1
   }
  ],
  "mr-salt-and-mrs-pepper-day": [
@@ -1393,6 +1465,12 @@
    "w": 640,
    "h": 488,
    "n": 0
+  },
+  {
+   "src": "/art/numbers-everywhere/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "n": 1
   }
  ],
  "nurture": [
@@ -1447,6 +1525,18 @@
    "w": 640,
    "h": 487,
    "caption": "Behind the leg of the festival bench"
+  },
+  {
+   "src": "/art/our-neighborhood-festival/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "caption": "Under the mailbox"
+  },
+  {
+   "src": "/art/our-neighborhood-festival/snail4.webp",
+   "w": 640,
+   "h": 487,
+   "caption": "On a card in Periwinkle's \"Guess Who\" game"
   }
  ],
  "patience": [
@@ -1461,6 +1551,12 @@
    "w": 640,
    "h": 487,
    "n": 2
+  },
+  {
+   "src": "/art/patience/snail3.webp",
+   "w": 640,
+   "h": 488,
+   "n": 0
   }
  ],
  "periwinkle-misses-his-friend": [
@@ -1497,6 +1593,24 @@
    "w": 640,
    "h": 488,
    "caption": "Behind the right side of the lamp"
+  },
+  {
+   "src": "/art/playing-store/snail2.webp",
+   "w": 640,
+   "h": 488,
+   "caption": "At the bottom of the striped party hat"
+  },
+  {
+   "src": "/art/playing-store/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "caption": "Riding in a toy boat in the bathtub"
+  },
+  {
+   "src": "/art/playing-store/snail4.webp",
+   "w": 640,
+   "h": 487,
+   "caption": "On a bookcase shelf in the store"
   }
  ],
  "pool-party": [
@@ -2033,6 +2147,12 @@
    "w": 640,
    "h": 487,
    "n": 2
+  },
+  {
+   "src": "/art/the-scavenger-hunt/snail3.webp",
+   "w": 640,
+   "h": 488,
+   "n": 0
   }
  ],
  "the-snack-chart": [
@@ -2141,6 +2261,12 @@
    "w": 640,
    "h": 487,
    "n": 1
+  },
+  {
+   "src": "/art/up-down-all-around/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "n": 2
   }
  ],
  "weight-and-balance": [
@@ -2539,12 +2665,34 @@
    "caption": "On the present store shelf, behind the clock"
   }
  ],
+ "you-a-blue-christmas-with-you": [
+  {
+   "src": "/art/you-a-blue-christmas-with-you/snail1.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "In the snow behind the chocolate cake"
+  }
+ ],
  "you-a-blues-clues-festival-of-lights": [
   {
    "src": "/art/you-a-blues-clues-festival-of-lights/snail1.webp",
    "w": 640,
    "h": 359,
    "caption": "Behind the right side of the snowy hedge"
+  }
+ ],
+ "you-a-tale-of-shovel-pail": [
+  {
+   "src": "/art/you-a-tale-of-shovel-pail/snail1.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "On the garden path outside the kitchen door"
+  },
+  {
+   "src": "/art/you-a-tale-of-shovel-pail/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the root of the big tree"
   }
  ],
  "you-abcs-with-blue": [
@@ -2925,6 +3073,12 @@
    "w": 640,
    "h": 359,
    "caption": "On the ledge of the stone ruins"
+  },
+  {
+   "src": "/art/you-blues-treasure-of-clue-lagoon/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "In the leaves at the foot of the palm tree"
   }
  ],
  "you-blues-wish-comes-true": [
@@ -3033,6 +3187,12 @@
    "w": 640,
    "h": 359,
    "caption": "Inside the left plant pot"
+  },
+  {
+   "src": "/art/you-feelin-filipino/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the plant next to the palm tree"
   }
  ],
  "you-getting-glasses-with-magenta": [
@@ -3103,6 +3263,14 @@
    "caption": "On the present under the tree"
   }
  ],
+ "you-happy-birthday-sage-ginger": [
+  {
+   "src": "/art/you-happy-birthday-sage-ginger/snail1.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "On the pink frosting hill"
+  }
+ ],
  "you-hola-mexico-city": [
   {
    "src": "/art/you-hola-mexico-city/snail1.webp",
@@ -3115,6 +3283,12 @@
    "w": 640,
    "h": 359,
    "caption": "Behind the pot on the shelf"
+  },
+  {
+   "src": "/art/you-hola-mexico-city/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the left side of the round planter"
   }
  ],
  "you-hotel-blue": [
@@ -3349,6 +3523,20 @@
    "w": 640,
    "h": 359,
    "caption": "On the conveyor belt"
+  },
+  {
+   "src": "/art/you-rainbow-puppys-skidoo-adventure/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the hedge on the stage"
+  }
+ ],
+ "you-return-of-the-thinking-squad": [
+  {
+   "src": "/art/you-return-of-the-thinking-squad/snail1.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Flying past in a red cape"
   }
  ],
  "you-sad-day-with-blue": [
@@ -3553,6 +3741,12 @@
    "w": 640,
    "h": 359,
    "caption": "In front of the hay bales"
+  },
+  {
+   "src": "/art/you-the-legend-of-the-jack-olantern/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "On a pumpkin behind the stem"
   }
  ],
  "you-the-thinking-squad": [
