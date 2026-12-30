@@ -265,6 +265,12 @@
    "w": 640,
    "h": 488,
    "n": 1
+  },
+  {
+   "src": "/art/blue-wants-to-play-a-game/snail3.webp",
+   "w": 640,
+   "h": 488,
+   "n": 2
   }
  ],
  "blue-wants-to-play-a-song-game": [
@@ -279,6 +285,12 @@
    "w": 640,
    "h": 485,
    "n": 2
+  },
+  {
+   "src": "/art/blue-wants-to-play-a-song-game/snail3.webp",
+   "w": 640,
+   "h": 485,
+   "n": 1
   }
  ],
  "blues-abcs": [
@@ -469,6 +481,12 @@
    "w": 640,
    "h": 485,
    "n": 0
+  },
+  {
+   "src": "/art/blues-favorite-song/snail2.webp",
+   "w": 640,
+   "h": 486,
+   "n": 1
   }
  ],
  "blues-first-holiday": [
@@ -499,6 +517,12 @@
    "w": 640,
    "h": 485,
    "n": 1
+  },
+  {
+   "src": "/art/blues-news/snail2.webp",
+   "w": 640,
+   "h": 485,
+   "n": 0
   }
  ],
  "blues-play": [
@@ -597,6 +621,12 @@
    "w": 640,
    "h": 486,
    "n": 1
+  },
+  {
+   "src": "/art/blues-surprise-at-two-oclock/snail2.webp",
+   "w": 640,
+   "h": 486,
+   "n": 0
   }
  ],
  "blues-wishes": [
@@ -1061,6 +1091,12 @@
    "w": 640,
    "h": 485,
    "n": 1
+  },
+  {
+   "src": "/art/math/snail2.webp",
+   "w": 640,
+   "h": 485,
+   "n": 0
   }
  ],
  "mechanics": [
@@ -1075,6 +1111,12 @@
    "w": 640,
    "h": 486,
    "n": 2
+  },
+  {
+   "src": "/art/mechanics/snail3.webp",
+   "w": 640,
+   "h": 486,
+   "n": 1
   }
  ],
  "meet-polka-dots": [
@@ -1111,6 +1153,20 @@
    "w": 640,
    "h": 487,
    "caption": "Behind the right side of the Thinking Chair"
+  }
+ ],
+ "nature": [
+  {
+   "src": "/art/nature/snail1.webp",
+   "w": 640,
+   "h": 486,
+   "n": 2
+  },
+  {
+   "src": "/art/nature/snail2.webp",
+   "w": 640,
+   "h": 487,
+   "n": 1
   }
  ],
  "numbers-everywhere": [
@@ -1335,6 +1391,12 @@
    "w": 640,
    "h": 487,
    "n": 1
+  },
+  {
+   "src": "/art/signs/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "n": 2
   }
  ],
  "snack-time": [
@@ -1409,6 +1471,12 @@
    "w": 640,
    "h": 485,
    "n": 1
+  },
+  {
+   "src": "/art/steve-gets-the-sniffles/snail3.webp",
+   "w": 640,
+   "h": 485,
+   "n": 2
   }
  ],
  "steve-goes-to-college": [
@@ -1865,6 +1933,12 @@
    "w": 640,
    "h": 485,
    "n": 1
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-with-her-picture/snail3.webp",
+   "w": 640,
+   "h": 485,
+   "n": 2
   }
  ],
  "what-does-blue-want-to-make": [
@@ -2001,6 +2075,12 @@
    "w": 640,
    "h": 484,
    "n": 2
+  },
+  {
+   "src": "/art/what-time-is-it-for-blue/snail3.webp",
+   "w": 640,
+   "h": 484,
+   "n": 0
   }
  ],
  "what-was-blues-dream-about": [

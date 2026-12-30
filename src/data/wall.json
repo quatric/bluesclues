@@ -10,6 +10,11 @@
     "src": "/art/100th-episode-celebration/picture2.webp",
     "w": 166,
     "h": 146
+   },
+   {
+    "src": "/art/100th-episode-celebration/picture3.webp",
+    "w": 165,
+    "h": 145
    }
   ],
   "bedroom": [
@@ -65,6 +70,16 @@
     "src": "/art/a-brand-new-game/felt2.webp",
     "w": 141,
     "h": 114
+   },
+   {
+    "src": "/art/a-brand-new-game/felt3.webp",
+    "w": 144,
+    "h": 114
+   },
+   {
+    "src": "/art/a-brand-new-game/felt4.webp",
+    "w": 144,
+    "h": 114
    }
   ],
   "letter": [
@@ -107,6 +122,13 @@
     "src": "/art/a-snowy-day/fridge1.webp",
     "w": 312,
     "h": 440
+   }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/a-snowy-day/bedroom1.webp",
+    "w": 280,
+    "h": 272
    }
   ]
  },
@@ -429,6 +451,16 @@
     "src": "/art/blocks/felt1.webp",
     "w": 171,
     "h": 137
+   },
+   {
+    "src": "/art/blocks/felt2.webp",
+    "w": 183,
+    "h": 145
+   },
+   {
+    "src": "/art/blocks/felt3.webp",
+    "w": 182,
+    "h": 145
    }
   ],
   "letter": [
@@ -1746,6 +1778,16 @@
     "src": "/art/cafe-blue/felt1.webp",
     "w": 156,
     "h": 126
+   },
+   {
+    "src": "/art/cafe-blue/felt2.webp",
+    "w": 156,
+    "h": 126
+   },
+   {
+    "src": "/art/cafe-blue/felt3.webp",
+    "w": 155,
+    "h": 126
    }
   ],
   "bedroom": [
@@ -1842,6 +1884,11 @@
     "src": "/art/colors-everywhere/felt2.webp",
     "w": 158,
     "h": 127
+   },
+   {
+    "src": "/art/colors-everywhere/felt3.webp",
+    "w": 167,
+    "h": 134
    }
   ],
   "letter": [
@@ -2101,6 +2148,11 @@
     "src": "/art/hide-and-seek/felt2.webp",
     "w": 163,
     "h": 131
+   },
+   {
+    "src": "/art/hide-and-seek/felt3.webp",
+    "w": 344,
+    "h": 275
    }
   ],
   "letter": [
@@ -3071,6 +3123,11 @@
     "src": "/art/numbers-everywhere/felt1.webp",
     "w": 137,
     "h": 109
+   },
+   {
+    "src": "/art/numbers-everywhere/felt2.webp",
+    "w": 259,
+    "h": 205
    }
   ],
   "letter": [
@@ -5126,6 +5183,11 @@
     "src": "/art/the-wrong-shirt/picture5.webp",
     "w": 177,
     "h": 157
+   },
+   {
+    "src": "/art/the-wrong-shirt/picture6.webp",
+    "w": 177,
+    "h": 155
    }
   ],
   "bedroom": [
@@ -8130,6 +8192,11 @@
     "src": "/art/you-mystery-of-the-missing-pies/picture1.webp",
     "w": 350,
     "h": 282
+   },
+   {
+    "src": "/art/you-mystery-of-the-missing-pies/picture2.webp",
+    "w": 343,
+    "h": 278
    }
   ],
   "felt": [
