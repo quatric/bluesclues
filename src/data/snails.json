@@ -2791,6 +2791,12 @@
    "w": 640,
    "h": 359,
    "caption": "On the pink picnic blanket"
+  },
+  {
+   "src": "/art/you-bluestock-blues-clues-you/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "On the corner of the blue blanket"
   }
  ],
  "you-building-with-blue": [
@@ -2867,6 +2873,12 @@
    "w": 640,
    "h": 359,
    "caption": "Behind the plant at the eye doctor"
+  },
+  {
+   "src": "/art/you-getting-glasses-with-magenta/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the left side of the daisy bush"
   }
  ],
  "you-getting-healthy-with-blue": [
@@ -2889,6 +2901,18 @@
    "w": 640,
    "h": 359,
    "n": 1
+  },
+  {
+   "src": "/art/you-growing-with-blue/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "n": 0
+  },
+  {
+   "src": "/art/you-growing-with-blue/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "n": 2
   }
  ],
  "you-happy-birthday-blue": [
@@ -3009,6 +3033,12 @@
    "w": 640,
    "h": 359,
    "caption": "In the hat on the floor"
+  },
+  {
+   "src": "/art/you-laugh-with-blue/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Riding a red scooter along the road"
   }
  ],
  "you-magentas-case-of-the-giggles": [
@@ -3133,6 +3163,12 @@
    "w": 640,
    "h": 359,
    "caption": "On top of the coat rack"
+  },
+  {
+   "src": "/art/you-sad-day-with-blue/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Between the flower pots on the window sill"
   }
  ],
  "you-sage-gingers-baby-book": [
@@ -3181,6 +3217,12 @@
    "w": 640,
    "h": 359,
    "caption": "Behind the right side of Sidetable Drawer"
+  },
+  {
+   "src": "/art/you-sleepy-singalong-with-blue/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the right side of the pink dollhouse"
   }
  ],
  "you-something-new-at-blues-school": [
@@ -3237,6 +3279,20 @@
    "w": 640,
    "h": 359,
    "caption": "In the flowers to the left of the tree"
+  }
+ ],
+ "you-story-time-with-blue": [
+  {
+   "src": "/art/you-story-time-with-blue/snail1.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the yellow flower by the tree stump"
+  },
+  {
+   "src": "/art/you-story-time-with-blue/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the wolf's tail by the toy chest"
   }
  ],
  "you-thankful-with-blue": [

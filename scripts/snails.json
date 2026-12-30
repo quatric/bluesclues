@@ -4258,6 +4258,16 @@
     0.6778
    ],
    "caption": "On the pink picnic blanket"
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E17.Bluestock.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 756.0,
+   "at": [
+    0.815,
+    0.47,
+    0.05
+   ],
+   "caption": "On the corner of the blue blanket"
   }
  ],
  "you-building-with-blue": [
@@ -4387,6 +4397,16 @@
     0.5028
    ],
    "caption": "Behind the plant at the eye doctor"
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E09.Getting.Glasses.with.Magenta.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 844.5,
+   "at": [
+    0.744,
+    0.577,
+    0.05
+   ],
+   "caption": "Behind the left side of the daisy bush"
   }
  ],
  "you-getting-healthy-with-blue": [
@@ -4423,6 +4443,26 @@
     0.6278
    ],
    "n": 1
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E10.Growing.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 44.5,
+   "at": [
+    0.956,
+    0.47,
+    0.05
+   ],
+   "n": 0
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E10.Growing.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 1250.0,
+   "at": [
+    0.352,
+    0.684,
+    0.05
+   ],
+   "n": 2
   }
  ],
  "you-happy-birthday-blue": [
@@ -4614,6 +4654,16 @@
     0.0786
    ],
    "caption": "In the hat on the floor"
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E07.Laugh.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 989.0,
+   "at": [
+    0.389,
+    0.24,
+    0.05
+   ],
+   "caption": "Riding a red scooter along the road"
   }
  ],
  "you-magentas-case-of-the-giggles": [
@@ -4806,6 +4856,16 @@
     0.2097
    ],
    "caption": "On top of the coat rack"
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E06.Sad.Day.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 981.5,
+   "at": [
+    0.42,
+    0.387,
+    0.05
+   ],
+   "caption": "Between the flower pots on the window sill"
   }
  ],
  "you-sage-gingers-baby-book": [
@@ -4889,6 +4949,16 @@
     0.6764
    ],
    "caption": "Behind the right side of Sidetable Drawer"
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E09.Sleepy.Singalong.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 276.0,
+   "at": [
+    0.655,
+    0.706,
+    0.05
+   ],
+   "caption": "Behind the right side of the pink dollhouse"
   }
  ],
  "you-song-time-with-blue": [
@@ -5668,6 +5738,28 @@
     0.05
    ],
    "n": 0
+  }
+ ],
+ "you-story-time-with-blue": [
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E12.Story.Time.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 746.0,
+   "at": [
+    0.06,
+    0.797,
+    0.05
+   ],
+   "caption": "Behind the yellow flower by the tree stump"
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E12.Story.Time.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 610.5,
+   "at": [
+    0.845,
+    0.737,
+    0.05
+   ],
+   "caption": "Behind the wolf's tail by the toy chest"
   }
  ]
 }
