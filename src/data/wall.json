@@ -862,14 +862,14 @@
    {
     "src": "/art/blues-big-musical/fridge1.webp",
     "w": 259,
-    "h": 322
+    "h": 362
    }
   ],
   "skidoo": [
    {
     "src": "/art/blues-big-musical/skidoo1.webp",
     "w": 440,
-    "h": 297
+    "h": 335
    }
   ]
  },
@@ -3500,6 +3500,542 @@
     "src": "/art/rhyme-time/skidoo1.webp",
     "w": 440,
     "h": 335
+   }
+  ]
+ },
+ "room-away-great-playdate": {
+  "scene": [
+   {
+    "src": "/art/room-away-great-playdate/scene1.webp",
+    "w": 440,
+    "h": 330,
+    "note": "Joe drives the train"
+   },
+   {
+    "src": "/art/room-away-great-playdate/scene2.webp",
+    "w": 440,
+    "h": 331,
+    "note": "Making friends under umbrellas in the city"
+   },
+   {
+    "src": "/art/room-away-great-playdate/scene3.webp",
+    "w": 440,
+    "h": 330,
+    "note": "Joe drives the taxi"
+   },
+   {
+    "src": "/art/room-away-great-playdate/scene4.webp",
+    "w": 440,
+    "h": 328,
+    "note": "A playdate at the beach"
+   },
+   {
+    "src": "/art/room-away-great-playdate/scene5.webp",
+    "w": 440,
+    "h": 331,
+    "note": "Joe flies the airplane"
+   }
+  ]
+ },
+ "room-beyond-your-wildest-dreams": {
+  "scene": [
+   {
+    "src": "/art/room-beyond-your-wildest-dreams/scene1.webp",
+    "w": 440,
+    "h": 334,
+    "note": "Polka Dots meets a toucan in the jungle"
+   },
+   {
+    "src": "/art/room-beyond-your-wildest-dreams/scene2.webp",
+    "w": 440,
+    "h": 334,
+    "note": "Blue and Polka Dots dressed as monkeys"
+   },
+   {
+    "src": "/art/room-beyond-your-wildest-dreams/scene3.webp",
+    "w": 440,
+    "h": 334,
+    "note": "Blue and Polka Dots under the sea"
+   },
+   {
+    "src": "/art/room-beyond-your-wildest-dreams/scene4.webp",
+    "w": 440,
+    "h": 324,
+    "note": "A trip to outer space in a cardboard box"
+   },
+   {
+    "src": "/art/room-beyond-your-wildest-dreams/scene5.webp",
+    "w": 440,
+    "h": 338,
+    "note": "A cow and milkshakes float through space"
+   }
+  ]
+ },
+ "room-blues-farm-playdate": {
+  "scene": [
+   {
+    "src": "/art/room-blues-farm-playdate/scene1.webp",
+    "w": 440,
+    "h": 330,
+    "note": "Blue and Sprinkles dress up as farmers"
+   },
+   {
+    "src": "/art/room-blues-farm-playdate/scene2.webp",
+    "w": 440,
+    "h": 330,
+    "note": "Counting the chickens in the henhouse"
+   },
+   {
+    "src": "/art/room-blues-farm-playdate/scene3.webp",
+    "w": 440,
+    "h": 330,
+    "note": "Joe visits as a farmer"
+   },
+   {
+    "src": "/art/room-blues-farm-playdate/scene4.webp",
+    "w": 440,
+    "h": 330,
+    "note": "Everyone sings together on the farm"
+   }
+  ]
+ },
+ "room-freds-birthday": {
+  "scene": [
+   {
+    "src": "/art/room-freds-birthday/scene1.webp",
+    "w": 440,
+    "h": 334,
+    "note": "Frederica finds the key to the Dress-Up Chest"
+   },
+   {
+    "src": "/art/room-freds-birthday/scene2.webp",
+    "w": 440,
+    "h": 334,
+    "note": "Boogie Woogie plays a song to celebrate"
+   },
+   {
+    "src": "/art/room-freds-birthday/scene3.webp",
+    "w": 440,
+    "h": 334,
+    "note": "Everyone gathers around the birthday cake"
+   }
+  ]
+ },
+ "room-holiday-wishes": {
+  "scene": [
+   {
+    "src": "/art/room-holiday-wishes/scene1.webp",
+    "w": 440,
+    "h": 332,
+    "note": "Frederica goes for a sleigh ride"
+   },
+   {
+    "src": "/art/room-holiday-wishes/scene2.webp",
+    "w": 440,
+    "h": 332,
+    "note": "The Doodle Board draws a string of lights"
+   },
+   {
+    "src": "/art/room-holiday-wishes/scene3.webp",
+    "w": 440,
+    "h": 332,
+    "note": "Roary and the menorah"
+   },
+   {
+    "src": "/art/room-holiday-wishes/scene4.webp",
+    "w": 440,
+    "h": 332,
+    "note": "Boogie Woogie and the dreidel"
+   },
+   {
+    "src": "/art/room-holiday-wishes/scene5.webp",
+    "w": 440,
+    "h": 332,
+    "note": "Presents under the tree"
+   }
+  ]
+ },
+ "room-hug-day": {
+  "scene": [
+   {
+    "src": "/art/room-hug-day/scene1.webp",
+    "w": 440,
+    "h": 332,
+    "note": "Blue spins the wheel to choose a game"
+   },
+   {
+    "src": "/art/room-hug-day/scene2.webp",
+    "w": 440,
+    "h": 330,
+    "note": "The Doodle Board draws a mail carrier in the rain and snow"
+   },
+   {
+    "src": "/art/room-hug-day/scene3.webp",
+    "w": 440,
+    "h": 330,
+    "note": "Blue and Boogie Woogie"
+   },
+   {
+    "src": "/art/room-hug-day/scene4.webp",
+    "w": 440,
+    "h": 330,
+    "note": "Hearts hang from the tree for Hug Day"
+   }
+  ]
+ },
+ "room-knights-of-the-snack-table": {
+  "scene": [
+   {
+    "src": "/art/room-knights-of-the-snack-table/scene1.webp",
+    "w": 440,
+    "h": 330,
+    "note": "King Joe with his two knights"
+   },
+   {
+    "src": "/art/room-knights-of-the-snack-table/scene2.webp",
+    "w": 440,
+    "h": 331,
+    "note": "Roary the wizard and the cauldron"
+   },
+   {
+    "src": "/art/room-knights-of-the-snack-table/scene3.webp",
+    "w": 440,
+    "h": 330,
+    "note": "The Doodle Board shows a maze"
+   },
+   {
+    "src": "/art/room-knights-of-the-snack-table/scene4.webp",
+    "w": 440,
+    "h": 330,
+    "note": "The castle"
+   }
+  ]
+ },
+ "room-little-blue-riding-hood": {
+  "scene": [
+   {
+    "src": "/art/room-little-blue-riding-hood/scene1.webp",
+    "w": 440,
+    "h": 331,
+    "note": "Blue and Sprinkles read the story"
+   },
+   {
+    "src": "/art/room-little-blue-riding-hood/scene2.webp",
+    "w": 440,
+    "h": 330,
+    "note": "Frederica packs a basket for Little Blue Riding Hood"
+   },
+   {
+    "src": "/art/room-little-blue-riding-hood/scene3.webp",
+    "w": 440,
+    "h": 332,
+    "note": "Choosing a path through the forest"
+   },
+   {
+    "src": "/art/room-little-blue-riding-hood/scene4.webp",
+    "w": 440,
+    "h": 329,
+    "note": "The wolf dressed as a police officer"
+   },
+   {
+    "src": "/art/room-little-blue-riding-hood/scene5.webp",
+    "w": 440,
+    "h": 330,
+    "note": "Snacks with the wolf at Grandma's house"
+   }
+  ]
+ },
+ "room-masterpiece-museum": {
+  "scene": [
+   {
+    "src": "/art/room-masterpiece-museum/scene1.webp",
+    "w": 440,
+    "h": 330,
+    "note": "Blue and Sprinkles make art"
+   },
+   {
+    "src": "/art/room-masterpiece-museum/scene2.webp",
+    "w": 440,
+    "h": 331,
+    "note": "Joe makes a picture with food"
+   },
+   {
+    "src": "/art/room-masterpiece-museum/scene3.webp",
+    "w": 440,
+    "h": 332,
+    "note": "Blue, Sprinkles and a painter friend at the museum"
+   },
+   {
+    "src": "/art/room-masterpiece-museum/scene4.webp",
+    "w": 440,
+    "h": 331,
+    "note": "The finished masterpiece"
+   },
+   {
+    "src": "/art/room-masterpiece-museum/scene5.webp",
+    "w": 440,
+    "h": 331,
+    "note": "Everyone celebrates at the museum"
+   }
+  ]
+ },
+ "room-mathstronauts": {
+  "scene": [
+   {
+    "src": "/art/room-mathstronauts/scene1.webp",
+    "w": 440,
+    "h": 332,
+    "note": "Blue and Sprinkles get ready for space"
+   },
+   {
+    "src": "/art/room-mathstronauts/scene2.webp",
+    "w": 440,
+    "h": 329,
+    "note": "Counting down to the rocket launch"
+   },
+   {
+    "src": "/art/room-mathstronauts/scene3.webp",
+    "w": 440,
+    "h": 332,
+    "note": "Blue and Sprinkles explore a red planet"
+   },
+   {
+    "src": "/art/room-mathstronauts/scene4.webp",
+    "w": 440,
+    "h": 331,
+    "note": "They find the number 4"
+   },
+   {
+    "src": "/art/room-mathstronauts/scene5.webp",
+    "w": 440,
+    "h": 330,
+    "note": "Joe the alien and the planets"
+   }
+  ]
+ },
+ "room-meet-blues-baby-brother": {
+  "scene": [
+   {
+    "src": "/art/room-meet-blues-baby-brother/scene1.webp",
+    "w": 440,
+    "h": 332,
+    "note": "Joe comes to Blue's room for a snack"
+   },
+   {
+    "src": "/art/room-meet-blues-baby-brother/scene2.webp",
+    "w": 440,
+    "h": 331,
+    "note": "Joe and Blue meet up with their friends"
+   },
+   {
+    "src": "/art/room-meet-blues-baby-brother/scene3.webp",
+    "w": 440,
+    "h": 332,
+    "note": "Joe and Blue meet a white puppy with spots"
+   },
+   {
+    "src": "/art/room-meet-blues-baby-brother/scene4.webp",
+    "w": 440,
+    "h": 332,
+    "note": "Balloons spell the word puppy"
+   },
+   {
+    "src": "/art/room-meet-blues-baby-brother/scene5.webp",
+    "w": 440,
+    "h": 332,
+    "note": "Joe paints the sky"
+   }
+  ]
+ },
+ "room-music-stars": {
+  "scene": [
+   {
+    "src": "/art/room-music-stars/scene1.webp",
+    "w": 440,
+    "h": 334,
+    "note": "Blue and Sprinkles play music"
+   },
+   {
+    "src": "/art/room-music-stars/scene2.webp",
+    "w": 440,
+    "h": 331,
+    "note": "Roary plays the xylophone"
+   },
+   {
+    "src": "/art/room-music-stars/scene3.webp",
+    "w": 440,
+    "h": 335,
+    "note": "Magenta visits to write a song"
+   },
+   {
+    "src": "/art/room-music-stars/scene4.webp",
+    "w": 440,
+    "h": 330,
+    "note": "Joe dances to the music"
+   },
+   {
+    "src": "/art/room-music-stars/scene5.webp",
+    "w": 440,
+    "h": 331,
+    "note": "The big show"
+   }
+  ]
+ },
+ "room-shape-detectives": {
+  "scene": [
+   {
+    "src": "/art/room-shape-detectives/scene1.webp",
+    "w": 440,
+    "h": 331,
+    "note": "Joe looks for clues with the detectives"
+   },
+   {
+    "src": "/art/room-shape-detectives/scene2.webp",
+    "w": 440,
+    "h": 331,
+    "note": "A paw print seen through a circle"
+   },
+   {
+    "src": "/art/room-shape-detectives/scene3.webp",
+    "w": 440,
+    "h": 331,
+    "note": "The Doodle Board makes a truck out of shapes"
+   },
+   {
+    "src": "/art/room-shape-detectives/scene4.webp",
+    "w": 440,
+    "h": 331,
+    "note": "Looking for an octagon"
+   },
+   {
+    "src": "/art/room-shape-detectives/scene5.webp",
+    "w": 440,
+    "h": 330,
+    "note": "The octagon is a stop sign"
+   }
+  ]
+ },
+ "room-snacktime-playdate": {
+  "scene": [
+   {
+    "src": "/art/room-snacktime-playdate/scene1.webp",
+    "w": 440,
+    "h": 334,
+    "note": "Blue spins the wheel to choose a game"
+   },
+   {
+    "src": "/art/room-snacktime-playdate/scene2.webp",
+    "w": 440,
+    "h": 335,
+    "note": "The Doodle Board draws a carrot"
+   },
+   {
+    "src": "/art/room-snacktime-playdate/scene3.webp",
+    "w": 440,
+    "h": 335,
+    "note": "The Doodle Board draws pancakes"
+   },
+   {
+    "src": "/art/room-snacktime-playdate/scene4.webp",
+    "w": 440,
+    "h": 334,
+    "note": "Blue dresses up as a mouse with a cookie"
+   },
+   {
+    "src": "/art/room-snacktime-playdate/scene5.webp",
+    "w": 440,
+    "h": 334,
+    "note": "The table is set for snack time"
+   }
+  ]
+ },
+ "room-sprinkles-sleepover": {
+  "scene": [
+   {
+    "src": "/art/room-sprinkles-sleepover/scene1.webp",
+    "w": 440,
+    "h": 331,
+    "note": "Sprinkles and Blue get into bed"
+   },
+   {
+    "src": "/art/room-sprinkles-sleepover/scene2.webp",
+    "w": 440,
+    "h": 330,
+    "note": "The Doodle Board shows an owl"
+   },
+   {
+    "src": "/art/room-sprinkles-sleepover/scene3.webp",
+    "w": 440,
+    "h": 330,
+    "note": "Joe counts ducks at bedtime"
+   },
+   {
+    "src": "/art/room-sprinkles-sleepover/scene4.webp",
+    "w": 440,
+    "h": 331,
+    "note": "Sprinkles imagines a boat on the water"
+   }
+  ]
+ },
+ "room-the-power-of-the-alphabet": {
+  "scene": [
+   {
+    "src": "/art/room-the-power-of-the-alphabet/scene1.webp",
+    "w": 440,
+    "h": 330,
+    "note": "Blue spins the wheel to choose a game"
+   },
+   {
+    "src": "/art/room-the-power-of-the-alphabet/scene2.webp",
+    "w": 440,
+    "h": 330,
+    "note": "Letters spell the word write"
+   },
+   {
+    "src": "/art/room-the-power-of-the-alphabet/scene3.webp",
+    "w": 440,
+    "h": 330,
+    "note": "Blue finds the letters R and E"
+   },
+   {
+    "src": "/art/room-the-power-of-the-alphabet/scene4.webp",
+    "w": 440,
+    "h": 330,
+    "note": "The Doodle Board shows the letter D"
+   }
+  ]
+ },
+ "room-world-travelers": {
+  "scene": [
+   {
+    "src": "/art/room-world-travelers/scene1.webp",
+    "w": 440,
+    "h": 330,
+    "note": "Blue sets off in the airplane"
+   },
+   {
+    "src": "/art/room-world-travelers/scene2.webp",
+    "w": 440,
+    "h": 330,
+    "note": "Blue and Sprinkles meet a penguin on the ice"
+   },
+   {
+    "src": "/art/room-world-travelers/scene3.webp",
+    "w": 440,
+    "h": 330,
+    "note": "Birds in the rainforest"
+   },
+   {
+    "src": "/art/room-world-travelers/scene4.webp",
+    "w": 440,
+    "h": 330,
+    "note": "Joe at the pyramids in Egypt"
+   },
+   {
+    "src": "/art/room-world-travelers/scene5.webp",
+    "w": 440,
+    "h": 330,
+    "note": "The travel trunk with three locks"
    }
   ]
  },

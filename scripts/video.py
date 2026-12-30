@@ -16,7 +16,7 @@ DONE = ROOT / 'src/data/art-video.json'
 
 def deint(name):
     """DVD rips are interlaced, which leaves combed edges on stills."""
-    return ['-vf', 'yadif=mode=send_frame'] if '/dvd/' in name else []
+    return ['-vf', 'yadif=mode=send_frame'] if 'DVDRip' in name else []
 
 
 def frame(base, cut, out):

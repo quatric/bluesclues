@@ -15731,5 +15731,931 @@
     ]
    }
   ]
+ },
+ "room-snacktime-playdate": {
+  "scene": [
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E01.Snacktime.Playdate.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 100.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Blue spins the wheel to choose a game"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E01.Snacktime.Playdate.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 400.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "The Doodle Board draws a carrot"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E01.Snacktime.Playdate.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 520.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "The Doodle Board draws pancakes"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E01.Snacktime.Playdate.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1000.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Blue dresses up as a mouse with a cookie"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E01.Snacktime.Playdate.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1180.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "The table is set for snack time"
+   }
+  ]
+ },
+ "room-freds-birthday": {
+  "scene": [
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E02.Freds.Birthday.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 520.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Frederica finds the key to the Dress-Up Chest"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E02.Freds.Birthday.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1120.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Boogie Woogie plays a song to celebrate"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E02.Freds.Birthday.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1300.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Everyone gathers around the birthday cake"
+   }
+  ]
+ },
+ "room-holiday-wishes": {
+  "scene": [
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E03.Holiday.Wishes.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 100.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Frederica goes for a sleigh ride"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E03.Holiday.Wishes.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 340.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "The Doodle Board draws a string of lights"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E03.Holiday.Wishes.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 580.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Roary and the menorah"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E03.Holiday.Wishes.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 940.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Boogie Woogie and the dreidel"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E03.Holiday.Wishes.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1180.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Presents under the tree"
+   }
+  ]
+ },
+ "room-hug-day": {
+  "scene": [
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E04.Hug.Day.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 100.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Blue spins the wheel to choose a game"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E04.Hug.Day.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 400.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "The Doodle Board draws a mail carrier in the rain and snow"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E04.Hug.Day.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 580.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Blue and Boogie Woogie"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E04.Hug.Day.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1300.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Hearts hang from the tree for Hug Day"
+   }
+  ]
+ },
+ "room-beyond-your-wildest-dreams": {
+  "scene": [
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E05.Beyond.Your.Wildest.Dreams.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 340.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Polka Dots meets a toucan in the jungle"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E05.Beyond.Your.Wildest.Dreams.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 400.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Blue and Polka Dots dressed as monkeys"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E05.Beyond.Your.Wildest.Dreams.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 700.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Blue and Polka Dots under the sea"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E05.Beyond.Your.Wildest.Dreams.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1180.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "A trip to outer space in a cardboard box"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E05.Beyond.Your.Wildest.Dreams.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1300.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "A cow and milkshakes float through space"
+   }
+  ]
+ },
+ "room-the-power-of-the-alphabet": {
+  "scene": [
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E07.The.Power.of.the.Alphabet.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 100.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Blue spins the wheel to choose a game"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E07.The.Power.of.the.Alphabet.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 220.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Letters spell the word write"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E07.The.Power.of.the.Alphabet.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 520.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Blue finds the letters R and E"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E07.The.Power.of.the.Alphabet.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1300.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "The Doodle Board shows the letter D"
+   }
+  ]
+ },
+ "room-meet-blues-baby-brother": {
+  "scene": [
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E06.Meet.Blues.Baby.Brother.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 40.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Joe comes to Blue's room for a snack"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E06.Meet.Blues.Baby.Brother.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 220.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Joe and Blue meet up with their friends"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E06.Meet.Blues.Baby.Brother.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 460.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Joe and Blue meet a white puppy with spots"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E06.Meet.Blues.Baby.Brother.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 880.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Balloons spell the word puppy"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S01E06.Meet.Blues.Baby.Brother.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1240.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Joe paints the sky"
+   }
+  ]
+ },
+ "room-blues-farm-playdate": {
+  "scene": [
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E01.Blues.Farm.Playdate.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 100.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Blue and Sprinkles dress up as farmers"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E01.Blues.Farm.Playdate.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 280.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Counting the chickens in the henhouse"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E01.Blues.Farm.Playdate.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1180.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Joe visits as a farmer"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E01.Blues.Farm.Playdate.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1360.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Everyone sings together on the farm"
+   }
+  ]
+ },
+ "room-shape-detectives": {
+  "scene": [
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E02.Shape.Detectives.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 160.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Joe looks for clues with the detectives"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E02.Shape.Detectives.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 520.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "A paw print seen through a circle"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E02.Shape.Detectives.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 760.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "The Doodle Board makes a truck out of shapes"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E02.Shape.Detectives.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1120.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Looking for an octagon"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E02.Shape.Detectives.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1180.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "The octagon is a stop sign"
+   }
+  ]
+ },
+ "room-masterpiece-museum": {
+  "scene": [
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E03.Masterpiece.Museum.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 100.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Blue and Sprinkles make art"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E03.Masterpiece.Museum.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 640.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Joe makes a picture with food"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E03.Masterpiece.Museum.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 820.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Blue, Sprinkles and a painter friend at the museum"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E03.Masterpiece.Museum.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1300.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "The finished masterpiece"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E03.Masterpiece.Museum.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1420.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Everyone celebrates at the museum"
+   }
+  ]
+ },
+ "room-sprinkles-sleepover": {
+  "scene": [
+   {
+    "file": "Blue's Room/Paramount+ Australia/Blues.Room.S02E03.Sprinkles.Sleepover.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 160.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Sprinkles and Blue get into bed"
+   },
+   {
+    "file": "Blue's Room/Paramount+ Australia/Blues.Room.S02E03.Sprinkles.Sleepover.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 700.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "The Doodle Board shows an owl"
+   },
+   {
+    "file": "Blue's Room/Paramount+ Australia/Blues.Room.S02E03.Sprinkles.Sleepover.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 880.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Joe counts ducks at bedtime"
+   },
+   {
+    "file": "Blue's Room/Paramount+ Australia/Blues.Room.S02E03.Sprinkles.Sleepover.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 1000.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Sprinkles imagines a boat on the water"
+   }
+  ]
+ },
+ "room-world-travelers": {
+  "scene": [
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E05.World.Travelers.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 280.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Blue sets off in the airplane"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E05.World.Travelers.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 400.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Blue and Sprinkles meet a penguin on the ice"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E05.World.Travelers.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 760.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Birds in the rainforest"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E05.World.Travelers.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1180.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Joe at the pyramids in Egypt"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E05.World.Travelers.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1300.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "The travel trunk with three locks"
+   }
+  ]
+ },
+ "room-mathstronauts": {
+  "scene": [
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E06.Mathtronauts.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 100.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Blue and Sprinkles get ready for space"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E06.Mathtronauts.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 520.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Counting down to the rocket launch"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E06.Mathtronauts.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 700.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Blue and Sprinkles explore a red planet"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E06.Mathtronauts.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 940.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "They find the number 4"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E06.Mathtronauts.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1240.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Joe the alien and the planets"
+   }
+  ]
+ },
+ "room-away-great-playdate": {
+  "scene": [
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E07.Away.Great.Playdate.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 280.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Joe drives the train"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E07.Away.Great.Playdate.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 460.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Making friends under umbrellas in the city"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E07.Away.Great.Playdate.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 700.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Joe drives the taxi"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E07.Away.Great.Playdate.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 820.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "A playdate at the beach"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E07.Away.Great.Playdate.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1120.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Joe flies the airplane"
+   }
+  ]
+ },
+ "room-knights-of-the-snack-table": {
+  "scene": [
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E09.Knights.of.the.Snack.Table.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 220.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "King Joe with his two knights"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E09.Knights.of.the.Snack.Table.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 640.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Roary the wizard and the cauldron"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E09.Knights.of.the.Snack.Table.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 940.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "The Doodle Board shows a maze"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E09.Knights.of.the.Snack.Table.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1240.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "The castle"
+   }
+  ]
+ },
+ "room-music-stars": {
+  "scene": [
+   {
+    "file": "Blue's Room/Paramount+ Australia/Blues.Room.S02E09.Music.Stars.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 160.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Blue and Sprinkles play music"
+   },
+   {
+    "file": "Blue's Room/Paramount+ Australia/Blues.Room.S02E09.Music.Stars.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 520.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Roary plays the xylophone"
+   },
+   {
+    "file": "Blue's Room/Paramount+ Australia/Blues.Room.S02E09.Music.Stars.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 700.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Magenta visits to write a song"
+   },
+   {
+    "file": "Blue's Room/Paramount+ Australia/Blues.Room.S02E09.Music.Stars.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 1180.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Joe dances to the music"
+   },
+   {
+    "file": "Blue's Room/Paramount+ Australia/Blues.Room.S02E09.Music.Stars.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 1420.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "The big show"
+   }
+  ]
+ },
+ "room-little-blue-riding-hood": {
+  "scene": [
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E08.Little.Red.Riding.Blue.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 100.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Blue and Sprinkles read the story"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E08.Little.Red.Riding.Blue.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 520.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Frederica packs a basket for Little Blue Riding Hood"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E08.Little.Red.Riding.Blue.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 700.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Choosing a path through the forest"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E08.Little.Red.Riding.Blue.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1000.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "The wolf dressed as a police officer"
+   },
+   {
+    "file": "Blue's Room/dvd/Blues.Room.S02E08.Little.Red.Riding.Blue.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+    "time": 1300.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "note": "Snacks with the wolf at Grandma's house"
+   }
+  ]
  }
 }

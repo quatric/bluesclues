@@ -22,7 +22,7 @@ from video import deint
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DONE = ROOT / 'src/data/wall.json'
 SHOTS = ROOT / '.cache/wall'
-WHOLE = 'letter', 'skidoo', 'fridge', 'board'   # cut as a plain rounded picture
+WHOLE = 'letter', 'skidoo', 'fridge', 'board', 'scene'   # cut as a plain rounded picture
 MARGIN = .13  # of wall kept around a frame's box, to find its edge in
 
 
@@ -55,11 +55,13 @@ def cut(spots, slug, kind, n):
     if kind in WHOLE:   # drop the black side bars
         lit = im.max(2) > 40
         xs, ys = np.nonzero(lit.mean(0) > .5)[0], np.nonzero(lit.mean(1) > .5)[0]
-        if kind == 'skidoo':   # some places are dark, so only drop black edges, and never much
+        if kind in ('skidoo', 'scene'):   # some places are dark, so only drop black edges, and never much
             h, w = lit.shape
             xs, ys = (np.nonzero((np.arange(n) >= n * .03) & (np.arange(n) < n * .97) | (lit.mean(k) > .02))[0] for n, k in ((w, 0), (h, 1)))
         if xs.size > 2 and ys.size > 2:
             im = im[ys[0] + 1:ys[-1], xs[0] + 1:xs[-1]]
+        if 'DVDRip' in spot['file']:   # stored as 720x480, shown as 4:3
+            im = cv2.resize(im, (im.shape[1], round(im.shape[0] * 9 / 8)))
     if kind in WHOLE or 'outline' in spot:
         # The mask is drawn oversized and shrunk so its edge is smooth.
         big = Image.new('L', (im.shape[1] * 4, im.shape[0] * 4), 0)
@@ -89,7 +91,7 @@ def cut(spots, slug, kind, n):
     src = f'/art/{slug}/{kind}{n}.webp'
     (ROOT / 'public/art' / slug).mkdir(parents=True, exist_ok=True)
     img.save(ROOT / ('public' + src), quality=86, method=6)
-    return {'src': src, 'w': img.width, 'h': img.height}, quality
+    return {'src': src, 'w': img.width, 'h': img.height, **({'note': spot['note']} if 'note' in spot else {})}, quality
 
 
 def main():
