@@ -87,12 +87,14 @@ nav.actions,div.actions{justify-content:space-between}
 @media(max-width:52rem){.bar>div{position:relative}.bar .brand{flex-basis:100%;padding-right:3rem}.bar button{position:absolute;right:0;top:.85rem}}
 @media(max-width:36rem){.bar>div{column-gap:.2rem}.bar a{font-size:.9rem;padding:.15rem .55rem}}
 @media(max-width:23rem){.bar .brand{font-size:1.55rem}.bar a{font-size:.8rem;padding:.15rem .3rem}.bar>div{column-gap:0;justify-content:space-between}}
-.facts dt{white-space:nowrap}.facts dd:has(.notebook){display:flow-root}
+.facts dt{white-space:nowrap}
 .wall{display:flex;flex-wrap:wrap;gap:.8rem;margin:0 0 .5rem}.wall img{width:min(11rem,44%);height:auto;align-self:center;filter:drop-shadow(0 3px 3px #0005)}
 .cols .details{grid-column:1/-1}
+@media(min-width:44rem){.cols:has(.book){grid-template-columns:repeat(3,1fr)}.cols:has(.book) .details{grid-column:span 2}}
+.book{text-align:center}.book h2{text-align:left}
 .facts .guess{display:block}
 .mail{margin:0;text-align:center}.mail img{width:min(28rem,100%);height:auto;border-radius:.6rem}
-.facts .credit{display:block;width:min(11rem,100%);text-align:center;font-size:.8rem;opacity:.75}.facts .credit a{display:block}
+.book .credit{display:block;text-align:center;font-size:.8rem;opacity:.75}.book .credit a{display:block}
 .notebook{width:11rem}
 .snails{list-style:none;padding:0!important;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem}
 .snails li{display:flex;flex-direction:column;gap:.35rem;text-align:center;line-height:1.3;overflow-wrap:break-word}
