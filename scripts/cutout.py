@@ -80,6 +80,8 @@ def fit(shape, mask, box=None):
     small = cv2.resize(mask.astype(np.float32), None, fx=q, fy=q, interpolation=cv2.INTER_AREA)
     if box is None:
         ys, xs = np.nonzero(small > .5)
+        if not xs.size:
+            return (0, 0, 0, 0, 0), 0
         b = np.array([xs.min(), ys.min(), xs.max() + 1, ys.max() + 1], float)
         starts = [0] * 5, [0, 0, 0, 0, .08], [0, 0, 0, 0, -.08]
     else:
@@ -112,7 +114,8 @@ def locate(im, kind, you):
         if ring is not None:
             place, q = fit(outline(name + '-ring'), ring, (cols * .1, rows * .1, cols * .9, rows * .9))
             w = place[2] - place[0]
-            if .6 * cols < w < 1.05 * cols and .8 < w / (place[3] - place[1]) < 1.7 and abs(place[4]) < .12:
+            h = place[3] - place[1]
+            if h > 0 and .6 * cols < w < 1.05 * cols and .8 < w / h < 1.7 and abs(place[4]) < .12:
                 return place, max(quality, min(q + .15, .94))
     return found, quality
 

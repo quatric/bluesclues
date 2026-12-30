@@ -7,7 +7,7 @@ HEAD = re.compile(r"^\*+\s*[\[']*(?:wrong|incorrect)\s*(?:answers?|guess(?:es)?)
 
 
 def clean(s):
-    s = re.sub(r'<!--.*?-->|<ref[^>]*>.*?</ref>|<ref[^>]*/>', '', s)
+    s = re.sub(r'<!--.*?-->|<ref[^>]*>.*?</ref>|<ref[^>]*/>', '', s, flags=re.I)
     s = re.sub(r'\{\{[Cc]olor\|[^|{}]*\|([^{}]*)\}\}', r'\1', s)
     s = re.sub(r'\{\{[^{}]*\}\}', '', s)
     s = re.sub(r'\[\[(?:File|Image|Category):[^\]]*\]\]', '', s, flags=re.I)

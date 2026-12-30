@@ -17,8 +17,16 @@ const show = SHOWS[e.show]; const pics = art(e.slug); const hung = wall(e.slug);
 const replica = (notebooks as Record<string, { src: string; w: number; h: number }>)[e.slug]; const notebook = replica ?? pics.notebook;
 type Snail = { src: string; w: number; h: number; n?: number; caption?: string };
 const snailShots = (snailPics as Record<string, Snail[]>)[e.slug] ?? [];
-// the written list first, then sightings that only the pictures record; three episodes slipped in a fourth
-const sightings = [...e.snails.map((text, i) => ({ text, pic: snailShots.find((p) => p.n === i) })), ...snailShots.filter((p) => p.n === undefined).map((pic) => ({ text: pic.caption ?? '', pic }))];
+// the written list first, then sightings that only the pictures record (or extra shots sharing an index); three episodes slipped in a fourth
+const usedShots = new Set<Snail>();
+const sightings = [
+  ...e.snails.map((text, i) => {
+    const pic = snailShots.find((p) => p.n === i);
+    if (pic) usedShots.add(pic);
+    return { text, pic };
+  }),
+  ...snailShots.filter((p) => !usedShots.has(p)).map((pic) => ({ text: pic.caption ?? '', pic })),
+];
 const snailGoal = ['shy', 'playing-store', 'our-neighborhood-festival'].includes(e.slug) ? 4 : 3;
 const hidden = (hiding as Record<string, string>)[e.slug];
 const note = (notes as Record<string, string>)[e.slug]; const sings = singing.includes(e.slug);

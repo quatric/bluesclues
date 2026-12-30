@@ -103,7 +103,7 @@ def split_flat(a, bg, at=None):
                 gaps.append((start + x) // 2)
             start = None
     # Words are uneven, so thirds can fall inside one: cuts picked by hand are fractions of the width.
-    cuts = [round(f * w) for f in at or []]
+    cuts = sorted(c for c in (round(f * w) for f in at or []) if 0 < c < w)
     for target in () if at else (w / 3, 2 * w / 3):
         near = [g for g in gaps if abs(g - target) < w * 0.12]
         cuts.append(min(near, key=lambda g: abs(g - target)) if near else int(target))
@@ -309,7 +309,7 @@ def build(e):
     clues = [None, None, None]
     if len(e['clues']) == 3:
         # A three-card picture picked by hand comes before the ones found by file name.
-        for name in ([fix['composite']] if 'composite' in fix else []) + comp:
+        for name in ([fix['composite']] if fix.get('composite') else []) + comp:
             img = fetch(name)
             parts = img and composite(img, fix.get('cuts'))
             if parts:
@@ -355,16 +355,17 @@ def build(e):
                     edges = np.unique(np.concatenate([labels[0], labels[-1], labels[:, 0], labels[:, -1]]))
                     cleared[..., 3][np.isin(labels, [i for i in edges if i and i != main_part])] = 0
                 part = trim(cleared)
-                clues[n] = {**save(part, f'{slug}/clue{n + 1}.webp', (460, 460)), 'color': False, 'file': cut['file']}
+                if part:
+                    clues[n] = {**save(part, f'{slug}/clue{n + 1}.webp', (460, 460)), 'color': False, 'file': cut['file']}
     out['clues'] = clues
-    for name in [fix['notebook']] if 'notebook' in fix else notebooks(e):
+    for name in [fix['notebook']] if fix.get('notebook') else notebooks(e):
         img = name and fetch(name)
         if img:
             out['notebook'] = {**save(img, f'{slug}/notebook.webp', (320, 320), 84), 'file': name}
             break
     if 'answer' in fix.get('drop', []):
         answer = []
-    for name in [fix['answer']] if 'answer' in fix else answer:
+    for name in [fix['answer']] if fix.get('answer') else answer:
         img = fetch(name)
         if img:
             out['answer'] = {**save(img, f'{slug}/answer.webp', (720, 540), 80), 'file': name}
@@ -386,6 +387,8 @@ def main():
     todo = [e for e in EPISODES if not only or e['slug'] in only]
     fetch_too = []
     for slug, fix in FIXES.items():
+        if slug not in C:
+            continue
         fetch_too.extend([fix.get('composite'), *fix.get('drawing', {}).values()])
         C[slug][2].extend(name for name in (fix.get('answer'), fix.get('frame', {}).get('file')) if name)
     load_info([n for e in todo for n in notebooks(e)] + [n for n in fetch_too if n])

@@ -53,7 +53,8 @@ def cut(spots, slug, kind, n):
     if kind == 'letter':   # drop the black side bars
         lit = im.max(2) > 40
         xs, ys = np.nonzero(lit.mean(0) > .5)[0], np.nonzero(lit.mean(1) > .5)[0]
-        im = im[ys[0] + 1:ys[-1], xs[0] + 1:xs[-1]]
+        if xs.size > 2 and ys.size > 2:
+            im = im[ys[0] + 1:ys[-1], xs[0] + 1:xs[-1]]
     if kind == 'letter' or 'outline' in spot:
         # The mask is drawn oversized and shrunk so its edge is smooth.
         big = Image.new('L', (im.shape[1] * 4, im.shape[0] * 4), 0)
@@ -73,7 +74,10 @@ def cut(spots, slug, kind, n):
         if 'donor' in spot:
             s, k, i = spot['donor'].split()
             other = shot(s, k, spots[s][k][int(i) - 1])
-            im, place = cutout.patch(im, place, other, cutout.locate(other, k, you)[0], kind, you, spot.get('inner'))
+            donor_place = cutout.locate(other, k, you)[0]
+            if donor_place is None:
+                raise ValueError(f'Could not locate donor frame {spot["donor"]} for {slug}/{kind}/{n}')
+            im, place = cutout.patch(im, place, other, donor_place, kind, you, spot.get('inner'))
         out = cutout.cut(im, kind, you, place)
     img = Image.fromarray(cv2.cvtColor(out, cv2.COLOR_BGRA2RGBA))
     img.thumbnail((440, 440), Image.LANCZOS)
@@ -98,7 +102,8 @@ def main():
         done[slug] = {kind: [None] * len(found) if kind in kinds else done.get(slug, {}).get(kind) for kind, found in spots[slug].items()}
         for old in (ROOT / 'public/art' / slug).glob('*.webp'):
             kind = old.stem.rstrip('0123456789')
-            if kind in ('picture', 'felt', 'bedroom', 'letter') and int(old.stem[len(kind):]) > len(spots[slug].get(kind, [])):
+            suffix = old.stem[len(kind):]
+            if kind in ('picture', 'felt', 'bedroom', 'letter') and suffix.isdigit() and int(suffix) > len(spots[slug].get(kind, [])):
                 old.unlink()
     with concurrent.futures.ProcessPoolExecutor(4) as pool:
         for (slug, kind, n), (info, quality) in zip(jobs, pool.map(cut, *zip(*[(spots, *j) for j in jobs]), chunksize=8)):

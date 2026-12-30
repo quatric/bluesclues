@@ -98,6 +98,7 @@ def wall(img, box, scale=4, loose=34, fill=False, chalk=False):
     x0,y0,x1,y1=box;m=max(8,round(.24*max(x1-x0,y1-y0)));X0,Y0,X1,Y1=max(x0-m,0),max(y0-m,0),min(x1+m,img.width),min(y1+m,img.height)
     im=img.convert('RGB').crop((X0,Y0,X1,Y1));im=im.resize((im.width*scale,im.height*scale),Image.BICUBIC);a=np.asarray(im).astype(np.float32);H,W=a.shape[:2]
     b=max(3,int(m*scale*.3));ring=np.ones((H,W),bool);ring[b:-b,b:-b]=False
+    if not ring.any(): return None
     # the few most common surround colors, found by greedy picking
     r=a[ring][::7];cols=[]
     left=r
@@ -107,6 +108,7 @@ def wall(img, box, scale=4, loose=34, fill=False, chalk=False):
         near=np.abs(left-c).max(1)<26;c=left[near].mean(0) if near.any() else c;cols.append(c);left=left[np.abs(left-c).max(1)>=26]
     dark=bool(cols) and (np.abs(r-cols[0]).max(1)<40).mean()>.35   # a mostly dark surround really is the wall
     cols=[c for i,c in enumerate(cols) if (i==0 and dark) or not (c.sum()<230 or (c.min()>200 and c.max()-c.min()<26))]   # a line or white fill is never wall
+    if not cols: return None
     d=np.min([np.sqrt(((a-c)**2).sum(-1)) for c in cols],0)
     # colors between two wall colors are wall too
     for i in range(len(cols)):
@@ -126,6 +128,7 @@ def wall(img, box, scale=4, loose=34, fill=False, chalk=False):
     if chalk:
         k=np.isin(l,[i for i in keep if np.median(a[ys[i-1]][l[ys[i-1]]==i].min(-1))>120])
         far=ndimage.distance_transform_edt(~k);rgb=np.repeat(np.where(far<1.2*scale,250.,30.)[...,None],3,2);alpha=np.clip(2.6*scale-far,0,1);yy,xx=np.nonzero(alpha)
+        if not yy.size: return None
         return Image.fromarray(np.dstack([rgb,alpha*255]).astype(np.uint8)[yy.min():yy.max()+1,xx.min():xx.max()+1],'RGBA')
     if fill: k=ndimage.binary_fill_holes(k)
     core=ndimage.binary_erosion(k,iterations=scale//2+1)|(k&(a.sum(-1)<200));core=core if core.any() else k
@@ -157,7 +160,7 @@ def make(job):
         try:
             img = frame(base, cut, out)
             break
-        except (subprocess.CalledProcessError, OSError):
+        except (subprocess.SubprocessError, OSError):
             img = None
     out.unlink(missing_ok=True)
     if img is None:
@@ -166,7 +169,10 @@ def make(job):
     folder.mkdir(parents=True, exist_ok=True)
     if slot.startswith('clue') and not cut.get('photo'):
         src = f'/art/{slug}/{slot}.svg'
-        w, h = strokes.draw(img, ROOT / ('public' + src), **{k: cut[k] for k in ('colors', 'chalk', 'white', 'crayon') if k in cut})
+        try:
+            w, h = strokes.draw(img, ROOT / ('public' + src), **{k: cut[k] for k in ('colors', 'chalk', 'white', 'crayon') if k in cut})
+        except ValueError:
+            return slug, slot, None
     else:
         img.thumbnail((720, 720))
         w, h = img.size
@@ -180,11 +186,14 @@ def make(job):
 
 def main():
     base = os.environ['VIDEO_BASE']
+    if not base.startswith(('http://', 'https://')):
+        raise ValueError(f'VIDEO_BASE must be an http(s) URL: {base}')
     cuts = json.loads((ROOT / 'scripts/video.json').read_text())
     done = json.loads(DONE.read_text()) if DONE.exists() else {}
     # an argument is an episode, or episode/slot for one picture
     jobs = [(slug, slot, cut) for slug, _, only in (arg.partition('/') for arg in sys.argv[1:] or cuts)
-            for slot, cut in cuts[slug].items() if only in ('', slot)]
+            if slug in cuts for slot, cut in cuts[slug].items() if only in ('', slot)]
+    (ROOT / '.cache').mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(dir=ROOT / '.cache') as tmp, concurrent.futures.ProcessPoolExecutor(5) as pool:
         for slug, slot, pic in pool.map(make, [(base, tmp, n, *job) for n, job in enumerate(jobs)]):
             if pic:

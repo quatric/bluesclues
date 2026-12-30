@@ -16,7 +16,10 @@ def trim(im):
 
 
 def still(s):
-    url = f"{os.environ['VIDEO_BASE'].rstrip('/')}/{urllib.parse.quote(s['file'])}"
+    base = os.environ['VIDEO_BASE']
+    if not base.startswith(('http://', 'https://')):
+        raise ValueError(f'VIDEO_BASE must be an http(s) URL: {base}')
+    url = f"{base.rstrip('/')}/{urllib.parse.quote(s['file'])}"
     png = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(s['time']), '-i', url,
                           *deint(s['file']), '-frames:v', '1', '-f', 'image2pipe', '-vcodec', 'png', '-'], capture_output=True, check=True, timeout=300).stdout
     im = Image.open(io.BytesIO(png)).convert('RGB')
@@ -27,7 +30,10 @@ def screenshot(s):
     import art
     art.load_info([s['wiki']])
     (art.CACHE / 'img').mkdir(parents=True, exist_ok=True)
-    return art.fetch(s['wiki']).convert('RGB')
+    im = art.fetch(s['wiki'])
+    if im is None:
+        raise ValueError(f"Could not fetch wiki screenshot: {s['wiki']}")
+    return im.convert('RGB')
 
 
 def picture(slug, n, s):
@@ -47,7 +53,8 @@ def main():
         for slug, jobs in running.items():
             out[slug] = [job.result() for job in jobs]
             for old in (ROOT / 'public/art' / slug).glob('snail*.webp'):
-                if int(old.stem[5:]) > len(jobs):
+                suffix = old.stem[5:]
+                if suffix.isdigit() and int(suffix) > len(jobs):
                     old.unlink()
     DONE.write_text(json.dumps(dict(sorted(out.items())), indent=1) + '\n')
     print(sum(map(len, out.values())), 'snails')

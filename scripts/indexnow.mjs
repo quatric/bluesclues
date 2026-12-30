@@ -4,8 +4,8 @@ import { readdirSync } from 'node:fs';
 const host = 'bluesclues.quatricsoftware.com';
 const decodeXml = (s) => s
   .replace(/^\s*<!\[CDATA\[([\s\S]*?)\]\]>\s*$/, '$1')
-  .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
-  .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(parseInt(d, 10)))
+  .replace(/&#x([0-9a-f]+);/gi, (m, h) => { const cp = parseInt(h, 16); return cp <= 0x10ffff ? String.fromCodePoint(cp) : m; })
+  .replace(/&#(\d+);/g, (m, d) => { const cp = parseInt(d, 10); return cp <= 0x10ffff ? String.fromCodePoint(cp) : m; })
   .replace(/&(?:amp|lt|gt|quot|apos);/g, (m) => ({ '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&apos;': "'" })[m]);
 const key = readdirSync(new URL('../public', import.meta.url)).map((f) => f.match(/^([0-9a-f]{32})\.txt$/)?.[1]).find(Boolean);
 if (!key) throw new Error('No key file in public/');

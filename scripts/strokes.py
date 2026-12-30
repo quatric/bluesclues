@@ -113,7 +113,7 @@ def draw(im, out, colors=False, chalk=False, white=False, crayon=BLACK):
         raise ValueError('No strokes found in clue drawing')
     x, y = int(xs.min()) - 2 * k, int(ys.min()) - 2 * k
     w, h = int(xs.max()) + 1 + 2 * k - x, int(ys.max()) + 1 + 2 * k - y
-    body = ''.join('<g fill="%s" transform="%s"><path d="%s"/></g>' % (c, *trace(m, speck)) for c, m in found)
+    body = ''.join(f'<g fill="{c}" transform="{tr}"><path d="{d}"/></g>' for c, m in found for tr, d in (trace(m, speck),) if d)
     out.write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x} {y} {w} {h}">{body}</svg>\n')
     f = 400 / max(w, h)
     return round(w * f), round(h * f)

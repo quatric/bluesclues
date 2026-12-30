@@ -64,7 +64,8 @@ def episodes(show):
                     seasons.add(int(sm.group(1)))
             if 'playlistVideoRenderer' in o:
                 v = o['playlistVideoRenderer']
-                videos[v['videoId']] = (season, text(v['title']))
+                if 'videoId' in v and 'title' in v:
+                    videos[v['videoId']] = (season, text(v['title']))
         todo = sorted(seasons - done - set(todo)) + todo
     return title, videos
 

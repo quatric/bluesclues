@@ -73,12 +73,18 @@ def pieces(im):
     out = []
     for i in sorted(range(n), key=lambda i: -(lab == i + 1).sum()):
         part = a.copy(); part[..., 3][~ndimage.binary_dilation(lab == i + 1, iterations=1)] = 0
-        part = Image.fromarray(part); out.append((part.getbbox(), part.crop(part.getbbox())))
+        part = Image.fromarray(part)
+        bbox = part.getbbox()
+        if bbox:
+            out.append((bbox, part.crop(bbox)))
     return out
 
 def with_crayon(chair, shirt):
     """The chair notebook with its green crayon swapped for the one in a shirt notebook's photo."""
-    (box, book), (spot, green) = pieces(chair)[:2]
+    parts = pieces(chair)
+    if len(parts) < 2:
+        raise ValueError('Could not separate notebook and crayon in chair photo')
+    (box, book), (spot, green) = parts[:2]
     lying = next((p for _, p in pieces(shirt)[1:] if p.width > 4 * p.height), None)
     if lying is None:
         raise ValueError('Could not locate horizontal crayon in shirt photo')
