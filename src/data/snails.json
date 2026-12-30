@@ -987,6 +987,12 @@
    "w": 640,
    "h": 485,
    "n": 1
+  },
+  {
+   "src": "/art/geography/snail3.webp",
+   "w": 640,
+   "h": 485,
+   "caption": "Behind the basket on the library bookcase"
   }
  ],
  "hide-and-seek": [
@@ -3213,6 +3219,12 @@
    "w": 640,
    "h": 359,
    "caption": "On the grass next to the bush"
+  },
+  {
+   "src": "/art/you-firefighter-blue-to-the-rescue/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "On the yellow mailbox behind its purple flag"
   }
  ],
  "you-getting-glasses-with-magenta": [
