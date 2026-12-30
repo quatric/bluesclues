@@ -167,6 +167,12 @@
    "w": 640,
    "h": 486,
    "n": 2
+  },
+  {
+   "src": "/art/art-appreciation/snail3.webp",
+   "w": 640,
+   "h": 486,
+   "n": 0
   }
  ],
  "bedtime-business": [
@@ -429,6 +435,12 @@
    "w": 640,
    "h": 485,
    "n": 1
+  },
+  {
+   "src": "/art/blues-big-pajama-party/snail2.webp",
+   "w": 640,
+   "h": 487,
+   "n": 0
   }
  ],
  "blues-big-treasure-hunt": [
@@ -457,6 +469,18 @@
    "w": 640,
    "h": 486,
    "n": 2
+  },
+  {
+   "src": "/art/blues-birthday/snail2.webp",
+   "w": 640,
+   "h": 485,
+   "n": 0
+  },
+  {
+   "src": "/art/blues-birthday/snail3.webp",
+   "w": 640,
+   "h": 485,
+   "n": 1
   }
  ],
  "blues-book-nook": [
@@ -589,6 +613,12 @@
    "w": 640,
    "h": 486,
    "n": 2
+  },
+  {
+   "src": "/art/blues-sad-day/snail3.webp",
+   "w": 640,
+   "h": 486,
+   "n": 0
   }
  ],
  "blues-school": [
@@ -623,6 +653,12 @@
    "w": 640,
    "h": 485,
    "n": 2
+  },
+  {
+   "src": "/art/blues-senses/snail3.webp",
+   "w": 640,
+   "h": 485,
+   "n": 1
   }
  ],
  "blues-story-time": [
@@ -651,6 +687,12 @@
    "w": 640,
    "h": 486,
    "n": 0
+  },
+  {
+   "src": "/art/blues-surprise-at-two-oclock/snail3.webp",
+   "w": 640,
+   "h": 486,
+   "n": 2
   }
  ],
  "blues-wishes": [
@@ -857,6 +899,12 @@
    "w": 640,
    "h": 486,
    "n": 2
+  },
+  {
+   "src": "/art/hide-and-seek/snail3.webp",
+   "w": 640,
+   "h": 486,
+   "n": 0
   }
  ],
  "i-did-that": [
@@ -1177,6 +1225,12 @@
    "w": 640,
    "h": 485,
    "n": 0
+  },
+  {
+   "src": "/art/math/snail3.webp",
+   "w": 640,
+   "h": 485,
+   "n": 2
   }
  ],
  "mechanics": [
@@ -1247,6 +1301,12 @@
    "w": 640,
    "h": 487,
    "n": 1
+  },
+  {
+   "src": "/art/nature/snail3.webp",
+   "w": 640,
+   "h": 486,
+   "n": 0
   }
  ],
  "numbers-everywhere": [
@@ -1349,6 +1409,12 @@
    "w": 640,
    "h": 485,
    "n": 0
+  },
+  {
+   "src": "/art/pool-party/snail2.webp",
+   "w": 640,
+   "h": 485,
+   "n": 1
   }
  ],
  "prehistoric-blue": [
@@ -1671,6 +1737,12 @@
    "w": 640,
    "h": 487,
    "caption": "Next to the pumpkins under the scarecrow"
+  },
+  {
+   "src": "/art/thankful/snail3.webp",
+   "w": 640,
+   "h": 486,
+   "caption": "Behind the right side of Side Table Drawer"
   }
  ],
  "the-alphabet-train": [
@@ -1839,6 +1911,12 @@
    "w": 640,
    "h": 486,
    "n": 2
+  },
+  {
+   "src": "/art/the-lost-episode/snail3.webp",
+   "w": 640,
+   "h": 486,
+   "n": 0
   }
  ],
  "the-scavenger-hunt": [
@@ -1875,6 +1953,12 @@
    "w": 640,
    "h": 487,
    "n": 1
+  },
+  {
+   "src": "/art/the-trying-game/snail3.webp",
+   "w": 640,
+   "h": 486,
+   "n": 2
   }
  ],
  "the-wrong-shirt": [
@@ -1909,6 +1993,12 @@
    "w": 640,
    "h": 486,
    "n": 1
+  },
+  {
+   "src": "/art/ticketys-favorite-nursery-rhyme/snail3.webp",
+   "w": 640,
+   "h": 486,
+   "n": 2
   }
  ],
  "un-d-a-con-plum": [
@@ -2031,6 +2121,12 @@
    "w": 640,
    "h": 486,
    "n": 1
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/snail3.webp",
+   "w": 640,
+   "h": 486,
+   "n": 2
   }
  ],
  "what-does-blue-want-to-do-with-her-picture": [
@@ -2173,6 +2269,12 @@
    "w": 640,
    "h": 487,
    "n": 1
+  },
+  {
+   "src": "/art/what-story-does-blue-want-to-play/snail3.webp",
+   "w": 640,
+   "h": 485,
+   "n": 2
   }
  ],
  "what-time-is-it-for-blue": [
@@ -2281,6 +2383,12 @@
    "w": 640,
    "h": 485,
    "n": 1
+  },
+  {
+   "src": "/art/whats-that-sound/snail3.webp",
+   "w": 640,
+   "h": 486,
+   "n": 2
   }
  ],
  "words": [
@@ -2303,6 +2411,20 @@
    "n": 2
   }
  ],
+ "you-123s-with-blue": [
+  {
+   "src": "/art/you-123s-with-blue/snail1.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "On a tree branch by the lemonade stand"
+  },
+  {
+   "src": "/art/you-123s-with-blue/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "On the present store shelf, behind the clock"
+  }
+ ],
  "you-a-blues-clues-festival-of-lights": [
   {
    "src": "/art/you-a-blues-clues-festival-of-lights/snail1.webp",
@@ -2323,6 +2445,12 @@
    "w": 640,
    "h": 359,
    "n": 1
+  },
+  {
+   "src": "/art/you-abcs-with-blue/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "By the wall behind the potted plant"
   }
  ],
  "you-big-news-with-blue": [
@@ -2357,6 +2485,12 @@
    "w": 640,
    "h": 359,
    "caption": "In the bottom right corner of the audience"
+  },
+  {
+   "src": "/art/you-blue-goes-green/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Under the red bench"
   }
  ],
  "you-blue-makes-a-movie-with-you": [
@@ -2421,6 +2555,12 @@
    "w": 640,
    "h": 359,
    "caption": "In the small tunnel by the pond"
+  },
+  {
+   "src": "/art/you-blues-big-beat-band/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the right side of the Thinking Chair"
   }
  ],
  "you-blues-big-costume-parade": [
@@ -2443,6 +2583,12 @@
    "w": 640,
    "h": 359,
    "caption": "On top of the speaker"
+  },
+  {
+   "src": "/art/you-blues-big-dance-party/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "n": 0
   }
  ],
  "you-blues-big-imagination": [
@@ -2457,6 +2603,12 @@
    "w": 640,
    "h": 359,
    "caption": "Behind the right side of the house"
+  },
+  {
+   "src": "/art/you-blues-big-imagination/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Inside the tire swing"
   }
  ],
  "you-blues-big-neighborhood-adventure": [
@@ -2465,6 +2617,12 @@
    "w": 640,
    "h": 359,
    "n": 0
+  },
+  {
+   "src": "/art/you-blues-big-neighborhood-adventure/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "n": 1
   }
  ],
  "you-blues-breaking-news": [
@@ -2481,6 +2639,12 @@
    "w": 640,
    "h": 359,
    "caption": "At the bus window next to Magenta"
+  },
+  {
+   "src": "/art/you-blues-countdown-celebration/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the left side of the turntable stand"
   }
  ],
  "you-blues-mystery-present": [
@@ -2517,12 +2681,26 @@
    "caption": "At the ballot box"
   }
  ],
+ "you-blues-night-before-christmas": [
+  {
+   "src": "/art/you-blues-night-before-christmas/snail1.webp",
+   "w": 640,
+   "h": 359,
+   "n": 0
+  }
+ ],
  "you-blues-rainy-day-rainbow": [
   {
    "src": "/art/you-blues-rainy-day-rainbow/snail1.webp",
    "w": 640,
    "h": 359,
    "caption": "Behind the left side of the Thinking Chair"
+  },
+  {
+   "src": "/art/you-blues-rainy-day-rainbow/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the folded clothes in the closet"
   }
  ],
  "you-blues-show-and-tell-surprise": [
@@ -2627,6 +2805,12 @@
    "w": 640,
    "h": 359,
    "caption": "At the living room window"
+  },
+  {
+   "src": "/art/you-building-with-blue/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "n": 1
   }
  ],
  "you-camp-clue-hits-the-trail": [
@@ -2869,6 +3053,12 @@
    "w": 640,
    "h": 359,
    "n": 1
+  },
+  {
+   "src": "/art/you-meet-josh/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "n": 2
   }
  ],
  "you-night-at-the-blueseum": [
@@ -3103,6 +3293,12 @@
    "w": 640,
    "h": 359,
    "caption": "On the laundry shelf"
+  },
+  {
+   "src": "/art/you-the-thinking-squad/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "n": 0
   }
  ],
  "you-ticketys-big-musical-morning": [
