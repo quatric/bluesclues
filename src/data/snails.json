@@ -79,6 +79,12 @@
    "w": 640,
    "h": 487,
    "n": 2
+  },
+  {
+   "src": "/art/adventure/snail3.webp",
+   "w": 640,
+   "h": 488,
+   "n": 1
   }
  ],
  "adventures-in-art": [
@@ -385,6 +391,12 @@
    "w": 640,
    "h": 488,
    "n": 2
+  },
+  {
+   "src": "/art/blues-big-costume-party/snail3.webp",
+   "w": 640,
+   "h": 488,
+   "n": 1
   }
  ],
  "blues-big-holiday": [
@@ -515,6 +527,12 @@
    "w": 640,
    "h": 488,
    "n": 1
+  },
+  {
+   "src": "/art/blues-collection/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "n": 2
   }
  ],
  "blues-favorite-song": [
@@ -775,6 +793,12 @@
    "w": 640,
    "h": 489,
    "caption": "Behind the right side of the right table"
+  },
+  {
+   "src": "/art/cafe-blue/snail3.webp",
+   "w": 640,
+   "h": 489,
+   "n": 0
   }
  ],
  "can-you-help": [
@@ -973,6 +997,12 @@
    "w": 640,
    "h": 486,
    "n": 2
+  },
+  {
+   "src": "/art/inventions/snail3.webp",
+   "w": 640,
+   "h": 488,
+   "n": 1
   }
  ],
  "joe-gets-a-clue": [
@@ -1349,6 +1379,18 @@
    "w": 640,
    "h": 487,
    "n": 1
+  },
+  {
+   "src": "/art/occupations/snail2.webp",
+   "w": 640,
+   "h": 487,
+   "n": 0
+  },
+  {
+   "src": "/art/occupations/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "n": 2
   }
  ],
  "our-neighborhood-festival": [
@@ -1385,6 +1427,18 @@
    "w": 640,
    "h": 489,
    "n": 0
+  },
+  {
+   "src": "/art/periwinkle-misses-his-friend/snail2.webp",
+   "w": 640,
+   "h": 488,
+   "n": 2
+  },
+  {
+   "src": "/art/periwinkle-misses-his-friend/snail3.webp",
+   "w": 640,
+   "h": 488,
+   "n": 1
   }
  ],
  "playdates": [
@@ -2527,6 +2581,12 @@
    "w": 640,
    "h": 359,
    "n": 1
+  },
+  {
+   "src": "/art/you-blues-beach-bonanza/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Riding on the sponge boat in the wading pool"
   }
  ],
  "you-blues-big-baking-show": [
@@ -2569,6 +2629,18 @@
    "w": 640,
    "h": 359,
    "caption": "Inside the rolled-up rug"
+  },
+  {
+   "src": "/art/you-blues-big-costume-parade/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the flowers by the yellow post"
+  },
+  {
+   "src": "/art/you-blues-big-costume-parade/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the right side of the blue suitcase"
   }
  ],
  "you-blues-big-dance-party": [
@@ -2623,6 +2695,12 @@
    "w": 640,
    "h": 359,
    "n": 1
+  },
+  {
+   "src": "/art/you-blues-big-neighborhood-adventure/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the right side of the daisy bush"
   }
  ],
  "you-blues-breaking-news": [
@@ -3089,6 +3167,14 @@
    "w": 640,
    "h": 359,
    "n": 2
+  }
+ ],
+ "you-mystery-of-the-missing-pies": [
+  {
+   "src": "/art/you-mystery-of-the-missing-pies/snail1.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the left side of the barrel"
   }
  ],
  "you-night-at-the-blueseum": [
