@@ -1375,11 +1375,17 @@
   {
    "src": "/art/what-does-blue-want-to-make/snail1.webp",
    "w": 640,
+   "h": 473,
+   "n": 0
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make/snail2.webp",
+   "w": 640,
    "h": 487,
    "n": 1
   },
   {
-   "src": "/art/what-does-blue-want-to-make/snail2.webp",
+   "src": "/art/what-does-blue-want-to-make/snail3.webp",
    "w": 640,
    "h": 487,
    "n": 2
@@ -1519,6 +1525,12 @@
    "w": 640,
    "h": 485,
    "n": 0
+  },
+  {
+   "src": "/art/whats-that-sound/snail2.webp",
+   "w": 640,
+   "h": 485,
+   "n": 1
   }
  ],
  "words": [
