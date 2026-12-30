@@ -825,6 +825,12 @@
    "w": 640,
    "h": 488,
    "n": 2
+  },
+  {
+   "src": "/art/can-you-help/snail3.webp",
+   "w": 640,
+   "h": 488,
+   "n": 0
   }
  ],
  "colors-everywhere": [
@@ -839,6 +845,12 @@
    "w": 640,
    "h": 487,
    "n": 0
+  },
+  {
+   "src": "/art/colors-everywhere/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "n": 1
   }
  ],
  "contraptions": [
@@ -2029,6 +2041,12 @@
    "w": 640,
    "h": 488,
    "caption": "Behind the signpost"
+  },
+  {
+   "src": "/art/the-snack-chart/snail2.webp",
+   "w": 640,
+   "h": 487,
+   "caption": "Behind the left edge of the snack chart"
   }
  ],
  "the-trying-game": [
@@ -2459,6 +2477,12 @@
    "w": 640,
    "h": 488,
    "n": 1
+  },
+  {
+   "src": "/art/whats-so-funny/snail3.webp",
+   "w": 640,
+   "h": 488,
+   "n": 2
   }
  ],
  "whats-that-sound": [
@@ -2765,6 +2789,12 @@
    "w": 640,
    "h": 359,
    "caption": "Behind the left side of the turntable stand"
+  },
+  {
+   "src": "/art/you-blues-countdown-celebration/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the roof of the clubhouse"
   }
  ],
  "you-blues-mystery-present": [
@@ -3207,6 +3237,12 @@
    "w": 640,
    "h": 359,
    "caption": "Behind the bedroom curtain"
+  },
+  {
+   "src": "/art/you-mailtime-mystery/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Carrying a package past the vegetable garden"
   }
  ],
  "you-meet-josh": [
@@ -3241,6 +3277,12 @@
    "w": 640,
    "h": 359,
    "caption": "Behind the rock by the pond"
+  },
+  {
+   "src": "/art/you-mystery-of-the-missing-pies/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "On the grass by the flower bush"
   }
  ],
  "you-night-at-the-blueseum": [
@@ -3341,6 +3383,12 @@
    "w": 640,
    "h": 359,
    "caption": "At the kitchen window"
+  },
+  {
+   "src": "/art/you-sage-gingers-baby-book/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the red table leg"
   }
  ],
  "you-science-with-blue": [
@@ -3389,6 +3437,12 @@
    "w": 640,
    "h": 359,
    "caption": "On the grass by the swings"
+  },
+  {
+   "src": "/art/you-something-new-at-blues-school/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "On the window sill behind the curtain"
   }
  ],
  "you-song-time-with-blue": [
@@ -3541,6 +3595,12 @@
    "w": 640,
    "h": 359,
    "caption": "Behind the apple tree"
+  },
+  {
+   "src": "/art/you-welcome-to-blues-bistro/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Between the apple tree and the felt picture"
   }
  ],
  "you-welcome-to-camp-clue": [

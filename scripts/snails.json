@@ -1259,6 +1259,16 @@
     0.05
    ],
    "n": 2
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E24.Can.You.Help.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 89.0,
+   "at": [
+    0.598,
+    0.77,
+    0.05
+   ],
+   "n": 0
   }
  ],
  "contraptions": [
@@ -3096,6 +3106,16 @@
     0.0936
    ],
    "caption": "Behind the signpost"
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E02.The.Snack.Chart.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 1211.0,
+   "at": [
+    0.541,
+    0.648,
+    0.05
+   ],
+   "caption": "Behind the left edge of the snack chart"
   }
  ],
  "the-trying-game": [
@@ -4184,6 +4204,16 @@
     0.05
    ],
    "caption": "Behind the left side of the turntable stand"
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E30.Blues.Countdown.Celebration.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 134.5,
+   "at": [
+    0.497,
+    0.21,
+    0.05
+   ],
+   "caption": "Behind the roof of the clubhouse"
   }
  ],
  "you-blues-mystery-present": [
@@ -5090,6 +5120,16 @@
     0.5375
    ],
    "caption": "At the kitchen window"
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E03.Sage.and.Gingers.Baby.Book.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 998.0,
+   "at": [
+    0.942,
+    0.725,
+    0.05
+   ],
+   "caption": "Behind the red table leg"
   }
  ],
  "you-science-with-blue": [
@@ -5371,6 +5411,16 @@
     0.7389
    ],
    "caption": "Behind the apple tree"
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E06.Welcome.to.Blues.Bistro.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 1058.0,
+   "at": [
+    0.155,
+    0.725,
+    0.05
+   ],
+   "caption": "Between the apple tree and the felt picture"
   }
  ],
  "you-welcome-to-camp-clue": [
@@ -5606,6 +5656,16 @@
     0.05
    ],
    "n": 0
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E01.Colors.Everywhere.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 583.25,
+   "at": [
+    0.25,
+    0.71,
+    0.05
+   ],
+   "n": 1
   }
  ],
  "morning-music": [
@@ -5733,6 +5793,16 @@
     0.6083
    ],
    "n": 1
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E15.Whats.So.Funny.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 1228.5,
+   "at": [
+    0.742,
+    0.697,
+    0.05
+   ],
+   "n": 2
   }
  ],
  "blues-first-holiday": [
@@ -5852,6 +5922,16 @@
     0.3556
    ],
    "caption": "Behind the bedroom curtain"
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E10.Mailtime.Mystery.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 480.5,
+   "at": [
+    0.964,
+    0.44,
+    0.05
+   ],
+   "caption": "Carrying a package past the vegetable garden"
   }
  ],
  "you-something-new-at-blues-school": [
@@ -5865,6 +5945,16 @@
     0.625
    ],
    "caption": "On the grass by the swings"
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E17.Something.New.at.Blues.School.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 434.5,
+   "at": [
+    0.73,
+    0.396,
+    0.05
+   ],
+   "caption": "On the window sill behind the curtain"
   }
  ],
  "you-blues-breaking-news": [
@@ -6022,6 +6112,16 @@
     0.05
    ],
    "caption": "Behind the rock by the pond"
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E19.Mystery.of.the.Missing.Pies.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 999.75,
+   "at": [
+    0.557,
+    0.45,
+    0.05
+   ],
+   "caption": "On the grass by the flower bush"
   }
  ]
 }
