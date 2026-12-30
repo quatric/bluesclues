@@ -379,6 +379,12 @@
    "w": 640,
    "h": 487,
    "caption": "Behind the left side of the toy chest"
+  },
+  {
+   "src": "/art/blues-backyard-ballgame-bonanza/snail3.webp",
+   "w": 640,
+   "h": 480,
+   "caption": "Behind the baseball next to the toy chest"
   }
  ],
  "blues-big-band": [
@@ -452,20 +458,20 @@
  "blues-big-musical": [
   {
    "src": "/art/blues-big-musical/snail1.webp",
-   "w": 640,
-   "h": 433,
+   "w": 624,
+   "h": 476,
    "n": 0
   },
   {
    "src": "/art/blues-big-musical/snail2.webp",
-   "w": 640,
-   "h": 430,
+   "w": 629,
+   "h": 476,
    "caption": "Watching the music show from the audience"
   },
   {
    "src": "/art/blues-big-musical/snail3.webp",
-   "w": 640,
-   "h": 431,
+   "w": 628,
+   "h": 476,
    "n": 2
   }
  ],
@@ -808,20 +814,20 @@
  "bluestock": [
   {
    "src": "/art/bluestock/snail1.webp",
-   "w": 640,
-   "h": 434,
+   "w": 615,
+   "h": 469,
    "n": 1
   },
   {
    "src": "/art/bluestock/snail2.webp",
-   "w": 640,
-   "h": 433,
+   "w": 616,
+   "h": 468,
    "n": 2
   },
   {
    "src": "/art/bluestock/snail3.webp",
-   "w": 640,
-   "h": 433,
+   "w": 615,
+   "h": 468,
    "caption": "On the edge of the stage"
   }
  ],
@@ -1764,8 +1770,8 @@
  "room-meet-blues-baby-brother": [
   {
    "src": "/art/room-meet-blues-baby-brother/snail1.webp",
-   "w": 640,
-   "h": 427,
+   "w": 639,
+   "h": 480,
    "caption": "Behind the leg of the easel"
   }
  ],
@@ -1838,8 +1844,8 @@
  "skidoo-adventure": [
   {
    "src": "/art/skidoo-adventure/snail1.webp",
-   "w": 640,
-   "h": 429,
+   "w": 630,
+   "h": 475,
    "caption": "Made of painted cardboard, between the flowers"
   }
  ],

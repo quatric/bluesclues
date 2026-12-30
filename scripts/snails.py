@@ -20,8 +20,10 @@ def still(s):
     if not base.startswith(('http://', 'https://')):
         raise ValueError(f'VIDEO_BASE must be an http(s) URL: {base}')
     url = f"{base.rstrip('/')}/{urllib.parse.quote(s['file'])}"
+    # DVD and Amazon copies store squashed pixels, so stretch them back to square
+    look = ','.join([*deint(s['file'])[1:], 'scale=iw*sar:ih', 'setsar=1'])
     png = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(s['time']), '-i', url,
-                          *deint(s['file']), '-frames:v', '1', '-f', 'image2pipe', '-vcodec', 'png', '-'], capture_output=True, check=True, timeout=300).stdout
+                          '-vf', look, '-frames:v', '1', '-f', 'image2pipe', '-vcodec', 'png', '-'], capture_output=True, check=True, timeout=300).stdout
     im = Image.open(io.BytesIO(png)).convert('RGB')
     return im
 
