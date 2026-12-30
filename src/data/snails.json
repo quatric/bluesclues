@@ -2125,6 +2125,12 @@
    "src": "/art/you-abcs-with-blue/snail1.webp",
    "w": 640,
    "h": 359,
+   "n": 0
+  },
+  {
+   "src": "/art/you-abcs-with-blue/snail2.webp",
+   "w": 640,
+   "h": 359,
    "n": 1
   }
  ],
@@ -2151,6 +2157,12 @@
  "you-blue-goes-green": [
   {
    "src": "/art/you-blue-goes-green/snail1.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the front bush by the path"
+  },
+  {
+   "src": "/art/you-blue-goes-green/snail2.webp",
    "w": 640,
    "h": 359,
    "caption": "In the bottom right corner of the audience"
@@ -2264,6 +2276,14 @@
    "n": 0
   }
  ],
+ "you-blues-breaking-news": [
+  {
+   "src": "/art/you-blues-breaking-news/snail1.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the yellow plant pot"
+  }
+ ],
  "you-blues-countdown-celebration": [
   {
    "src": "/art/you-blues-countdown-celebration/snail1.webp",
@@ -2353,6 +2373,12 @@
    "src": "/art/you-blues-treasure-hunt/snail2.webp",
    "w": 640,
    "h": 359,
+   "n": 1
+  },
+  {
+   "src": "/art/you-blues-treasure-hunt/snail3.webp",
+   "w": 640,
+   "h": 359,
    "n": 2
   }
  ],
@@ -2423,7 +2449,13 @@
    "src": "/art/you-camp-clue-hits-the-trail/snail2.webp",
    "w": 640,
    "h": 359,
-   "caption": "On the log above the trail"
+   "caption": "Behind the tree by the trail"
+  },
+  {
+   "src": "/art/you-camp-clue-hits-the-trail/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "On the grass by the pond"
   }
  ],
  "you-colors-everywhere-with-blue": [
@@ -2432,6 +2464,12 @@
    "w": 640,
    "h": 359,
    "n": 0
+  },
+  {
+   "src": "/art/you-colors-everywhere-with-blue/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "On the lawn to the left of the big painting"
   }
  ],
  "you-feelin-filipino": [
@@ -2440,6 +2478,12 @@
    "w": 640,
    "h": 359,
    "caption": "Behind the left plant pot"
+  },
+  {
+   "src": "/art/you-feelin-filipino/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Inside the left plant pot"
   }
  ],
  "you-getting-glasses-with-magenta": [

@@ -3367,6 +3367,17 @@
  "you-abcs-with-blue": [
   {
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E04.ABCs.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 194.67,
+   "box": [
+    0.8438,
+    0.6917,
+    0.8781,
+    0.7528
+   ],
+   "n": 0
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E04.ABCs.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
    "time": 774.983,
    "box": [
     0.7328,
@@ -3413,6 +3424,17 @@
   }
  ],
  "you-blue-goes-green": [
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E01.Blue.Goes.Green.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 74.13,
+   "box": [
+    0.1109,
+    0.575,
+    0.1453,
+    0.6361
+   ],
+   "caption": "Behind the front bush by the path"
+  },
   {
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E01.Blue.Goes.Green.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
    "time": 1295.461,
@@ -3715,6 +3737,17 @@
   },
   {
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E03.Blues.Treasure.Hunt.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 515.137,
+   "box": [
+    0.1297,
+    0.2639,
+    0.1641,
+    0.325
+   ],
+   "n": 1
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E03.Blues.Treasure.Hunt.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
    "time": 1280.578,
    "box": [
     0.1672,
@@ -3834,6 +3867,17 @@
   },
   {
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E03.Camp.Clue.Hits.the.Trail.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 417.467,
+   "box": [
+    0.3609,
+    0.5194,
+    0.3953,
+    0.5806
+   ],
+   "caption": "Behind the tree by the trail"
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E03.Camp.Clue.Hits.the.Trail.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
    "time": 468.802,
    "box": [
     0.6859,
@@ -3841,7 +3885,7 @@
     0.7547,
     0.2222
    ],
-   "caption": "On the log above the trail"
+   "caption": "On the grass by the pond"
   }
  ],
  "you-colors-everywhere-with-blue": [
@@ -3855,6 +3899,17 @@
     0.9722
    ],
    "n": 0
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E15.Colors.Everywhere.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 1280.93,
+   "box": [
+    0.1047,
+    0.2472,
+    0.1391,
+    0.3083
+   ],
+   "caption": "On the lawn to the left of the big painting"
   }
  ],
  "you-feelin-filipino": [
@@ -3868,6 +3923,17 @@
     0.6792
    ],
    "caption": "Behind the left plant pot"
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E18.Feelin.Filipino.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 998.0,
+   "box": [
+    0.0859,
+    0.575,
+    0.1203,
+    0.6361
+   ],
+   "caption": "Inside the left plant pot"
   }
  ],
  "you-getting-glasses-with-magenta": [
@@ -4916,6 +4982,19 @@
     0.625
    ],
    "caption": "On the grass by the swings"
+  }
+ ],
+ "you-blues-breaking-news": [
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E29.Blues.Breaking.News.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 84.5,
+   "box": [
+    0.0922,
+    0.7278,
+    0.1266,
+    0.7889
+   ],
+   "caption": "Behind the yellow plant pot"
   }
  ]
 }
