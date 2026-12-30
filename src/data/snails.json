@@ -91,6 +91,12 @@
   {
    "src": "/art/animals-in-our-house/snail1.webp",
    "w": 640,
+   "h": 488,
+   "n": 0
+  },
+  {
+   "src": "/art/animals-in-our-house/snail2.webp",
+   "w": 640,
    "h": 487,
    "n": 1
   }
@@ -241,6 +247,12 @@
  "blues-big-costume-party": [
   {
    "src": "/art/blues-big-costume-party/snail1.webp",
+   "w": 640,
+   "h": 488,
+   "n": 0
+  },
+  {
+   "src": "/art/blues-big-costume-party/snail2.webp",
    "w": 640,
    "h": 488,
    "n": 2
@@ -529,6 +541,20 @@
    "src": "/art/environments/snail3.webp",
    "w": 640,
    "h": 488,
+   "n": 1
+  }
+ ],
+ "geography": [
+  {
+   "src": "/art/geography/snail1.webp",
+   "w": 640,
+   "h": 485,
+   "n": 0
+  },
+  {
+   "src": "/art/geography/snail2.webp",
+   "w": 640,
+   "h": 485,
    "n": 1
   }
  ],
@@ -962,6 +988,12 @@
    "src": "/art/soccer-practice/snail1.webp",
    "w": 640,
    "h": 487,
+   "n": 0
+  },
+  {
+   "src": "/art/soccer-practice/snail2.webp",
+   "w": 640,
+   "h": 487,
    "n": 1
   }
  ],
@@ -1094,8 +1126,13 @@
   {
    "src": "/art/the-big-book-about-us/snail2.webp",
    "w": 640,
-   "h": 488,
+   "h": 487,
    "n": 2
+  },
+  {
+   "src": "/art/the-big-book-about-us/snail3.webp",
+   "w": 640,
+   "h": 488
   }
  ],
  "the-boat-float": [
@@ -1838,6 +1875,14 @@
    "h": 359
   }
  ],
+ "you-its-your-birthday": [
+  {
+   "src": "/art/you-its-your-birthday/snail1.webp",
+   "w": 640,
+   "h": 360,
+   "n": 0
+  }
+ ],
  "you-josh-visits-the-philippines": [
   {
    "src": "/art/you-josh-visits-the-philippines/snail1.webp",
@@ -2092,6 +2137,20 @@
    "src": "/art/you-the-thinking-squad/snail1.webp",
    "w": 640,
    "h": 359
+  }
+ ],
+ "you-ticketys-big-musical-morning": [
+  {
+   "src": "/art/you-ticketys-big-musical-morning/snail1.webp",
+   "w": 640,
+   "h": 360,
+   "n": 0
+  },
+  {
+   "src": "/art/you-ticketys-big-musical-morning/snail2.webp",
+   "w": 640,
+   "h": 360,
+   "n": 1
   }
  ],
  "you-welcome-to-blues-bistro": [

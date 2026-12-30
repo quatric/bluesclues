@@ -150,6 +150,17 @@
  "animals-in-our-house": [
   {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E28.Animals.in.our.House.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 568.568,
+   "box": [
+    0.3484,
+    0.3146,
+    0.3766,
+    0.3521
+   ],
+   "n": 0
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E28.Animals.in.our.House.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
    "time": 1349.348,
    "at": [
     0.7712,
@@ -413,6 +424,17 @@
     0.1383,
     0.6831,
     0.0915
+   ],
+   "n": 0
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E28.Blues.Big.Costume.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 1365.364,
+   "box": [
+    0.67,
+    0.6183,
+    0.7066,
+    0.6671
    ],
    "n": 2
   }
@@ -1620,6 +1642,17 @@
  "soccer-practice": [
   {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E08.Soccer.Practice.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 220.22,
+   "box": [
+    0.7984,
+    0.2021,
+    0.8266,
+    0.2396
+   ],
+   "n": 0
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E08.Soccer.Practice.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
    "time": 574.574,
    "box": [
     0.1625,
@@ -1847,14 +1880,24 @@
   },
   {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E25.The.Big.Book.About.Us.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 920.92,
+   "box": [
+    0.0791,
+    0.6138,
+    0.1241,
+    0.6737
+   ],
+   "n": 2
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E25.The.Big.Book.About.Us.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
    "time": 1193.192,
    "box": [
     0.7883,
     0.5415,
     0.8289,
     0.5897
-   ],
-   "n": 2
+   ]
   }
  ],
  "the-boat-float": [
@@ -3611,6 +3654,67 @@
     0.2383,
     0.8847
    ]
+  }
+ ],
+ "geography": [
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E03.Geography.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 810.81,
+   "box": [
+    0.7156,
+    0.5771,
+    0.7438,
+    0.6146
+   ],
+   "n": 0
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E03.Geography.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 1053.052,
+   "box": [
+    0.3016,
+    0.5271,
+    0.3297,
+    0.5646
+   ],
+   "n": 1
+  }
+ ],
+ "you-its-your-birthday": [
+  {
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E19_It's YOUR Birthday!.mp4",
+   "time": 786.786,
+   "box": [
+    0.565,
+    0.8767,
+    0.5959,
+    0.9317
+   ],
+   "n": 0
+  }
+ ],
+ "you-ticketys-big-musical-morning": [
+  {
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E15_Tickety's Big Musical Morning.mp4",
+   "time": 196.196,
+   "box": [
+    0.3259,
+    0.2683,
+    0.3569,
+    0.3233
+   ],
+   "n": 0
+  },
+  {
+   "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E15_Tickety's Big Musical Morning.mp4",
+   "time": 1017.016,
+   "box": [
+    0.7447,
+    0.0267,
+    0.7897,
+    0.1067
+   ],
+   "n": 1
   }
  ]
 }
