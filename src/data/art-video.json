@@ -701,7 +701,7 @@
   "clue3": {
    "src": "/art/blue-wants-to-play-a-song-game/clue3.svg",
    "w": 400,
-   "h": 286,
+   "h": 295,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E14.Blue.Wants.To.Play.a.Song.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
    "color": true
   }
@@ -1454,7 +1454,7 @@
   },
   "clue1": {
    "src": "/art/animal-behavior/clue1.svg",
-   "w": 377,
+   "w": 396,
    "h": 400,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E07.Animal.Behavior.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
    "color": true
@@ -1948,7 +1948,7 @@
   "clue2": {
    "src": "/art/blues-collection/clue2.svg",
    "w": 400,
-   "h": 323,
+   "h": 324,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E25.Blues.Collection.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
    "color": true
   }
@@ -2121,7 +2121,7 @@
   },
   "clue2": {
    "src": "/art/whats-new-blue/clue2.svg",
-   "w": 378,
+   "w": 379,
    "h": 400,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E06.Whats.New.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
    "color": true
@@ -5035,7 +5035,7 @@
  "the-alphabet-train": {
   "clue1": {
    "src": "/art/the-alphabet-train/clue1.svg",
-   "w": 284,
+   "w": 362,
    "h": 400,
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E16.Alphabet.Train.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
    "color": true
@@ -5389,7 +5389,7 @@
   },
   "clue3": {
    "src": "/art/you-blues-big-baking-show/clue3.svg",
-   "w": 394,
+   "w": 379,
    "h": 400,
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E07.Blues.Big.Baking.Show.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
    "color": true
@@ -5866,8 +5866,8 @@
  "you-rock-on-rainbow-puppy": {
   "clue1": {
    "src": "/art/you-rock-on-rainbow-puppy/clue1.svg",
-   "w": 400,
-   "h": 278,
+   "w": 386,
+   "h": 400,
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E23.Rock.On.Rainbow.Puppy.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
    "color": true
   },

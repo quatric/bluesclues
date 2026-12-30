@@ -1,26 +1,14 @@
-"""Turn a clue drawing cut from the video into clean crayon strokes: an SVG in one crayon color, or a few for drawings in color.
+"""Turn a clue drawing cut from the video into clean crayon strokes: an SVG in black crayon,
+or also in the other crayons the clue itself was drawn with.
 
-Needs potrace. Which crayon it is follows the host's shirt in src/data/episodes.json."""
-import functools, json, pathlib, re, subprocess
+Needs potrace."""
+import re, subprocess
 import numpy as np
 from PIL import Image
 from scipy import ndimage
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-CRAYONS = dict(green='#1f8f45', blue='#1f74d1', red='#d62a2f', orange='#ea7a1c', yellow='#e3a900', purple='#7a3db0',
-               brown='#9a5a2a', pink='#e2557f')
-BLUE = {'blues-big-pajama-party', 'bedtime-business'}  # Steve in his pajamas
-DARK = '#2c2c38'
+BLACK = '#1a1a1a'
 INK = [np.array(c, float) for c in ((252, 252, 252), (222, 222, 222), (35, 35, 38), (95, 95, 98))]  # paper, shaded paper, lines, soft lines
-
-
-@functools.cache
-def crayon(slug):
-    e = next(e for e in json.loads((ROOT / 'src/data/episodes.json').read_text()) if e['slug'] == slug)
-    shirt = (e['shirt'] or '').split(', ')[0].lower()
-    if slug in BLUE:
-        return CRAYONS['blue']
-    return CRAYONS.get(shirt) or CRAYONS['blue' if e['host'] == 'Josh' or slug.startswith('you-') else 'green']
 
 
 def enlarge(im):
@@ -83,14 +71,14 @@ def palette(im):
     return found
 
 
-def layers(im, line_color):
+def layers(im):
     """One mask per color, each pixel going to the color it is closest to."""
     rgb, _, k = enlarge(im)
     colors = palette(im)
     soft = lab(np.stack([ndimage.gaussian_filter(rgb[..., c], .7 * k) for c in range(3)], -1))
     nearest = np.stack([np.linalg.norm((soft - lab(c)) * [.8, 1, 1], axis=-1) for c in INK + colors]).argmin(0)
     masks = [('#%02x%02x%02x' % tuple(int(v) for v in c), nearest == i + 4) for i, c in enumerate(colors)]
-    masks.append((line_color, (nearest == 2) | (nearest == 3)))
+    masks.append((BLACK, (nearest == 2) | (nearest == 3)))
     masks = [(c, specks(m, (2.2 * k) ** 2)) for c, m in masks]
     return [(c, m) for c, m in masks if m.sum() > .004 * (nearest > 1).sum()], k
 
@@ -103,19 +91,20 @@ def trace(mask, speck):
     return re.search(r'<g transform="(.*?)"', svg).group(1), path
 
 
-def draw(im, slug, out, colors=False, dark=False, chalk=False, white=False):
-    """Write the strokes to out and return their size."""
-    line_color = DARK if dark else crayon(slug)
-    if white:   # white crayon: the shape itself, with a gray edge to show on white paper
-        _, alpha, k = enlarge(im)
-        shape = ndimage.binary_closing(alpha > .5, iterations=k)
-        found, speck = [('#b9bdcf', ndimage.binary_dilation(shape, iterations=3 * k)), ('#fff', shape)], (2.2 * k) ** 2
-    elif colors:
-        found, k = layers(im, line_color)
+def draw(im, out, colors=False, chalk=False, white=False, crayon=BLACK):
+    """Write the strokes to out and return their size. "colors" keeps several crayons apart, "crayon" is the one it was
+    all drawn with when that is not black, and "white" is for drawings with white crayon in them."""
+    found = []
+    if colors:
+        found, k = layers(im)
         speck = (1.5 * k) ** 2
-    if not white and not (colors and found):
+    if not found:
         mask, k = lines(im, chalk)
-        found, speck = [(line_color, mask)], (2.2 * k) ** 2
+        found, speck = [(crayon, mask)], (2.2 * k) ** 2
+    if white:   # the shape itself, with a gray edge to show on white paper, below any black
+        shape = specks(ndimage.binary_closing(enlarge(im)[1] > .5, iterations=2 * k), (6 * k) ** 2)
+        found = [(c, m) for c, m in found if m.sum() > .02 * shape.sum()]
+        found = [('#b9bdcf', ndimage.binary_dilation(shape, iterations=3 * k)), ('#fff', shape)] + found
     ys, xs = np.nonzero(np.any([m for _, m in found], 0))
     x, y = int(xs.min()) - 2 * k, int(ys.min()) - 2 * k
     w, h = int(xs.max()) + 1 + 2 * k - x, int(ys.max()) + 1 + 2 * k - y

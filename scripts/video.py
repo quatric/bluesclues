@@ -160,7 +160,7 @@ def make(job):
     folder.mkdir(parents=True, exist_ok=True)
     if slot.startswith('clue') and not cut.get('photo'):
         src = f'/art/{slug}/{slot}.svg'
-        w, h = strokes.draw(img, slug, ROOT / ('public' + src), **{k: True for k in ('colors', 'dark', 'chalk', 'white') if cut.get(k)})
+        w, h = strokes.draw(img, ROOT / ('public' + src), **{k: cut[k] for k in ('colors', 'chalk', 'white', 'crayon') if k in cut})
     else:
         img.thumbnail((720, 720))
         w, h = img.size

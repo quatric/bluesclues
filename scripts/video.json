@@ -1019,8 +1019,7 @@
     573,
     180
    ],
-   "cut": "wall",
-   "colors": true
+   "cut": "wall"
   }
  },
  "magenta-comes-over": {
@@ -1488,7 +1487,8 @@
     204,
     234
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "crayon": "#1b9a2a"
   }
  },
  "what-was-blues-dream-about": {
@@ -2034,7 +2034,8 @@
     264,
     258
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "white": true
   }
  },
  "blues-big-pajama-party": {
@@ -2702,7 +2703,7 @@
     159
    ],
    "cut": "wall",
-   "colors": true
+   "crayon": "#3553c0"
   }
  },
  "cafe-blue": {
@@ -2938,7 +2939,8 @@
     411,
     186
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "colors": true
   }
  },
  "blues-new-place": {
@@ -3637,8 +3639,7 @@
    ],
    "cut": "wall",
    "loose": 70,
-   "colors": true,
-   "dark": true
+   "colors": true
   },
   "clue3": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E21.Our.Neighborhood.Festival.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -3650,8 +3651,7 @@
     387
    ],
    "cut": "wall",
-   "colors": true,
-   "dark": true
+   "colors": true
   }
  },
  "blue-takes-you-to-school": {
@@ -4033,8 +4033,7 @@
     217
    ],
    "cut": "wall",
-   "colors": true,
-   "dark": true
+   "colors": true
   },
   "clue3": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E30.Blues.First.Holiday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -7006,7 +7005,8 @@
     281,
     237
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "white": true
   },
   "clue2": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E16.Alphabet.Train.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -7201,8 +7201,7 @@
     486
    ],
    "cut": "wall",
-   "colors": true,
-   "dark": true
+   "colors": true
   },
   "clue2": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E26.Look.Carefully.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -7856,7 +7855,7 @@
    ],
    "cut": "wall",
    "loose": 50,
-   "colors": true
+   "crayon": "#2563ae"
   }
  },
  "you-blues-big-dance-party": {
@@ -8617,7 +8616,8 @@
     390
    ],
    "cut": "wall",
-   "loose": 50
+   "loose": 50,
+   "white": true
   },
   "clue3": {
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E23.Rock.On.Rainbow.Puppy.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
