@@ -522,6 +522,12 @@
    "w": 2890,
    "h": 276,
    "file": "Blue's clues blue is frusturated background by jjmunden deviantart.jpeg"
+  },
+  "answer": {
+   "src": "/art/blue-is-frustrated/answer-video.webp",
+   "w": 720,
+   "h": 540,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E18.Blue.is.Frustrated.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "blue-takes-you-to-school": {
@@ -1577,7 +1583,13 @@
     "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 6/Blues.Clues.S06E09.Bluestock.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/bluestock/answer-video.webp",
+   "w": 720,
+   "h": 480,
+   "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 6/Blues.Clues.S06E09.Bluestock.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4"
+  }
  },
  "body-language": {
   "clues": [
@@ -2176,7 +2188,13 @@
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E04.Joes.Clues.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/joes-clues/answer-video.webp",
+   "w": 720,
+   "h": 540,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E04.Joes.Clues.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  }
  },
  "joes-first-day": {
   "clues": [
@@ -2423,6 +2441,12 @@
    "w": 2284,
    "h": 350,
    "file": "Blue's clues love day background by jjmunden deviantart.png"
+  },
+  "answer": {
+   "src": "/art/love-day/answer-video.webp",
+   "w": 720,
+   "h": 540,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E02.Love.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "magenta-comes-over": {
@@ -2491,6 +2515,12 @@
    "w": 3504,
    "h": 540,
    "file": "Blue's Clues Magenta Gets Glasses Background.png"
+  },
+  "answer": {
+   "src": "/art/magenta-gets-glasses/answer-video.webp",
+   "w": 720,
+   "h": 540,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E01.Magenta.Gets.Glasses.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "magentas-messages": {
@@ -3047,6 +3077,12 @@
    "w": 1885,
    "h": 424,
    "file": "Blue's clues playdates background by jjmunden deviantart.png"
+  },
+  "answer": {
+   "src": "/art/playdates/answer-video.webp",
+   "w": 720,
+   "h": 540,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E06.Playdates.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "playing-store": {
@@ -3586,7 +3622,13 @@
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E08.Soccer.Practice.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/soccer-practice/answer-video.webp",
+   "w": 720,
+   "h": 540,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E08.Soccer.Practice.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  }
  },
  "something-to-do-blue": {
   "clues": [
@@ -3617,6 +3659,12 @@
    "w": 2176,
    "h": 367,
    "file": "Blue's clues something to do blue background by jjmunden deviantart.png"
+  },
+  "answer": {
+   "src": "/art/something-to-do-blue/answer-video.webp",
+   "w": 720,
+   "h": 540,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E30.Something.To.Do.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "steve-gets-the-sniffles": {
@@ -4043,7 +4091,13 @@
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E07.The.Fairy.Tale.Ball.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/the-fairy-tale-ball/answer-video.webp",
+   "w": 720,
+   "h": 540,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E07.The.Fairy.Tale.Ball.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  }
  },
  "the-grow-show": {
   "clues": [
@@ -4427,7 +4481,13 @@
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E16.What.Did.Blue.See.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/what-did-blue-see/answer-video.webp",
+   "w": 720,
+   "h": 540,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E16.What.Did.Blue.See.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
+  }
  },
  "what-does-blue-need": {
   "clues": [
@@ -4909,6 +4969,12 @@
    "w": 2912,
    "h": 274,
    "file": "Blue's clues what's inside? background by jjmunden deviantart.png"
+  },
+  "answer": {
+   "src": "/art/whats-inside/answer-video.webp",
+   "w": 720,
+   "h": 540,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E13.Whats.Inside.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "whats-new-blue": {
@@ -5150,6 +5216,12 @@
    "w": 320,
    "h": 180,
    "file": "Hanukkah Notebook.jpg"
+  },
+  "answer": {
+   "src": "/art/you-a-blues-clues-festival-of-lights/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E04.A.Blues.Clues.Festival.of.Lights.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
   }
  },
  "you-a-tale-of-shovel-pail": {
@@ -5237,7 +5309,13 @@
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E03.Big.News.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/you-big-news-with-blue/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E03.Big.News.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  }
  },
  "you-blue-and-little-rainbow-riding-hood": {
   "clues": [
@@ -5262,7 +5340,13 @@
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E14.Blue.and.Little.Rainbow.Riding.Hood.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/you-blue-and-little-rainbow-riding-hood/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E14.Blue.and.Little.Rainbow.Riding.Hood.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  }
  },
  "you-blue-goes-green": {
   "clues": [
@@ -5287,7 +5371,13 @@
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E01.Blue.Goes.Green.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/you-blue-goes-green/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E01.Blue.Goes.Green.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  }
  },
  "you-blue-makes-a-movie-with-you": {
   "clues": [
@@ -5461,7 +5551,13 @@
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E07.Blues.Big.Baking.Show.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/you-blues-big-baking-show/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E07.Blues.Big.Baking.Show.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  }
  },
  "you-blues-big-beat-band": {
   "clues": [
@@ -5548,7 +5644,13 @@
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E10.Blues.Big.Dance.Party.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/you-blues-big-dance-party/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E10.Blues.Big.Dance.Party.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  }
  },
  "you-blues-big-imagination": {
   "clues": [
@@ -5635,7 +5737,13 @@
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E29.Blues.Breaking.News.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/you-blues-breaking-news/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E29.Blues.Breaking.News.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  }
  },
  "you-blues-countdown-celebration": {
   "clues": [
@@ -5976,7 +6084,13 @@
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E13.Blues.Treasure.of.Clue.Lagoon.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/you-blues-treasure-of-clue-lagoon/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E13.Blues.Treasure.of.Clue.Lagoon.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  }
  },
  "you-blues-wish-comes-true": {
   "clues": [
@@ -6001,7 +6115,13 @@
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E07.Blues.Wish.Comes.True.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/you-blues-wish-comes-true/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E07.Blues.Wish.Comes.True.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  }
  },
  "you-bluestock-blues-clues-you": {
   "clues": [
@@ -6026,7 +6146,13 @@
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E17.Bluestock.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/you-bluestock-blues-clues-you/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E17.Bluestock.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  }
  },
  "you-building-with-blue": {
   "clues": [
@@ -6051,7 +6177,13 @@
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E07.Building.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/you-building-with-blue/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E07.Building.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  }
  },
  "you-camp-clue-hits-the-trail": {
   "clues": [
@@ -6076,7 +6208,13 @@
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E03.Camp.Clue.Hits.the.Trail.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/you-camp-clue-hits-the-trail/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E03.Camp.Clue.Hits.the.Trail.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  }
  },
  "you-colors-everywhere-with-blue": {
   "clues": [
@@ -6132,7 +6270,13 @@
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E18.Feelin.Filipino.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/you-feelin-filipino/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E18.Feelin.Filipino.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  }
  },
  "you-firefighter-blue-to-the-rescue": {
   "clues": [
@@ -6157,7 +6301,13 @@
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E09.Firefighter.Blue.to.the.Rescue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/you-firefighter-blue-to-the-rescue/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E09.Firefighter.Blue.to.the.Rescue.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  }
  },
  "you-getting-glasses-with-magenta": {
   "clues": [
@@ -6944,6 +7094,12 @@
    "w": 320,
    "h": 180,
    "file": "Nighttime Notebook.jpg"
+  },
+  "answer": {
+   "src": "/art/you-pajama-party-with-blue/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E16.Pajama.Party.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
   }
  },
  "you-pearls-kickball-championship": {
@@ -7192,7 +7348,13 @@
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E03.Sage.and.Gingers.Baby.Book.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/you-sage-gingers-baby-book/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E03.Sage.and.Gingers.Baby.Book.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  }
  },
  "you-science-with-blue": {
   "clues": [
@@ -7217,7 +7379,13 @@
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E14.Science.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/you-science-with-blue/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E14.Science.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  }
  },
  "you-sleepy-singalong-with-blue": {
   "clues": [
@@ -7409,7 +7577,13 @@
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E12.Story.Time.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/you-story-time-with-blue/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E12.Story.Time.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  }
  },
  "you-thankful-with-blue": {
   "clues": [
@@ -7496,7 +7670,13 @@
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E13.The.Case.of.the.Missing.Thinking.Chair.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/you-the-case-of-the-missing-thinking-chair/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E13.The.Case.of.the.Missing.Thinking.Chair.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  }
  },
  "you-the-ghost-of-the-living-room": {
   "clues": [
@@ -7527,6 +7707,12 @@
    "w": 230,
    "h": 229,
    "file": "Bandicam 2021-10-13 12-52-16-997.jpg"
+  },
+  "answer": {
+   "src": "/art/you-the-ghost-of-the-living-room/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E02.The.Ghost.of.the.Living.Room.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
   }
  },
  "you-the-legend-of-the-jack-olantern": {
@@ -7626,6 +7812,12 @@
    "w": 320,
    "h": 299,
    "file": "E5DD6F70-DCB6-4303-B445-4E2CBAB6DB83.webp"
+  },
+  "answer": {
+   "src": "/art/you-the-thinking-squad/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E13.The.Thinking.Squad.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
   }
  },
  "you-the-wizard-of-skidoo": {
@@ -7682,7 +7874,13 @@
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E16.Ticketys.Big.Musical.Morning.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/you-ticketys-big-musical-morning/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E16.Ticketys.Big.Musical.Morning.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  }
  },
  "you-welcome-to-blues-bistro": {
   "clues": [
@@ -7738,7 +7936,13 @@
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E02.Welcome.to.Camp.Clue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "color": true
    }
-  ]
+  ],
+  "answer": {
+   "src": "/art/you-welcome-to-camp-clue/answer-video.webp",
+   "w": 720,
+   "h": 404,
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E02.Welcome.to.Camp.Clue.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  }
  },
  "you-what-i-like-about-blue": {
   "clues": [

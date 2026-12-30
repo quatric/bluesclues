@@ -120,6 +120,16 @@
   "letter": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E09.A.Snowy.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 1082.87,
+    "box": [
+     0.2655,
+     0.0417,
+     0.7512,
+     0.5861
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E09.A.Snowy.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 1075.074,
     "box": [
      0,
@@ -186,6 +196,18 @@
      0.3557
     ]
    }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E11.Surprise.Guest.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 754.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ]
+   }
   ]
  },
  "adventure": {
@@ -218,6 +240,18 @@
      0.0542,
      0.9406,
      0.35
+    ]
+   }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E03.Adventure.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 660.67,
+    "box": [
+     0.1325,
+     0,
+     0.7634,
+     0.5589
     ]
    }
   ]
@@ -274,6 +308,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E09.Anatomy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 805.4,
+    "box": [
+     0.1298,
+     0.0983,
+     0.716,
+     0.7128
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E09.Anatomy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 804.804,
@@ -376,6 +420,18 @@
      0.075,
      0.8406,
      0.4208
+    ]
+   }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E28.Animals.in.our.House.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 683.5,
+    "box": [
+     0,
+     0,
+     1,
+     1
     ]
    }
   ]
@@ -494,6 +550,18 @@
      0.3708
     ],
     "donor": "steve-goes-to-college bedroom 1"
+   }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E06.Bedtime.Business.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 842.7,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ]
    }
   ]
  },
@@ -661,6 +729,16 @@
   "letter": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E18.Blue.is.Frustrated.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 841.84,
+    "box": [
+     0.0701,
+     0.0939,
+     0.7987,
+     0.7783
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E18.Blue.is.Frustrated.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 840.84,
     "box": [
      0,
@@ -753,6 +831,18 @@
      0.3917
     ]
    }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E12.Blue.Wants.To.Play.a.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 768.73,
+    "box": [
+     0.1938,
+     0.0644,
+     0.7354,
+     0.6633
+    ]
+   }
   ]
  },
  "blue-wants-to-play-a-song-game": {
@@ -791,6 +881,18 @@
      0.3167
     ]
    }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E14.Blue.Wants.To.Play.a.Song.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 632.43,
+    "box": [
+     0.1682,
+     0.0956,
+     0.7964,
+     0.7683
+    ]
+   }
   ]
  },
  "blues-abcs": {
@@ -807,6 +909,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E03.Blues.ABCs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 770.17,
+    "box": [
+     0.0356,
+     0.0744,
+     0.8061,
+     0.6617
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E03.Blues.ABCs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 770.77,
@@ -915,6 +1027,18 @@
     ],
     "donor": "rhyme-time bedroom 1"
    }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E13.Blues.Big.Band.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 619.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ]
+   }
   ]
  },
  "blues-big-costume-party": {
@@ -942,6 +1066,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E28.Blues.Big.Costume.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 1245.64,
+    "box": [
+     0.1709,
+     0.1028,
+     0.6957,
+     0.6083
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E28.Blues.Big.Costume.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 1241.24,
@@ -1003,6 +1137,16 @@
  },
  "blues-big-holiday": {
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E30.Blues.Big.Holiday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 1125.92,
+    "box": [
+     0.198,
+     0.1361,
+     0.7395,
+     0.6611
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E30.Blues.Big.Holiday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 1117.116,
@@ -1090,6 +1234,16 @@
   "letter": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E21.Blues.Big.Mystery.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 751.35,
+    "box": [
+     0.1496,
+     0.0961,
+     0.7442,
+     0.5706
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E21.Blues.Big.Mystery.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 752.752,
     "box": [
      0,
@@ -1139,6 +1293,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E17.Blues.Big.Pajama.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 757.14,
+    "box": [
+     0.1379,
+     0.1389,
+     0.6934,
+     0.7417
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E17.Blues.Big.Pajama.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 744.744,
@@ -1234,6 +1398,18 @@
     ],
     "donor": "blues-news picture 1"
    }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E08.Blues.Birthday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 804.6,
+    "box": [
+     0.0187,
+     0,
+     0.8562,
+     0.7389
+    ]
+   }
   ]
  },
  "blues-book-nook": {
@@ -1294,6 +1470,16 @@
   "letter": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E20.Blues.Book.Nook.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 711.7,
+    "box": [
+     0.1885,
+     0.0356,
+     0.7552,
+     0.545
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E20.Blues.Book.Nook.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 696.696,
     "box": [
      0,
@@ -1326,6 +1512,18 @@
      0.0542,
      0.9437,
      0.35
+    ]
+   }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E25.Blues.Collection.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 818.87,
+    "box": [
+     0.0592,
+     0.1572,
+     0.6762,
+     0.69
     ]
    }
   ]
@@ -1444,6 +1642,16 @@
   "letter": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E07.Blues.New.Place.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 851.85,
+    "box": [
+     0.1715,
+     0,
+     0.7577,
+     0.5383
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E07.Blues.New.Place.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 852.852,
     "box": [
      0,
@@ -1500,6 +1708,18 @@
      0.0604,
      0.9328,
      0.4208
+    ]
+   }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E18.Blues.News.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 804.73,
+    "box": [
+     0.0872,
+     0,
+     0.7461,
+     0.6117
     ]
    }
   ]
@@ -1562,6 +1782,16 @@
   "letter": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E19.Blues.Play.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 756.96,
+    "box": [
+     0.1387,
+     0.0333,
+     0.7529,
+     0.6167
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E19.Blues.Play.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 758.758,
     "box": [
      0,
@@ -1582,6 +1812,18 @@
      0.0709,
      0.5126,
      0.3249
+    ]
+   }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E18.Blues.Prediction.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 745.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
     ]
    }
   ]
@@ -1620,6 +1862,18 @@
      0.0625,
      0.9375,
      0.4083
+    ]
+   }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E11.Blues.Sad.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 542.0,
+    "box": [
+     0.1118,
+     0.0283,
+     0.8069,
+     0.6467
     ]
    }
   ]
@@ -1814,6 +2068,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E13.Blues.Surprise.at.Two.OClock.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 771.77,
+    "box": [
+     0.1136,
+     0.0056,
+     0.7948,
+     0.6472
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E13.Blues.Surprise.at.Two.OClock.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 772.772,
@@ -2158,6 +2422,18 @@
      ]
     ]
    }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 6/Blues.Clues.S06E09.Bluestock.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
+    "time": 788.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ]
+   }
   ]
  },
  "body-language": {
@@ -2216,6 +2492,18 @@
      0.3708
     ]
    }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E24.Body.Language.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 644.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ]
+   }
   ]
  },
  "bugs": {
@@ -2252,6 +2540,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E11.Bugs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 769.77,
+    "box": [
+     0.2028,
+     0.1306,
+     0.7388,
+     0.5972
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E11.Bugs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 768.768,
@@ -2545,6 +2843,16 @@
   "letter": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E12.Draw.Along.With.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 800.59,
+    "box": [
+     0.2161,
+     0.1294,
+     0.713,
+     0.6039
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E12.Draw.Along.With.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 794.794,
     "box": [
      0,
@@ -2586,6 +2894,18 @@
      0.0875,
      0.9156,
      0.3583
+    ]
+   }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E12.Dress.Up.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 724.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
     ]
    }
   ]
@@ -2642,6 +2962,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E03.Geography.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 612.8,
+    "box": [
+     0.106,
+     0.0006,
+     0.7481,
+     0.5606
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E03.Geography.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 604.604,
@@ -2742,6 +3072,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E06.Hide.and.Seek.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 697.9,
+    "box": [
+     0.1186,
+     0.1211,
+     0.7272,
+     0.6733
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E06.Hide.and.Seek.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 698.698,
@@ -2932,6 +3272,16 @@
   "letter": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E02.Imagine.Nation.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 697.89,
+    "box": [
+     0.1699,
+     0.1272,
+     0.6864,
+     0.5783
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E02.Imagine.Nation.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 694.694,
     "box": [
      0,
@@ -3010,6 +3360,16 @@
   "letter": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E14.Inventions.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 733.33,
+    "box": [
+     0.1984,
+     0.15,
+     0.7037,
+     0.675
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E14.Inventions.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 732.732,
     "box": [
      0,
@@ -3076,6 +3436,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E22.Joe.Gets.a.Clue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 597.6,
+    "box": [
+     0.2175,
+     0.1272,
+     0.7367,
+     0.5978
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E22.Joe.Gets.a.Clue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 598.598,
@@ -3303,10 +3673,32 @@
      0.3333
     ]
    }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E15.Lets.Boogie.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 856.07,
+    "box": [
+     0.1777,
+     0.0017,
+     0.7472,
+     0.5539
+    ]
+   }
   ]
  },
  "lets-plant": {
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E17.Lets.Plant.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 714.51,
+    "box": [
+     0.1629,
+     0.0356,
+     0.7184,
+     0.5061
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E17.Lets.Plant.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 706.706,
@@ -3421,6 +3813,18 @@
     ],
     "donor": "a-brand-new-game picture 2"
    }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E22.Lets.Write.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 768.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ]
+   }
   ]
  },
  "look-carefully": {
@@ -3532,6 +3936,16 @@
   "letter": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E15.Magenta.Comes.Over.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 1045.04,
+    "box": [
+     0.1173,
+     0.1461,
+     0.6868,
+     0.6011
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E15.Magenta.Comes.Over.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 1039.038,
     "box": [
      0,
@@ -3556,6 +3970,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E01.Magenta.Gets.Glasses.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 1255.05,
+    "box": [
+     0.1435,
+     0.0933,
+     0.7856,
+     0.665
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E01.Magenta.Gets.Glasses.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 1249.248,
@@ -3710,6 +4134,18 @@
     ],
     "donor": "shape-searchers picture 2"
    }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E04.Math.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 822.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ]
+   }
   ]
  },
  "mechanics": {
@@ -3726,6 +4162,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E20.Mechanics.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 706.5,
+    "box": [
+     0.101,
+     0.1006,
+     0.8157,
+     0.7189
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E20.Mechanics.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 698.698,
@@ -3915,6 +4361,16 @@
   "letter": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E08.Mr.Salt.and.Mrs.Pepper.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 849.63,
+    "box": [
+     0.1129,
+     0.1817,
+     0.7996,
+     0.6406
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E08.Mr.Salt.and.Mrs.Pepper.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 830.83,
     "box": [
      0,
@@ -3969,6 +4425,18 @@
      0.3
     ]
    }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E17.Numbers.Everywhere.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 698.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ]
+   }
   ]
  },
  "nurture": {
@@ -4007,6 +4475,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E17.Nurture.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 770.96,
+    "box": [
+     0.0776,
+     0.0761,
+     0.8453,
+     0.7294
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E17.Nurture.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 760.76,
@@ -4096,6 +4574,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E08.Occupations.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 756.15,
+    "box": [
+     0.182,
+     0.1144,
+     0.718,
+     0.6356
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E08.Occupations.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 750.75,
@@ -4202,6 +4690,18 @@
      0.3417
     ]
    }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E23.Periwinkle.Misses.His.Friend.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 803.87,
+    "box": [
+     0.1788,
+     0.0244,
+     0.7566,
+     0.6311
+    ]
+   }
   ]
  },
  "playdates": {
@@ -4236,6 +4736,18 @@
      0.0917,
      0.3469,
      0.3333
+    ]
+   }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E06.Playdates.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 543.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
     ]
    }
   ]
@@ -4344,6 +4856,18 @@
      0.3833
     ]
    }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E11.Pool.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 803.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ]
+   }
   ]
  },
  "prehistoric-blue": {
@@ -4392,6 +4916,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E20.Prehistoric.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 753.15,
+    "box": [
+     0.1702,
+     0.1139,
+     0.7006,
+     0.6
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E20.Prehistoric.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 748.748,
@@ -4443,6 +4977,18 @@
      0.0971,
      0.3338,
      0.3498
+    ]
+   }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E11.Pretend.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 788.37,
+    "box": [
+     0.1268,
+     0.0383,
+     0.8024,
+     0.4894
     ]
    }
   ]
@@ -4499,6 +5045,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E18.Rhyme.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 771.17,
+    "box": [
+     0.1829,
+     0.0944,
+     0.7775,
+     0.5806
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E18.Rhyme.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 768.768,
@@ -4641,6 +5197,16 @@
   "letter": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E18.Shy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 707.31,
+    "box": [
+     0.182,
+     0.0606,
+     0.7347,
+     0.5506
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E18.Shy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 706.706,
     "box": [
      0,
@@ -4661,6 +5227,18 @@
      0.075,
      0.925,
      0.3458
+    ]
+   }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E05.Signs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 784.8,
+    "box": [
+     0.0815,
+     0.0556,
+     0.8185,
+     0.6972
     ]
    }
   ]
@@ -4727,6 +5305,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E01.Snack.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 866.26,
+    "box": [
+     0.1678,
+     0.0939,
+     0.701,
+     0.7394
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E01.Snack.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 856.856,
@@ -4809,6 +5397,16 @@
   "letter": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E30.Something.To.Do.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 893.09,
+    "box": [
+     0.1987,
+     0.0622,
+     0.7347,
+     0.5406
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E30.Something.To.Do.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 894.894,
     "box": [
      0,
@@ -4842,6 +5440,18 @@
      0.0875,
      0.8531,
      0.3625
+    ]
+   }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E01.Steve.Gets.the.Sniffles.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 801.6,
+    "box": [
+     0.2055,
+     0.0583,
+     0.7862,
+     0.7194
     ]
    }
   ]
@@ -4880,6 +5490,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E23.Steve.Goes.to.College.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 824.82,
+    "box": [
+     0.2085,
+     0.1167,
+     0.6998,
+     0.5639
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E23.Steve.Goes.to.College.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 816.816,
@@ -4971,6 +5591,18 @@
      0.3417
     ]
    }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E24.Stormy.Weather.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 547.7,
+    "box": [
+     0.1145,
+     0,
+     0.6896,
+     0.5806
+    ]
+   }
   ]
  },
  "story-wall": {
@@ -5028,6 +5660,18 @@
      0.3667
     ]
    }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E15.The.Story.Wall.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 676.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ]
+   }
   ]
  },
  "superfriends": {
@@ -5044,6 +5688,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E05.Superfriends.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 777.97,
+    "box": [
+     0.2313,
+     0.085,
+     0.7729,
+     0.54
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E05.Superfriends.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 770.77,
@@ -5124,6 +5778,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E29.Thankful.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 784.38,
+    "box": [
+     0.1661,
+     0.0844,
+     0.811,
+     0.6211
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E29.Thankful.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 780.78,
@@ -5245,6 +5909,16 @@
   "letter": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E04.The.Anything.Box.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 671.27,
+    "box": [
+     0.1742,
+     0.0883,
+     0.7716,
+     0.6756
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E04.The.Anything.Box.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 666.666,
     "box": [
      0,
@@ -5285,6 +5959,18 @@
      0.0521,
      0.9329,
      0.3447
+    ]
+   }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E09.The.Babys.Here.aka.Blues.Big.News.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 436.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
     ]
    }
   ]
@@ -5331,6 +6017,18 @@
      0.076,
      0.8813,
      0.3059
+    ]
+   }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E25.The.Big.Book.About.Us.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 781.53,
+    "box": [
+     0,
+     0,
+     1,
+     1
     ]
    }
   ]
@@ -5425,6 +6123,16 @@
   "letter": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E13.The.Grow.Show.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 807.6,
+    "box": [
+     0.3793,
+     0.1939,
+     1,
+     0.6256
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E13.The.Grow.Show.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 800.8,
     "box": [
      0,
@@ -5487,6 +6195,16 @@
   "letter": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E14.The.Lost.Episode.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 754.55,
+    "box": [
+     0.1418,
+     0.0767,
+     0.7811,
+     0.7067
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E14.The.Lost.Episode.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 750.75,
     "box": [
      0,
@@ -5529,6 +6247,18 @@
      0.125,
      0.35,
      0.3667
+    ]
+   }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E28.The.Scavenger.Hunt.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 908.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
     ]
    }
   ]
@@ -5637,6 +6367,18 @@
      0.4125
     ]
    }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E10.The.Trying.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 562.23,
+    "box": [
+     0.0607,
+     0.0211,
+     0.7977,
+     0.4956
+    ]
+   }
   ]
  },
  "the-wrong-shirt": {
@@ -5713,6 +6455,18 @@
      0.382
     ]
    }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E26.The.Wrong.Shirt.formerly.Opposites.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 831.0,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ]
+   }
   ]
  },
  "ticketys-favorite-nursery-rhyme": {
@@ -5737,6 +6491,18 @@
      0.1208,
      0.5,
      0.4083
+    ]
+   }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E16.Ticketys.Favorite.Nursery.Rhyme.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 613.87,
+    "box": [
+     0.1889,
+     0.0628,
+     0.7361,
+     0.6539
     ]
    }
   ]
@@ -5777,6 +6543,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E12.Un.Dia.Con.Plum.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 833.42,
+    "box": [
+     0.23,
+     0.0261,
+     0.7158,
+     0.5433
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E12.Un.Dia.Con.Plum.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 824.824,
@@ -5905,6 +6681,16 @@
   "letter": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E02.Weight.and.Balance.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 738.33,
+    "box": [
+     0.2006,
+     0.07,
+     0.7869,
+     0.6494
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E02.Weight.and.Balance.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 728.728,
     "box": [
      0,
@@ -5941,6 +6727,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E16.What.Did.Blue.See.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 688.48,
+    "box": [
+     0.0929,
+     0.1322,
+     0.8717,
+     0.7817
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E16.What.Did.Blue.See.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 680.68,
@@ -6259,6 +7055,16 @@
   "letter": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E05.What.Experiment.Does.Blue.Want.To.Try.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 731.12,
+    "box": [
+     0.2677,
+     0.0283,
+     0.8177,
+     0.5494
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E05.What.Experiment.Does.Blue.Want.To.Try.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 722.722,
     "box": [
      0,
@@ -6303,6 +7109,18 @@
      0.3625
     ]
    }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E15.What.Game.Does.Blue.Want.to.Learn.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 812.5,
+    "box": [
+     0.1588,
+     0.1117,
+     0.7953,
+     0.73
+    ]
+   }
   ]
  },
  "what-is-blue-afraid-of": {
@@ -6339,6 +7157,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E19.What.Is.Blue.Afraid.Of.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 796.18,
+    "box": [
+     0.1911,
+     0.0728,
+     0.688,
+     0.6133
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E19.What.Is.Blue.Afraid.Of.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 780.78,
@@ -6399,6 +7227,16 @@
   "letter": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E19.What.Is.Blue.Trying.To.Do.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 754.55,
+    "box": [
+     0.0568,
+     0.0706,
+     0.8078,
+     0.7822
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E19.What.Is.Blue.Trying.To.Do.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 746.746,
     "box": [
      0,
@@ -6449,6 +7287,16 @@
   "letter": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E20.What.Story.Does.Blue.Want.To.Play.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 713.5,
+    "box": [
+     0.2049,
+     0.025,
+     0.7576,
+     0.6667
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E20.What.Story.Does.Blue.Want.To.Play.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 704.704,
     "box": [
      0,
@@ -6495,6 +7343,18 @@
      0.35
     ]
    }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E02.What.Time.Is.It.for.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 741,
+    "box": [
+     0.2228,
+     0.2444,
+     0.6834,
+     0.7694
+    ]
+   }
   ]
  },
  "what-was-blues-dream-about": {
@@ -6507,6 +7367,18 @@
      0.05,
      0.95,
      0.3458
+    ]
+   }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E09.What.Was.Blues.Dream.About.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 789.33,
+    "box": [
+     0.0779,
+     0.0422,
+     0.7451,
+     0.7772
     ]
    }
   ]
@@ -6548,6 +7420,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E13.Whats.Inside.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 836.03,
+    "box": [
+     0.1959,
+     0.0744,
+     0.7208,
+     0.545
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E13.Whats.Inside.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 826.826,
@@ -6630,6 +7512,16 @@
   "letter": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E06.Whats.New.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 761.76,
+    "box": [
+     0.1673,
+     0.1339,
+     0.7535,
+     0.6939
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E06.Whats.New.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 762.762,
     "box": [
      0,
@@ -6696,6 +7588,18 @@
      0.3875
     ]
    }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E15.Whats.So.Funny.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 832.3,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ]
+   }
   ]
  },
  "whats-that-sound": {
@@ -6732,6 +7636,16 @@
    }
   ],
   "letter": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E04.Whats.that.Sound.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 793.59,
+    "box": [
+     0.0859,
+     0.0944,
+     0.8536,
+     0.775
+    ]
+   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E04.Whats.that.Sound.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 786.786,

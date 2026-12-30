@@ -83,12 +83,16 @@ def cut(spots, slug, kind, n):
 def main():
     spots = json.loads((ROOT / 'scripts/wall.json').read_text())
     done = json.loads(DONE.read_text()) if DONE.exists() else {}
-    slugs = sys.argv[1:] or list(spots)
-    jobs = [(s, k, n) for s in slugs for k, found in spots[s].items() for n in range(1, len(found) + 1)]
+    # an argument is an episode, or episode/kind for one kind of picture
+    want = {}
+    for arg in sys.argv[1:] or list(spots):
+        slug, _, kind = arg.partition('/')
+        want.setdefault(slug, []).extend([kind] if kind else list(spots[slug]))
+    jobs = [(s, k, n) for s, kinds in want.items() for k in kinds for n in range(1, len(spots[s][k]) + 1)]
     with concurrent.futures.ThreadPoolExecutor(4) as pool:   # the video is what takes long
         list(pool.map(lambda j: shot(j[0], j[1], spots[j[0]][j[1]][j[2] - 1]), jobs))
-    for slug in slugs:
-        done[slug] = {kind: [None] * len(found) for kind, found in spots[slug].items()}
+    for slug, kinds in want.items():
+        done[slug] = {kind: [None] * len(found) if kind in kinds else done.get(slug, {}).get(kind) for kind, found in spots[slug].items()}
         for old in (ROOT / 'public/art' / slug).glob('*.webp'):
             kind = old.stem.rstrip('0123456789')
             if kind in ('picture', 'felt', 'bedroom', 'letter') and int(old.stem[len(kind):]) > len(spots[slug].get(kind, [])):
