@@ -49,8 +49,25 @@ def shot(slug, kind, spot):
     return cv2.imread(str(path))
 
 
-def fridge(im, spot):
-    """Fit the outline every refrigerator shares to this one, and cut along it."""
+def fridge(im, spot, others=()):
+    """Fit the outline every refrigerator shares to this one, and cut along it. Where somebody stands in front of it,
+    "also" names other times and the part of the refrigerator (fractions of its outline) to take from there."""
+    big, mask, m, fit = fit_fridge(im, spot)
+    size = big.shape[1], big.shape[0]
+    for other, extra in zip(others, spot.get('also', [])):
+        o, _, om, f = fit_fridge(other, spot)
+        fit = min(fit, f)
+        moved = cv2.warpPerspective(o, m @ np.linalg.inv(om), size, flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+        part = np.zeros(mask.shape, np.uint8)
+        x0, y0, x1, y1 = (round(v * mask.shape[1 - i % 2]) for i, v in enumerate(extra['part']))
+        part[y0:y1, x0:x1] = 255
+        part = cv2.GaussianBlur(cv2.warpPerspective(part, m, size), (0, 0), 2)[..., None] / 255
+        big = (moved * part + big * (1 - part)).round().astype(np.uint8)
+    shape = cv2.warpPerspective(mask, m, size, flags=cv2.INTER_AREA)
+    return cutout.trim(np.dstack([big, cv2.erode(shape, np.ones((3, 3), np.uint8))])), fit
+
+
+def fit_fridge(im, spot):
     if 'DVDRip' in spot['file']:   # stored as 720x480, shown as 4:3
         im = cv2.resize(im, (im.shape[1], round(im.shape[0] * 9 / 8)))
     seen = np.nonzero((im.max(2) > 40).mean(0) > .05)[0]   # without the black side bars
@@ -81,8 +98,7 @@ def fridge(im, spot):
     if best[0] < .72:   # seen from the side
         fit, m = cv2.findTransformECC(want, dark, m, cv2.MOTION_HOMOGRAPHY, steps, None, 9)
         best = fit, m
-    shape = cv2.warpPerspective(mask, m, (big.shape[1], big.shape[0]), flags=cv2.INTER_AREA)
-    return cutout.trim(np.dstack([big, cv2.erode(shape, np.ones((3, 3), np.uint8))])), best[0]
+    return big, mask, m, best[0]
 
 
 def starfish(im):
@@ -141,13 +157,13 @@ def cut(spots, slug, kind, n):
     if whole or 'outline' in spot:
         # The mask is drawn oversized and shrunk so its edge is smooth.
         big = Image.new('L', (im.shape[1] * 4, im.shape[0] * 4), 0)
-        if whole:
+        if 'outline' not in spot:
             ImageDraw.Draw(big).rounded_rectangle((0, 0, big.width - 1, big.height - 1), radius=big.width // 30, fill=255)
         else:
             ImageDraw.Draw(big).polygon([(x * big.width, y * big.height) for x, y in spot['outline']], fill=255)
         out = cutout.trim(np.dstack([im, np.array(big.resize((im.shape[1], im.shape[0]), Image.LANCZOS))]))
     elif kind == 'fridge':
-        out, quality = fridge(im, spot)
+        out, quality = fridge(im, spot, [shot(slug, kind, {**spot, 'box': spot['box'], **a}) for a in spot.get('also', [])])
     elif kind == 'board':
         out = board(im)
     elif kind == 'bathroom':
