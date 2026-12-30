@@ -3291,6 +3291,26 @@
    "caption": "On the pink frosting hill"
   }
  ],
+ "you-hide-and-seek-with-blue": [
+  {
+   "src": "/art/you-hide-and-seek-with-blue/snail1.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "A yellow snail hiding in the sunflowers"
+  },
+  {
+   "src": "/art/you-hide-and-seek-with-blue/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "A blue snail hiding behind the blue rocks"
+  },
+  {
+   "src": "/art/you-hide-and-seek-with-blue/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "A green snail hiding in the bushes"
+  }
+ ],
  "you-hola-mexico-city": [
   {
    "src": "/art/you-hola-mexico-city/snail1.webp",
@@ -3351,6 +3371,12 @@
    "w": 640,
    "h": 359,
    "caption": "On top of a paper planet hanging from the ceiling"
+  },
+  {
+   "src": "/art/you-into-the-blueniverse/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "A big green space snail on the pink planet"
   }
  ],
  "you-its-your-birthday": [
