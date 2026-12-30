@@ -108,8 +108,8 @@
   "letter": [
    {
     "src": "/art/a-snowy-day/letter1.webp",
-    "w": 348,
-    "h": 291
+    "w": 440,
+    "h": 334
    }
   ],
   "fridge": [
@@ -196,7 +196,7 @@
    {
     "src": "/art/adventure/letter1.webp",
     "w": 440,
-    "h": 289
+    "h": 334
    }
   ],
   "skidoo": [
@@ -241,8 +241,8 @@
   "letter": [
    {
     "src": "/art/anatomy/letter1.webp",
-    "w": 421,
-    "h": 330
+    "w": 440,
+    "h": 334
    }
   ]
  },
@@ -527,7 +527,7 @@
    {
     "src": "/art/blue-is-frustrated/letter1.webp",
     "w": 440,
-    "h": 309
+    "h": 334
    }
   ],
   "picture": [
@@ -589,8 +589,8 @@
   "letter": [
    {
     "src": "/art/blue-wants-to-play-a-game/letter1.webp",
-    "w": 387,
-    "h": 321
+    "w": 440,
+    "h": 336
    }
   ],
   "fridge": [
@@ -634,7 +634,7 @@
    {
     "src": "/art/blue-wants-to-play-a-song-game/letter1.webp",
     "w": 440,
-    "h": 353
+    "h": 334
    }
   ],
   "fridge": [
@@ -664,7 +664,7 @@
    {
     "src": "/art/blues-abcs/letter1.webp",
     "w": 440,
-    "h": 251
+    "h": 335
    }
   ],
   "bedroom": [
@@ -812,8 +812,8 @@
   "letter": [
    {
     "src": "/art/blues-big-costume-party/letter1.webp",
-    "w": 376,
-    "h": 270
+    "w": 440,
+    "h": 335
    }
   ],
   "picture": [
@@ -852,8 +852,8 @@
   "letter": [
    {
     "src": "/art/blues-big-holiday/letter1.webp",
-    "w": 387,
-    "h": 282
+    "w": 440,
+    "h": 335
    }
   ],
   "picture": [
@@ -922,8 +922,8 @@
   "letter": [
    {
     "src": "/art/blues-big-mystery/letter1.webp",
-    "w": 426,
-    "h": 254
+    "w": 440,
+    "h": 333
    }
   ],
   "felt": [
@@ -952,8 +952,8 @@
   "letter": [
    {
     "src": "/art/blues-big-pajama-party/letter1.webp",
-    "w": 398,
-    "h": 324
+    "w": 440,
+    "h": 334
    }
   ],
   "bedroom": [
@@ -1027,7 +1027,7 @@
    {
     "src": "/art/blues-birthday/letter1.webp",
     "w": 440,
-    "h": 291
+    "h": 333
    }
   ],
   "fridge": [
@@ -1095,7 +1095,7 @@
    {
     "src": "/art/blues-collection/letter1.webp",
     "w": 440,
-    "h": 285
+    "h": 333
    }
   ],
   "fridge": [
@@ -1298,7 +1298,7 @@
    {
     "src": "/art/blues-play/letter1.webp",
     "w": 440,
-    "h": 313
+    "h": 334
    }
   ]
  },
@@ -1358,7 +1358,7 @@
    {
     "src": "/art/blues-sad-day/letter1.webp",
     "w": 440,
-    "h": 293
+    "h": 334
    }
   ],
   "skidoo": [
@@ -1524,13 +1524,13 @@
    {
     "src": "/art/blues-surprise-at-two-oclock/letter1.webp",
     "w": 440,
-    "h": 310
+    "h": 334
    }
   ],
   "fridge": [
    {
     "src": "/art/blues-surprise-at-two-oclock/fridge1.webp",
-    "w": 321,
+    "w": 313,
     "h": 440
    }
   ],
@@ -1909,8 +1909,8 @@
   "letter": [
    {
     "src": "/art/draw-along-with-blue/letter1.webp",
-    "w": 355,
-    "h": 254
+    "w": 440,
+    "h": 334
    }
   ],
   "skidoo": [
@@ -2083,8 +2083,8 @@
   "letter": [
    {
     "src": "/art/hide-and-seek/letter1.webp",
-    "w": 437,
-    "h": 297
+    "w": 440,
+    "h": 334
    }
   ],
   "bedroom": [
@@ -2224,8 +2224,8 @@
   "letter": [
    {
     "src": "/art/imagine-nation/letter1.webp",
-    "w": 370,
-    "h": 241
+    "w": 440,
+    "h": 334
    }
   ]
  },
@@ -2267,8 +2267,8 @@
   "letter": [
    {
     "src": "/art/inventions/letter1.webp",
-    "w": 362,
-    "h": 281
+    "w": 440,
+    "h": 334
    }
   ],
   "fridge": [
@@ -2662,8 +2662,8 @@
   "letter": [
    {
     "src": "/art/magenta-comes-over/letter1.webp",
-    "w": 408,
-    "h": 244
+    "w": 440,
+    "h": 333
    }
   ]
  },
@@ -2679,7 +2679,7 @@
    {
     "src": "/art/magenta-gets-glasses/letter1.webp",
     "w": 440,
-    "h": 293
+    "h": 334
    }
   ]
  },
@@ -2819,7 +2819,7 @@
    {
     "src": "/art/mechanics/letter1.webp",
     "w": 440,
-    "h": 285
+    "h": 334
    }
   ],
   "skidoo": [
@@ -3056,7 +3056,7 @@
    {
     "src": "/art/nurture/letter1.webp",
     "w": 440,
-    "h": 280
+    "h": 334
    }
   ]
  },
@@ -3103,8 +3103,8 @@
   "letter": [
    {
     "src": "/art/occupations/letter1.webp",
-    "w": 384,
-    "h": 279
+    "w": 440,
+    "h": 333
    }
   ],
   "fridge": [
@@ -3194,8 +3194,8 @@
   "letter": [
    {
     "src": "/art/periwinkle-misses-his-friend/letter1.webp",
-    "w": 414,
-    "h": 326
+    "w": 440,
+    "h": 335
    }
   ],
   "fridge": [
@@ -3365,8 +3365,8 @@
   "letter": [
    {
     "src": "/art/prehistoric-blue/letter1.webp",
-    "w": 379,
-    "h": 260
+    "w": 440,
+    "h": 333
    }
   ],
   "board": [
@@ -3408,7 +3408,7 @@
    {
     "src": "/art/pretend-time/letter1.webp",
     "w": 440,
-    "h": 219
+    "h": 334
    }
   ],
   "fridge": [
@@ -4102,8 +4102,8 @@
   "letter": [
    {
     "src": "/art/shy/letter1.webp",
-    "w": 396,
-    "h": 262
+    "w": 440,
+    "h": 335
    }
   ],
   "fridge": [
@@ -4133,7 +4133,7 @@
    {
     "src": "/art/signs/letter1.webp",
     "w": 440,
-    "h": 287
+    "h": 334
    }
   ],
   "fridge": [
@@ -4204,8 +4204,8 @@
   "letter": [
    {
     "src": "/art/snack-time/letter1.webp",
-    "w": 382,
-    "h": 346
+    "w": 440,
+    "h": 333
    }
   ],
   "bedroom": [
@@ -4281,8 +4281,8 @@
   "letter": [
    {
     "src": "/art/steve-gets-the-sniffles/letter1.webp",
-    "w": 416,
-    "h": 355
+    "w": 440,
+    "h": 333
    }
   ],
   "fridge": [
@@ -4380,8 +4380,8 @@
   "letter": [
    {
     "src": "/art/stormy-weather/letter1.webp",
-    "w": 413,
-    "h": 311
+    "w": 440,
+    "h": 335
    }
   ],
   "fridge": [
@@ -4462,8 +4462,8 @@
   "letter": [
    {
     "src": "/art/superfriends/letter1.webp",
-    "w": 387,
-    "h": 244
+    "w": 440,
+    "h": 335
    }
   ],
   "bedroom": [
@@ -4515,7 +4515,7 @@
    {
     "src": "/art/thankful/letter1.webp",
     "w": 440,
-    "h": 273
+    "h": 334
    }
   ],
   "bedroom": [
@@ -4596,8 +4596,8 @@
   "letter": [
    {
     "src": "/art/the-anything-box/letter1.webp",
-    "w": 429,
-    "h": 315
+    "w": 440,
+    "h": 335
    }
   ],
   "skidoo": [
@@ -4750,8 +4750,8 @@
   "letter": [
    {
     "src": "/art/the-grow-show/letter1.webp",
-    "w": 438,
-    "h": 231
+    "w": 440,
+    "h": 334
    }
   ]
  },
@@ -4795,7 +4795,7 @@
    {
     "src": "/art/the-lost-episode/letter1.webp",
     "w": 440,
-    "h": 326
+    "h": 334
    }
   ],
   "fridge": [
@@ -4954,7 +4954,7 @@
    {
     "src": "/art/the-trying-game/letter1.webp",
     "w": 440,
-    "h": 213
+    "h": 334
    }
   ],
   "fridge": [
@@ -5050,8 +5050,8 @@
   "letter": [
    {
     "src": "/art/ticketys-favorite-nursery-rhyme/letter1.webp",
-    "w": 392,
-    "h": 317
+    "w": 440,
+    "h": 334
    }
   ],
   "skidoo": [
@@ -5184,8 +5184,8 @@
   "letter": [
    {
     "src": "/art/weight-and-balance/letter1.webp",
-    "w": 421,
-    "h": 311
+    "w": 440,
+    "h": 335
    }
   ],
   "bathroom": [
@@ -5215,7 +5215,7 @@
    {
     "src": "/art/what-did-blue-see/letter1.webp",
     "w": 440,
-    "h": 275
+    "h": 334
    }
   ]
  },
@@ -5284,7 +5284,7 @@
    {
     "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/letter1.webp",
     "w": 440,
-    "h": 336
+    "h": 334
    }
   ],
   "picture": [
@@ -5456,8 +5456,8 @@
   "letter": [
    {
     "src": "/art/what-experiment-does-blue-want-to-try/letter1.webp",
-    "w": 394,
-    "h": 280
+    "w": 440,
+    "h": 334
    }
   ],
   "fridge": [
@@ -5506,7 +5506,7 @@
    {
     "src": "/art/what-game-does-blue-want-to-learn/letter1.webp",
     "w": 440,
-    "h": 320
+    "h": 334
    }
   ],
   "board": [
@@ -5545,8 +5545,8 @@
   "letter": [
    {
     "src": "/art/what-is-blue-afraid-of/letter1.webp",
-    "w": 355,
-    "h": 290
+    "w": 440,
+    "h": 335
    }
   ],
   "fridge": [
@@ -5593,7 +5593,7 @@
    {
     "src": "/art/what-is-blue-trying-to-do/letter1.webp",
     "w": 440,
-    "h": 312
+    "h": 333
    }
   ],
   "bedroom": [
@@ -5629,8 +5629,8 @@
   "letter": [
    {
     "src": "/art/what-story-does-blue-want-to-play/letter1.webp",
-    "w": 395,
-    "h": 344
+    "w": 440,
+    "h": 333
    }
   ],
   "skidoo": [
@@ -5666,8 +5666,8 @@
   "letter": [
    {
     "src": "/art/what-time-is-it-for-blue/letter1.webp",
-    "w": 330,
-    "h": 281
+    "w": 440,
+    "h": 333
    }
   ],
   "skidoo": [
@@ -5690,7 +5690,7 @@
    {
     "src": "/art/what-was-blues-dream-about/letter1.webp",
     "w": 440,
-    "h": 364
+    "h": 334
    }
   ],
   "skidoo": [
@@ -5769,8 +5769,8 @@
   "letter": [
    {
     "src": "/art/whats-new-blue/letter1.webp",
-    "w": 421,
-    "h": 301
+    "w": 440,
+    "h": 334
    }
   ],
   "bathroom": [
@@ -5850,7 +5850,7 @@
    {
     "src": "/art/whats-that-sound/letter1.webp",
     "w": 440,
-    "h": 291
+    "h": 333
    }
   ],
   "felt": [
