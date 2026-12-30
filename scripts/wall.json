@@ -7898,12 +7898,18 @@
   "felt": [
    {
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E16.Blues.Big.Neighborhood.Adventure.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-    "time": 72.368,
+    "time": 60.37,
     "box": [
-     0.0619,
-     0.1232,
-     0.2162,
-     0.3246
+     0.0292,
+     0.0778,
+     0.2375,
+     0.3537
+    ],
+    "place": [
+     0.1455,
+     0.1455,
+     0.8545,
+     0.8545
     ],
     "donor": "you-123s-with-blue felt 1"
    }
@@ -8183,12 +8189,12 @@
   "felt": [
    {
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E08.Blues.Night.Before.Christmas.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-    "time": 160.456,
+    "time": 158.96,
     "box": [
-     0.4156,
-     0.1278,
-     0.6156,
-     0.3944
+     0.4135,
+     0.1222,
+     0.6219,
+     0.3981
     ]
    }
   ]
@@ -9607,13 +9613,14 @@
   "felt": [
    {
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E10.Mailtime.Mystery.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-    "time": 222.518,
+    "time": 232.02,
     "box": [
-     0.0349,
-     0.0993,
-     0.2119,
-     0.334
-    ]
+     0.0198,
+     0.0833,
+     0.2281,
+     0.3593
+    ],
+    "donor": "you-123s-with-blue felt 1"
    },
    {
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E10.Mailtime.Mystery.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
