@@ -9,7 +9,8 @@
      0.0204,
      0.5156,
      0.3592
-    ]
+    ],
+    "donor": "bedtime-business picture 1"
    },
    {
     "file": "Blue's Clues/apple/S05e05 - Blue's Clues 100th Episode Celebration.mp4",
@@ -132,57 +133,57 @@
  "a-surprise-guest": {
   "picture": [
    {
-    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 5/Blues.Clues.S05E16.A.Surprise.Guest.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
-    "time": 731.9312,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E11.Surprise.Guest.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 723.83,
     "box": [
-     0.2781,
+     0.2771,
      0.0703,
-     0.5125,
-     0.3242
+     0.5119,
+     0.3244
     ]
    },
    {
-    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 5/Blues.Clues.S05E16.A.Surprise.Guest.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
-    "time": 1372.2709,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E11.Surprise.Guest.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 1364.17,
     "box": [
-     0.6813,
+     0.6809,
      0.0977,
      0.9156,
-     0.3516
+     0.3518
     ]
    }
   ],
   "felt": [
    {
-    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 5/Blues.Clues.S05E16.A.Surprise.Guest.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
-    "time": 325.2249,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E11.Surprise.Guest.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 317.12,
     "box": [
-     0.1281,
+     0.1269,
      0.0742,
-     0.375,
-     0.3203
+     0.3742,
+     0.3205
     ]
    },
    {
-    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 5/Blues.Clues.S05E16.A.Surprise.Guest.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
-    "time": 1093.525767,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E11.Surprise.Guest.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 1085.43,
     "box": [
-     0.1156,
+     0.1144,
      0.0938,
-     0.3625,
-     0.3398
+     0.3617,
+     0.34
     ]
    }
   ],
   "bedroom": [
    {
-    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 5/Blues.Clues.S05E16.A.Surprise.Guest.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
-    "time": 73.940533,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E11.Surprise.Guest.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 65.64,
     "box": [
-     0.0938,
+     0.0926,
      0.0742,
-     0.325,
-     0.3555
+     0.3241,
+     0.3557
     ]
    }
   ]
@@ -237,12 +238,12 @@
   "picture": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E07.Adventures.in.Art.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 978.978,
+    "time": 1407.406,
     "box": [
-     0.4938,
-     0.0417,
-     0.8063,
-     0.4333
+     0.7,
+     0.0625,
+     0.9469,
+     0.3542
     ]
    }
   ]
@@ -331,6 +332,16 @@
      0.0958,
      0.9094,
      0.3458
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E28.Animals.in.our.House.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 642.642,
+    "box": [
+     0.2844,
+     0.0583,
+     0.5062,
+     0.3208
     ]
    },
    {
@@ -481,7 +492,8 @@
      0.0708,
      0.3438,
      0.3708
-    ]
+    ],
+    "donor": "steve-goes-to-college bedroom 1"
    }
   ]
  },
@@ -668,16 +680,6 @@
      0.6413,
      0.75
     ]
-   },
-   {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E18.Blue.is.Frustrated.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 900.9,
-    "box": [
-     0.1266,
-     0.1604,
-     0.3563,
-     0.4333
-    ]
    }
   ]
  },
@@ -825,7 +827,8 @@
      0.075,
      0.2781,
      0.375
-    ]
+    ],
+    "donor": "snack-time bedroom 1"
    }
   ]
  },
@@ -909,7 +912,8 @@
      0.0708,
      0.3969,
      0.4167
-    ]
+    ],
+    "donor": "rhyme-time bedroom 1"
    }
   ]
  },
@@ -933,7 +937,8 @@
      0.075,
      0.4313,
      0.3583
-    ]
+    ],
+    "donor": "blues-surprise-at-two-oclock felt 1"
    }
   ],
   "letter": [
@@ -957,7 +962,8 @@
      0.025,
      0.9359,
      0.3833
-    ]
+    ],
+    "donor": "blues-senses picture 1"
    },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E28.Blues.Big.Costume.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -967,7 +973,8 @@
      0.0229,
      0.5094,
      0.3563
-    ]
+    ],
+    "donor": "bugs picture 2"
    },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E28.Blues.Big.Costume.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -977,7 +984,8 @@
      0.0208,
      0.5094,
      0.3542
-    ]
+    ],
+    "donor": "periwinkle-misses-his-friend picture 2"
    }
   ],
   "bedroom": [
@@ -1004,6 +1012,19 @@
      1,
      1
     ]
+   }
+  ],
+  "picture": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E30.Blues.Big.Holiday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 36.036,
+    "box": [
+     0.701,
+     0.073,
+     0.941,
+     0.344
+    ],
+    "donor": "imagine-nation picture 1"
    }
   ]
  },
@@ -1088,19 +1109,7 @@
      0.5563,
      0.3667
     ],
-    "donor": "/art/periwinkle-misses-his-friend/felt1.webp",
-    "inner": [
-     0.14,
-     0.13,
-     0.86,
-     0.86
-    ],
-    "into": [
-     0.14,
-     0.13,
-     0.86,
-     0.86
-    ]
+    "donor": "art-appreciation felt 1"
    }
   ]
  },
@@ -1165,16 +1174,6 @@
      0.4406,
      0.3417
     ]
-   },
-   {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E10.Blues.Big.Treasure.Hunt.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 362.362,
-    "box": [
-     0.6813,
-     0.05,
-     0.9906,
-     0.45
-    ]
    }
   ],
   "felt": [
@@ -1186,7 +1185,8 @@
      0.0833,
      0.3594,
      0.3583
-    ]
+    ],
+    "donor": "art-appreciation felt 1"
    }
   ],
   "bedroom": [
@@ -1213,19 +1213,26 @@
      0.3563,
      0.3625
     ],
-    "donor": "/art/periwinkle-misses-his-friend/felt1.webp",
-    "inner": [
-     0.14,
-     0.13,
-     0.86,
-     0.86
-    ],
-    "into": [
-     0.14,
-     0.13,
-     0.86,
-     0.86
+    "donor": "cafe-blue felt 1",
+    "place": [
+     0.112,
+     0.121,
+     0.878,
+     0.869
     ]
+   }
+  ],
+  "picture": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E08.Blues.Birthday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 40.04,
+    "box": [
+     0.699,
+     0.084,
+     0.942,
+     0.345
+    ],
+    "donor": "blues-news picture 1"
    }
   ]
  },
@@ -1249,6 +1256,16 @@
      0.0542,
      0.9469,
      0.35
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E20.Blues.Book.Nook.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 674.674,
+    "box": [
+     0.2,
+     0.0542,
+     0.4469,
+     0.3417
     ]
    },
    {
@@ -1371,7 +1388,8 @@
      0.0667,
      0.9109,
      0.3479
-    ]
+    ],
+    "donor": "morning-music picture 2"
    },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E30.Blues.First.Holiday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -1381,7 +1399,8 @@
      0.0396,
      0.5062,
      0.3229
-    ]
+    ],
+    "donor": "morning-music picture 2"
    }
   ],
   "bedroom": [
@@ -1556,29 +1575,19 @@
  "blues-predictions": {
   "picture": [
    {
-    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 5/Blues.Clues.S05E23.Blues.Predictions.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
-    "time": 721.6209,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E18.Blues.Prediction.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 713.52,
     "box": [
      0.2781,
-     0.0703,
-     0.5125,
-     0.3242
+     0.0709,
+     0.5126,
+     0.3249
     ]
    }
   ]
  },
  "blues-sad-day": {
   "picture": [
-   {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E11.Blues.Sad.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 222.222,
-    "box": [
-     0.625,
-     0.0583,
-     0.9344,
-     0.4292
-    ]
-   },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E11.Blues.Sad.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 232.232,
@@ -1820,57 +1829,59 @@
  "blues-wishes": {
   "felt": [
    {
-    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 6/Blues.Clues.S06E03.Blues.Wishes.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
-    "time": 431.0306,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E03.Wishes.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 423.03,
     "box": [
-     0.2094,
-     0.1315,
+     0.2097,
+     0.1308,
      0.4344,
-     0.3756
+     0.3752
     ]
    }
   ],
   "letter": [
    {
-    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 6/Blues.Clues.S06E03.Blues.Wishes.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
-    "time": 712.878833,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E03.Wishes.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 704.88,
     "box": [
+     0.0005,
      0,
-     0,
-     1,
+     0.9992,
      1
     ]
    }
   ],
   "picture": [
    {
-    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 6/Blues.Clues.S06E03.Blues.Wishes.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
-    "time": 54.320933,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E03.Wishes.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 46.42,
     "box": [
-     0.65,
-     0.0822,
-     0.9094,
-     0.3451
-    ]
+     0.6497,
+     0.0814,
+     0.9088,
+     0.3446
+    ],
+    "donor": "blues-wishes picture 3"
    },
    {
-    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 6/Blues.Clues.S06E03.Blues.Wishes.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
-    "time": 406.0056,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E03.Wishes.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 398.01,
     "box": [
-     0.6859,
-     0.0822,
-     0.9109,
-     0.3474
-    ]
+     0.6856,
+     0.0814,
+     0.9103,
+     0.3469
+    ],
+    "donor": "blues-wishes picture 3"
    },
    {
-    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 6/Blues.Clues.S06E03.Blues.Wishes.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
-    "time": 682.848833,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E03.Wishes.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 674.85,
     "box": [
-     0.2828,
-     0.061,
-     0.5078,
-     0.3239
+     0.283,
+     0.0602,
+     0.5077,
+     0.3234
     ]
    }
   ]
@@ -1885,6 +1896,266 @@
      0.0994,
      0.2309,
      0.3067
+    ],
+    "outline": [
+     [
+      0.038,
+      0.526
+     ],
+     [
+      0.064,
+      0.474
+     ],
+     [
+      0.074,
+      0.423
+     ],
+     [
+      0.117,
+      0.308
+     ],
+     [
+      0.191,
+      0.192
+     ],
+     [
+      0.277,
+      0.123
+     ],
+     [
+      0.309,
+      0.051
+     ],
+     [
+      0.362,
+      0.0
+     ],
+     [
+      0.457,
+      0.0
+     ],
+     [
+      0.511,
+      0.021
+     ],
+     [
+      0.638,
+      0.051
+     ],
+     [
+      0.766,
+      0.128
+     ],
+     [
+      0.862,
+      0.231
+     ],
+     [
+      0.936,
+      0.244
+     ],
+     [
+      0.989,
+      0.308
+     ],
+     [
+      0.989,
+      0.41
+     ],
+     [
+      0.968,
+      0.487
+     ],
+     [
+      0.962,
+      0.59
+     ],
+     [
+      0.904,
+      0.744
+     ],
+     [
+      0.809,
+      0.859
+     ],
+     [
+      0.702,
+      0.949
+     ],
+     [
+      0.617,
+      0.987
+     ],
+     [
+      0.426,
+      0.995
+     ],
+     [
+      0.319,
+      0.962
+     ],
+     [
+      0.213,
+      0.872
+     ],
+     [
+      0.128,
+      0.756
+     ],
+     [
+      0.106,
+      0.705
+     ],
+     [
+      0.053,
+      0.692
+     ],
+     [
+      0.038,
+      0.615
+     ]
+    ]
+   }
+  ],
+  "picture": [
+   {
+    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 6/Blues.Clues.S06E09.Bluestock.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
+    "time": 934.767167,
+    "box": [
+     0.687,
+     0.051,
+     0.946,
+     0.323
+    ],
+    "outline": [
+     [
+      0.117,
+      0.231
+     ],
+     [
+      0.138,
+      0.159
+     ],
+     [
+      0.202,
+      0.133
+     ],
+     [
+      0.277,
+      0.159
+     ],
+     [
+      0.319,
+      0.149
+     ],
+     [
+      0.379,
+      0.164
+     ],
+     [
+      0.457,
+      0.174
+     ],
+     [
+      0.574,
+      0.185
+     ],
+     [
+      0.606,
+      0.195
+     ],
+     [
+      0.649,
+      0.19
+     ],
+     [
+      0.723,
+      0.205
+     ],
+     [
+      0.766,
+      0.251
+     ],
+     [
+      0.762,
+      0.333
+     ],
+     [
+      0.734,
+      0.39
+     ],
+     [
+      0.755,
+      0.513
+     ],
+     [
+      0.745,
+      0.641
+     ],
+     [
+      0.76,
+      0.731
+     ],
+     [
+      0.745,
+      0.808
+     ],
+     [
+      0.691,
+      0.859
+     ],
+     [
+      0.628,
+      0.833
+     ],
+     [
+      0.574,
+      0.815
+     ],
+     [
+      0.479,
+      0.8
+     ],
+     [
+      0.383,
+      0.769
+     ],
+     [
+      0.277,
+      0.749
+     ],
+     [
+      0.234,
+      0.79
+     ],
+     [
+      0.16,
+      0.79
+     ],
+     [
+      0.106,
+      0.744
+     ],
+     [
+      0.091,
+      0.667
+     ],
+     [
+      0.117,
+      0.59
+     ],
+     [
+      0.132,
+      0.462
+     ],
+     [
+      0.145,
+      0.338
+     ],
+     [
+      0.123,
+      0.295
+     ]
     ]
    }
   ]
@@ -2027,16 +2298,6 @@
    },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E27.Cafe.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 1375.374,
-    "box": [
-     0.65,
-     0.0542,
-     0.9406,
-     0.4417
-    ]
-   },
-   {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E27.Cafe.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 1365.364,
     "box": [
      0.6937,
@@ -2123,6 +2384,16 @@
    },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E01.Colors.Everywhere.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 586.586,
+    "box": [
+     0.2844,
+     0.0583,
+     0.5094,
+     0.325
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E01.Colors.Everywhere.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 1381.38,
     "box": [
      0.6844,
@@ -2178,6 +2449,17 @@
      0.9187,
      0.35
     ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E09.Contraptions.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 696.696,
+    "box": [
+     0.2812,
+     0.0583,
+     0.5,
+     0.325
+    ],
+    "donor": "contraptions picture 1"
    }
   ],
   "felt": [
@@ -2294,19 +2576,7 @@
      0.5062,
      0.3208
     ],
-    "donor": 1,
-    "inner": [
-     0.25,
-     0.27,
-     0.75,
-     0.745
-    ],
-    "into": [
-     0.26,
-     0.27,
-     0.735,
-     0.725
-    ]
+    "donor": "dress-up-day picture 1"
    },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E12.Dress.Up.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -2400,6 +2670,16 @@
   "picture": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E06.Hide.and.Seek.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 50.05,
+    "box": [
+     0.1906,
+     0.0625,
+     0.4469,
+     0.3583
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E06.Hide.and.Seek.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 276.276,
     "box": [
      0.6344,
@@ -2436,16 +2716,6 @@
      0.0833,
      0.9156,
      0.3542
-    ]
-   },
-   {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E06.Hide.and.Seek.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 50.05,
-    "box": [
-     0.1906,
-     0.0625,
-     0.4469,
-     0.3583
     ]
    }
   ],
@@ -2492,7 +2762,8 @@
      0.0458,
      0.9844,
      0.3917
-    ]
+    ],
+    "donor": "lets-plant bedroom 1"
    }
   ]
  },
@@ -2562,7 +2833,8 @@
      0.0708,
      0.2906,
      0.3708
-    ]
+    ],
+    "donor": "can-you-help bedroom 1"
    }
   ]
  },
@@ -2626,6 +2898,16 @@
    },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E02.Imagine.Nation.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 1325.324,
+    "box": [
+     0.6719,
+     0.0667,
+     0.9313,
+     0.3542
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E02.Imagine.Nation.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 1401.4,
     "box": [
      0.6875,
@@ -2664,12 +2946,32 @@
   "picture": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E14.Inventions.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 34.034,
+    "box": [
+     0.6875,
+     0.0542,
+     0.9344,
+     0.3417
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E14.Inventions.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 298.298,
     "box": [
      0.6844,
      0.075,
      0.9187,
      0.3458
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E14.Inventions.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 688.688,
+    "box": [
+     0.2125,
+     0.0542,
+     0.4594,
+     0.3417
     ]
    },
    {
@@ -2690,16 +2992,6 @@
      0.075,
      0.925,
      0.3458
-    ]
-   },
-   {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E14.Inventions.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 1401.4,
-    "box": [
-     0.625,
-     0.0583,
-     0.9344,
-     0.4042
     ]
    }
   ],
@@ -2848,16 +3140,6 @@
   "picture": [
    {
     "file": "Blue's Clues/apple/S04 E22 - Joe's First Day.mp4",
-    "time": 983.816167,
-    "box": [
-     0.6922,
-     0.0187,
-     0.9594,
-     0.3375
-    ]
-   },
-   {
-    "file": "Blue's Clues/apple/S04 E22 - Joe's First Day.mp4",
     "time": 41.6416,
     "box": [
      0.6906,
@@ -2874,6 +3156,48 @@
      0.025,
      0.9688,
      0.3458
+    ]
+   },
+   {
+    "file": "Blue's Clues/apple/S04 E22 - Joe's First Day.mp4",
+    "time": 302.769133,
+    "box": [
+     0.0469,
+     0.0125,
+     0.3187,
+     0.3375
+    ]
+   },
+   {
+    "file": "Blue's Clues/apple/S04 E22 - Joe's First Day.mp4",
+    "time": 983.816167,
+    "box": [
+     0.6922,
+     0.0187,
+     0.9594,
+     0.3375
+    ]
+   },
+   {
+    "file": "Blue's Clues/apple/S04 E22 - Joe's First Day.mp4",
+    "time": 1347.713033,
+    "box": [
+     0.7,
+     0.025,
+     0.95,
+     0.325
+    ]
+   }
+  ],
+  "bedroom": [
+   {
+    "file": "Blue's Clues/apple/S04 E22 - Joe's First Day.mp4",
+    "time": 345.5452,
+    "box": [
+     0.05,
+     0.02,
+     0.31,
+     0.33
     ]
    }
   ]
@@ -2964,7 +3288,8 @@
      0.0542,
      0.9406,
      0.35
-    ]
+    ],
+    "donor": "lets-boogie picture 5"
    }
   ],
   "felt": [
@@ -3060,7 +3385,8 @@
      0.0917,
      0.9219,
      0.3417
-    ]
+    ],
+    "donor": "the-fairy-tale-ball picture 1"
    },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E22.Lets.Write.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -3070,7 +3396,8 @@
      0.0875,
      0.9062,
      0.3375
-    ]
+    ],
+    "donor": "the-fairy-tale-ball picture 1"
    },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E22.Lets.Write.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -3080,7 +3407,8 @@
      0.0708,
      0.5031,
      0.3208
-    ]
+    ],
+    "donor": "the-fairy-tale-ball picture 1"
    },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E22.Lets.Write.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -3090,7 +3418,8 @@
      0.0917,
      0.9062,
      0.3417
-    ]
+    ],
+    "donor": "a-brand-new-game picture 2"
    }
   ]
  },
@@ -3152,6 +3481,25 @@
      0,
      1,
      1
+    ]
+   }
+  ],
+  "picture": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E02.Love.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 238.238,
+    "box": [
+     0.687,
+     0.09,
+     0.937,
+     0.352
+    ],
+    "donor": "numbers-everywhere picture 3",
+    "inner": [
+     0.215,
+     0.245,
+     0.8,
+     0.79
     ]
    }
   ]
@@ -3266,7 +3614,8 @@
      0.1042,
      0.3656,
      0.3708
-    ]
+    ],
+    "donor": "art-appreciation felt 2"
    }
   ],
   "picture": [
@@ -3358,17 +3707,8 @@
      0.0583,
      0.9469,
      0.3542
-    ]
-   },
-   {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E04.Math.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 896.896,
-    "box": [
-     0.125,
-     0.0542,
-     0.4313,
-     0.4042
-    ]
+    ],
+    "donor": "shape-searchers picture 2"
    }
   ]
  },
@@ -3428,7 +3768,8 @@
      0.0646,
      0.8953,
      0.3208
-    ]
+    ],
+    "own": 1
    },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E20.Meet.Polka.Dots.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -3605,6 +3946,16 @@
      0.9219,
      0.35
     ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E17.Numbers.Everywhere.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 674.674,
+    "box": [
+     0.2844,
+     0.0625,
+     0.5062,
+     0.3208
+    ]
    }
   ],
   "felt": [
@@ -3679,6 +4030,17 @@
      0.9437,
      0.3458
     ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E08.Occupations.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 682.682,
+    "box": [
+     0.2375,
+     0.05,
+     0.475,
+     0.3417
+    ],
+    "donor": "occupations picture 5"
    },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E08.Occupations.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -4064,6 +4426,13 @@
      0.0866,
      0.9228,
      0.3676
+    ],
+    "donor": "cafe-blue felt 1",
+    "place": [
+     0.118,
+     0.122,
+     0.893,
+     0.883
     ]
    },
    {
@@ -4222,7 +4591,8 @@
      0.0563,
      0.9797,
      0.3417
-    ]
+    ],
+    "donor": "shy picture 2"
    },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E18.Shy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -4243,6 +4613,17 @@
      0.9437,
      0.35
     ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E18.Shy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 670.67,
+    "box": [
+     0.2812,
+     0.0542,
+     0.5219,
+     0.35
+    ],
+    "donor": "shy picture 2"
    }
   ],
   "felt": [
@@ -4448,7 +4829,8 @@
      0.0542,
      0.9313,
      0.35
-    ]
+    ],
+    "donor": "magenta-comes-over picture 1"
    }
   ],
   "felt": [
@@ -4488,16 +4870,6 @@
    },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E23.Steve.Goes.to.College.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 378.378,
-    "box": [
-     0.625,
-     0.05,
-     0.9313,
-     0.3667
-    ]
-   },
-   {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E23.Steve.Goes.to.College.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 1379.378,
     "box": [
      0.6844,
@@ -4528,7 +4900,8 @@
      0.1042,
      0.5156,
      0.3542
-    ]
+    ],
+    "donor": "blues-surprise-at-two-oclock felt 1"
    }
   ],
   "bedroom": [
@@ -4560,6 +4933,16 @@
   "picture": [
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E24.Stormy.Weather.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 38.038,
+    "box": [
+     0.7,
+     0.0583,
+     0.9469,
+     0.3417
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E24.Stormy.Weather.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 208.208,
     "box": [
      0.6906,
@@ -4576,6 +4959,16 @@
      0.0542,
      0.4406,
      0.35
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E24.Stormy.Weather.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 1229.228,
+    "box": [
+     0.7,
+     0.0542,
+     0.9437,
+     0.3417
     ]
    }
   ]
@@ -4601,6 +4994,17 @@
      0.9062,
      0.3458
     ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E15.The.Story.Wall.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 652.652,
+    "box": [
+     0.2812,
+     0.0583,
+     0.5062,
+     0.3208
+    ],
+    "donor": "story-wall picture 4"
    },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E15.The.Story.Wall.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -4678,6 +5082,16 @@
    },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E29.Thankful.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 286.286,
+    "box": [
+     0.6781,
+     0.0542,
+     0.9313,
+     0.3458
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E29.Thankful.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 1249.248,
     "box": [
      0.6813,
@@ -4730,7 +5144,8 @@
      0.0667,
      0.4031,
      0.4125
-    ]
+    ],
+    "donor": "snack-time bedroom 1"
    }
   ]
  },
@@ -4786,6 +5201,16 @@
    },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E04.The.Anything.Box.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 638.638,
+    "box": [
+     0.1812,
+     0.0542,
+     0.4313,
+     0.3458
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E04.The.Anything.Box.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 1239.238,
     "box": [
      0.6781,
@@ -4833,13 +5258,33 @@
  "the-babys-here": {
   "picture": [
    {
-    "file": "Blue's Clues/apple/S04 E08 - The Baby's Here.mp4",
-    "time": 279.312367,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E09.The.Babys.Here.aka.Blues.Big.News.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 280.01,
     "box": [
-     0.6906,
-     0.0583,
-     0.9469,
-     0.3542
+     0.6851,
+     0.0681,
+     0.9299,
+     0.3527
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E09.The.Babys.Here.aka.Blues.Big.News.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 1121.1,
+    "box": [
+     0.6821,
+     0.0561,
+     0.9299,
+     0.3447
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E09.The.Babys.Here.aka.Blues.Big.News.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 1380.95,
+    "box": [
+     0.6821,
+     0.0521,
+     0.9329,
+     0.3447
     ]
    }
   ]
@@ -5063,6 +5508,16 @@
      0.9031,
      0.3458
     ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E28.The.Scavenger.Hunt.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 1409.408,
+    "box": [
+     0.6844,
+     0.0833,
+     0.9094,
+     0.3458
+    ]
    }
   ],
   "felt": [
@@ -5098,16 +5553,6 @@
      0.075,
      0.8969,
      0.325
-    ]
-   },
-   {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E02.The.Snack.Chart.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 820.82,
-    "box": [
-     0.2844,
-     0.0583,
-     0.5781,
-     0.3208
     ]
    },
    {
@@ -5197,75 +5642,75 @@
  "the-wrong-shirt": {
   "picture": [
    {
-    "file": "Blue's Clues/apple/S03 E25 - The Wrong Shirt.mp4",
-    "time": 70.07,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E26.The.Wrong.Shirt.formerly.Opposites.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 71.97,
     "box": [
-     0.6969,
-     0.0542,
-     0.9531,
-     0.35
+     0.6897,
+     0.0649,
+     0.9341,
+     0.3499
     ]
    },
    {
-    "file": "Blue's Clues/apple/S03 E25 - The Wrong Shirt.mp4",
-    "time": 330.496833,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E26.The.Wrong.Shirt.formerly.Opposites.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 332.6,
     "box": [
-     0.6969,
-     0.0542,
-     0.9531,
-     0.35
+     0.6897,
+     0.0649,
+     0.9341,
+     0.3499
     ]
    },
    {
-    "file": "Blue's Clues/apple/S03 E25 - The Wrong Shirt.mp4",
-    "time": 473.3729,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E26.The.Wrong.Shirt.formerly.Opposites.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 475.27,
     "box": [
-     0.1781,
-     0.0542,
-     0.4344,
-     0.35
+     0.1948,
+     0.0649,
+     0.4393,
+     0.3499
     ]
    },
    {
-    "file": "Blue's Clues/apple/S03 E25 - The Wrong Shirt.mp4",
-    "time": 1319.7184,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E26.The.Wrong.Shirt.formerly.Opposites.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 1321.42,
     "box": [
-     0.6969,
-     0.0542,
-     0.9531,
-     0.35
+     0.6897,
+     0.0649,
+     0.9341,
+     0.3499
     ]
    },
    {
-    "file": "Blue's Clues/apple/S03 E25 - The Wrong Shirt.mp4",
-    "time": 1410.442367,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E26.The.Wrong.Shirt.formerly.Opposites.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 1412.14,
     "box": [
-     0.6969,
-     0.0542,
-     0.9531,
-     0.35
+     0.6897,
+     0.0649,
+     0.9341,
+     0.3499
     ]
    }
   ],
   "bedroom": [
    {
-    "file": "Blue's Clues/apple/S03 E25 - The Wrong Shirt.mp4",
-    "time": 162.295467,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E26.The.Wrong.Shirt.formerly.Opposites.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 164.4,
     "box": [
-     0.1094,
-     0.0667,
-     0.3781,
-     0.4
+     0.1293,
+     0.0769,
+     0.3856,
+     0.3981
     ]
    },
    {
-    "file": "Blue's Clues/apple/S03 E25 - The Wrong Shirt.mp4",
-    "time": 1356.5552,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E26.The.Wrong.Shirt.formerly.Opposites.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 1358.46,
     "box": [
-     0.0563,
-     0.05,
-     0.325,
-     0.3833
+     0.0786,
+     0.0608,
+     0.3349,
+     0.382
     ]
    }
   ]
@@ -5306,6 +5751,16 @@
      0.0708,
      0.925,
      0.3417
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E12.Un.Dia.Con.Plum.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 788.788,
+    "box": [
+     0.2,
+     0.0542,
+     0.45,
+     0.3458
     ]
    }
   ],
@@ -5535,26 +5990,6 @@
      0.9219,
      0.3417
     ]
-   },
-   {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E02.What.Does.Blue.Want.To.Build.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 772.772,
-    "box": [
-     0.0375,
-     0.0708,
-     0.3125,
-     0.4167
-    ]
-   },
-   {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E02.What.Does.Blue.Want.To.Build.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 772.772,
-    "box": [
-     0.0781,
-     0.075,
-     0.3125,
-     0.3458
-    ]
    }
   ],
   "felt": [
@@ -5597,37 +6032,37 @@
  "what-does-blue-want-to-do-on-a-rainy-day": {
   "letter": [
    {
-    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 2/Blues.Clues.S02E12.What.Does.Blue.Want.to.Do.on.a.Rainy.Day.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
-    "time": 766.932833,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E12.What.Does.Blue.Wanna.Do.on.a.Rainy.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 766.93,
     "box": [
-     0,
-     0,
-     1,
-     1
+     0.0196,
+     0.011,
+     0.977,
+     0.9871
     ]
    }
   ],
   "picture": [
    {
-    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 2/Blues.Clues.S02E12.What.Does.Blue.Want.to.Do.on.a.Rainy.Day.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
-    "time": 731.897833,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E12.What.Does.Blue.Wanna.Do.on.a.Rainy.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 732.1,
     "box": [
-     0.2156,
-     0.0563,
-     0.4734,
-     0.3474
+     0.226,
+     0.066,
+     0.4728,
+     0.3501
     ]
    }
   ],
   "felt": [
    {
-    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 2/Blues.Clues.S02E12.What.Does.Blue.Want.to.Do.on.a.Rainy.Day.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
-    "time": 654.4538,
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E12.What.Does.Blue.Wanna.Do.on.a.Rainy.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 654.45,
     "box": [
-     0.0063,
-     0.0469,
-     0.2562,
-     0.3568
+     0.0256,
+     0.0568,
+     0.2649,
+     0.3593
     ]
    }
   ]
@@ -5756,16 +6191,6 @@
      0.0542,
      0.9406,
      0.35
-    ]
-   },
-   {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E07.What.Does.Blue.Want.To.Make.Out.of.Recycled.Things.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 234.234,
-    "box": [
-     0.6906,
-     0.0542,
-     0.9844,
-     0.3583
     ]
    }
   ],
@@ -6119,19 +6544,7 @@
      0.2469,
      0.375
     ],
-    "donor": "/art/periwinkle-misses-his-friend/felt1.webp",
-    "inner": [
-     0.14,
-     0.13,
-     0.86,
-     0.86
-    ],
-    "into": [
-     0.14,
-     0.13,
-     0.86,
-     0.86
-    ]
+    "donor": "blues-surprise-at-two-oclock felt 1"
    }
   ],
   "letter": [
@@ -6169,6 +6582,16 @@
      0.0667,
      0.9313,
      0.3625
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E06.Whats.New.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 706.706,
+    "box": [
+     0.2562,
+     0.0417,
+     0.525,
+     0.35
     ]
    },
    {
@@ -6369,6 +6792,16 @@
    },
    {
     "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E22.Words.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 742.742,
+    "box": [
+     0.2,
+     0.0542,
+     0.4469,
+     0.3458
+    ]
+   },
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E22.Words.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
     "time": 1313.312,
     "box": [
      0.6937,
@@ -6428,8 +6861,8 @@
  "you-123s-with-blue": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E05_123's with Blue.mp4",
-    "time": 726.726,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E05.123s.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 728.393,
     "box": [
      0.375,
      0.05,
@@ -6440,8 +6873,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E05_123's with Blue.mp4",
-    "time": 1213.212,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E05.123s.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1214.879,
     "box": [
      0.0312,
      0.0833,
@@ -6450,8 +6883,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E05_123's with Blue.mp4",
-    "time": 112.112,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E05.123s.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 116.612,
     "box": [
      0.0813,
      0.1222,
@@ -6460,8 +6893,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E05_123's with Blue.mp4",
-    "time": 206.206,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E05.123s.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 210.706,
     "box": [
      0.0281,
      0.1056,
@@ -6472,8 +6905,8 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E05_123's with Blue.mp4",
-    "time": 662.662,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E05.123s.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 665.762,
     "box": [
      0,
      0,
@@ -6494,16 +6927,6 @@
      0.8063,
      0.3389
     ]
-   },
-   {
-    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E06.A.Blue.Christmas.with.You.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-    "time": 150.108,
-    "box": [
-     0.0453,
-     0.35,
-     0.2,
-     0.5778
-    ]
    }
   ],
   "felt": [
@@ -6522,30 +6945,20 @@
  "you-a-blues-clues-festival-of-lights": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E03_A Blue's Clues Festival of Lights.mp4",
-    "time": 38.038,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E04.A.Blues.Clues.Festival.of.Lights.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 42.333,
     "box": [
      0.625,
      0.0778,
      0.8063,
      0.3389
     ]
-   },
-   {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E03_A Blue's Clues Festival of Lights.mp4",
-    "time": 996.996,
-    "box": [
-     0.1734,
-     0.175,
-     0.3563,
-     0.4639
-    ]
    }
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E03_A Blue's Clues Festival of Lights.mp4",
-    "time": 96.096,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E04.A.Blues.Clues.Festival.of.Lights.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 100.396,
     "box": [
      0.4219,
      0.1056,
@@ -6554,8 +6967,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E03_A Blue's Clues Festival of Lights.mp4",
-    "time": 48.048,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E04.A.Blues.Clues.Festival.of.Lights.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 52.348,
     "box": [
      0.025,
      0.0889,
@@ -6564,8 +6977,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E03_A Blue's Clues Festival of Lights.mp4",
-    "time": 1297.296,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E04.A.Blues.Clues.Festival.of.Lights.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1298.596,
     "box": [
      0.1531,
      0.1,
@@ -6576,13 +6989,239 @@
   ],
   "bedroom": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E03_A Blue's Clues Festival of Lights.mp4",
-    "time": 280.28,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E04.A.Blues.Clues.Festival.of.Lights.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 284.58,
     "box": [
      0.7063,
      0.05,
      0.8313,
      0.2556
+    ],
+    "outline": [
+     [
+      0.157,
+      0.186
+     ],
+     [
+      0.138,
+      0.222
+     ],
+     [
+      0.132,
+      0.256
+     ],
+     [
+      0.14,
+      0.297
+     ],
+     [
+      0.15,
+      0.315
+     ],
+     [
+      0.166,
+      0.335
+     ],
+     [
+      0.166,
+      0.647
+     ],
+     [
+      0.152,
+      0.661
+     ],
+     [
+      0.14,
+      0.679
+     ],
+     [
+      0.131,
+      0.704
+     ],
+     [
+      0.127,
+      0.731
+     ],
+     [
+      0.135,
+      0.771
+     ],
+     [
+      0.145,
+      0.791
+     ],
+     [
+      0.159,
+      0.808
+     ],
+     [
+      0.175,
+      0.821
+     ],
+     [
+      0.201,
+      0.832
+     ],
+     [
+      0.223,
+      0.835
+     ],
+     [
+      0.255,
+      0.83
+     ],
+     [
+      0.279,
+      0.816
+     ],
+     [
+      0.298,
+      0.796
+     ],
+     [
+      0.312,
+      0.771
+     ],
+     [
+      0.319,
+      0.745
+     ],
+     [
+      0.651,
+      0.745
+     ],
+     [
+      0.662,
+      0.774
+     ],
+     [
+      0.681,
+      0.8
+     ],
+     [
+      0.708,
+      0.818
+     ],
+     [
+      0.734,
+      0.826
+     ],
+     [
+      0.756,
+      0.826
+     ],
+     [
+      0.777,
+      0.821
+     ],
+     [
+      0.797,
+      0.81
+     ],
+     [
+      0.817,
+      0.792
+     ],
+     [
+      0.836,
+      0.757
+     ],
+     [
+      0.842,
+      0.722
+     ],
+     [
+      0.834,
+      0.682
+     ],
+     [
+      0.824,
+      0.663
+     ],
+     [
+      0.81,
+      0.646
+     ],
+     [
+      0.81,
+      0.335
+     ],
+     [
+      0.824,
+      0.318
+     ],
+     [
+      0.834,
+      0.3
+     ],
+     [
+      0.842,
+      0.259
+     ],
+     [
+      0.834,
+      0.218
+     ],
+     [
+      0.824,
+      0.199
+     ],
+     [
+      0.81,
+      0.181
+     ],
+     [
+      0.777,
+      0.16
+     ],
+     [
+      0.745,
+      0.154
+     ],
+     [
+      0.721,
+      0.158
+     ],
+     [
+      0.697,
+      0.168
+     ],
+     [
+      0.681,
+      0.181
+     ],
+     [
+      0.668,
+      0.197
+     ],
+     [
+      0.308,
+      0.197
+     ],
+     [
+      0.293,
+      0.179
+     ],
+     [
+      0.277,
+      0.166
+     ],
+     [
+      0.253,
+      0.155
+     ],
+     [
+      0.229,
+      0.152
+     ],
+     [
+      0.191,
+      0.16
+     ],
+     [
+      0.173,
+      0.171
+     ]
     ]
    }
   ]
@@ -6657,15 +7296,16 @@
      0.1111,
      0.3281,
      0.3528
-    ]
+    ],
+    "donor": "you-meet-josh bedroom 1"
    }
   ]
  },
  "you-big-news-with-blue": {
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E03_Big News with Blue.mp4",
-    "time": 194.194,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E03.Big.News.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 198.694,
     "box": [
      0.0531,
      0.1944,
@@ -6676,8 +7316,8 @@
   ],
   "bedroom": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E03_Big News with Blue.mp4",
-    "time": 110.11,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E03.Big.News.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 114.61,
     "box": [
      0.5625,
      0.025,
@@ -6688,8 +7328,8 @@
   ],
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E03_Big News with Blue.mp4",
-    "time": 36.036,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E03.Big.News.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 40.536,
     "box": [
      0.5578,
      0.0694,
@@ -6702,8 +7342,8 @@
  "you-blue-and-little-rainbow-riding-hood": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E13_Blue and Little Rainbow Riding Hood.mp4",
-    "time": 86.086,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E14.Blue.and.Little.Rainbow.Riding.Hood.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 90.386,
     "box": [
      0.6281,
      0.0778,
@@ -6712,8 +7352,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E13_Blue and Little Rainbow Riding Hood.mp4",
-    "time": 1051.05,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E14.Blue.and.Little.Rainbow.Riding.Hood.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1052.35,
     "box": [
      0.6656,
      0.1444,
@@ -6724,8 +7364,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E13_Blue and Little Rainbow Riding Hood.mp4",
-    "time": 178.178,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E14.Blue.and.Little.Rainbow.Riding.Hood.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 182.478,
     "box": [
      0.0281,
      0.0944,
@@ -6784,8 +7424,8 @@
  "you-blue-makes-a-movie-with-you": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E18_Blue Makes a Movie with YOU!.mp4",
-    "time": 1165.164,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E20.Blue.Makes.a.Movie.with.YOU.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1166.464,
     "box": [
      0.6375,
      0.0778,
@@ -6796,8 +7436,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E18_Blue Makes a Movie with YOU!.mp4",
-    "time": 774.774,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E20.Blue.Makes.a.Movie.with.YOU.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 776.074,
     "box": [
      0.7844,
      0.0444,
@@ -6806,8 +7446,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E18_Blue Makes a Movie with YOU!.mp4",
-    "time": 1161.16,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E20.Blue.Makes.a.Movie.with.YOU.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1162.46,
     "box": [
      0.0437,
      0.0889,
@@ -6816,8 +7456,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E18_Blue Makes a Movie with YOU!.mp4",
-    "time": 1289.288,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E20.Blue.Makes.a.Movie.with.YOU.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1290.588,
     "box": [
      0.0531,
      0.0778,
@@ -6830,8 +7470,8 @@
  "you-blues-anywhere-box-surprise": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E16_Blue's Anywhere Box Surprise.mp4",
-    "time": 1135.134,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E18.Blues.Anywhere.Box.Surprise.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1136.434,
     "box": [
      0.3812,
      0.0444,
@@ -6842,8 +7482,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E16_Blue's Anywhere Box Surprise.mp4",
-    "time": 50.05,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E18.Blues.Anywhere.Box.Surprise.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 54.333,
     "box": [
      0.0437,
      0.0889,
@@ -6852,8 +7492,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E16_Blue's Anywhere Box Surprise.mp4",
-    "time": 58.058,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E18.Blues.Anywhere.Box.Surprise.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 62.341,
     "box": [
      0.8344,
      0.0944,
@@ -6862,8 +7502,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E16_Blue's Anywhere Box Surprise.mp4",
-    "time": 1231.23,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E18.Blues.Anywhere.Box.Surprise.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1232.53,
     "box": [
      0.0437,
      0.0944,
@@ -6874,8 +7514,8 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E16_Blue's Anywhere Box Surprise.mp4",
-    "time": 678.678,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E18.Blues.Anywhere.Box.Surprise.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 679.978,
     "box": [
      0,
      0,
@@ -6888,8 +7528,8 @@
  "you-blues-backyard-sports-spectacular": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E07_Blue's Backyard Sports Spectacular.mp4",
-    "time": 248.248,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E08.Blues.Backyard.Sports.Spectacular.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 252.548,
     "box": [
      0.625,
      0.0833,
@@ -6900,8 +7540,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E07_Blue's Backyard Sports Spectacular.mp4",
-    "time": 278.278,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E08.Blues.Backyard.Sports.Spectacular.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 282.578,
     "box": [
      0.0312,
      0.0944,
@@ -6910,8 +7550,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E07_Blue's Backyard Sports Spectacular.mp4",
-    "time": 1187.186,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E08.Blues.Backyard.Sports.Spectacular.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1188.486,
     "box": [
      0.0312,
      0.0944,
@@ -6924,20 +7564,21 @@
  "you-blues-beach-bonanza": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E15_Blue's Beach Bonanza.mp4",
-    "time": 240.24,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E17.Blues.Beach.Bonanza.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 244.54,
     "box": [
      0.6312,
      0.0778,
      0.8125,
      0.3389
-    ]
+    ],
+    "donor": "you-123s-with-blue picture 1"
    }
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E15_Blue's Beach Bonanza.mp4",
-    "time": 1189.188,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E17.Blues.Beach.Bonanza.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1190.488,
     "box": [
      0.0469,
      0.0833,
@@ -6948,8 +7589,8 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E15_Blue's Beach Bonanza.mp4",
-    "time": 538.538,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E17.Blues.Beach.Bonanza.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 540.471,
     "box": [
      0,
      0,
@@ -7020,8 +7661,8 @@
  "you-blues-big-baking-show": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E04_Blue's Big Baking Show.mp4",
-    "time": 540.54,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E07.Blues.Big.Baking.Show.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 543.34,
     "box": [
      0.3875,
      0.0778,
@@ -7032,8 +7673,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E04_Blue's Big Baking Show.mp4",
-    "time": 56.056,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E07.Blues.Big.Baking.Show.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 60.356,
     "box": [
      0.0219,
      0.0667,
@@ -7042,8 +7683,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E04_Blue's Big Baking Show.mp4",
-    "time": 632.632,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E07.Blues.Big.Baking.Show.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 635.432,
     "box": [
      0.1844,
      0.1444,
@@ -7052,8 +7693,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E04_Blue's Big Baking Show.mp4",
-    "time": 1163.162,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E07.Blues.Big.Baking.Show.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1164.762,
     "box": [
      0.025,
      0.0667,
@@ -7066,8 +7707,8 @@
  "you-blues-big-beat-band": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E01_Blue's Big Beat Band.mp4",
-    "time": 582.582,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E01.Blues.Big.Beat.Band.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 585.382,
     "box": [
      0.3781,
      0.05,
@@ -7078,8 +7719,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E01_Blue's Big Beat Band.mp4",
-    "time": 1193.192,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E01.Blues.Big.Beat.Band.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1194.492,
     "box": [
      0.0469,
      0.0778,
@@ -7092,8 +7733,8 @@
  "you-blues-big-costume-parade": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E20_Blue's Big Costume Parade.mp4",
-    "time": 244.244,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E03.Blues.Big.Costume.Parade.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 248.544,
     "box": [
      0.6375,
      0.0778,
@@ -7102,8 +7743,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E20_Blue's Big Costume Parade.mp4",
-    "time": 1181.18,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E03.Blues.Big.Costume.Parade.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1182.48,
     "box": [
      0.6344,
      0.0667,
@@ -7114,8 +7755,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E20_Blue's Big Costume Parade.mp4",
-    "time": 72.072,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E03.Blues.Big.Costume.Parade.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 76.372,
     "box": [
      0.0688,
      0.0833,
@@ -7124,8 +7765,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E20_Blue's Big Costume Parade.mp4",
-    "time": 218.218,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E03.Blues.Big.Costume.Parade.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 222.518,
     "box": [
      0.0219,
      0.0722,
@@ -7134,8 +7775,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E20_Blue's Big Costume Parade.mp4",
-    "time": 1189.188,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E03.Blues.Big.Costume.Parade.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1190.488,
     "box": [
      0.0219,
      0.0722,
@@ -7146,8 +7787,8 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E20_Blue's Big Costume Parade.mp4",
-    "time": 664.664,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E03.Blues.Big.Costume.Parade.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 667.464,
     "box": [
      0,
      0,
@@ -7160,18 +7801,8 @@
  "you-blues-big-dance-party": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E05_Blue's Big Dance Party.mp4",
-    "time": 954.954,
-    "box": [
-     0.7406,
-     0.1194,
-     0.9094,
-     0.3778
-    ]
-   },
-   {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E05_Blue's Big Dance Party.mp4",
-    "time": 1321.32,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E10.Blues.Big.Dance.Party.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1322.62,
     "box": [
      0.6594,
      0.0611,
@@ -7182,8 +7813,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E05_Blue's Big Dance Party.mp4",
-    "time": 1173.172,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E10.Blues.Big.Dance.Party.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1174.472,
     "box": [
      0.0375,
      0.0833,
@@ -7196,8 +7827,8 @@
  "you-blues-big-imagination": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E09_Blue's Big Imagination.mp4",
-    "time": 558.558,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E11.Blues.Big.Imagination.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 561.358,
     "box": [
      0.3781,
      0.0444,
@@ -7208,8 +7839,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E09_Blue's Big Imagination.mp4",
-    "time": 42.042,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E11.Blues.Big.Imagination.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 46.342,
     "box": [
      0.0125,
      0.0778,
@@ -7218,8 +7849,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E09_Blue's Big Imagination.mp4",
-    "time": 174.174,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E11.Blues.Big.Imagination.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 178.474,
     "box": [
      0.0063,
      0.0778,
@@ -7228,8 +7859,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E09_Blue's Big Imagination.mp4",
-    "time": 1181.18,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E11.Blues.Big.Imagination.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1182.48,
     "box": [
      0.0344,
      0.0778,
@@ -7240,8 +7871,8 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E09_Blue's Big Imagination.mp4",
-    "time": 588.588,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E11.Blues.Big.Imagination.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 591.388,
     "box": [
      0,
      0,
@@ -7254,8 +7885,8 @@
  "you-blues-big-neighborhood-adventure": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E14_Blue's Big Neighborhood Adventure.mp4",
-    "time": 256.256,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E16.Blues.Big.Neighborhood.Adventure.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 260.556,
     "box": [
      0.6375,
      0.1056,
@@ -7266,20 +7897,21 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E14_Blue's Big Neighborhood Adventure.mp4",
-    "time": 68.068,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E16.Blues.Big.Neighborhood.Adventure.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 72.368,
     "box": [
      0.0619,
      0.1232,
      0.2162,
      0.3246
-    ]
+    ],
+    "donor": "you-123s-with-blue felt 1"
    }
   ],
   "letter": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E14_Blue's Big Neighborhood Adventure.mp4",
-    "time": 736.736,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E16.Blues.Big.Neighborhood.Adventure.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 739.903,
     "box": [
      0,
      0,
@@ -7299,16 +7931,6 @@
      0.0583,
      0.5563,
      0.3222
-    ]
-   },
-   {
-    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E29.Blues.Breaking.News.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-    "time": 787.036,
-    "box": [
-     0.1266,
-     0.1333,
-     0.2828,
-     0.35
     ]
    },
    {
@@ -7386,8 +8008,8 @@
  "you-blues-dino-clues": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E05_Blue's Dino Clues.mp4",
-    "time": 80.08,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E06.Blues.Dino.Clues.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 84.38,
     "box": [
      0.3375,
      0.0444,
@@ -7396,8 +8018,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E05_Blue's Dino Clues.mp4",
-    "time": 290.29,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E06.Blues.Dino.Clues.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 294.59,
     "box": [
      0.6375,
      0.0722,
@@ -7406,8 +8028,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E05_Blue's Dino Clues.mp4",
-    "time": 1295.294,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E06.Blues.Dino.Clues.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1296.594,
     "box": [
      0.6406,
      0.1111,
@@ -7418,22 +8040,23 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E05_Blue's Dino Clues.mp4",
-    "time": 48.048,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E06.Blues.Dino.Clues.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 52.348,
     "box": [
      0.0281,
      0.0611,
      0.2281,
      0.3278
-    ]
+    ],
+    "donor": "you-123s-with-blue felt 1"
    }
   ]
  },
  "you-blues-mystery-present": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E08_Blue's Mystery Present.mp4",
-    "time": 38.038,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E09.Blues.Mystery.Present.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 42.338,
     "box": [
      0.6281,
      0.0778,
@@ -7442,8 +8065,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E08_Blue's Mystery Present.mp4",
-    "time": 40.04,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E09.Blues.Mystery.Present.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 44.34,
     "box": [
      0.6281,
      0.0778,
@@ -7454,8 +8077,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E08_Blue's Mystery Present.mp4",
-    "time": 36.036,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E09.Blues.Mystery.Present.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 40.336,
     "box": [
      0.0281,
      0.0944,
@@ -7485,7 +8108,8 @@
      0.0583,
      0.55,
      0.3222
-    ]
+    ],
+    "donor": "you-123s-with-blue picture 1"
    }
   ],
   "felt": [
@@ -7536,8 +8160,8 @@
  "you-blues-night-before-christmas": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E08_Blue's Night Before Christmas.mp4",
-    "time": 86.086,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E08.Blues.Night.Before.Christmas.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 90.386,
     "box": [
      0.6344,
      0.0778,
@@ -7546,18 +8170,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E08_Blue's Night Before Christmas.mp4",
-    "time": 780.78,
-    "box": [
-     0.8406,
-     0.4222,
-     0.9781,
-     0.5778
-    ]
-   },
-   {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E08_Blue's Night Before Christmas.mp4",
-    "time": 1233.232,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E08.Blues.Night.Before.Christmas.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1234.532,
     "box": [
      0.6281,
      0.0833,
@@ -7568,8 +8182,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E08_Blue's Night Before Christmas.mp4",
-    "time": 156.156,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E08.Blues.Night.Before.Christmas.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 160.456,
     "box": [
      0.4156,
      0.1278,
@@ -7582,8 +8196,8 @@
  "you-blues-rainy-day-rainbow": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E12_Blue's Rainy Day Rainbow.mp4",
-    "time": 316.316,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E14.Blues.Rainy.Day.Rainbow.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 320.616,
     "box": [
      0.3781,
      0.0556,
@@ -7594,8 +8208,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E12_Blue's Rainy Day Rainbow.mp4",
-    "time": 178.178,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E14.Blues.Rainy.Day.Rainbow.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 182.478,
     "box": [
      0.0344,
      0.0778,
@@ -7604,8 +8218,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E12_Blue's Rainy Day Rainbow.mp4",
-    "time": 1217.216,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E14.Blues.Rainy.Day.Rainbow.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1218.516,
     "box": [
      0.0281,
      0.0778,
@@ -7618,32 +8232,34 @@
  "you-blues-show-and-tell-surprise": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E11_Blue's Show and Tell Surprise.mp4",
-    "time": 208.208,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E13.Blues.Show.and.Tell.Surprise.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 212.508,
     "box": [
      0.6375,
      0.0778,
      0.8187,
      0.3389
-    ]
+    ],
+    "donor": "you-123s-with-blue picture 1"
    }
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E11_Blue's Show and Tell Surprise.mp4",
-    "time": 206.206,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E13.Blues.Show.and.Tell.Surprise.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 210.506,
     "box": [
      0.0512,
      0.1108,
      0.216,
      0.3273
-    ]
+    ],
+    "donor": "you-123s-with-blue felt 1"
    }
   ],
   "letter": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E11_Blue's Show and Tell Surprise.mp4",
-    "time": 592.592,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E13.Blues.Show.and.Tell.Surprise.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 595.392,
     "box": [
      0,
      0,
@@ -7656,8 +8272,8 @@
  "you-blues-snowy-day-surprise": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E04_Blue's Snowy Day Surprise.mp4",
-    "time": 48.048,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E05.Blues.Snowy.Day.Surprise.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 52.348,
     "box": [
      0.3688,
      0.0611,
@@ -7668,8 +8284,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E04_Blue's Snowy Day Surprise.mp4",
-    "time": 134.134,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E05.Blues.Snowy.Day.Surprise.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 138.434,
     "box": [
      0.0281,
      0.0944,
@@ -7682,8 +8298,8 @@
  "you-blues-storytime-with-camila": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E14_Blue's Storytime with Camila.mp4",
-    "time": 252.252,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E15.Blues.Storytime.with.Camila.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 256.552,
     "box": [
      0.6281,
      0.0778,
@@ -7694,8 +8310,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E14_Blue's Storytime with Camila.mp4",
-    "time": 192.192,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E15.Blues.Storytime.with.Camila.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 196.492,
     "box": [
      0.0281,
      0.0944,
@@ -7704,8 +8320,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E14_Blue's Storytime with Camila.mp4",
-    "time": 496.496,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E15.Blues.Storytime.with.Camila.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 499.596,
     "box": [
      0.0437,
      0.0278,
@@ -7716,8 +8332,8 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E14_Blue's Storytime with Camila.mp4",
-    "time": 672.672,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E15.Blues.Storytime.with.Camila.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 675.472,
     "box": [
      0,
      0,
@@ -7728,8 +8344,8 @@
   ],
   "bedroom": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E14_Blue's Storytime with Camila.mp4",
-    "time": 720.72,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E15.Blues.Storytime.with.Camila.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 722.02,
     "box": [
      0.3312,
      0.1139,
@@ -7742,8 +8358,8 @@
  "you-blues-treasure-hunt": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E03_Blue's Treasure Hunt.mp4",
-    "time": 736.736,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E03.Blues.Treasure.Hunt.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 739.536,
     "box": [
      0.3812,
      0.0611,
@@ -7752,8 +8368,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E03_Blue's Treasure Hunt.mp4",
-    "time": 1321.32,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E03.Blues.Treasure.Hunt.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1322.62,
     "box": [
      0.7063,
      0.0778,
@@ -7764,8 +8380,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E03_Blue's Treasure Hunt.mp4",
-    "time": 518.518,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E03.Blues.Treasure.Hunt.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 516.651,
     "box": [
      0.65,
      0.0611,
@@ -7774,8 +8390,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E03_Blue's Treasure Hunt.mp4",
-    "time": 528.528,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E03.Blues.Treasure.Hunt.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 530.995,
     "box": [
      0.1031,
      0.0667,
@@ -7784,8 +8400,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E03_Blue's Treasure Hunt.mp4",
-    "time": 1205.204,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E03.Blues.Treasure.Hunt.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1206.471,
     "box": [
      0.0375,
      0.0833,
@@ -7798,8 +8414,8 @@
  "you-blues-treasure-of-clue-lagoon": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E12_Blue's Treasure of Clue Lagoon.mp4",
-    "time": 38.038,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E13.Blues.Treasure.of.Clue.Lagoon.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 42.338,
     "box": [
      0.625,
      0.0833,
@@ -7810,8 +8426,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E12_Blue's Treasure of Clue Lagoon.mp4",
-    "time": 52.052,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E13.Blues.Treasure.of.Clue.Lagoon.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 56.352,
     "box": [
      0.0344,
      0.1,
@@ -7831,16 +8447,6 @@
      0.0778,
      0.8094,
      0.3389
-    ]
-   },
-   {
-    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E07.Blues.Wish.Comes.True.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-    "time": 1090.715,
-    "box": [
-     0.1703,
-     0.2361,
-     0.3312,
-     0.5
     ]
    }
   ],
@@ -7870,8 +8476,8 @@
  "you-bluestock-blues-clues-you": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E17_Bluestock.mp4",
-    "time": 38.038,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E17.Bluestock.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 42.338,
     "box": [
      0.6344,
      0.0444,
@@ -7880,20 +8486,21 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E17_Bluestock.mp4",
-    "time": 900.9,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E17.Bluestock.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 902.2,
     "box": [
      0.6328,
      0.15,
      0.8328,
      0.4556
-    ]
+    ],
+    "donor": "you-123s-with-blue picture 1"
    }
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E17_Bluestock.mp4",
-    "time": 48.048,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E17.Bluestock.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 52.348,
     "box": [
      0.0312,
      0.0833,
@@ -7904,8 +8511,8 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E17_Bluestock.mp4",
-    "time": 914.914,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E17.Bluestock.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 916.214,
     "box": [
      0,
      0,
@@ -7918,8 +8525,8 @@
  "you-building-with-blue": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E06_Building with Blue.mp4",
-    "time": 76.076,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E07.Building.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 80.376,
     "box": [
      0.6406,
      0.0611,
@@ -7928,18 +8535,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E06_Building with Blue.mp4",
-    "time": 1131.13,
-    "box": [
-     0.0813,
-     0.2722,
-     0.2859,
-     0.5694
-    ]
-   },
-   {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E06_Building with Blue.mp4",
-    "time": 1245.244,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E07.Building.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1246.544,
     "box": [
      0.6344,
      0.0778,
@@ -7950,8 +8547,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E06_Building with Blue.mp4",
-    "time": 38.038,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E07.Building.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 42.338,
     "box": [
      0.0281,
      0.0722,
@@ -7960,18 +8557,19 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E06_Building with Blue.mp4",
-    "time": 844.844,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E07.Building.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 846.144,
     "box": [
      0.1062,
      0.05,
      0.3063,
      0.3167
-    ]
+    ],
+    "donor": "you-blues-anywhere-box-surprise felt 2"
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E06_Building with Blue.mp4",
-    "time": 1235.234,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E07.Building.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1236.534,
     "box": [
      0.0375,
      0.0889,
@@ -8010,8 +8608,8 @@
  "you-colors-everywhere-with-blue": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E15_Colors Everywhere with Blue.mp4",
-    "time": 1213.212,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E15.Colors.Everywhere.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1214.512,
     "box": [
      0.6594,
      0.0778,
@@ -8022,8 +8620,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E15_Colors Everywhere with Blue.mp4",
-    "time": 1311.31,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E15.Colors.Everywhere.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1312.61,
     "box": [
      0.0531,
      0.1056,
@@ -8032,8 +8630,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E15_Colors Everywhere with Blue.mp4",
-    "time": 254.254,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E15.Colors.Everywhere.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 258.554,
     "box": [
      0.0469,
      0.1,
@@ -8046,8 +8644,8 @@
  "you-feelin-filipino": {
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E17_Feelin' Filipino.mp4",
-    "time": 36.036,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E18.Feelin.Filipino.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 40.336,
     "box": [
      0.0312,
      0.1,
@@ -8056,8 +8654,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E17_Feelin' Filipino.mp4",
-    "time": 984.984,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E18.Feelin.Filipino.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 986.284,
     "box": [
      0.7219,
      0.1278,
@@ -8066,8 +8664,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E17_Feelin' Filipino.mp4",
-    "time": 1221.22,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E18.Feelin.Filipino.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1222.52,
     "box": [
      0.0281,
      0.0944,
@@ -8078,14 +8676,15 @@
   ],
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E17_Feelin' Filipino.mp4",
-    "time": 686.686,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E18.Feelin.Filipino.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 689.486,
     "box": [
      0.3734,
      0.0944,
      0.55,
      0.3333
-    ]
+    ],
+    "donor": "you-123s-with-blue picture 1"
    }
   ]
  },
@@ -8118,8 +8717,8 @@
  "you-getting-glasses-with-magenta": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E09_Getting Glasses with Magenta.mp4",
-    "time": 218.218,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E09.Getting.Glasses.with.Magenta.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 222.718,
     "box": [
      0.6344,
      0.0667,
@@ -8130,8 +8729,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E09_Getting Glasses with Magenta.mp4",
-    "time": 1307.306,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E09.Getting.Glasses.with.Magenta.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1308.973,
     "box": [
      0.0906,
      0.1833,
@@ -8140,8 +8739,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E09_Getting Glasses with Magenta.mp4",
-    "time": 144.144,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E09.Getting.Glasses.with.Magenta.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 148.644,
     "box": [
      0.1281,
      0.1889,
@@ -8200,8 +8799,8 @@
  "you-growing-with-blue": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Amazon Prime (Paramount+ USA)/Season 1/Blue's Clues & You_S01E10_Growing with Blue.mp4",
-    "time": 1185.100583,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E10.Growing.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1190.134,
     "box": [
      0.6281,
      0.05,
@@ -8212,8 +8811,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Amazon Prime (Paramount+ USA)/Season 1/Blue's Clues & You_S01E10_Growing with Blue.mp4",
-    "time": 1185.100583,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E10.Growing.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1190.134,
     "box": [
      0.0312,
      0.0889,
@@ -8222,8 +8821,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Amazon Prime (Paramount+ USA)/Season 1/Blue's Clues & You_S01E10_Growing with Blue.mp4",
-    "time": 56.347958,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E10.Growing.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 61.381,
     "box": [
      0.0875,
      0.1111,
@@ -8232,8 +8831,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Amazon Prime (Paramount+ USA)/Season 1/Blue's Clues & You_S01E10_Growing with Blue.mp4",
-    "time": 233.066167,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E10.Growing.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 238.066,
     "box": [
      0.0563,
      0.1167,
@@ -8242,8 +8841,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Amazon Prime (Paramount+ USA)/Season 1/Blue's Clues & You_S01E10_Growing with Blue.mp4",
-    "time": 791.332208,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E10.Growing.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 796.332,
     "box": [
      0.1688,
      0.0889,
@@ -8256,26 +8855,28 @@
  "you-happy-birthday-blue": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E11_Happy Birthday Blue.mp4",
-    "time": 234.234,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E11.Happy.Birthday.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 238.534,
     "box": [
      0.65,
      0.1278,
      0.8313,
      0.3889
-    ]
+    ],
+    "donor": "you-123s-with-blue picture 1"
    }
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E11_Happy Birthday Blue.mp4",
-    "time": 1157.156,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E11.Happy.Birthday.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1158.456,
     "box": [
      0.053,
      0.1613,
      0.2282,
      0.3776
-    ]
+    ],
+    "donor": "you-123s-with-blue felt 1"
    }
   ]
  },
@@ -8289,7 +8890,8 @@
      0.0778,
      0.8094,
      0.3389
-    ]
+    ],
+    "donor": "you-123s-with-blue picture 1"
    }
   ],
   "felt": [
@@ -8301,6 +8903,13 @@
      0.1163,
      0.2019,
      0.3322
+    ],
+    "donor": "you-123s-with-blue felt 1",
+    "place": [
+     0.086,
+     0.012,
+     0.93,
+     0.905
     ]
    },
    {
@@ -8311,6 +8920,13 @@
      0.1163,
      0.2004,
      0.3281
+    ],
+    "donor": "you-123s-with-blue felt 1",
+    "place": [
+     0.083,
+     0.005,
+     0.932,
+     0.925
     ]
    }
   ]
@@ -8318,8 +8934,8 @@
  "you-hide-and-seek-with-blue": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E02_Hide and Seek with Blue.mp4",
-    "time": 176.176,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E02.Hide.and.Seek.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 180.476,
     "box": [
      0.1062,
      0.0778,
@@ -8328,8 +8944,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E02_Hide and Seek with Blue.mp4",
-    "time": 280.28,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E02.Hide.and.Seek.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 284.58,
     "box": [
      0.6375,
      0.0722,
@@ -8338,30 +8954,30 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E02_Hide and Seek with Blue.mp4",
-    "time": 1323.322,
-    "box": [
-     0.7312,
-     0.0611,
-     0.9281,
-     0.3444
-    ]
-   },
-   {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E02_Hide and Seek with Blue.mp4",
-    "time": 656.656,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E02.Hide.and.Seek.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 657.956,
     "box": [
      0.3656,
      0.0056,
      0.5781,
      0.3111
     ]
+   },
+   {
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E02.Hide.and.Seek.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1324.622,
+    "box": [
+     0.7312,
+     0.0611,
+     0.9281,
+     0.3444
+    ]
    }
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E02_Hide and Seek with Blue.mp4",
-    "time": 46.046,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E02.Hide.and.Seek.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 50.346,
     "box": [
      0.0227,
      0.072,
@@ -8370,8 +8986,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E02_Hide and Seek with Blue.mp4",
-    "time": 1293.292,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E02.Hide.and.Seek.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1294.592,
     "box": [
      0.0266,
      0.0726,
@@ -8380,8 +8996,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E02_Hide and Seek with Blue.mp4",
-    "time": 160.16,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E02.Hide.and.Seek.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 164.46,
     "box": [
      0.3594,
      0.0889,
@@ -8392,8 +9008,8 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E02_Hide and Seek with Blue.mp4",
-    "time": 690.69,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E02.Hide.and.Seek.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 691.99,
     "box": [
      0,
      0,
@@ -8439,7 +9055,8 @@
      0.0778,
      0.8094,
      0.3389
-    ]
+    ],
+    "donor": "you-123s-with-blue picture 1"
    }
   ],
   "felt": [
@@ -8457,16 +9074,6 @@
  },
  "you-if-you-dont-see-it-be-it": {
   "picture": [
-   {
-    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E27.If.You.Dont.See.It.Be.It.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-    "time": 843.634,
-    "box": [
-     0.0375,
-     0.0889,
-     0.2406,
-     0.3722
-    ]
-   },
    {
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E27.If.You.Dont.See.It.Be.It.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "time": 1067.233,
@@ -8514,8 +9121,8 @@
  "you-into-the-blueniverse": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E18_Into the Blueniverse.mp4",
-    "time": 104.104,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E02.Into.the.Blueniverse.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 108.404,
     "box": [
      0.0656,
      0.0167,
@@ -8524,8 +9131,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E18_Into the Blueniverse.mp4",
-    "time": 1269.268,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E02.Into.the.Blueniverse.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1270.568,
     "box": [
      0.625,
      0.0972,
@@ -8536,8 +9143,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E18_Into the Blueniverse.mp4",
-    "time": 562.562,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E02.Into.the.Blueniverse.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 565.362,
     "box": [
      0.0281,
      0.2333,
@@ -8550,20 +9157,21 @@
  "you-its-your-birthday": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E19_It's YOUR Birthday!.mp4",
-    "time": 206.206,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E21.Its.Your.Birthday.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 210.506,
     "box": [
      0.6406,
      0.0778,
      0.8219,
      0.3389
-    ]
+    ],
+    "donor": "you-123s-with-blue picture 1"
    }
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E19_It's YOUR Birthday!.mp4",
-    "time": 990.99,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E21.Its.Your.Birthday.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 992.29,
     "box": [
      0.3969,
      0.0167,
@@ -8572,8 +9180,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E19_It's YOUR Birthday!.mp4",
-    "time": 1007.006,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E21.Its.Your.Birthday.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1008.306,
     "box": [
      0.5062,
      0.0167,
@@ -8582,8 +9190,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E19_It's YOUR Birthday!.mp4",
-    "time": 1009.008,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E21.Its.Your.Birthday.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1010.308,
     "box": [
      0.5062,
      0.0167,
@@ -8592,8 +9200,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E19_It's YOUR Birthday!.mp4",
-    "time": 1201.2,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E21.Its.Your.Birthday.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1202.5,
     "box": [
      0.0344,
      0.0778,
@@ -8604,8 +9212,8 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E19_It's YOUR Birthday!.mp4",
-    "time": 676.676,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E21.Its.Your.Birthday.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 677.976,
     "box": [
      0,
      0,
@@ -8682,8 +9290,8 @@
  "you-joshini-the-amazing": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E20_Joshini the Amazing.mp4",
-    "time": 310.31,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E04.Joshini.the.Amazing.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 314.61,
     "box": [
      0.625,
      0.0833,
@@ -8694,8 +9302,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E20_Joshini the Amazing.mp4",
-    "time": 326.326,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E04.Joshini.the.Amazing.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 330.626,
     "box": [
      0.0312,
      0.0944,
@@ -8704,8 +9312,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E20_Joshini the Amazing.mp4",
-    "time": 1209.208,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E04.Joshini.the.Amazing.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1210.508,
     "box": [
      0.0312,
      0.0944,
@@ -8714,8 +9322,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E20_Joshini the Amazing.mp4",
-    "time": 1041.04,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E04.Joshini.the.Amazing.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1042.34,
     "box": [
      0.0813,
      0.0611,
@@ -8726,8 +9334,8 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E20_Joshini the Amazing.mp4",
-    "time": 638.638,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E04.Joshini.the.Amazing.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 641.438,
     "box": [
      0,
      0,
@@ -8812,8 +9420,8 @@
  "you-laugh-with-blue": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E07_Laugh with Blue.mp4",
-    "time": 74.074,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E07.Laugh.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 78.574,
     "box": [
      0.8,
      0.0556,
@@ -8822,8 +9430,18 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E07_Laugh with Blue.mp4",
-    "time": 1191.19,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E07.Laugh.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 681.778,
+    "box": [
+     0.35,
+     0.0444,
+     0.5594,
+     0.3333
+    ]
+   },
+   {
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E07.Laugh.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1192.857,
     "box": [
      0.6406,
      0.0778,
@@ -8834,8 +9452,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E07_Laugh with Blue.mp4",
-    "time": 262.262,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E07.Laugh.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 266.762,
     "box": [
      0.0312,
      0.1056,
@@ -8844,8 +9462,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E07_Laugh with Blue.mp4",
-    "time": 332.332,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E07.Laugh.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 336.832,
     "box": [
      0.0844,
      0.1056,
@@ -8854,8 +9472,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E07_Laugh with Blue.mp4",
-    "time": 1291.29,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E07.Laugh.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1294.89,
     "box": [
      0.1062,
      0.1111,
@@ -8866,8 +9484,8 @@
   ],
   "bedroom": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E07_Laugh with Blue.mp4",
-    "time": 1091.09,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E07.Laugh.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1093.49,
     "box": [
      0.025,
      0.0639,
@@ -8880,8 +9498,8 @@
  "you-magentas-case-of-the-giggles": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E10_Magenta's Case of the Giggles.mp4",
-    "time": 698.698,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E11.Magentas.Case.of.the.Giggles.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 701.498,
     "box": [
      0.3688,
      0.0611,
@@ -8892,8 +9510,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E10_Magenta's Case of the Giggles.mp4",
-    "time": 52.052,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E11.Magentas.Case.of.the.Giggles.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 56.352,
     "box": [
      0.0281,
      0.0944,
@@ -8902,8 +9520,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E10_Magenta's Case of the Giggles.mp4",
-    "time": 1199.198,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E11.Magentas.Case.of.the.Giggles.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1200.498,
     "box": [
      0.025,
      0.0889,
@@ -8914,8 +9532,8 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E10_Magenta's Case of the Giggles.mp4",
-    "time": 726.726,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E11.Magentas.Case.of.the.Giggles.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 729.193,
     "box": [
      0,
      0,
@@ -8976,8 +9594,8 @@
  "you-mailtime-mystery": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E09_Mailtime Mystery.mp4",
-    "time": 136.136,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E10.Mailtime.Mystery.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 140.436,
     "box": [
      0.3688,
      0.0778,
@@ -8988,8 +9606,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E09_Mailtime Mystery.mp4",
-    "time": 218.218,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E10.Mailtime.Mystery.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 222.518,
     "box": [
      0.0349,
      0.0993,
@@ -8998,8 +9616,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E09_Mailtime Mystery.mp4",
-    "time": 1147.146,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E10.Mailtime.Mystery.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1148.446,
     "box": [
      0.0281,
      0.0944,
@@ -9008,8 +9626,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E09_Mailtime Mystery.mp4",
-    "time": 474.474,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E10.Mailtime.Mystery.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 477.274,
     "box": [
      0.0281,
      0.0056,
@@ -9020,8 +9638,8 @@
   ],
   "bedroom": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E09_Mailtime Mystery.mp4",
-    "time": 538.538,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E10.Mailtime.Mystery.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 541.338,
     "box": [
      0.075,
      0.0556,
@@ -9034,8 +9652,8 @@
  "you-meet-josh": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E01_Meet Josh!.mp4",
-    "time": 1071.07,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E01.Meet.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1072.737,
     "box": [
      0.6031,
      0.0778,
@@ -9046,8 +9664,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E01_Meet Josh!.mp4",
-    "time": 1197.196,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E01.Meet.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1198.863,
     "box": [
      0.4625,
      0.1278,
@@ -9056,8 +9674,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E01_Meet Josh!.mp4",
-    "time": 1231.23,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E01.Meet.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1232.897,
     "box": [
      0.05,
      0.0667,
@@ -9068,8 +9686,8 @@
   ],
   "bedroom": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E01_Meet Josh!.mp4",
-    "time": 450.45,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E01.Meet.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 453.283,
     "box": [
      0.6344,
      0.0222,
@@ -9082,8 +9700,8 @@
  "you-mystery-of-the-missing-pies": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E17_Mystery of the Missing Pies.mp4",
-    "time": 62.062,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E19.Mystery.of.the.Missing.Pies.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 66.362,
     "box": [
      0.6375,
      0.0778,
@@ -9094,18 +9712,19 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E17_Mystery of the Missing Pies.mp4",
-    "time": 1229.228,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E19.Mystery.of.the.Missing.Pies.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1230.528,
     "box": [
      0.0481,
      0.1162,
      0.2144,
      0.334
-    ]
+    ],
+    "donor": "you-123s-with-blue felt 1"
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E17_Mystery of the Missing Pies.mp4",
-    "time": 230.23,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E19.Mystery.of.the.Missing.Pies.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 234.53,
     "box": [
      0.0406,
      0.0889,
@@ -9114,8 +9733,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E17_Mystery of the Missing Pies.mp4",
-    "time": 468.468,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E19.Mystery.of.the.Missing.Pies.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 471.268,
     "box": [
      0.0344,
      0.0611,
@@ -9126,8 +9745,8 @@
   ],
   "bedroom": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E17_Mystery of the Missing Pies.mp4",
-    "time": 670.67,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E19.Mystery.of.the.Missing.Pies.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 671.97,
     "box": [
      0.0563,
      0.1444,
@@ -9141,6 +9760,17 @@
   "picture": [
    {
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E11.Night.at.the.Blueseum.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 125.375,
+    "box": [
+     0.194,
+     0.039,
+     0.398,
+     0.315
+    ],
+    "own": 1
+   },
+   {
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E11.Night.at.the.Blueseum.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "time": 360.11,
     "box": [
      0.6281,
@@ -9148,6 +9778,245 @@
      0.8094,
      0.3389
     ]
+   },
+   {
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E11.Night.at.the.Blueseum.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 779.862,
+    "box": [
+     0.236,
+     0.183,
+     0.33,
+     0.351
+    ],
+    "outline": [
+     [
+      0.132,
+      0.134
+     ],
+     [
+      0.118,
+      0.16
+     ],
+     [
+      0.112,
+      0.191
+     ],
+     [
+      0.114,
+      0.213
+     ],
+     [
+      0.121,
+      0.231
+     ],
+     [
+      0.14,
+      0.257
+     ],
+     [
+      0.14,
+      0.69
+     ],
+     [
+      0.125,
+      0.706
+     ],
+     [
+      0.116,
+      0.721
+     ],
+     [
+      0.109,
+      0.739
+     ],
+     [
+      0.106,
+      0.761
+     ],
+     [
+      0.109,
+      0.782
+     ],
+     [
+      0.116,
+      0.8
+     ],
+     [
+      0.125,
+      0.814
+     ],
+     [
+      0.14,
+      0.83
+     ],
+     [
+      0.156,
+      0.841
+     ],
+     [
+      0.173,
+      0.847
+     ],
+     [
+      0.208,
+      0.85
+     ],
+     [
+      0.238,
+      0.841
+     ],
+     [
+      0.263,
+      0.823
+     ],
+     [
+      0.727,
+      0.823
+     ],
+     [
+      0.743,
+      0.838
+     ],
+     [
+      0.766,
+      0.85
+     ],
+     [
+      0.829,
+      0.85
+     ],
+     [
+      0.852,
+      0.838
+     ],
+     [
+      0.868,
+      0.823
+     ],
+     [
+      0.882,
+      0.797
+     ],
+     [
+      0.888,
+      0.766
+     ],
+     [
+      0.886,
+      0.744
+     ],
+     [
+      0.879,
+      0.725
+     ],
+     [
+      0.868,
+      0.708
+     ],
+     [
+      0.849,
+      0.691
+     ],
+     [
+      0.849,
+      0.268
+     ],
+     [
+      0.868,
+      0.252
+     ],
+     [
+      0.879,
+      0.235
+     ],
+     [
+      0.886,
+      0.215
+     ],
+     [
+      0.888,
+      0.194
+     ],
+     [
+      0.886,
+      0.173
+     ],
+     [
+      0.879,
+      0.155
+     ],
+     [
+      0.87,
+      0.14
+     ],
+     [
+      0.855,
+      0.124
+     ],
+     [
+      0.829,
+      0.109
+     ],
+     [
+      0.797,
+      0.104
+     ],
+     [
+      0.776,
+      0.106
+     ],
+     [
+      0.758,
+      0.112
+     ],
+     [
+      0.729,
+      0.134
+     ],
+     [
+      0.273,
+      0.134
+     ],
+     [
+      0.257,
+      0.119
+     ],
+     [
+      0.242,
+      0.11
+     ],
+     [
+      0.224,
+      0.104
+     ],
+     [
+      0.203,
+      0.101
+     ],
+     [
+      0.181,
+      0.104
+     ],
+     [
+      0.163,
+      0.11
+     ],
+     [
+      0.148,
+      0.119
+     ]
+    ]
+   },
+   {
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E11.Night.at.the.Blueseum.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1249.165,
+    "box": [
+     0.045,
+     0.015,
+     0.204,
+     0.294
+    ],
+    "own": 1
    }
   ],
   "felt": [
@@ -9166,8 +10035,8 @@
  "you-our-new-neighbor": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E01_Our New Neighbor!.mp4",
-    "time": 588.588,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E01.Our.New.Neighbor.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 591.388,
     "box": [
      0.3781,
      0.0583,
@@ -9176,8 +10045,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E01_Our New Neighbor!.mp4",
-    "time": 1087.086,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E01.Our.New.Neighbor.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1088.386,
     "box": [
      0.375,
      0.0556,
@@ -9188,8 +10057,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E01_Our New Neighbor!.mp4",
-    "time": 48.048,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E01.Our.New.Neighbor.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 52.348,
     "box": [
      0.0312,
      0.0944,
@@ -9198,8 +10067,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E01_Our New Neighbor!.mp4",
-    "time": 1195.194,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E01.Our.New.Neighbor.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1196.461,
     "box": [
      0.025,
      0.0889,
@@ -9210,8 +10079,8 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E01_Our New Neighbor!.mp4",
-    "time": 606.606,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E01.Our.New.Neighbor.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 609.406,
     "box": [
      0,
      0,
@@ -9224,8 +10093,8 @@
  "you-pajama-party-with-blue": {
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E16_Pajama Party with Blue.mp4",
-    "time": 216.216,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E16.Pajama.Party.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 220.516,
     "box": [
      0.0735,
      0.1003,
@@ -9234,8 +10103,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E16_Pajama Party with Blue.mp4",
-    "time": 1171.17,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E16.Pajama.Party.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1172.47,
     "box": [
      0.0421,
      0.1278,
@@ -9246,13 +10115,25 @@
   ],
   "bedroom": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E16_Pajama Party with Blue.mp4",
-    "time": 1321.32,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E16.Pajama.Party.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1322.62,
     "box": [
      0.1969,
      0.2222,
      0.3469,
      0.4389
+    ]
+   }
+  ],
+  "picture": [
+   {
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E16.Pajama.Party.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 262.36,
+    "box": [
+     0.685,
+     0.0,
+     0.87,
+     0.32
     ]
    }
   ]
@@ -9287,16 +10168,6 @@
   "picture": [
    {
     "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E02.Playdate.with.Magenta.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-    "time": 731.105,
-    "box": [
-     0.7688,
-     0.2556,
-     0.8844,
-     0.4333
-    ]
-   },
-   {
-    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E02.Playdate.with.Magenta.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
     "time": 1317.9,
     "box": [
      0.775,
@@ -9319,11 +10190,38 @@
    }
   ]
  },
+ "you-rainbow-puppys-big-farm-fair": {
+  "picture": [
+   {
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E15.Blue.Ribbon.Prize.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 114.099,
+    "box": [
+     0.172,
+     0.055,
+     0.383,
+     0.375
+    ],
+    "donor": "you-123s-with-blue picture 1"
+   }
+  ],
+  "letter": [
+   {
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E15.Blue.Ribbon.Prize.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 730.747,
+    "box": [
+     0,
+     0,
+     1,
+     1
+    ]
+   }
+  ]
+ },
  "you-rainbow-puppys-skidoo-adventure": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E11_Rainbow Puppy's Skidoo Adventure.mp4",
-    "time": 198.198,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E12.Rainbow.Puppys.Skidoo.Adventure.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 202.498,
     "box": [
      0.6312,
      0.0778,
@@ -9332,110 +10230,20 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E11_Rainbow Puppy's Skidoo Adventure.mp4",
-    "time": 674.674,
-    "box": [
-     0.2484,
-     0.1222,
-     0.7141,
-     0.9583
-    ]
-   },
-   {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E11_Rainbow Puppy's Skidoo Adventure.mp4",
-    "time": 776.776,
-    "box": [
-     0.5453,
-     0.0639,
-     0.8344,
-     0.4806
-    ]
-   },
-   {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E11_Rainbow Puppy's Skidoo Adventure.mp4",
-    "time": 816.816,
-    "box": [
-     0.7312,
-     0.4333,
-     0.8594,
-     0.6167
-    ]
-   },
-   {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E11_Rainbow Puppy's Skidoo Adventure.mp4",
-    "time": 890.89,
-    "box": [
-     0.3297,
-     0.5472,
-     0.6266,
-     0.9889
-    ]
-   },
-   {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E11_Rainbow Puppy's Skidoo Adventure.mp4",
-    "time": 910.91,
-    "box": [
-     0.0703,
-     0.0917,
-     0.2719,
-     0.4
-    ]
-   },
-   {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E11_Rainbow Puppy's Skidoo Adventure.mp4",
-    "time": 1323.322,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E12.Rainbow.Puppys.Skidoo.Adventure.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1324.622,
     "box": [
      0.6281,
      0.0778,
      0.8094,
      0.3389
     ]
-   },
-   {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E11_Rainbow Puppy's Skidoo Adventure.mp4",
-    "time": 632.632,
-    "box": [
-     0.7844,
-     0.4389,
-     0.9656,
-     0.7
-    ]
-   },
-   {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E11_Rainbow Puppy's Skidoo Adventure.mp4",
-    "time": 644.644,
-    "box": [
-     0.6406,
-     0.1167,
-     0.8219,
-     0.3778
-    ]
-   },
-   {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E11_Rainbow Puppy's Skidoo Adventure.mp4",
-    "time": 666.666,
-    "box": [
-     0.2156,
-     0.4444,
-     0.3969,
-     0.7056
-    ]
-   },
-   {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E11_Rainbow Puppy's Skidoo Adventure.mp4",
-    "time": 880.88,
-    "box": [
-     0.7344,
-     0.1722,
-     0.9313,
-     0.4556
-    ]
    }
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E11_Rainbow Puppy's Skidoo Adventure.mp4",
-    "time": 246.246,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E12.Rainbow.Puppys.Skidoo.Adventure.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 250.546,
     "box": [
      0.0281,
      0.0944,
@@ -9444,8 +10252,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E11_Rainbow Puppy's Skidoo Adventure.mp4",
-    "time": 1315.314,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E12.Rainbow.Puppys.Skidoo.Adventure.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1316.614,
     "box": [
      0.0281,
      0.0944,
@@ -9456,8 +10264,8 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E11_Rainbow Puppy's Skidoo Adventure.mp4",
-    "time": 582.582,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E12.Rainbow.Puppys.Skidoo.Adventure.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 584.582,
     "box": [
      0,
      0,
@@ -9554,8 +10362,8 @@
  "you-sad-day-with-blue": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E06_Sad Day with Blue.mp4",
-    "time": 1299.298,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E06.Sad.Day.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1300.965,
     "box": [
      0.7063,
      0.0389,
@@ -9566,8 +10374,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E06_Sad Day with Blue.mp4",
-    "time": 238.238,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E06.Sad.Day.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 242.738,
     "box": [
      0.1062,
      0.1056,
@@ -9576,8 +10384,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E06_Sad Day with Blue.mp4",
-    "time": 1095.094,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E06.Sad.Day.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1096.761,
     "box": [
      0.0656,
      0.1,
@@ -9586,8 +10394,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E06_Sad Day with Blue.mp4",
-    "time": 1311.31,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E06.Sad.Day.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1312.977,
     "box": [
      0.0344,
      0.0833,
@@ -9598,8 +10406,8 @@
   ],
   "bedroom": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E06_Sad Day with Blue.mp4",
-    "time": 570.57,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E06.Sad.Day.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 573.67,
     "box": [
      0.0547,
      0.0278,
@@ -9612,8 +10420,8 @@
  "you-sage-gingers-baby-book": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E19_Sage and Ginger's Baby Book.mp4",
-    "time": 624.624,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E03.Sage.and.Gingers.Baby.Book.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 627.424,
     "box": [
      0.3688,
      0.0611,
@@ -9624,8 +10432,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E19_Sage and Ginger's Baby Book.mp4",
-    "time": 246.246,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E03.Sage.and.Gingers.Baby.Book.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 250.546,
     "box": [
      0.0156,
      0.0722,
@@ -9634,8 +10442,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E19_Sage and Ginger's Baby Book.mp4",
-    "time": 696.696,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E03.Sage.and.Gingers.Baby.Book.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 697.996,
     "box": [
      0.0625,
      0.05,
@@ -9644,8 +10452,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E19_Sage and Ginger's Baby Book.mp4",
-    "time": 1195.194,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E03.Sage.and.Gingers.Baby.Book.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1196.494,
     "box": [
      0.0219,
      0.0944,
@@ -9658,30 +10466,30 @@
  "you-science-with-blue": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E14_Science with Blue.mp4",
-    "time": 974.974,
-    "box": [
-     0.3875,
-     0.1056,
-     0.5844,
-     0.3889
-    ]
-   },
-   {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E14_Science with Blue.mp4",
-    "time": 684.684,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E14.Science.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 685.984,
     "box": [
      0.3844,
      0.1111,
      0.5813,
      0.3944
     ]
+   },
+   {
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E14.Science.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 976.274,
+    "box": [
+     0.3875,
+     0.1056,
+     0.5844,
+     0.3889
+    ]
    }
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E14_Science with Blue.mp4",
-    "time": 148.148,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E14.Science.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 152.448,
     "box": [
      0.2281,
      0.1389,
@@ -9690,8 +10498,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E14_Science with Blue.mp4",
-    "time": 206.206,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E14.Science.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 210.506,
     "box": [
      0.0437,
      0.1389,
@@ -9700,8 +10508,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E14_Science with Blue.mp4",
-    "time": 1313.312,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E14.Science.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1314.612,
     "box": [
      0.0375,
      0.0833,
@@ -9714,8 +10522,8 @@
  "you-sleepy-singalong-with-blue": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E07_Sleepy Singalong with Blue.mp4",
-    "time": 246.246,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E09.Sleepy.Singalong.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 250.546,
     "box": [
      0.6375,
      0.0778,
@@ -9726,8 +10534,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E07_Sleepy Singalong with Blue.mp4",
-    "time": 1177.176,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E09.Sleepy.Singalong.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1178.476,
     "box": [
      0.0497,
      0.1056,
@@ -9738,8 +10546,8 @@
   ],
   "bedroom": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E07_Sleepy Singalong with Blue.mp4",
-    "time": 274.274,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E09.Sleepy.Singalong.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 278.574,
     "box": [
      0.075,
      0.1389,
@@ -9752,30 +10560,20 @@
  "you-something-new-at-blues-school": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E16_Something New at Blue's School.mp4",
-    "time": 68.068,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E17.Something.New.at.Blues.School.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 72.368,
     "box": [
      0.6281,
      0.0778,
      0.8094,
      0.3389
     ]
-   },
-   {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E16_Something New at Blue's School.mp4",
-    "time": 1091.09,
-    "box": [
-     0.1859,
-     0.2083,
-     0.4047,
-     0.55
-    ]
    }
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E16_Something New at Blue's School.mp4",
-    "time": 144.144,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E17.Something.New.at.Blues.School.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 148.444,
     "box": [
      0.0281,
      0.0944,
@@ -9786,8 +10584,8 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E16_Something New at Blue's School.mp4",
-    "time": 782.782,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E17.Something.New.at.Blues.School.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 785.882,
     "box": [
      0,
      0,
@@ -9800,8 +10598,8 @@
  "you-song-time-with-blue": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E08_Song Time with Blue.mp4",
-    "time": 1315.314,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E08.Song.Time.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1316.981,
     "box": [
      0.7156,
      0.0889,
@@ -9812,8 +10610,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E08_Song Time with Blue.mp4",
-    "time": 50.05,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E08.Song.Time.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 54.55,
     "box": [
      0.1313,
      0.0889,
@@ -9822,8 +10620,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E08_Song Time with Blue.mp4",
-    "time": 68.068,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E08.Song.Time.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 72.568,
     "box": [
      0.1219,
      0.0944,
@@ -9832,8 +10630,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E08_Song Time with Blue.mp4",
-    "time": 1241.24,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E08.Song.Time.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1242.907,
     "box": [
      0.25,
      0.1111,
@@ -9842,8 +10640,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E08_Song Time with Blue.mp4",
-    "time": 1315.314,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E08.Song.Time.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1316.981,
     "box": [
      0.1,
      0.1222,
@@ -9852,8 +10650,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E08_Song Time with Blue.mp4",
-    "time": 1225.224,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E08.Song.Time.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1226.891,
     "box": [
      0.025,
      0.0778,
@@ -9864,8 +10662,8 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E08_Song Time with Blue.mp4",
-    "time": 636.636,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E08.Song.Time.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 639.469,
     "box": [
      0,
      0,
@@ -9878,8 +10676,8 @@
  "you-spooky-costume-party-with-blue": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E18_Spooky Costume Party with Blue.mp4",
-    "time": 546.546,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E04.Spooky.Costume.Party.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 549.346,
     "box": [
      0.3922,
      0.0722,
@@ -9888,8 +10686,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E18_Spooky Costume Party with Blue.mp4",
-    "time": 1289.288,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E04.Spooky.Costume.Party.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1290.588,
     "box": [
      0.6937,
      0.0444,
@@ -9900,8 +10698,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E18_Spooky Costume Party with Blue.mp4",
-    "time": 222.222,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E04.Spooky.Costume.Party.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 226.522,
     "box": [
      0.05,
      0.0889,
@@ -9910,8 +10708,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E18_Spooky Costume Party with Blue.mp4",
-    "time": 270.27,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E04.Spooky.Costume.Party.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 274.57,
     "box": [
      0.1781,
      0.1333,
@@ -9920,8 +10718,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E18_Spooky Costume Party with Blue.mp4",
-    "time": 1313.312,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E04.Spooky.Costume.Party.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1314.612,
     "box": [
      0.0406,
      0.0778,
@@ -9932,8 +10730,8 @@
   ],
   "bedroom": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E18_Spooky Costume Party with Blue.mp4",
-    "time": 150.15,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E04.Spooky.Costume.Party.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 154.45,
     "box": [
      0.2047,
      0.0833,
@@ -9946,8 +10744,8 @@
  "you-spring-is-here": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E13_Spring is Here!.mp4",
-    "time": 40.04,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E15.Spring.is.Here.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 44.34,
     "box": [
      0.6344,
      0.0833,
@@ -9956,30 +10754,32 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E13_Spring is Here!.mp4",
-    "time": 202.202,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E15.Spring.is.Here.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 206.502,
     "box": [
      0.6813,
      0.0472,
      0.8969,
      0.3556
-    ]
+    ],
+    "own": 1
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E13_Spring is Here!.mp4",
-    "time": 1237.236,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E15.Spring.is.Here.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1238.536,
     "box": [
      0.6297,
      0.1111,
      0.8266,
      0.4167
-    ]
+    ],
+    "own": 1
    }
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E13_Spring is Here!.mp4",
-    "time": 36.036,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E15.Spring.is.Here.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 40.336,
     "box": [
      0.0437,
      0.0889,
@@ -9992,8 +10792,8 @@
  "you-story-time-with-blue": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Amazon Prime (Paramount+ USA)/Season 2/Blue's Clues & You_S02E02_Story Time with Blue.mp4",
-    "time": 1080.287542,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E12.Story.Time.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1085.321,
     "box": [
      0.65,
      0.1167,
@@ -10004,8 +10804,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Amazon Prime (Paramount+ USA)/Season 2/Blue's Clues & You_S02E02_Story Time with Blue.mp4",
-    "time": 46.921875,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E12.Story.Time.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 51.955,
     "box": [
      0.0688,
      0.1,
@@ -10014,8 +10814,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Amazon Prime (Paramount+ USA)/Season 2/Blue's Clues & You_S02E02_Story Time with Blue.mp4",
-    "time": 467.258458,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E12.Story.Time.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 472.358,
     "box": [
      0.0813,
      0.1,
@@ -10024,8 +10824,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Amazon Prime (Paramount+ USA)/Season 2/Blue's Clues & You_S02E02_Story Time with Blue.mp4",
-    "time": 1095.177417,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E12.Story.Time.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1100.177,
     "box": [
      0.0469,
      0.1167,
@@ -10038,8 +10838,8 @@
  "you-thankful-with-blue": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E19_Thankful with Blue.mp4",
-    "time": 44.044,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E05.Thankful.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 48.344,
     "box": [
      0.6406,
      0.0778,
@@ -10048,8 +10848,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E19_Thankful with Blue.mp4",
-    "time": 640.64,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E05.Thankful.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 643.44,
     "box": [
      0.3906,
      0.0222,
@@ -10060,8 +10860,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E19_Thankful with Blue.mp4",
-    "time": 266.266,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E05.Thankful.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 270.566,
     "box": [
      0.0406,
      0.0889,
@@ -10070,8 +10870,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E19_Thankful with Blue.mp4",
-    "time": 1011.01,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E05.Thankful.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1012.31,
     "box": [
      0.4031,
      0.05,
@@ -10082,8 +10882,8 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E19_Thankful with Blue.mp4",
-    "time": 688.688,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E05.Thankful.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 691.488,
     "box": [
      0,
      0,
@@ -10094,8 +10894,8 @@
   ],
   "bedroom": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E19_Thankful with Blue.mp4",
-    "time": 160.16,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E05.Thankful.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 164.46,
     "box": [
      0.8,
      0.0972,
@@ -10170,30 +10970,32 @@
  "you-the-ghost-of-the-living-room": {
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E02_The Ghost of the Living Room.mp4",
-    "time": 1173.172,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E02.The.Ghost.of.the.Living.Room.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1174.472,
     "box": [
      0.0312,
      0.0889,
      0.2156,
      0.3333
-    ]
+    ],
+    "donor": "you-123s-with-blue felt 1"
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E02_The Ghost of the Living Room.mp4",
-    "time": 750.75,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E02.The.Ghost.of.the.Living.Room.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 752.05,
     "box": [
      0.0312,
      0.0889,
      0.2156,
      0.3333
-    ]
+    ],
+    "donor": "you-123s-with-blue felt 1"
    }
   ],
   "letter": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E02_The Ghost of the Living Room.mp4",
-    "time": 594.594,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E02.The.Ghost.of.the.Living.Room.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 597.394,
     "box": [
      0,
      0,
@@ -10204,24 +11006,26 @@
   ],
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E02_The Ghost of the Living Room.mp4",
-    "time": 244.244,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E02.The.Ghost.of.the.Living.Room.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 248.544,
     "box": [
      0.6359,
      0.0528,
      0.8156,
      0.3722
-    ]
+    ],
+    "donor": "you-123s-with-blue picture 1"
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E02_The Ghost of the Living Room.mp4",
-    "time": 748.748,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E02.The.Ghost.of.the.Living.Room.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 750.048,
     "box": [
      0.6344,
      0.0556,
      0.8125,
      0.3361
-    ]
+    ],
+    "donor": "you-123s-with-blue picture 1"
    }
   ]
  },
@@ -10235,7 +11039,8 @@
      0.0556,
      0.5813,
      0.325
-    ]
+    ],
+    "donor": "you-123s-with-blue picture 1"
    }
   ]
  },
@@ -10249,6 +11054,13 @@
      0.0611,
      0.5531,
      0.3222
+    ],
+    "donor": "you-123s-with-blue picture 1",
+    "place": [
+     0.122,
+     0.103,
+     0.893,
+     0.887
     ]
    }
   ],
@@ -10278,8 +11090,8 @@
  "you-the-thinking-squad": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E13_The Thinking Squad.mp4",
-    "time": 680.68,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E13.The.Thinking.Squad.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 683.48,
     "box": [
      0.3812,
      0.0389,
@@ -10290,8 +11102,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E13_The Thinking Squad.mp4",
-    "time": 296.296,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E13.The.Thinking.Squad.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 300.596,
     "box": [
      0.0312,
      0.0556,
@@ -10300,8 +11112,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E13_The Thinking Squad.mp4",
-    "time": 454.454,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E13.The.Thinking.Squad.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 457.254,
     "box": [
      0.3531,
      0.0889,
@@ -10310,8 +11122,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E13_The Thinking Squad.mp4",
-    "time": 1317.316,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E13.The.Thinking.Squad.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1318.616,
     "box": [
      0.0844,
      0.0889,
@@ -10322,8 +11134,8 @@
   ],
   "bedroom": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 1/Blue's Clues & You_S01E13_The Thinking Squad.mp4",
-    "time": 120.12,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E13.The.Thinking.Squad.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 124.42,
     "box": [
      0.0172,
      0.0694,
@@ -10343,46 +11155,6 @@
      0.0722,
      0.65,
      0.3333
-    ]
-   },
-   {
-    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E19.The.Wizard.of.Skidoo.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-    "time": 1163.454,
-    "box": [
-     0.7578,
-     0.1389,
-     0.8984,
-     0.3528
-    ]
-   },
-   {
-    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E19.The.Wizard.of.Skidoo.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-    "time": 1167.083,
-    "box": [
-     0.6203,
-     0.025,
-     0.7594,
-     0.225
-    ]
-   },
-   {
-    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E19.The.Wizard.of.Skidoo.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-    "time": 1195.486,
-    "box": [
-     0.4672,
-     0.1028,
-     0.9094,
-     0.7556
-    ]
-   },
-   {
-    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E19.The.Wizard.of.Skidoo.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-    "time": 1216.006,
-    "box": [
-     0.6156,
-     0.3556,
-     0.725,
-     0.5111
     ]
    }
   ],
@@ -10414,8 +11186,8 @@
  "you-ticketys-big-musical-morning": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E15_Tickety's Big Musical Morning.mp4",
-    "time": 38.038,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E16.Ticketys.Big.Musical.Morning.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 42.338,
     "box": [
      0.5781,
      0.0833,
@@ -10424,8 +11196,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E15_Tickety's Big Musical Morning.mp4",
-    "time": 308.308,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E16.Ticketys.Big.Musical.Morning.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 312.608,
     "box": [
      0.6281,
      0.0778,
@@ -10436,8 +11208,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E15_Tickety's Big Musical Morning.mp4",
-    "time": 272.272,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E16.Ticketys.Big.Musical.Morning.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 276.572,
     "box": [
      0.0312,
      0.0889,
@@ -10446,8 +11218,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E15_Tickety's Big Musical Morning.mp4",
-    "time": 316.316,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E16.Ticketys.Big.Musical.Morning.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 320.616,
     "box": [
      0.6906,
      0.2056,
@@ -10456,8 +11228,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E15_Tickety's Big Musical Morning.mp4",
-    "time": 340.34,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E16.Ticketys.Big.Musical.Morning.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 344.64,
     "box": [
      0.6906,
      0.2056,
@@ -10466,8 +11238,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E15_Tickety's Big Musical Morning.mp4",
-    "time": 828.828,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E16.Ticketys.Big.Musical.Morning.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 832.828,
     "box": [
      0.0719,
      0.05,
@@ -10476,8 +11248,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E15_Tickety's Big Musical Morning.mp4",
-    "time": 1201.2,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E16.Ticketys.Big.Musical.Morning.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1202.5,
     "box": [
      0.0312,
      0.0889,
@@ -10486,8 +11258,8 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 3/Blue's Clues & You_S03E15_Tickety's Big Musical Morning.mp4",
-    "time": 322.322,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E16.Ticketys.Big.Musical.Morning.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 326.622,
     "box": [
      0.6906,
      0.2056,
@@ -10500,18 +11272,19 @@
  "you-welcome-to-blues-bistro": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E06_Welcome to Blue's Bistro.mp4",
-    "time": 1065.064,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E06.Welcome.to.Blues.Bistro.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1066.364,
     "box": [
      0.6406,
      0.0806,
      0.8187,
      0.3444
-    ]
+    ],
+    "donor": "you-123s-with-blue picture 1"
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E06_Welcome to Blue's Bistro.mp4",
-    "time": 1323.322,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E06.Welcome.to.Blues.Bistro.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 1324.622,
     "box": [
      0.7031,
      0.0778,
@@ -10522,8 +11295,8 @@
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E06_Welcome to Blue's Bistro.mp4",
-    "time": 552.552,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E06.Welcome.to.Blues.Bistro.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 554.685,
     "box": [
      0.4219,
      0.1611,
@@ -10532,18 +11305,24 @@
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E06_Welcome to Blue's Bistro.mp4",
-    "time": 110.11,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E06.Welcome.to.Blues.Bistro.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 114.41,
     "box": [
      0.725,
      0.0167,
      0.9094,
      0.2611
+    ],
+    "place": [
+     0.117,
+     0.037,
+     0.883,
+     0.875
     ]
    },
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E06_Welcome to Blue's Bistro.mp4",
-    "time": 274.274,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E06.Welcome.to.Blues.Bistro.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 278.574,
     "box": [
      0.0437,
      0.0889,
@@ -10582,20 +11361,21 @@
  "you-what-i-like-about-blue": {
   "picture": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E10_What I Like About Blue.mp4",
-    "time": 68.068,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E12.What.I.Like.About.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 72.368,
     "box": [
      0.6406,
      0.0778,
      0.8219,
      0.3389
-    ]
+    ],
+    "donor": "you-123s-with-blue picture 1"
    }
   ],
   "felt": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E10_What I Like About Blue.mp4",
-    "time": 274.274,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E12.What.I.Like.About.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 278.574,
     "box": [
      0.1281,
      0.05,
@@ -10606,34 +11386,8 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues & You!/Paramount+ USA/Season 2/Blue's Clues & You_S02E10_What I Like About Blue.mp4",
-    "time": 680.68,
-    "box": [
-     0,
-     0,
-     1,
-     1
-    ]
-   }
-  ]
- },
- "you-rainbow-puppys-big-farm-fair": {
-  "picture": [
-   {
-    "file": "Blue's Clues & You!/Skyshowtime/S04/¡Pistas de Blue y tú!_S04E09_Rainbow Puppy's Big Farm Fair.mkv",
-    "time": 108.066,
-    "box": [
-     0.172,
-     0.055,
-     0.383,
-     0.375
-    ]
-   }
-  ],
-  "letter": [
-   {
-    "file": "Blue's Clues & You!/Skyshowtime/S04/¡Pistas de Blue y tú!_S04E09_Rainbow Puppy's Big Farm Fair.mkv",
-    "time": 722.68,
+    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E12.What.I.Like.About.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+    "time": 681.98,
     "box": [
      0,
      0,

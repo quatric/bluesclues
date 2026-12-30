@@ -2,7 +2,7 @@
 
 A spot is a time in the episode video, which needs VIDEO_BASE, or a wiki screenshot. "box" and "at" note where on the
 screen the snail is. "n" is which of the episode's sightings (from 0) it shows. Name slugs to redo only those."""
-import io, json, os, pathlib, subprocess, sys, urllib.parse
+import concurrent.futures, io, json, os, pathlib, subprocess, sys, urllib.parse
 from PIL import Image
 from video import deint
 
@@ -28,18 +28,25 @@ def screenshot(s):
     return art.fetch(s['wiki']).convert('RGB')
 
 
+def picture(slug, n, s):
+    im = trim(screenshot(s) if 'wiki' in s else still(s))
+    im.thumbnail((640, 640), Image.LANCZOS)
+    (ROOT / 'public/art' / slug).mkdir(parents=True, exist_ok=True)
+    im.save(ROOT / f'public/art/{slug}/snail{n}.webp', quality=82)
+    return {'src': f'/art/{slug}/snail{n}.webp', 'w': im.width, 'h': im.height} | ({'n': s['n']} if 'n' in s else {})
+
+
 def main():
     spots = json.loads((ROOT / 'scripts/snails.json').read_text())
     out = json.loads(DONE.read_text()) if DONE.exists() else {}
-    for slug in sys.argv[1:] or spots:
-        out[slug] = []
-        for n, s in enumerate(spots[slug], 1):
-            im = screenshot(s) if 'wiki' in s else still(s)
-            im = trim(im)
-            im.thumbnail((640, 640), Image.LANCZOS)
-            (ROOT / 'public/art' / slug).mkdir(parents=True, exist_ok=True)
-            im.save(ROOT / f'public/art/{slug}/snail{n}.webp', quality=82)
-            out[slug].append({'src': f'/art/{slug}/snail{n}.webp', 'w': im.width, 'h': im.height} | ({'n': s['n']} if 'n' in s else {}))
+    slugs = sys.argv[1:] or list(spots)
+    with concurrent.futures.ThreadPoolExecutor(4) as pool:
+        running = {slug: [pool.submit(picture, slug, n, s) for n, s in enumerate(spots[slug], 1)] for slug in slugs}
+        for slug, jobs in running.items():
+            out[slug] = [job.result() for job in jobs]
+            for old in (ROOT / 'public/art' / slug).glob('snail*.webp'):
+                if int(old.stem[5:]) > len(jobs):
+                    old.unlink()
     DONE.write_text(json.dumps(dict(sorted(out.items())), indent=1) + '\n')
     print(sum(map(len, out.values())), 'snails')
 

@@ -1,77 +1,103 @@
 #!/usr/bin/env python3
 """Cut the framed pictures out of episode video, as listed in scripts/wall.json.
 
-"picture" is the yellow clay frame in the living room, "felt" the oval Felt Friends frame
+"picture" is the yellow clay frame in the living room, "felt" the oval Felt Friends frame,
 "bedroom" the purple frame in Blue's bedroom and "letter" the whole shot of the host with the mail. Boxes are
-fractions of the video size. VIDEO_BASE is an HTTP address serving the episode files.
+fractions of the video size. The wall around a frame is cut away along the frame's own edge (see cutout.py):
+- "donor" names another spot, "<slug> <kind> <number>", whose frame replaces this one's where something covers it;
+  "inner" is the part to keep, as fractions of the edge drawing, for an opening of an unusual size
+- "place" says where the frame is in the shot, for one too covered to find
+- "outline" gives the edge by hand, as fractions of the box, for a frame drawn differently from the usual ones
+- "own" goes by the frame's colors alone, for a frame with a shape of its own.
+VIDEO_BASE is an HTTP address serving the episode files; shots are kept in .cache/wall, so it is only needed for new ones.
 Writes public/art/<slug>/ and src/data/wall.json. Name slugs to redo only those."""
-import concurrent.futures, json, os, pathlib, subprocess, sys, tempfile, urllib.parse
-from PIL import Image, ImageDraw, ImageFilter
+import concurrent.futures, hashlib, json, os, pathlib, subprocess, sys, urllib.parse
+import cv2
+import numpy as np
+from PIL import Image, ImageDraw
+import cutout
 from video import deint
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DONE = ROOT / 'src/data/wall.json'
+SHOTS = ROOT / '.cache/wall'
+MARGIN = .13  # of wall kept around a frame's box, to find its edge in
 
 
-def cut(base, slug, kind, n, spot, tmp):
-    frame = pathlib.Path(tmp) / f'{slug}-{kind}{n}.png'
-    url = base.rstrip('/') + '/' + urllib.parse.quote(spot['file'])
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(spot['time']), '-i', url, *deint(spot['file']), '-frames:v', '1', str(frame)],
-                   check=True, timeout=300)
-    img = Image.open(frame).convert('RGBA')
-    x0, y0, x1, y1 = spot['box']
-    img = img.crop((round(x0 * img.width), round(y0 * img.height), round(x1 * img.width), round(y1 * img.height)))
-    # The mask is drawn oversized and shrunk so its edge is smooth.
-    mask = Image.new('L', (img.width * 4, img.height * 4), 0)
-    draw = ImageDraw.Draw(mask)
-    if kind == 'felt':
-        draw.ellipse((0, 0, mask.width - 1, mask.height - 1), fill=255)
+def shot(slug, kind, spot):
+    """The frame with some wall around it, or the box as it is for a letter."""
+    key = hashlib.md5(json.dumps([spot['file'], spot['time'], spot['box']]).encode()).hexdigest()[:10]
+    path = SHOTS / f'{slug}--{kind}--{key}.png'
+    if not path.exists():
+        SHOTS.mkdir(parents=True, exist_ok=True)
+        url = os.environ['VIDEO_BASE'].rstrip('/') + '/' + urllib.parse.quote(spot['file'])
+        bmp = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(spot['time']), '-i', url, *deint(spot['file']), '-frames:v', '1',
+                              '-f', 'image2pipe', '-vcodec', 'bmp', '-'], capture_output=True, check=True, timeout=300).stdout
+        im = cv2.imdecode(np.frombuffer(bmp, np.uint8), cv2.IMREAD_COLOR)
+        rows, cols = im.shape[:2]
+        x0, y0, x1, y1 = spot['box']
+        w, h = (0, 0) if kind == 'letter' else ((x1 - x0) * MARGIN, (y1 - y0) * MARGIN)
+        im = im[max(round((y0 - h) * rows), 0):round((y1 + h) * rows), max(round((x0 - w) * cols), 0):round((x1 + w) * cols)]
+        cv2.imwrite(str(path), im)
+    return cv2.imread(str(path))
+
+
+def cut(spots, slug, kind, n):
+    spot = spots[slug][kind][n - 1]
+    im = shot(slug, kind, spot)
+    you = slug.startswith('you-')
+    quality = 1
+    if kind == 'letter':   # drop the black side bars
+        lit = im.max(2) > 40
+        xs, ys = np.nonzero(lit.mean(0) > .5)[0], np.nonzero(lit.mean(1) > .5)[0]
+        im = im[ys[0] + 1:ys[-1], xs[0] + 1:xs[-1]]
+    if kind == 'letter' or 'outline' in spot:
+        # The mask is drawn oversized and shrunk so its edge is smooth.
+        big = Image.new('L', (im.shape[1] * 4, im.shape[0] * 4), 0)
+        if kind == 'letter':
+            ImageDraw.Draw(big).rounded_rectangle((0, 0, big.width - 1, big.height - 1), radius=big.width // 30, fill=255)
+        else:
+            ImageDraw.Draw(big).polygon([(x * big.width, y * big.height) for x, y in spot['outline']], fill=255)
+        out = cutout.trim(np.dstack([im, np.array(big.resize((im.shape[1], im.shape[0]), Image.LANCZOS))]))
+    elif spot.get('own'):
+        out = cutout.cut(im, kind, you)
     else:
-        radius = mask.width // (30 if kind == 'letter' else 8)
-        draw.rounded_rectangle((0, 0, mask.width - 1, mask.height - 1), radius=radius, fill=255)
-    img.putalpha(mask.resize(img.size, Image.LANCZOS))
-    img.thumbnail((440, 440))
+        if 'place' in spot:
+            x0, y0, x1, y1 = spot['place']
+            place = x0 * im.shape[1], y0 * im.shape[0], x1 * im.shape[1], y1 * im.shape[0], 0
+        else:
+            place, quality = cutout.locate(im, kind, you)
+        if 'donor' in spot:
+            s, k, i = spot['donor'].split()
+            other = shot(s, k, spots[s][k][int(i) - 1])
+            im, place = cutout.patch(im, place, other, cutout.locate(other, k, you)[0], kind, you, spot.get('inner'))
+        out = cutout.cut(im, kind, you, place)
+    img = Image.fromarray(cv2.cvtColor(out, cv2.COLOR_BGRA2RGBA))
+    img.thumbnail((440, 440), Image.LANCZOS)
     src = f'/art/{slug}/{kind}{n}.webp'
     (ROOT / 'public/art' / slug).mkdir(parents=True, exist_ok=True)
     img.save(ROOT / ('public' + src), quality=86, method=6)
-    frame.unlink()
-    return {'src': src, 'w': img.width, 'h': img.height}
-
-
-def compose(slug, kind, n, spot):
-    """Where something always overlaps the frame: put this picture ("inner") into the clear frame of spot "donor" ("into").
-    "donor" is a spot number in the same episode, or the address of another cut picture of the same frame."""
-    own = ROOT / f'public/art/{slug}/{kind}{n}.webp'
-    d = spot['donor']
-    donor = ROOT / f'public/art/{slug}/{kind}{d}.webp' if isinstance(d, int) else ROOT / ('public' + d)
-    img, frame = Image.open(own).convert('RGBA'), Image.open(donor).convert('RGBA').resize(Image.open(own).size, Image.LANCZOS)
-    pixels = lambda box: tuple(round(v * s) for v, s in zip(box, img.size * 2))
-    into = pixels(spot['into'])
-    size = (into[2] - into[0], into[3] - into[1])
-    mask = Image.new('L', size, 0 if kind == 'felt' else 255)
-    if kind == 'felt':
-        ImageDraw.Draw(mask).ellipse((4, 4, size[0] - 5, size[1] - 5), fill=255)
-        mask = mask.filter(ImageFilter.GaussianBlur(3))
-    frame.paste(img.crop(pixels(spot['inner'])).resize(size, Image.LANCZOS), into[:2], mask)
-    frame.save(own, quality=86, method=6)
+    return {'src': src, 'w': img.width, 'h': img.height}, quality
 
 
 def main():
-    base = os.environ['VIDEO_BASE']
     spots = json.loads((ROOT / 'scripts/wall.json').read_text())
     done = json.loads(DONE.read_text()) if DONE.exists() else {}
     slugs = sys.argv[1:] or list(spots)
-    jobs = [(s, k, n, spot) for s in slugs for k, found in spots[s].items() for n, spot in enumerate(found, 1)]
+    jobs = [(s, k, n) for s in slugs for k, found in spots[s].items() for n in range(1, len(found) + 1)]
+    with concurrent.futures.ThreadPoolExecutor(4) as pool:   # the video is what takes long
+        list(pool.map(lambda j: shot(j[0], j[1], spots[j[0]][j[1]][j[2] - 1]), jobs))
     for slug in slugs:
         done[slug] = {kind: [None] * len(found) for kind, found in spots[slug].items()}
-    with tempfile.TemporaryDirectory(dir=ROOT / '.cache') as tmp, concurrent.futures.ThreadPoolExecutor(4) as pool:
-        running = {pool.submit(cut, base, *job, tmp): job for job in jobs}
-        for job in concurrent.futures.as_completed(running):
-            slug, kind, n, _ = running[job]
-            done[slug][kind][n - 1] = job.result()
-    for slug, kind, n, spot in jobs:
-        if 'donor' in spot:
-            compose(slug, kind, n, spot)
+        for old in (ROOT / 'public/art' / slug).glob('*.webp'):
+            kind = old.stem.rstrip('0123456789')
+            if kind in ('picture', 'felt', 'bedroom', 'letter') and int(old.stem[len(kind):]) > len(spots[slug].get(kind, [])):
+                old.unlink()
+    with concurrent.futures.ProcessPoolExecutor(4) as pool:
+        for (slug, kind, n), (info, quality) in zip(jobs, pool.map(cut, *zip(*[(spots, *j) for j in jobs]), chunksize=8)):
+            done[slug][kind][n - 1] = info
+            if quality < .75:
+                print('check', slug, kind, n, f'{quality:.2f}')
     DONE.write_text(json.dumps(dict(sorted(done.items())), indent=1) + '\n')
     print(len(jobs), 'pictures')
 

@@ -8,6 +8,7 @@ import concurrent.futures, json, os, pathlib, subprocess, sys, tempfile, urllib.
 import numpy as np
 from PIL import Image, ImageDraw
 from scipy import ndimage
+import strokes
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DONE = ROOT / 'src/data/art-video.json'
@@ -155,11 +156,17 @@ def make(job):
     out.unlink(missing_ok=True)
     if img is None:
         return slug, slot, None
-    img.thumbnail((720, 720))
-    src = f'/art/{slug}/{slot}-video.webp'
-    (ROOT / 'public/art' / slug).mkdir(parents=True, exist_ok=True)
-    img.save(ROOT / ('public' + src), quality=86, method=6)
-    pic = {'src': src, 'w': img.width, 'h': img.height, 'file': cut['file']}
+    folder = ROOT / 'public/art' / slug
+    folder.mkdir(parents=True, exist_ok=True)
+    if slot.startswith('clue') and not cut.get('photo'):
+        src = f'/art/{slug}/{slot}.svg'
+        w, h = strokes.draw(img, slug, ROOT / ('public' + src), **{k: True for k in ('colors', 'dark', 'chalk', 'white') if cut.get(k)})
+    else:
+        img.thumbnail((720, 720))
+        w, h = img.size
+        src = f'/art/{slug}/{slot}-video.webp'
+        img.save(ROOT / ('public' + src), quality=86, method=6)
+    pic = {'src': src, 'w': w, 'h': h, 'file': cut['file']}
     if slot.startswith('clue'):
         pic['color'] = True
     return slug, slot, pic

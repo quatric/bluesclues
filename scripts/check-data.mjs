@@ -18,5 +18,9 @@ for (const e of eps) {
 for (const [slug, a] of Object.entries(read('../src/data/art.json'))) {
   for (const p of [...a.clues, a.answer, a.map, a.notebook]) if (p && !existsSync(new URL(`../public${p.src}`, import.meta.url))) errs.push(`${slug}: missing ${p.src}`);
 }
+for (const [slug, kinds] of Object.entries(read('../src/data/wall.json')))
+  for (const p of Object.values(kinds).flat()) if (!existsSync(new URL(`../public${p.src}`, import.meta.url))) errs.push(`${slug}: missing ${p.src}`);
+for (const [slug, list] of Object.entries(read('../src/data/snails.json')))
+  for (const p of list) if (!existsSync(new URL(`../public${p.src}`, import.meta.url))) errs.push(`${slug}: missing ${p.src}`);
 if (errs.length) { console.error(errs.join('\n')); process.exit(1); }
 console.log(`${eps.length} episodes and ${games.length} game clue sets OK`);

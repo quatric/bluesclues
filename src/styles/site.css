@@ -87,7 +87,7 @@ nav.actions,div.actions{justify-content:space-between}
 @media(max-width:36rem){.bar>div{column-gap:.2rem}.bar a{font-size:.9rem;padding:.15rem .55rem}}
 @media(max-width:23rem){.bar .brand{font-size:1.55rem}.bar a{font-size:.8rem;padding:.15rem .3rem}.bar>div{column-gap:0;justify-content:space-between}}
 .facts dt{white-space:nowrap}.facts dd:has(.notebook){display:flow-root}
-.wall{display:flex;flex-wrap:wrap;gap:.8rem;margin:0 0 .5rem}.wall img{width:min(11rem,44%);height:auto;align-self:center}
+.wall{display:flex;flex-wrap:wrap;gap:.8rem;margin:0 0 .5rem}.wall img{width:min(11rem,44%);height:auto;align-self:center;filter:drop-shadow(0 3px 3px #0005)}
 .cols .details{grid-column:1/-1}
 .facts .guess{display:block}
 .mail{margin:0;text-align:center}.mail img{width:min(28rem,100%);height:auto;border-radius:.6rem}
