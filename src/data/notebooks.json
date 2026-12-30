@@ -754,6 +754,11 @@
   "w": 318,
   "h": 360
  },
+ "you-the-thinking-squad": {
+  "src": "/art/notebooks/josh-super-duper-flat.webp",
+  "w": 360,
+  "h": 346
+ },
  "you-science-with-blue": {
   "src": "/art/notebooks/josh-notebook.webp",
   "w": 318,
@@ -854,6 +859,11 @@
   "w": 318,
   "h": 360
  },
+ "you-spring-is-here": {
+  "src": "/art/notebooks/josh-spring.webp",
+  "w": 298,
+  "h": 360
+ },
  "you-blues-big-neighborhood-adventure": {
   "src": "/art/notebooks/josh-notebook.webp",
   "w": 318,
@@ -907,6 +917,11 @@
  "you-blues-snowy-day-surprise": {
   "src": "/art/notebooks/blue-stripes-notebook-snowtbook.webp",
   "w": 309,
+  "h": 360
+ },
+ "you-blues-dino-clues": {
+  "src": "/art/notebooks/josh-notebookasaurus.webp",
+  "w": 297,
   "h": 360
  },
  "you-building-with-blue": {
@@ -1065,6 +1080,16 @@
   "h": 360
  },
  "you-the-silly-smelly-smell": {
+  "src": "/art/notebooks/josh-notebook.webp",
+  "w": 318,
+  "h": 360
+ },
+ "you-rock-on-rainbow-puppy": {
+  "src": "/art/notebooks/josh-rock-on-rainbow.webp",
+  "w": 298,
+  "h": 360
+ },
+ "you-hola-mexico-city": {
   "src": "/art/notebooks/josh-notebook.webp",
   "w": 318,
   "h": 360

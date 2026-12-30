@@ -21,7 +21,7 @@ def cut(path):
     if 'treasur' in path:    # staged on a tan sheet
         a[np.abs(a - (250, 220, 155)).sum(2) < 45] = 255
     pale = (a.min(2) > 195) & (a.max(2) - a.min(2) < 30)
-    if not any(k in path for k in ('furry', 'draw-along', 'hanukkah', 'spacebook', 'heart')):
+    if not any(k in path for k in ('furry', 'draw-along', 'hanukkah', 'spacebook', 'heart', 'asaurus')):
         pale = (a.min(2) > 148) & (a.max(2) - a.min(2) < 45)    # takes the drop shadows too
     lab, _ = ndimage.label(pale)
     edge = set(lab[0]) | set(lab[-1]) | set(lab[:, 0]) | set(lab[:, -1])
@@ -35,7 +35,7 @@ def cut(path):
     mid = slice(int(xs.min() + 0.25 * np.ptp(xs)), int(xs.min() + 0.55 * np.ptp(xs)))
     shade = (a.min(2) > 100) & (a.max(2) - a.min(2) < 50)    # backdrop, including its warm shadow
     cover = next(y for y in range(ys.min(), ys.max()) if (~shade)[y, mid].mean() > 0.92)
-    if 'furry' in path or 'draw-along' in path:    # grey fur and a silver coil: only clear near-white
+    if any(k in path for k in ('furry', 'draw-along', 'asaurus')):    # grey fur, a silver or bone coil: only clear near-white
         solid[:cover] &= ~((a.min(2) > 185) & (a.max(2) - a.min(2) < 40))[:cover]
     else:    # everything up there is a coloured or dark coil; closing keeps its glints
         coil = (a.max(2) - a.min(2) > 75) | (a.max(2) < 125)
@@ -92,7 +92,9 @@ SPECIAL = {
     'you-pajama-party-with-blue': 'notebook-night', 'you-sleepy-singalong-with-blue': 'notebook-night',
     'you-the-ghost-of-the-living-room': 'pumpkin', 'you-the-legend-of-the-jack-olantern': 'furry-scary',
     'you-what-i-like-about-blue': 'love-day', 'you-into-the-blueniverse': 'spacebook',
-    'you-blues-big-beat-band': 'notebook-music',
+    'you-blues-big-beat-band': 'notebook-music', 'you-blues-dino-clues': 'notebookasaurus',
+    'you-hola-mexico-city': 'josh-handy-dandy-notebook', 'you-rock-on-rainbow-puppy': 'rock-on-rainbow',
+    'you-spring-is-here': 'josh-spring', 'you-the-thinking-squad': 'super-duper-flat',
 }
 
 if __name__ == '__main__':
