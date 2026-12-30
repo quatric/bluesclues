@@ -7,8 +7,14 @@ SEARCHES = {'classic': "blue's clues season 1", 'you': "blue's clues and you sea
 
 
 def data(url):
-    html = urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=60).read().decode()
-    return json.loads(re.search(r'var ytInitialData = (\{.*?\});</script>', html, re.S).group(1))
+    if not url.startswith('https://'):
+        raise ValueError(f'Refusing non-HTTPS URL: {url}')
+    with urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=60) as resp:
+        html = resp.read().decode()
+    m = re.search(r'var ytInitialData = (\{.*?\});</script>', html, re.S)
+    if not m:
+        raise ValueError(f'Missing ytInitialData in {url}')
+    return json.loads(m.group(1))
 
 
 def walk(node):
@@ -41,19 +47,21 @@ def shows():
 
 
 def episodes(show):
-    seasons, videos = {1}, {}
+    seasons, videos, title = {1}, {}, ''
     todo, done = [1], set()
     while todo:
         season = todo.pop()
         done.add(season)
         page = data(f'https://www.youtube.com{show}?season={season}&gl=US&hl=en')
-        title = next((text(o['title']) if isinstance(o['title'], dict) else o['title']
-                      for o in walk(page) if 'title' in o and 'description' in o), '')
+        if not title:
+            title = next((text(o['title']) if isinstance(o['title'], dict) else o['title']
+                          for o in walk(page) if 'title' in o and 'description' in o), '')
         for o in walk(page):
             url = o.get('url')
             if isinstance(url, str) and url.startswith(show + '?season='):
-                n = int(re.search(r'season=(\d+)', url).group(1))
-                seasons.add(n)
+                sm = re.search(r'season=(\d+)', url)
+                if sm:
+                    seasons.add(int(sm.group(1)))
             if 'playlistVideoRenderer' in o:
                 v = o['playlistVideoRenderer']
                 videos[v['videoId']] = (season, text(v['title']))

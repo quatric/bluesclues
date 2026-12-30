@@ -27,14 +27,18 @@ def cut(path):
     edge = set(lab[0]) | set(lab[-1]) | set(lab[:, 0]) | set(lab[:, -1])
     solid = ndimage.binary_opening(~np.isin(lab, list(edge - {0})), iterations=1)
     lab, n = ndimage.label(solid)
+    if not n:
+        return None
     size = ndimage.sum(solid, lab, range(1, n + 1))
     solid = np.isin(lab, [i + 1 for i, s in enumerate(size) if s > 0.03 * size.max()])
     # The background seen through the coil is walled in, so the edge fill misses it. It is in the rows above
     # the cover, the first row that is solid across the middle of the notebook.
     ys, xs = np.nonzero(solid)
+    if not ys.size:
+        return None
     mid = slice(int(xs.min() + 0.25 * np.ptp(xs)), int(xs.min() + 0.55 * np.ptp(xs)))
     shade = (a.min(2) > 100) & (a.max(2) - a.min(2) < 50)    # backdrop, including its warm shadow
-    cover = next(y for y in range(ys.min(), ys.max()) if (~shade)[y, mid].mean() > 0.92)
+    cover = next((y for y in range(ys.min(), ys.max()) if (~shade)[y, mid].mean() > 0.92), ys.min())
     if any(k in path for k in ('furry', 'draw-along', 'asaurus')):    # grey fur, a silver or bone coil: only clear near-white
         solid[:cover] &= ~((a.min(2) > 185) & (a.max(2) - a.min(2) < 40))[:cover]
     else:    # everything up there is a coloured or dark coil; closing keeps its glints
@@ -49,7 +53,10 @@ def cut(path):
             if rows.size:
                 solid[cover + rows.min():cover + rows.max() + 1, x] = True
     out = Image.fromarray(np.dstack([a, solid * 255]).astype(np.uint8))
-    out = out.crop(out.getbbox()); out.thumbnail((360, 360))
+    bbox = out.getbbox()
+    if bbox is None:
+        return None
+    out = out.crop(bbox); out.thumbnail((360, 360))
     return out
 
 HOST = {'Steve': 'steve-notebook-crayon', 'Joe': 'joe-handy-dandy-reboot', 'Josh': 'josh-handy-dandy-notebook'}
@@ -72,7 +79,9 @@ def pieces(im):
 def with_crayon(chair, shirt):
     """The chair notebook with its green crayon swapped for the one in a shirt notebook's photo."""
     (box, book), (spot, green) = pieces(chair)[:2]
-    lying = next(p for _, p in pieces(shirt)[1:] if p.width > 4 * p.height)
+    lying = next((p for _, p in pieces(shirt)[1:] if p.width > 4 * p.height), None)
+    if lying is None:
+        raise ValueError('Could not locate horizontal crayon in shirt photo')
     crayon = lying.rotate(-90, expand=True)    # the tip, on its left, goes to the top
     crayon = crayon.resize((round(crayon.width * green.height / crayon.height), green.height), Image.LANCZOS)
     out = Image.new('RGBA', chair.size)
@@ -103,7 +112,10 @@ if __name__ == '__main__':
         hit = [f for f in files if key in pathlib.Path(f).stem]
         assert hit, key
         return min(hit, key=len)
-    E = json.load(open('src/data/episodes.json')); A = json.load(open('src/data/art.json'))
+    with open('src/data/episodes.json') as f:
+        E = json.load(f)
+    with open('src/data/art.json') as f:
+        A = json.load(f)
     out = {}; made = {}
     for e in E:
         s = e['slug']
@@ -118,13 +130,19 @@ if __name__ == '__main__':
         if joe and (color == 'green' or color in CRAYONS): key = CHAIR
         f = find(key); name = re.sub(r'^handcrafted-|handy-dandy-|-handcrafted', '', pathlib.Path(f).stem)
         if name not in made:
-            im = cut(f); im.save(OUT / f'{name}.webp', quality=88); made[name] = im.size
+            im = cut(f)
+            if im is None: continue
+            im.save(OUT / f'{name}.webp', quality=88); made[name] = im.size
         if joe and color in CRAYONS:
             tinted = f'joe-chair-{color}-crayon'
             if tinted not in made:
-                im = with_crayon(Image.open(OUT / f'{name}.webp'), cut(find(CRAYONS[color])))
+                with Image.open(OUT / f'{name}.webp') as base_im:
+                    shirt_im = cut(find(CRAYONS[color]))
+                    if shirt_im is None: continue
+                    im = with_crayon(base_im, shirt_im)
                 im.save(OUT / f'{tinted}.webp', quality=88); made[tinted] = im.size
             name = tinted
         out[s] = {'src': f'/art/notebooks/{name}.webp', 'w': made[name][0], 'h': made[name][1]}
-    json.dump(out, open('src/data/notebooks.json', 'w'), indent=1)
+    with open('src/data/notebooks.json', 'w') as f:
+        json.dump(out, f, indent=1)
     print(len(out), 'episodes,', len(made), 'pictures; hosts', sorted({str(e.get('host')) for e in E}))

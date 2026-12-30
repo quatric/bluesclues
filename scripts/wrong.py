@@ -39,7 +39,8 @@ def main():
     path = ROOT / 'src/data/episodes.json'
     episodes = json.loads(path.read_text())
     for e in episodes:
-        found = wrong(pages[alias[e['wiki']]]['text']) if e['clues'] else []
+        page = pages.get(alias.get(e['wiki'], e['wiki']), {})
+        found = wrong(page.get('text', '')) if e['clues'] else []
         if found:
             e['wrong'] = found
         else:

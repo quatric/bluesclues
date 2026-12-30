@@ -41,18 +41,19 @@ def main():
     path = ROOT / 'src/data/episodes.json'
     episodes = json.loads(path.read_text())
     for e in episodes:
-        shirt = wardrobe(pages[alias[e['wiki']]]['text'])
+        page = pages.get(alias.get(e['wiki'], e['wiki']), {})
+        shirt = wardrobe(page.get('text', ''))
         if shirt:
             e['shirt'] = ', '.join(shirt)
         if e['code'] == '999':
             e['code'] = None  # a placeholder, not a production code
-        if e['slug'] == 'blues-wishes':
+        if e['slug'] == 'blues-wishes' and len(e['clues']) > 2:
             e['clues'][2]['name'] = 'A gliding motion'
     path.write_text(json.dumps(episodes, indent=1, ensure_ascii=False) + '\n')
     for host in ('Steve', 'Joe', 'Josh'):
         mine = [e for e in episodes if e['host'] == host]
-        print(host, len(mine), 'shirt', sum(bool(e['shirt']) for e in mine),
-              'multi-shirt', sum(',' in e['shirt'] for e in mine))
+        print(host, len(mine), 'shirt', sum(bool(e.get('shirt')) for e in mine),
+              'multi-shirt', sum(',' in e.get('shirt', '') for e in mine))
 
 
 if __name__ == '__main__':

@@ -30,7 +30,10 @@ def shot(slug, kind, spot):
     path = SHOTS / f'{slug}--{kind}--{key}.png'
     if not path.exists():
         SHOTS.mkdir(parents=True, exist_ok=True)
-        url = os.environ['VIDEO_BASE'].rstrip('/') + '/' + urllib.parse.quote(spot['file'])
+        base = os.environ['VIDEO_BASE']
+        if not base.startswith(('http://', 'https://')):
+            raise ValueError(f'VIDEO_BASE must be an http(s) URL: {base}')
+        url = base.rstrip('/') + '/' + urllib.parse.quote(spot['file'])
         bmp = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(spot['time']), '-i', url, *deint(spot['file']), '-frames:v', '1',
                               '-f', 'image2pipe', '-vcodec', 'bmp', '-'], capture_output=True, check=True, timeout=300).stdout
         im = cv2.imdecode(np.frombuffer(bmp, np.uint8), cv2.IMREAD_COLOR)

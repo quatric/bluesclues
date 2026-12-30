@@ -11,12 +11,14 @@ DONE = ROOT / 'src/data/snails.json'
 
 
 def trim(im):
-    return im.crop(im.convert('L').point(lambda v: 255 if v > 24 else 0).getbbox())  # drop the black side bars
+    bbox = im.convert('L').point(lambda v: 255 if v > 24 else 0).getbbox()
+    return im.crop(bbox) if bbox else im  # drop the black side bars
 
 
 def still(s):
-    png = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(s['time']), '-i', f"{os.environ['VIDEO_BASE']}/{urllib.parse.quote(s['file'])}",
-                          *deint(s['file']), '-frames:v', '1', '-f', 'image2pipe', '-vcodec', 'png', '-'], capture_output=True, check=True).stdout
+    url = f"{os.environ['VIDEO_BASE'].rstrip('/')}/{urllib.parse.quote(s['file'])}"
+    png = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(s['time']), '-i', url,
+                          *deint(s['file']), '-frames:v', '1', '-f', 'image2pipe', '-vcodec', 'png', '-'], capture_output=True, check=True, timeout=300).stdout
     im = Image.open(io.BytesIO(png)).convert('RGB')
     return im
 

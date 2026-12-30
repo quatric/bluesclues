@@ -41,17 +41,21 @@ const links = ([['YouTube', e.watch.youtube], ['Paramount+', e.watch.paramount],
 {frames.some(([, list]) => list.length > 0) && <section class="card"><h2>On the wall</h2>{frames.map(([name, list]) => list.length > 0 && <><h3>{name}</h3><p class="wall">{list.map((p, i) => { const label = list.length > 1 ? `${name} ${i + 1} of ${list.length}` : name; return <img src={p.src} width={p.w} height={p.h} alt={label} title={label} loading="lazy" />; })}</p></>)}</section>}
 <section class="card"><h2>First aired</h2>{e.date ? <p>{iso ? <time datetime={iso} data-local>{longDate(e.date)}, {e.time} Eastern</time> : <time datetime={e.date}>{longDate(e.date)}</time>}</p> : <p>Not recorded</p>}</section>
 {(e.writer.length > 0 || e.director.length > 0) && <section class="card"><h2>Credits</h2><dl>{e.writer.length > 0 && <><dt>Written by</dt><dd>{e.writer.join(', ')}</dd></>}{e.director.length > 0 && <><dt>Directed by</dt><dd>{e.director.join(', ')}</dd></>}</dl></section>}
-<section class="card"><h2>Watch officially</h2>{links.length > 0 ? <><p class="actions">{links.map(([n, u]) => <a href={u} rel="noopener">{n}</a>)}</p><p class="note">These open this episode's own page. A subscription or purchase, and a US account, may be needed.</p></> : <p>No official page for this episode was found on YouTube, Paramount+ or Apple TV.</p>}</section>
+<section class="card"><h2>Watch officially</h2>{links.length > 0 ? <><p class="actions">{links.map(([n, u]) => <a href={u} rel="noopener noreferrer">{n}</a>)}</p><p class="note">These open this episode's own page. A subscription or purchase, and a US account, may be needed.</p></> : <p>No official page for this episode was found on YouTube, Paramount+ or Apple TV.</p>}</section>
 
 </div>
 {full && <details class="card credits"><summary>Full credits</summary><dl>{full.list.map(([role, names]) => <><dt>{role}</dt><dd>{names}</dd></>)}</dl></details>}
-<div class="actions" style="margin-top:1.2rem">{prev && <a href={`/episode/${prev.slug}/`}>← {prev.title}</a>}{next && <a href={`/episode/${next.slug}/`}>{next.title} →</a>}</div>
+<nav class="actions" aria-label="Episode navigation" style="margin-top:1.2rem">{prev && <a href={`/episode/${prev.slug}/`}>← {prev.title}</a>}{next && <a href={`/episode/${next.slug}/`} style={!prev ? 'margin-left:auto' : undefined}>{next.title} →</a>}</nav>
 </Base>
 <script>
 for (const house of document.querySelectorAll<HTMLElement>('.house')) {
   const view = house.querySelector<HTMLElement>('.scroll')!, slider = house.querySelector<HTMLInputElement>('.pan')!;
-  const span = () => view.scrollWidth - view.clientWidth;
+  const span = () => Math.max(0, view.scrollWidth - view.clientWidth);
+  const sync = () => { const s = span(); slider.disabled = s <= 0; slider.value = String(s > 0 ? Math.round((view.scrollLeft / s) * 1000) : 0); };
   slider.addEventListener('input', () => { view.scrollLeft = (span() * Number(slider.value)) / 1000; });
-  view.addEventListener('scroll', () => { slider.value = String(span() > 0 ? Math.round((view.scrollLeft / span()) * 1000) : 0); }, { passive: true });
+  view.addEventListener('scroll', sync, { passive: true });
+  view.querySelector('img')?.addEventListener('load', sync, { once: true });
+  addEventListener('resize', sync);
+  sync();
 }
 </script>

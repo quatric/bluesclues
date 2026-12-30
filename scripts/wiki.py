@@ -9,7 +9,8 @@ UA = {'User-Agent': 'generic-data-client/1.0'}
 def api(**params):
     params.update(format='json', formatversion='2')
     req = urllib.request.Request('https://bluesclues.fandom.com/api.php', urllib.parse.urlencode(params).encode(), UA)
-    return json.load(urllib.request.urlopen(req, timeout=60))
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        return json.load(resp)
 
 
 def main():
@@ -21,6 +22,8 @@ def main():
         while True:
             j = api(action='query', titles='|'.join(batch), redirects='1', prop='revisions|images',
                     rvprop='content|ids|timestamp|user', rvslots='main', imlimit='max', **cont)
+            if 'query' not in j:
+                raise RuntimeError(f"Wiki API error: {j.get('error', j)}")
             for n in j['query'].get('normalized', []) + j['query'].get('redirects', []):
                 moved[n['from']] = n['to']
             for p in j['query']['pages']:
@@ -28,13 +31,14 @@ def main():
                 if 'revisions' in p:
                     rv = p['revisions'][0]
                     page.update(text=rv['slots']['main']['content'], rev=rv['revid'], ts=rv['timestamp'])
-                page['images'] += [x['title'][5:] for x in p.get('images', [])]
+                page['images'] += [x['title'].removeprefix('File:') for x in p.get('images', [])]
             if 'continue' not in j:
                 break
             cont = j['continue']
         for title in batch:
-            to = title
-            while to in moved:
+            to, seen = title, set()
+            while to in moved and to not in seen:
+                seen.add(to)
                 to = moved[to]
             pages.setdefault('__alias', {})[title] = to
     (CACHE / 'pages.json').write_text(json.dumps(pages))

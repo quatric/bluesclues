@@ -2,17 +2,22 @@
 import { readdirSync } from 'node:fs';
 
 const host = 'bluesclues.quatricsoftware.com';
-const decodeXml = (s) => s.replace(/&(?:amp|lt|gt|quot|apos);/g, (m) => ({ '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&apos;': "'" })[m]);
+const decodeXml = (s) => s
+  .replace(/^\s*<!\[CDATA\[([\s\S]*?)\]\]>\s*$/, '$1')
+  .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+  .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(parseInt(d, 10)))
+  .replace(/&(?:amp|lt|gt|quot|apos);/g, (m) => ({ '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&apos;': "'" })[m]);
 const key = readdirSync(new URL('../public', import.meta.url)).map((f) => f.match(/^([0-9a-f]{32})\.txt$/)?.[1]).find(Boolean);
+if (!key) throw new Error('No key file in public/');
 const sitemapRes = await fetch(`https://${host}/sitemap.xml`, { signal: AbortSignal.timeout(30_000) });
 if (!sitemapRes.ok) throw new Error(`Failed to fetch sitemap: ${sitemapRes.status}`);
 const map = await sitemapRes.text();
-const urlList = [...map.matchAll(/<loc>([^<]+)<\/loc>/g)]
-  .map((m) => decodeXml(m[1].trim()))
+const urlList = [...map.matchAll(/<loc>([\s\S]*?)<\/loc>/g)]
+  .map((m) => decodeXml(m[1]).trim())
   .filter((u) => {
-    try { return new URL(u).hostname === host; } catch { return false; }
+    try { const parsed = new URL(u); return parsed.protocol === 'https:' && parsed.hostname === host; } catch { return false; }
   });
-if (!key || !urlList.length) throw new Error('No key file or no URLs in the sitemap');
+if (!urlList.length) throw new Error('No URLs in the sitemap');
 
 // A new key is refused until the search engine has read the key file, so try again.
 for (let attempt = 1; ; attempt++) {

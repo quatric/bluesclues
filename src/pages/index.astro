@@ -27,7 +27,7 @@ const norm = (s: string) => s.normalize('NFKD').replace(/[\u0300-\u036f'’]/g, 
 let index: Record<string, string> = {};
 function run() {
   const words = norm(q.value).split(/\s+/).filter(Boolean); let n = 0;
-  for (const c of cards) { const text = index[c.dataset.slug!] ?? norm(c.textContent!); const ok = words.every((w) => text.includes(w)) && sel.every((s) => !s.value || (c.dataset[s.id] ?? '').split(' ').includes(s.value)); c.hidden = !ok; if (ok) n++; }
+  for (const c of cards) { const slug = c.dataset.slug!; const text = Object.hasOwn(index, slug) ? index[slug] : norm(c.textContent!); const ok = words.every((w) => text.includes(w)) && sel.every((s) => !s.value || (c.dataset[s.id] ?? '').split(' ').includes(s.value)); c.hidden = !ok; if (ok) n++; }
   $('count').textContent = `${n} episode${n === 1 ? '' : 's'}`; $('none').hidden = n > 0;
   const u = new URL(location.href); q.value ? u.searchParams.set('q', q.value) : u.searchParams.delete('q'); for (const s of sel) s.value ? u.searchParams.set(s.id, s.value) : u.searchParams.delete(s.id); if (u.search !== location.search) history.replaceState(null, '', u);
 }

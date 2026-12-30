@@ -11,10 +11,11 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from wiki import ROOT, CACHE, UA, api
 
 OUT = ROOT / 'public/art'
-Image.MAX_IMAGE_PIXELS = None
+Image.MAX_IMAGE_PIXELS = 250_000_000
 EPISODES = json.loads((ROOT / 'src/data/episodes.json').read_text())
-PAGES = json.loads((CACHE / 'pages.json').read_text())
-ALIAS = PAGES.pop('__alias')
+_pages_path = CACHE / 'pages.json'
+PAGES = json.loads(_pages_path.read_text()) if _pages_path.exists() else {}
+ALIAS = PAGES.pop('__alias', {})
 INFO = {}
 # Per-episode corrections found while checking the output by eye.
 FIXES = json.loads((ROOT / 'scripts/art-fixes.json').read_text()) if (ROOT / 'scripts/art-fixes.json').exists() else {}
@@ -43,10 +44,14 @@ def load_info(names):
 def fetch(name):
     if name not in INFO:
         return None
+    url = INFO[name]['url']
+    if not url.startswith('https://'):
+        raise ValueError(f'Refusing non-HTTPS image URL: {url}')
     path = CACHE / 'img' / hashlib.sha1(name.encode()).hexdigest()
     if not path.exists():
-        req = urllib.request.Request(INFO[name]['url'], headers=UA)
-        data = urllib.request.urlopen(req, timeout=120).read()
+        req = urllib.request.Request(url, headers=UA)
+        with urllib.request.urlopen(req, timeout=120) as resp:
+            data = resp.read()
         path.write_bytes(data)
     try:
         return Image.open(path).convert('RGBA')
@@ -205,6 +210,8 @@ def solid_strokes(a, d, ink):
     mask = ndimage.binary_dilation(mask, iterations=max(1, round(max(a.shape[:2]) / 700)))
     # Thickening also fattens stray flecks of paper, so drop anything tiny beside the drawing.
     labels, n = ndimage.label(mask, structure=np.ones((3, 3)))
+    if not n:
+        return None
     sizes = ndimage.sum_labels(mask, labels, np.arange(1, n + 1))
     mask = np.isin(labels, 1 + np.flatnonzero(sizes > sizes.max() * 0.03))
     color = np.median(a[ink][:, :3].astype(float), axis=0)
@@ -290,7 +297,7 @@ def notebooks(e):
     if not re.search(r'\[\[Category:[^\]|]*Notebook variants', p.get('text', ''), re.I):
         return []
     generic = re.compile(r'Crayon\)|sidetable|letter|drawing', re.I)
-    named = [(f, c) for f, c in gallery(p['text']) if re.search('notebook', f + ' ' + c, re.I) and not generic.search(f + c)]
+    named = [(f, c) for f, c in gallery(p.get('text', '')) if re.search('notebook', f + ' ' + c, re.I) and not generic.search(f + c)]
     named.sort(key=lambda x: not re.search('handy.dandy.*notebook', x[1], re.I))
     images = [i.replace('_', ' ') for i in p['images']]
     return list(dict.fromkeys([f for f, _ in named] + [i for i in images if re.search('notebook', i, re.I) and not generic.search(i)]))[:4]

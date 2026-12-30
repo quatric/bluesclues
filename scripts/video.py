@@ -21,7 +21,7 @@ def deint(name):
 
 def frame(base, cut, out):
     url = base.rstrip('/') + '/' + urllib.parse.quote(cut['file'])
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(cut['time']), '-i', url, *deint(cut['file']), '-frames:v', '1', str(out)], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(cut['time']), '-i', url, *deint(cut['file']), '-frames:v', '1', str(out)], check=True, timeout=300)
     img = Image.open(out).convert('RGBA')
     if cut.get('cut') == 'wall':
         return wall(img, cut['box'], 4 if max(cut['box'][2] - cut['box'][0], cut['box'][3] - cut['box'][1]) < 220 else 2, cut.get('loose', 34), cut.get('fill', False), cut.get('chalk', False))
@@ -36,7 +36,8 @@ def frame(base, cut, out):
         a = np.array(img)
         a[..., 3] = np.where(a[..., :3].astype(int).sum(-1) < 330, 255, 0)
         img = Image.fromarray(a)
-        return img.crop(img.getbbox())
+        bbox = img.getbbox()
+        return img.crop(bbox) if bbox else img
     if mode == 'drawing':
         return lift(img, cut.get('speck'))
     if mode == 'line':
@@ -55,10 +56,12 @@ def outline(img, red=True):
     shape = ndimage.binary_fill_holes(ndimage.binary_closing(np.pad(ink, 6), iterations=3))[6:-6, 6:-6]
     shape = ndimage.binary_opening(shape, iterations=3)  # crumbs of wall stripe
     labels, n = ndimage.label(shape)
-    shape = labels == 1 + np.argmax(ndimage.sum(shape, labels, range(1, n + 1)))
+    if n:
+        shape = labels == 1 + np.argmax(ndimage.sum(shape, labels, range(1, n + 1)))
     a[..., 3] = np.where(shape, 255, 0)
     img = Image.fromarray(a)
-    return img.crop(img.getbbox())
+    bbox = img.getbbox()
+    return img.crop(bbox) if bbox else img
 
 
 def scribble(img):
@@ -68,7 +71,8 @@ def scribble(img):
     ink = ((r - g > 105) & (r - b > 90)) | (b - g > 12)
     a[..., 3] = np.where(ndimage.binary_closing(ink), 255, 0)
     img = Image.fromarray(a)
-    return img.crop(img.getbbox())
+    bbox = img.getbbox()
+    return img.crop(bbox) if bbox else img
 
 
 def lift(img, speck=None):
@@ -80,11 +84,13 @@ def lift(img, speck=None):
     ink = (light < 110) | ((spread < 45) & (light > 185))
     shape = ndimage.binary_fill_holes(ndimage.binary_closing(np.pad(ink, 4), iterations=1))[4:-4, 4:-4]
     labels, n = ndimage.label(shape)
-    sizes = ndimage.sum(shape, labels, range(1, n + 1))
-    shape = np.isin(labels, 1 + np.flatnonzero(sizes > (speck or max(40, 0.04 * sizes.max()))))
+    if n:
+        sizes = ndimage.sum(shape, labels, range(1, n + 1))
+        shape = np.isin(labels, 1 + np.flatnonzero(sizes > (speck or max(40, 0.04 * sizes.max()))))
     a[..., 3] = np.where(shape, 255, 0)
     img = Image.fromarray(a)
-    return img.crop(img.getbbox())
+    bbox = img.getbbox()
+    return img.crop(bbox) if bbox else img
 
 
 def wall(img, box, scale=4, loose=34, fill=False, chalk=False):
