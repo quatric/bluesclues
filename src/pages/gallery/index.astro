@@ -4,5 +4,35 @@ import { galleries } from '../../lib/gallery';
 ---
 <Base title="Picture gallery | Blue's Clues Index" description="Frames, refrigerator art, letters, skidoo places and snail sightings from every episode of Blue's Clues.">
 <div class="card title"><h1>Gallery</h1><p>Pictures from around the house, gathered from every episode.</p></div>
-<div class="shelves">{galleries.map((g) => <a class="card" href={`/gallery/${g.id}/`}><span class:list={['shelf', { cut: g.cut }]}>{[0, 1, 2, 3].map((i) => g.shots[Math.floor((i + .5) * g.shots.length / 4)]).filter((s, i, all) => all.indexOf(s) === i).map((s) => <img src={s.src} width={s.w} height={s.h} alt="" loading="lazy" />)}</span><h2>{g.name}</h2><p>{g.shots.length} pictures</p></a>)}</div>
+<form class="card tools find" role="search"><label>Search every gallery<input id="q" type="search" placeholder="Episode or description" autocomplete="off" /></label><p id="count" class="found" role="status"></p></form>
+<div id="found"></div>
+<div class="shelves" id="shelves">{galleries.map((g) => <a class="card" href={`/gallery/${g.id}/`}><span class:list={['shelf', { cut: g.cut }]}>{[0, 1, 2, 3].map((i) => g.shots[Math.floor((i + .5) * g.shots.length / 4)]).filter((s, i, all) => all.indexOf(s) === i).map((s) => <img src={s.src} width={s.w} height={s.h} alt="" loading="lazy" />)}</span><h2>{g.name}</h2><p>{g.shots.length} pictures</p></a>)}</div>
 </Base>
+<script>
+import { keepInUrl, norm, wordsOf } from '../../lib/find';
+type Row = [string, number, number, string, string, string];
+type Kind = { id: string; name: string; cut: boolean; shots: Row[] };
+const q = document.getElementById('q') as HTMLInputElement, count = document.getElementById('count')!, found = document.getElementById('found')!, shelves = document.getElementById('shelves')!;
+let kinds: Kind[] | undefined, loading: Promise<void> | undefined;
+const el = <K extends keyof HTMLElementTagNameMap>(tag: K, set: Partial<HTMLElementTagNameMap[K]> = {}, ...kids: (Node | string)[]) => { const n = Object.assign(document.createElement(tag), set); n.append(...kids); return n; };
+const picture = (k: Kind, src: string, width: number, height: number, title: string, text: string) => { const img = el('img', { loading: 'lazy', alt: `${k.name}: ${text || title}`, width, height, src }); img.dataset.caption = text ? `${title} · ${text}` : title; return img; };
+const load = () => loading ??= fetch('/gallery.json').then((r) => { if (!r.ok) throw r.status; return r.json(); }).then((d) => { kinds = d; }).catch(() => { loading = undefined; count.textContent = 'The search could not load. Try again in a moment.'; });
+async function run() {
+  const words = wordsOf(q.value); keepInUrl(q.value);
+  if (words.length && !kinds) { await load(); if (kinds) return run(); return; }
+  shelves.hidden = words.length > 0; found.replaceChildren(); count.textContent = '';
+  if (!words.length) return;
+  let total = 0;
+  for (const k of kinds!) {
+    const hits = k.shots.filter((s) => { const text = norm(`${s[4]} ${s[5]}`); return words.every((w) => text.includes(w)); });
+    if (!hits.length) continue; total += hits.length;
+    const list = el('ul', { className: k.cut ? 'shots cut' : 'shots' }, ...hits.slice(0, 24).map(([src, width, height, slug, title, text]) => el('li', {}, picture(k, src, width, height, title, text), el('a', { href: `/episode/${slug}/` }, el('strong', {}, title)), ...(text ? [el('span', {}, text)] : []))));
+    const card = el('section', { className: 'card' }, el('h2', {}, `${k.name} `, el('small', {}, String(hits.length))), list);
+    if (hits.length > 24) card.append(el('p', {}, el('a', { href: `/gallery/${k.id}/?q=${encodeURIComponent(q.value)}` }, `See all ${hits.length}`)));
+    found.append(card);
+  }
+  count.textContent = total ? `${total} picture${total === 1 ? '' : 's'}` : 'No pictures match that search.';
+}
+document.querySelector('form.find')!.addEventListener('submit', (e) => e.preventDefault());
+q.value = new URLSearchParams(location.search).get('q') ?? ''; q.addEventListener('input', run); if (q.value) run();
+</script>

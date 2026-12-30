@@ -9,6 +9,7 @@ fractions of the video size. The wall around a frame is cut away along the frame
   "inner" is the part to keep, as fractions of the edge drawing, for an opening of an unusual size
 - "place" says where the frame is in the shot, for one too covered to find
 - "outline" gives the edge by hand, as fractions of the box, for a frame drawn differently from the usual ones
+- "whole" keeps the box as a plain rounded picture, for a refrigerator that is only shown close up
 - "own" goes by the frame's colors alone, for a frame with a shape of its own.
 VIDEO_BASE is an HTTP address serving the episode files; shots are kept in .cache/wall, so it is only needed for new ones.
 Writes public/art/<slug>/ and src/data/wall.json. Name slugs to redo only those."""
@@ -41,7 +42,7 @@ def shot(slug, kind, spot):
         im = cv2.imdecode(np.frombuffer(bmp, np.uint8), cv2.IMREAD_COLOR)
         rows, cols = im.shape[:2]
         x0, y0, x1, y1 = spot['box']
-        w, h = (0, 0) if kind in WHOLE else ((x1 - x0) * MARGIN, (y1 - y0) * MARGIN)
+        w, h = (0, 0) if kind in WHOLE or spot.get('whole') else ((x1 - x0) * MARGIN, (y1 - y0) * MARGIN)
         im = im[max(round((y0 - h) * rows), 0):round((y1 + h) * rows), max(round((x0 - w) * cols), 0):round((x1 + w) * cols)]
         cv2.imwrite(str(path), im)
     return cv2.imread(str(path))
@@ -101,7 +102,8 @@ def cut(spots, slug, kind, n):
     im = shot(slug, kind, spot)
     you = slug.startswith('you-')
     quality = 1
-    if kind in WHOLE:   # drop the black side bars
+    whole = kind in WHOLE or spot.get('whole')
+    if whole:   # drop the black side bars
         lit = im.max(2) > 40
         xs, ys = np.nonzero(lit.mean(0) > .5)[0], np.nonzero(lit.mean(1) > .5)[0]
         if kind in ('skidoo', 'scene'):   # some places are dark, so only drop black edges, and never much
@@ -111,10 +113,10 @@ def cut(spots, slug, kind, n):
             im = im[ys[0] + 1:ys[-1], xs[0] + 1:xs[-1]]
         if 'DVDRip' in spot['file']:   # stored as 720x480, shown as 4:3
             im = cv2.resize(im, (im.shape[1], round(im.shape[0] * 9 / 8)))
-    if kind in WHOLE or 'outline' in spot:
+    if whole or 'outline' in spot:
         # The mask is drawn oversized and shrunk so its edge is smooth.
         big = Image.new('L', (im.shape[1] * 4, im.shape[0] * 4), 0)
-        if kind in WHOLE:
+        if whole:
             ImageDraw.Draw(big).rounded_rectangle((0, 0, big.width - 1, big.height - 1), radius=big.width // 30, fill=255)
         else:
             ImageDraw.Draw(big).polygon([(x * big.width, y * big.height) for x, y in spot['outline']], fill=255)

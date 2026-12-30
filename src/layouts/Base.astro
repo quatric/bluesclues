@@ -26,6 +26,7 @@ const nav = [['/', 'Episodes'], ['/gallery/', 'Gallery'], ['/wardrobe/', "Joe's 
 <main><slot /></main>
 <footer class="foot">An unofficial fan reference, not affiliated with or endorsed by Paramount or Nickelodeon. The show and its characters belong to their owners. <a href="/about/">Dates and artists</a>.<p class="copyright">© {new Date().getFullYear()} quatric. Blue's Clues, Blue's Room and Blue's Clues &amp; You! © Viacom International Inc. All rights reserved.</p></footer>
 <script>
+import '../lib/zoom';
 document.getElementById('theme')!.addEventListener('click', () => { const r = document.documentElement; const t = r.dataset.theme === 'dark' ? 'light' : 'dark'; r.dataset.theme = t; try { localStorage.setItem('theme', t); } catch {} });
 for (const el of document.querySelectorAll<HTMLTimeElement>('time[data-local]')) { const d = new Date(el.dateTime); if (!Number.isNaN(d.getTime())) el.textContent = new Intl.DateTimeFormat(undefined, { dateStyle: 'long', timeStyle: 'short' }).format(d) + ` (${Intl.DateTimeFormat().resolvedOptions().timeZone.replace(/_/g, ' ')})`; }
 </script>

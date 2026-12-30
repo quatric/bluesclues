@@ -20,10 +20,10 @@ const ld = { '@context': 'https://schema.org', '@type': 'WebSite', name: "Blue's
 <p id="none" hidden>No episodes match. Try a shorter search or clear a filter.</p>
 </Base>
 <script>
+import { norm } from '../lib/find';
 const $ = <T extends HTMLElement>(i: string) => document.getElementById(i) as T;
 const q = $<HTMLInputElement>('q'), sel = ['show', 'season', 'host', 'shirt'].map((i) => $<HTMLSelectElement>(i));
 const cards = [...document.querySelectorAll<HTMLElement>('#grid .card')];
-const norm = (s: string) => s.normalize('NFKD').replace(/[\u0300-\u036f'’]/g, '').toLowerCase();
 let index: Record<string, string> = {};
 function run() {
   const words = norm(q.value).split(/\s+/).filter(Boolean); let n = 0;

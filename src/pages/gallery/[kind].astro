@@ -9,5 +9,25 @@ const groups = (['classic', 'room', 'you'] as const).map((show) => ({ show, shot
 <Base title={`${gallery.name} | Blue's Clues Index`} description={`${gallery.about} ${gallery.shots.length} pictures, each linked to its episode.`}>
 <div class="card title"><h1>{gallery.name}</h1><p>{gallery.about}</p></div>
 <nav class="kinds" aria-label="Galleries">{galleries.map((g) => <a href={`/gallery/${g.id}/`} aria-current={g.id === gallery.id ? 'page' : undefined}>{g.name}</a>)}</nav>
-{groups.map(({ show, shots }) => <section class="card"><h2>{SHOWS[show].name} <small>{shots.length}</small></h2><ul class:list={['shots', { cut: gallery.cut }]}>{shots.map((s) => <li><a href={`/episode/${s.slug}/`}><img src={s.src} width={s.w} height={s.h} alt={`${gallery.name}: ${s.text || s.title}`} loading="lazy" /><strong>{s.title}</strong>{s.text && <span>{s.text}</span>}</a></li>)}</ul></section>)}
+<form class="card tools find" role="search"><label>Search {gallery.name.toLowerCase().replace("blue's", "Blue's").replace('felt friends', 'Felt Friends')}<input id="q" type="search" placeholder="Episode or description" autocomplete="off" /></label><p id="count" class="found" role="status"></p></form>
+<p class="card" id="none" hidden>No pictures match that search.</p>
+{groups.map(({ show, shots }) => <section class="card group"><h2>{SHOWS[show].name} <small>{shots.length}</small></h2><ul class:list={['shots', { cut: gallery.cut }]}>{shots.map((s) => <li><img src={s.src} width={s.w} height={s.h} alt={`${gallery.name}: ${s.text || s.title}`} data-caption={s.text ? `${s.title} · ${s.text}` : s.title} loading="lazy" /><a href={`/episode/${s.slug}/`}><strong>{s.title}</strong></a>{s.text && <span>{s.text}</span>}</li>)}</ul></section>)}
 </Base>
+<script>
+import { keepInUrl, norm, wordsOf } from '../../lib/find';
+const q = document.getElementById('q') as HTMLInputElement, count = document.getElementById('count')!, none = document.getElementById('none')!;
+const groups = [...document.querySelectorAll<HTMLElement>('.group')].map((el) => ({ el, small: el.querySelector('small')!, items: [...el.querySelectorAll<HTMLElement>('li')].map((li) => ({ li, text: norm(li.textContent!) })) }));
+const links = [...document.querySelectorAll<HTMLAnchorElement>('.kinds a')];
+function run() {
+  const words = wordsOf(q.value); let total = 0;
+  for (const g of groups) {
+    let n = 0;
+    for (const { li, text } of g.items) { li.hidden = !words.every((w) => text.includes(w)); if (!li.hidden) n++; }
+    g.el.hidden = !n; g.small.textContent = String(n); total += n;
+  }
+  count.textContent = `${total} picture${total === 1 ? '' : 's'}`; none.hidden = total > 0;
+  keepInUrl(q.value); for (const a of links) a.search = q.value ? `?q=${encodeURIComponent(q.value)}` : '';
+}
+document.querySelector('form.find')!.addEventListener('submit', (e) => e.preventDefault());
+q.value = new URLSearchParams(location.search).get('q') ?? ''; q.addEventListener('input', run); run();
+</script>
