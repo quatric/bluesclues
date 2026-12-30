@@ -176,7 +176,9 @@ def main():
     base = os.environ['VIDEO_BASE']
     cuts = json.loads((ROOT / 'scripts/video.json').read_text())
     done = json.loads(DONE.read_text()) if DONE.exists() else {}
-    jobs = [(slug, slot, cut) for slug in sys.argv[1:] or cuts for slot, cut in cuts[slug].items()]
+    # an argument is an episode, or episode/slot for one picture
+    jobs = [(slug, slot, cut) for slug, _, only in (arg.partition('/') for arg in sys.argv[1:] or cuts)
+            for slot, cut in cuts[slug].items() if only in ('', slot)]
     with tempfile.TemporaryDirectory(dir=ROOT / '.cache') as tmp, concurrent.futures.ProcessPoolExecutor(5) as pool:
         for slug, slot, pic in pool.map(make, [(base, tmp, n, *job) for n, job in enumerate(jobs)]):
             if pic:
