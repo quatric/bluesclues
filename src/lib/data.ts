@@ -36,4 +36,4 @@ export function summary(e: Episode) {
 }
 
 type WallPic = { src: string; w: number; h: number };
-export const wall = (slug: string) => (frames as Record<string, { picture?: WallPic[]; felt?: WallPic[]; bedroom?: WallPic[]; letter?: WallPic[]; fridge?: WallPic[]; board?: WallPic[] }>)[slug] ?? {};
+export const wall = (slug: string) => (frames as Record<string, { picture?: WallPic[]; felt?: WallPic[]; bedroom?: WallPic[]; letter?: WallPic[]; skidoo?: WallPic[]; fridge?: WallPic[]; board?: WallPic[] }>)[slug] ?? {};

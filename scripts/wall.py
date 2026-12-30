@@ -2,7 +2,7 @@
 """Cut the framed pictures out of episode video, as listed in scripts/wall.json.
 
 "picture" is the yellow clay frame in the living room, "felt" the oval Felt Friends frame,
-"bedroom" the purple frame in Blue's bedroom. "letter" (the host with the mail), "fridge" and "board" (the kitchen's
+"bedroom" the purple frame in Blue's bedroom. "letter" (the host with the mail), "skidoo" (the place they skidoo to), "fridge" and "board" (the kitchen's
 fridge door and bulletin board) are kept whole. Boxes are
 fractions of the video size. The wall around a frame is cut away along the frame's own edge (see cutout.py):
 - "donor" names another spot, "<slug> <kind> <number>", whose frame replaces this one's where something covers it;
@@ -22,7 +22,7 @@ from video import deint
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DONE = ROOT / 'src/data/wall.json'
 SHOTS = ROOT / '.cache/wall'
-WHOLE = 'letter', 'fridge', 'board'   # cut as a plain rounded picture
+WHOLE = 'letter', 'skidoo', 'fridge', 'board'   # cut as a plain rounded picture
 MARGIN = .13  # of wall kept around a frame's box, to find its edge in
 
 
@@ -55,6 +55,9 @@ def cut(spots, slug, kind, n):
     if kind in WHOLE:   # drop the black side bars
         lit = im.max(2) > 40
         xs, ys = np.nonzero(lit.mean(0) > .5)[0], np.nonzero(lit.mean(1) > .5)[0]
+        if kind == 'skidoo':   # some places are dark, so only drop black edges, and never much
+            h, w = lit.shape
+            xs, ys = (np.nonzero((np.arange(n) >= n * .03) & (np.arange(n) < n * .97) | (lit.mean(k) > .02))[0] for n, k in ((w, 0), (h, 1)))
         if xs.size > 2 and ys.size > 2:
             im = im[ys[0] + 1:ys[-1], xs[0] + 1:xs[-1]]
     if kind in WHOLE or 'outline' in spot:
