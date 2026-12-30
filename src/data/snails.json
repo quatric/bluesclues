@@ -3417,14 +3417,20 @@
   {
    "src": "/art/you-into-the-blueniverse/snail1.webp",
    "w": 640,
-   "h": 359,
+   "h": 360,
    "caption": "On top of a paper planet hanging from the ceiling"
   },
   {
    "src": "/art/you-into-the-blueniverse/snail2.webp",
    "w": 640,
-   "h": 359,
+   "h": 360,
    "caption": "A big green space snail on the pink planet"
+  },
+  {
+   "src": "/art/you-into-the-blueniverse/snail3.webp",
+   "w": 640,
+   "h": 360,
+   "caption": "Peeking out of a crater on the pink planet"
   }
  ],
  "you-its-your-birthday": [
@@ -3517,14 +3523,20 @@
   {
    "src": "/art/you-mailtime-mystery/snail1.webp",
    "w": 640,
-   "h": 359,
+   "h": 360,
    "caption": "Behind the bedroom curtain"
   },
   {
    "src": "/art/you-mailtime-mystery/snail2.webp",
    "w": 640,
-   "h": 359,
+   "h": 360,
    "caption": "Carrying a package past the vegetable garden"
+  },
+  {
+   "src": "/art/you-mailtime-mystery/snail3.webp",
+   "w": 640,
+   "h": 360,
+   "caption": "On top of the purple speaker with a letter on its shell"
   }
  ],
  "you-meet-josh": [
