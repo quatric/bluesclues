@@ -25,6 +25,12 @@
    "w": 640,
    "h": 488,
    "n": 2
+  },
+  {
+   "src": "/art/a-brand-new-game/snail2.webp",
+   "w": 640,
+   "h": 487,
+   "n": 0
   }
  ],
  "a-snowy-day": [
@@ -169,6 +175,12 @@
    "w": 640,
    "h": 487,
    "n": 1
+  },
+  {
+   "src": "/art/bedtime-business/snail2.webp",
+   "w": 640,
+   "h": 488,
+   "n": 2
   }
  ],
  "blocks": [
@@ -339,6 +351,12 @@
    "w": 640,
    "h": 487,
    "n": 2
+  },
+  {
+   "src": "/art/blues-big-band/snail3.webp",
+   "w": 640,
+   "h": 488,
+   "n": 1
   }
  ],
  "blues-big-car-trip": [
@@ -585,6 +603,12 @@
    "w": 640,
    "h": 487,
    "n": 2
+  },
+  {
+   "src": "/art/blues-school/snail3.webp",
+   "w": 640,
+   "h": 486,
+   "n": 1
   }
  ],
  "blues-senses": [
@@ -641,6 +665,12 @@
    "w": 640,
    "h": 487,
    "n": 1
+  },
+  {
+   "src": "/art/blues-wishes/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "n": 2
   }
  ],
  "bluestock": [
@@ -711,6 +741,12 @@
    "w": 640,
    "h": 488,
    "n": 1
+  },
+  {
+   "src": "/art/can-you-help/snail2.webp",
+   "w": 640,
+   "h": 488,
+   "n": 2
   }
  ],
  "colors-everywhere": [
@@ -719,6 +755,12 @@
    "w": 640,
    "h": 487,
    "n": 2
+  },
+  {
+   "src": "/art/colors-everywhere/snail2.webp",
+   "w": 640,
+   "h": 487,
+   "n": 0
   }
  ],
  "contraptions": [
@@ -733,6 +775,12 @@
    "w": 640,
    "h": 487,
    "n": 2
+  },
+  {
+   "src": "/art/contraptions/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "n": 1
   }
  ],
  "draw-along-with-blue": [
@@ -753,6 +801,14 @@
    "w": 640,
    "h": 485,
    "n": 2
+  }
+ ],
+ "dress-up-day": [
+  {
+   "src": "/art/dress-up-day/snail1.webp",
+   "w": 640,
+   "h": 487,
+   "n": 1
   }
  ],
  "environments": [
@@ -809,6 +865,18 @@
    "w": 640,
    "h": 488,
    "n": 1
+  },
+  {
+   "src": "/art/i-did-that/snail2.webp",
+   "w": 640,
+   "h": 487,
+   "n": 2
+  },
+  {
+   "src": "/art/i-did-that/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "n": 0
   }
  ],
  "im-so-happy": [
@@ -871,6 +939,12 @@
    "w": 640,
    "h": 488,
    "n": 1
+  },
+  {
+   "src": "/art/joe-gets-a-clue/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "n": 2
   }
  ],
  "joes-clues": [
@@ -885,6 +959,12 @@
    "w": 640,
    "h": 487,
    "n": 2
+  },
+  {
+   "src": "/art/joes-clues/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "n": 1
   }
  ],
  "joes-first-day": [
@@ -1175,6 +1255,12 @@
    "w": 640,
    "h": 488,
    "n": 2
+  },
+  {
+   "src": "/art/numbers-everywhere/snail2.webp",
+   "w": 640,
+   "h": 488,
+   "n": 0
   }
  ],
  "nurture": [
@@ -1217,6 +1303,20 @@
    "w": 640,
    "h": 487,
    "caption": "Behind the leg of the festival bench"
+  }
+ ],
+ "patience": [
+  {
+   "src": "/art/patience/snail1.webp",
+   "w": 640,
+   "h": 488,
+   "n": 1
+  },
+  {
+   "src": "/art/patience/snail2.webp",
+   "w": 640,
+   "h": 487,
+   "n": 2
   }
  ],
  "periwinkle-misses-his-friend": [
@@ -1323,6 +1423,12 @@
    "w": 640,
    "h": 488,
    "n": 2
+  },
+  {
+   "src": "/art/rhyme-time/snail3.webp",
+   "w": 640,
+   "h": 488,
+   "n": 0
   }
  ],
  "room-meet-blues-baby-brother": [
@@ -1713,6 +1819,12 @@
    "w": 640,
    "h": 487,
    "n": 1
+  },
+  {
+   "src": "/art/the-legend-of-the-blue-puppy/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "n": 2
   }
  ],
  "the-lost-episode": [
