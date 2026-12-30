@@ -18,7 +18,10 @@ ellipse = lambda r: cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 *
 
 @functools.cache
 def outline(name):
-    return cv2.imread(str(FRAMES / f'{name}.png'), 0).astype(np.float32) / 255
+    im = cv2.imread(str(FRAMES / f'{name}.png'), 0)
+    if im is None:
+        raise FileNotFoundError(f'Missing frame outline: {FRAMES / (name + ".png")}')
+    return im.astype(np.float32) / 255
 
 
 def segment(im, kind, you, raw=False):
@@ -148,13 +151,18 @@ def patch(im, place, donor, donor_place, kind, you, inner_box=None):
 
 def trim(out):
     ys, xs = np.nonzero(out[..., 3] > 10)
+    if not ys.size:
+        return out
     return out[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
 
 
 def cut(im, kind, you, place=None):
     """The shot with everything outside the frame's edge clear, trimmed. Without a place, by the frame's colors alone."""
     if place is None:
-        alpha = cv2.GaussianBlur(segment(im, kind, you).astype(np.float32), (0, 0), im.shape[1] / 160)
+        mask = segment(im, kind, you)
+        if mask is None:
+            raise ValueError(f'Could not segment {kind} frame')
+        alpha = cv2.GaussianBlur(mask.astype(np.float32), (0, 0), im.shape[1] / 160)
         alpha = np.clip((alpha - .5) * 4 + .4, 0, 1)
     else:
         m = cut_matrix(place)

@@ -86,9 +86,12 @@ def layers(im):
 def trace(mask, speck):
     rows, cols = mask.shape
     svg = subprocess.run(['potrace', '-b', 'svg', '-a', '1.1', '-O', '0.6', '-t', str(int(speck)), '-o', '-', '-'],
-                         input=b'P4\n%d %d\n' % (cols, rows) + np.packbits(mask, axis=1).tobytes(), capture_output=True, check=True).stdout.decode()
+                         input=b'P4\n%d %d\n' % (cols, rows) + np.packbits(mask, axis=1).tobytes(), capture_output=True, check=True, timeout=60).stdout.decode()
     path = ' '.join(re.findall(r' d="(.*?)"', svg, re.S)).replace('\n', ' ')
-    return re.search(r'<g transform="(.*?)"', svg).group(1), path
+    m = re.search(r'<g transform="(.*?)"', svg)
+    if not m:
+        return '', path
+    return m.group(1), path
 
 
 def draw(im, out, colors=False, chalk=False, white=False, crayon=BLACK):
@@ -106,6 +109,8 @@ def draw(im, out, colors=False, chalk=False, white=False, crayon=BLACK):
         found = [(c, m) for c, m in found if m.sum() > .02 * shape.sum()]
         found = [('#b9bdcf', ndimage.binary_dilation(shape, iterations=3 * k)), ('#fff', shape)] + found
     ys, xs = np.nonzero(np.any([m for _, m in found], 0))
+    if not ys.size:
+        raise ValueError('No strokes found in clue drawing')
     x, y = int(xs.min()) - 2 * k, int(ys.min()) - 2 * k
     w, h = int(xs.max()) + 1 + 2 * k - x, int(ys.max()) + 1 + 2 * k - y
     body = ''.join('<g fill="%s" transform="%s"><path d="%s"/></g>' % (c, *trace(m, speck)) for c, m in found)
