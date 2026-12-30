@@ -4970,6 +4970,16 @@
     0.8861
    ],
    "caption": "On the coral in the tank"
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E27.If.You.Dont.See.It.Be.It.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 1080.2,
+   "at": [
+    0.923,
+    0.7,
+    0.05
+   ],
+   "caption": "At the foot of a tree while Rainbow Puppy rides past"
   }
  ],
  "you-josh-visits-the-philippines": [
@@ -5230,6 +5240,16 @@
     0.2347
    ],
    "caption": "On top of the prize booth"
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E15.Blue.Ribbon.Prize.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 1264.3,
+   "at": [
+    0.468,
+    0.56,
+    0.05
+   ],
+   "caption": "In the soil under the sunflowers"
   }
  ],
  "you-rainbow-puppys-skidoo-adventure": [
@@ -6205,6 +6225,16 @@
     0.05
    ],
    "caption": "On the window sill behind the curtain"
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E17.Something.New.at.Blues.School.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 770.5,
+   "at": [
+    0.923,
+    0.271,
+    0.05
+   ],
+   "caption": "In a drawing on the classroom wall"
   }
  ],
  "you-blues-breaking-news": [
@@ -6294,6 +6324,16 @@
     0.05
    ],
    "n": 1
+  },
+  {
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E12.Dress.Up.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+   "time": 275.0,
+   "at": [
+    0.575,
+    0.83,
+    0.05
+   ],
+   "n": 0
   }
  ],
  "you-123s-with-blue": [
@@ -6440,6 +6480,28 @@
     0.05
    ],
    "caption": "Flying past in a red cape"
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E14.Return.of.the.Thinking.Squad.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 513.0,
+   "at": [
+    0.915,
+    0.33,
+    0.05
+   ],
+   "caption": "Behind the plant on the bathroom window sill"
+  }
+ ],
+ "you-firefighter-blue-to-the-rescue": [
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E09.Firefighter.Blue.to.the.Rescue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 1213.0,
+   "at": [
+    0.115,
+    0.585,
+    0.05
+   ],
+   "caption": "On the grass next to the bush"
   }
  ]
 }

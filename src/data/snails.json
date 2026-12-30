@@ -941,6 +941,12 @@
    "w": 640,
    "h": 487,
    "n": 1
+  },
+  {
+   "src": "/art/dress-up-day/snail2.webp",
+   "w": 640,
+   "h": 488,
+   "n": 0
   }
  ],
  "environments": [
@@ -3195,6 +3201,14 @@
    "caption": "Behind the plant next to the palm tree"
   }
  ],
+ "you-firefighter-blue-to-the-rescue": [
+  {
+   "src": "/art/you-firefighter-blue-to-the-rescue/snail1.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "On the grass next to the bush"
+  }
+ ],
  "you-getting-glasses-with-magenta": [
   {
    "src": "/art/you-getting-glasses-with-magenta/snail1.webp",
@@ -3317,6 +3331,12 @@
    "w": 640,
    "h": 359,
    "caption": "On the coral in the tank"
+  },
+  {
+   "src": "/art/you-if-you-dont-see-it-be-it/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "At the foot of a tree while Rainbow Puppy rides past"
   }
  ],
  "you-its-your-birthday": [
@@ -3515,6 +3535,12 @@
    "w": 640,
    "h": 359,
    "caption": "On top of the prize booth"
+  },
+  {
+   "src": "/art/you-rainbow-puppys-big-farm-fair/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "In the soil under the sunflowers"
   }
  ],
  "you-rainbow-puppys-skidoo-adventure": [
@@ -3537,6 +3563,12 @@
    "w": 640,
    "h": 359,
    "caption": "Flying past in a red cape"
+  },
+  {
+   "src": "/art/you-return-of-the-thinking-squad/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the plant on the bathroom window sill"
   }
  ],
  "you-sad-day-with-blue": [
@@ -3631,6 +3663,12 @@
    "w": 640,
    "h": 359,
    "caption": "On the window sill behind the curtain"
+  },
+  {
+   "src": "/art/you-something-new-at-blues-school/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "In a drawing on the classroom wall"
   }
  ],
  "you-song-time-with-blue": [
