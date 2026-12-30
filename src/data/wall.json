@@ -77,6 +77,13 @@
     "w": 440,
     "h": 334
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/a-snowy-day/fridge1.webp",
+    "w": 262,
+    "h": 381
+   }
   ]
  },
  "a-surprise-guest": {
@@ -248,6 +255,13 @@
     "w": 440,
     "h": 335
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/animals-in-our-house/fridge1.webp",
+    "w": 225,
+    "h": 315
+   }
   ]
  },
  "art-appreciation": {
@@ -282,6 +296,13 @@
     "src": "/art/art-appreciation/bedroom1.webp",
     "w": 181,
     "h": 176
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/art-appreciation/fridge1.webp",
+    "w": 252,
+    "h": 363
    }
   ]
  },
@@ -488,6 +509,13 @@
     "w": 387,
     "h": 321
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/blue-wants-to-play-a-game/fridge1.webp",
+    "w": 261,
+    "h": 356
+   }
   ]
  },
  "blue-wants-to-play-a-song-game": {
@@ -518,6 +546,13 @@
     "w": 440,
     "h": 353
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/blue-wants-to-play-a-song-game/fridge1.webp",
+    "w": 275,
+    "h": 398
+   }
   ]
  },
  "blues-abcs": {
@@ -545,6 +580,20 @@
     "src": "/art/blues-abcs/bedroom1.webp",
     "w": 154,
     "h": 151
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/blues-abcs/fridge1.webp",
+    "w": 275,
+    "h": 399
+   }
+  ],
+  "board": [
+   {
+    "src": "/art/blues-abcs/board1.webp",
+    "w": 340,
+    "h": 304
    }
   ]
  },
@@ -608,6 +657,20 @@
     "src": "/art/blues-big-band/letter1.webp",
     "w": 440,
     "h": 335
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/blues-big-band/fridge1.webp",
+    "w": 236,
+    "h": 327
+   }
+  ],
+  "board": [
+   {
+    "src": "/art/blues-big-band/board1.webp",
+    "w": 277,
+    "h": 246
    }
   ]
  },
@@ -710,6 +773,13 @@
     "w": 178,
     "h": 138
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/blues-big-musical/fridge1.webp",
+    "w": 259,
+    "h": 322
+   }
   ]
  },
  "blues-big-mystery": {
@@ -801,6 +871,13 @@
     "w": 180,
     "h": 180
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/blues-big-treasure-hunt/fridge1.webp",
+    "w": 254,
+    "h": 358
+   }
   ]
  },
  "blues-birthday": {
@@ -823,6 +900,13 @@
     "src": "/art/blues-birthday/letter1.webp",
     "w": 440,
     "h": 291
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/blues-birthday/fridge1.webp",
+    "w": 275,
+    "h": 376
    }
   ]
  },
@@ -889,6 +973,20 @@
     "src": "/art/blues-collection/letter1.webp",
     "w": 440,
     "h": 285
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/blues-collection/fridge1.webp",
+    "w": 275,
+    "h": 374
+   }
+  ],
+  "board": [
+   {
+    "src": "/art/blues-collection/board1.webp",
+    "w": 178,
+    "h": 160
    }
   ]
  },
@@ -1011,6 +1109,13 @@
     "w": 440,
     "h": 306
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/blues-news/fridge1.webp",
+    "w": 262,
+    "h": 356
+   }
   ]
  },
  "blues-play": {
@@ -1069,6 +1174,13 @@
     "src": "/art/blues-predictions/letter1.webp",
     "w": 440,
     "h": 334
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/blues-predictions/fridge1.webp",
+    "w": 226,
+    "h": 361
    }
   ]
  },
@@ -1208,6 +1320,20 @@
     "w": 440,
     "h": 334
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/blues-story-time/fridge1.webp",
+    "w": 255,
+    "h": 378
+   }
+  ],
+  "board": [
+   {
+    "src": "/art/blues-story-time/board1.webp",
+    "w": 277,
+    "h": 245
+   }
   ]
  },
  "blues-surprise-at-two-oclock": {
@@ -1235,6 +1361,13 @@
     "src": "/art/blues-surprise-at-two-oclock/letter2.webp",
     "w": 440,
     "h": 334
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/blues-surprise-at-two-oclock/fridge1.webp",
+    "w": 262,
+    "h": 301
    }
   ]
  },
@@ -1363,6 +1496,13 @@
     "w": 440,
     "h": 334
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/bugs/fridge1.webp",
+    "w": 248,
+    "h": 363
+   }
   ]
  },
  "cafe-blue": {
@@ -1408,6 +1548,13 @@
     "w": 440,
     "h": 294
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/cafe-blue/fridge1.webp",
+    "w": 259,
+    "h": 363
+   }
   ]
  },
  "can-you-help": {
@@ -1430,6 +1577,13 @@
     "src": "/art/can-you-help/bedroom1.webp",
     "w": 182,
     "h": 176
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/can-you-help/fridge1.webp",
+    "w": 243,
+    "h": 338
    }
   ]
  },
@@ -1565,6 +1719,20 @@
     "src": "/art/dress-up-day/letter1.webp",
     "w": 440,
     "h": 335
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/dress-up-day/fridge1.webp",
+    "w": 236,
+    "h": 326
+   }
+  ],
+  "board": [
+   {
+    "src": "/art/dress-up-day/board1.webp",
+    "w": 223,
+    "h": 200
    }
   ]
  },
@@ -1717,6 +1885,13 @@
     "w": 164,
     "h": 159
    }
+  ],
+  "board": [
+   {
+    "src": "/art/i-did-that/board1.webp",
+    "w": 216,
+    "h": 162
+   }
   ]
  },
  "im-so-happy": {
@@ -1737,6 +1912,13 @@
     "src": "/art/im-so-happy/letter1.webp",
     "w": 440,
     "h": 334
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/im-so-happy/fridge1.webp",
+    "w": 261,
+    "h": 361
    }
   ]
  },
@@ -1828,6 +2010,13 @@
     "src": "/art/inventions/letter2.webp",
     "w": 440,
     "h": 334
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/inventions/fridge1.webp",
+    "w": 265,
+    "h": 376
    }
   ]
  },
@@ -1966,6 +2155,13 @@
     "w": 440,
     "h": 335
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/joes-surprise-party/fridge1.webp",
+    "w": 261,
+    "h": 382
+   }
   ]
  },
  "lets-boogie": {
@@ -2013,6 +2209,13 @@
     "src": "/art/lets-boogie/letter1.webp",
     "w": 408,
     "h": 296
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/lets-boogie/fridge1.webp",
+    "w": 260,
+    "h": 361
    }
   ]
  },
@@ -2110,6 +2313,20 @@
     "src": "/art/look-carefully/letter1.webp",
     "w": 440,
     "h": 335
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/look-carefully/fridge1.webp",
+    "w": 235,
+    "h": 363
+   }
+  ],
+  "board": [
+   {
+    "src": "/art/look-carefully/board1.webp",
+    "w": 178,
+    "h": 160
    }
   ]
  },
@@ -2279,6 +2496,13 @@
     "w": 440,
     "h": 333
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/math/fridge1.webp",
+    "w": 262,
+    "h": 378
+   }
   ]
  },
  "mechanics": {
@@ -2378,6 +2602,13 @@
     "w": 182,
     "h": 176
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/morning-music/fridge1.webp",
+    "w": 260,
+    "h": 361
+   }
   ]
  },
  "mr-salt-and-mrs-pepper-day": {
@@ -2410,6 +2641,13 @@
     "src": "/art/mr-salt-and-mrs-pepper-day/letter2.webp",
     "w": 440,
     "h": 335
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/mr-salt-and-mrs-pepper-day/fridge1.webp",
+    "w": 259,
+    "h": 360
    }
   ]
  },
@@ -2452,6 +2690,13 @@
     "src": "/art/numbers-everywhere/letter1.webp",
     "w": 440,
     "h": 331
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/numbers-everywhere/fridge1.webp",
+    "w": 420,
+    "h": 440
    }
   ]
  },
@@ -2539,6 +2784,13 @@
     "w": 440,
     "h": 333
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/occupations/fridge1.webp",
+    "w": 259,
+    "h": 360
+   }
   ]
  },
  "our-neighborhood-festival": {
@@ -2608,6 +2860,20 @@
     "src": "/art/periwinkle-misses-his-friend/letter1.webp",
     "w": 414,
     "h": 326
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/periwinkle-misses-his-friend/fridge1.webp",
+    "w": 273,
+    "h": 337
+   }
+  ],
+  "board": [
+   {
+    "src": "/art/periwinkle-misses-his-friend/board1.webp",
+    "w": 223,
+    "h": 200
    }
   ]
  },
@@ -2743,6 +3009,13 @@
     "w": 440,
     "h": 333
    }
+  ],
+  "board": [
+   {
+    "src": "/art/prehistoric-blue/board1.webp",
+    "w": 365,
+    "h": 320
+   }
   ]
  },
  "pretend-time": {
@@ -2770,6 +3043,13 @@
     "src": "/art/pretend-time/letter1.webp",
     "w": 440,
     "h": 219
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/pretend-time/fridge1.webp",
+    "w": 262,
+    "h": 383
    }
   ]
  },
@@ -2821,6 +3101,13 @@
     "src": "/art/rhyme-time/bedroom1.webp",
     "w": 181,
     "h": 175
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/rhyme-time/fridge1.webp",
+    "w": 266,
+    "h": 369
    }
   ]
  },
@@ -2898,6 +3185,13 @@
     "w": 440,
     "h": 335
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/shy/fridge1.webp",
+    "w": 237,
+    "h": 330
+   }
   ]
  },
  "signs": {
@@ -2913,6 +3207,20 @@
     "src": "/art/signs/letter1.webp",
     "w": 440,
     "h": 287
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/signs/fridge1.webp",
+    "w": 256,
+    "h": 363
+   }
+  ],
+  "board": [
+   {
+    "src": "/art/signs/board1.webp",
+    "w": 223,
+    "h": 200
    }
   ]
  },
@@ -3045,6 +3353,13 @@
     "w": 416,
     "h": 355
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/steve-gets-the-sniffles/fridge1.webp",
+    "w": 261,
+    "h": 379
+   }
   ]
  },
  "steve-goes-to-college": {
@@ -3090,6 +3405,13 @@
     "w": 180,
     "h": 176
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/steve-goes-to-college/fridge1.webp",
+    "w": 243,
+    "h": 338
+   }
   ]
  },
  "stormy-weather": {
@@ -3127,6 +3449,20 @@
     "src": "/art/stormy-weather/letter1.webp",
     "w": 413,
     "h": 311
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/stormy-weather/fridge1.webp",
+    "w": 262,
+    "h": 365
+   }
+  ],
+  "board": [
+   {
+    "src": "/art/stormy-weather/board1.webp",
+    "w": 232,
+    "h": 205
    }
   ]
  },
@@ -3336,6 +3672,13 @@
     "w": 440,
     "h": 335
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/the-babys-here/fridge1.webp",
+    "w": 206,
+    "h": 347
+   }
   ]
  },
  "the-big-book-about-us": {
@@ -3443,6 +3786,13 @@
     "w": 161,
     "h": 142
    }
+  ],
+  "board": [
+   {
+    "src": "/art/the-legend-of-the-blue-puppy/board1.webp",
+    "w": 203,
+    "h": 158
+   }
   ]
  },
  "the-lost-episode": {
@@ -3476,6 +3826,20 @@
     "w": 440,
     "h": 334
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/the-lost-episode/fridge1.webp",
+    "w": 261,
+    "h": 356
+   }
+  ],
+  "board": [
+   {
+    "src": "/art/the-lost-episode/board1.webp",
+    "w": 178,
+    "h": 160
+   }
   ]
  },
  "the-scavenger-hunt": {
@@ -3503,6 +3867,20 @@
     "src": "/art/the-scavenger-hunt/letter1.webp",
     "w": 440,
     "h": 334
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/the-scavenger-hunt/fridge1.webp",
+    "w": 277,
+    "h": 385
+   }
+  ],
+  "board": [
+   {
+    "src": "/art/the-scavenger-hunt/board1.webp",
+    "w": 178,
+    "h": 160
    }
   ]
  },
@@ -3542,6 +3920,20 @@
     "w": 440,
     "h": 334
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/the-snack-chart/fridge1.webp",
+    "w": 219,
+    "h": 363
+   }
+  ],
+  "board": [
+   {
+    "src": "/art/the-snack-chart/board1.webp",
+    "w": 223,
+    "h": 201
+   }
   ]
  },
  "the-trying-game": {
@@ -3571,6 +3963,13 @@
     "src": "/art/the-trying-game/letter1.webp",
     "w": 440,
     "h": 213
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/the-trying-game/fridge1.webp",
+    "w": 261,
+    "h": 324
    }
   ]
  },
@@ -3676,6 +4075,13 @@
     "w": 440,
     "h": 334
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/un-d-a-con-plum/fridge1.webp",
+    "w": 257,
+    "h": 363
+   }
   ]
  },
  "up-down-all-around": {
@@ -3713,6 +4119,13 @@
     "src": "/art/up-down-all-around/letter1.webp",
     "w": 440,
     "h": 334
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/up-down-all-around/fridge1.webp",
+    "w": 226,
+    "h": 360
    }
   ]
  },
@@ -3849,6 +4262,13 @@
     "w": 181,
     "h": 145
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/fridge1.webp",
+    "w": 239,
+    "h": 324
+   }
   ]
  },
  "what-does-blue-want-to-do-with-her-picture": {
@@ -3886,6 +4306,13 @@
     "src": "/art/what-does-blue-want-to-do-with-her-picture/bedroom1.webp",
     "w": 182,
     "h": 177
+   }
+  ],
+  "board": [
+   {
+    "src": "/art/what-does-blue-want-to-do-with-her-picture/board1.webp",
+    "w": 178,
+    "h": 160
    }
   ]
  },
@@ -3943,6 +4370,13 @@
     "w": 164,
     "h": 162
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/fridge1.webp",
+    "w": 274,
+    "h": 398
+   }
   ]
  },
  "what-experiment-does-blue-want-to-try": {
@@ -3971,6 +4405,20 @@
     "w": 440,
     "h": 334
    }
+  ],
+  "fridge": [
+   {
+    "src": "/art/what-experiment-does-blue-want-to-try/fridge1.webp",
+    "w": 261,
+    "h": 378
+   }
+  ],
+  "board": [
+   {
+    "src": "/art/what-experiment-does-blue-want-to-try/board1.webp",
+    "w": 223,
+    "h": 201
+   }
   ]
  },
  "what-game-does-blue-want-to-learn": {
@@ -3998,6 +4446,13 @@
     "src": "/art/what-game-does-blue-want-to-learn/letter1.webp",
     "w": 440,
     "h": 320
+   }
+  ],
+  "board": [
+   {
+    "src": "/art/what-game-does-blue-want-to-learn/board1.webp",
+    "w": 277,
+    "h": 246
    }
   ]
  },
@@ -4029,6 +4484,13 @@
     "src": "/art/what-is-blue-afraid-of/letter2.webp",
     "w": 440,
     "h": 335
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/what-is-blue-afraid-of/fridge1.webp",
+    "w": 215,
+    "h": 356
    }
   ]
  },
@@ -4316,6 +4778,13 @@
     "src": "/art/whats-that-sound/bedroom1.webp",
     "w": 179,
     "h": 175
+   }
+  ],
+  "fridge": [
+   {
+    "src": "/art/whats-that-sound/fridge1.webp",
+    "w": 257,
+    "h": 363
    }
   ]
  },

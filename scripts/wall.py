@@ -2,7 +2,8 @@
 """Cut the framed pictures out of episode video, as listed in scripts/wall.json.
 
 "picture" is the yellow clay frame in the living room, "felt" the oval Felt Friends frame,
-"bedroom" the purple frame in Blue's bedroom and "letter" the whole shot of the host with the mail. Boxes are
+"bedroom" the purple frame in Blue's bedroom. "letter" (the host with the mail), "fridge" and "board" (the kitchen's
+fridge door and bulletin board) are kept whole. Boxes are
 fractions of the video size. The wall around a frame is cut away along the frame's own edge (see cutout.py):
 - "donor" names another spot, "<slug> <kind> <number>", whose frame replaces this one's where something covers it;
   "inner" is the part to keep, as fractions of the edge drawing, for an opening of an unusual size
@@ -21,6 +22,7 @@ from video import deint
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DONE = ROOT / 'src/data/wall.json'
 SHOTS = ROOT / '.cache/wall'
+WHOLE = 'letter', 'fridge', 'board'   # cut as a plain rounded picture
 MARGIN = .13  # of wall kept around a frame's box, to find its edge in
 
 
@@ -39,7 +41,7 @@ def shot(slug, kind, spot):
         im = cv2.imdecode(np.frombuffer(bmp, np.uint8), cv2.IMREAD_COLOR)
         rows, cols = im.shape[:2]
         x0, y0, x1, y1 = spot['box']
-        w, h = (0, 0) if kind == 'letter' else ((x1 - x0) * MARGIN, (y1 - y0) * MARGIN)
+        w, h = (0, 0) if kind in WHOLE else ((x1 - x0) * MARGIN, (y1 - y0) * MARGIN)
         im = im[max(round((y0 - h) * rows), 0):round((y1 + h) * rows), max(round((x0 - w) * cols), 0):round((x1 + w) * cols)]
         cv2.imwrite(str(path), im)
     return cv2.imread(str(path))
@@ -50,15 +52,15 @@ def cut(spots, slug, kind, n):
     im = shot(slug, kind, spot)
     you = slug.startswith('you-')
     quality = 1
-    if kind == 'letter':   # drop the black side bars
+    if kind in WHOLE:   # drop the black side bars
         lit = im.max(2) > 40
         xs, ys = np.nonzero(lit.mean(0) > .5)[0], np.nonzero(lit.mean(1) > .5)[0]
         if xs.size > 2 and ys.size > 2:
             im = im[ys[0] + 1:ys[-1], xs[0] + 1:xs[-1]]
-    if kind == 'letter' or 'outline' in spot:
+    if kind in WHOLE or 'outline' in spot:
         # The mask is drawn oversized and shrunk so its edge is smooth.
         big = Image.new('L', (im.shape[1] * 4, im.shape[0] * 4), 0)
-        if kind == 'letter':
+        if kind in WHOLE:
             ImageDraw.Draw(big).rounded_rectangle((0, 0, big.width - 1, big.height - 1), radius=big.width // 30, fill=255)
         else:
             ImageDraw.Draw(big).polygon([(x * big.width, y * big.height) for x, y in spot['outline']], fill=255)
@@ -103,7 +105,7 @@ def main():
         for old in (ROOT / 'public/art' / slug).glob('*.webp'):
             kind = old.stem.rstrip('0123456789')
             suffix = old.stem[len(kind):]
-            if kind in ('picture', 'felt', 'bedroom', 'letter') and suffix.isdigit() and int(suffix) > len(spots[slug].get(kind, [])):
+            if kind in ('picture', 'felt', 'bedroom', *WHOLE) and suffix.isdigit() and int(suffix) > len(spots[slug].get(kind, [])):
                 old.unlink()
     with concurrent.futures.ProcessPoolExecutor(4) as pool:
         for (slug, kind, n), (info, quality) in zip(jobs, pool.map(cut, *zip(*[(spots, *j) for j in jobs]), chunksize=8)):
