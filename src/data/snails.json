@@ -1835,6 +1835,14 @@
    "n": 2
   }
  ],
+ "skidoo-adventure": [
+  {
+   "src": "/art/skidoo-adventure/snail1.webp",
+   "w": 640,
+   "h": 429,
+   "caption": "Made of painted cardboard, between the flowers"
+  }
+ ],
  "snack-time": [
   {
    "src": "/art/snack-time/snail1.webp",
