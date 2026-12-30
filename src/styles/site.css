@@ -97,6 +97,5 @@ nav.actions,div.actions{justify-content:space-between}
 .snails li{display:flex;flex-direction:column;gap:.35rem;text-align:center;line-height:1.3;overflow-wrap:break-word}
 .snails img{display:block;width:100%;height:auto;border-radius:10px}
 .snails .nopic{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;background:var(--art);border:3px dashed var(--sky);border-radius:10px}.snails .nopic img{width:2.5rem;aspect-ratio:1;opacity:.25}
-.snailmore{display:flex;flex-wrap:wrap;gap:.75rem}.snailmore a{width:min(18rem,100%)}.snailmore img{display:block;width:100%;height:auto;border-radius:10px}
 @media(max-width:36rem){.snails{grid-template-columns:1fr}}
 @media(max-width:36rem){.facts{display:block}.facts dt{float:left;clear:left;margin-right:.4rem}.facts dt::after{content:":"}.facts dd{margin-bottom:.35rem;overflow-wrap:normal}}

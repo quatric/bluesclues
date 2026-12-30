@@ -33,7 +33,7 @@ def picture(slug, n, s):
     im.thumbnail((640, 640), Image.LANCZOS)
     (ROOT / 'public/art' / slug).mkdir(parents=True, exist_ok=True)
     im.save(ROOT / f'public/art/{slug}/snail{n}.webp', quality=82)
-    return {'src': f'/art/{slug}/snail{n}.webp', 'w': im.width, 'h': im.height} | ({'n': s['n']} if 'n' in s else {})
+    return {'src': f'/art/{slug}/snail{n}.webp', 'w': im.width, 'h': im.height} | {k: s[k] for k in ('n', 'caption') if k in s}
 
 
 def main():
