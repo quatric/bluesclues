@@ -441,6 +441,12 @@
    "w": 640,
    "h": 487,
    "caption": "On the mantel between the snowmen"
+  },
+  {
+   "src": "/art/blues-big-holiday/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "caption": "On a patch of the Holiday Quilt"
   }
  ],
  "blues-big-musical": [
@@ -597,6 +603,12 @@
    "w": 640,
    "h": 488,
    "caption": "Behind the picture on the fireplace mantel"
+  },
+  {
+   "src": "/art/blues-first-holiday/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "caption": "Next to a pillow, as a baby, while young Steve reads"
   }
  ],
  "blues-new-place": [
@@ -953,6 +965,12 @@
    "w": 640,
    "h": 488,
    "n": 0
+  },
+  {
+   "src": "/art/dress-up-day/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "n": 2
   }
  ],
  "environments": [
@@ -1643,6 +1661,12 @@
    "w": 640,
    "h": 485,
    "n": 1
+  },
+  {
+   "src": "/art/pool-party/snail3.webp",
+   "w": 640,
+   "h": 486,
+   "caption": "Beside the red tulip by the tree"
   }
  ],
  "prehistoric-blue": [

@@ -13,7 +13,7 @@ const KINDS: { id: string; name: string; about: string; cut?: boolean; from: (sl
   { id: 'bedroom', name: 'Bedroom pictures', about: 'The purple-framed picture on the bedroom wall.', cut: true, from: hung('bedroom') },
   { id: 'bathroom', name: 'Bathroom pictures', about: 'The starfish frame that hangs by the bathroom sink.', cut: true, from: hung('bathroom') },
   { id: 'refrigerators', name: 'Refrigerator art', about: 'Drawings and magnets on the kitchen refrigerator.', cut: true, from: hung('fridge') },
-  { id: 'bulletin-boards', name: 'Bulletin boards', about: 'The board by the back door in the kitchen.', from: hung('board') },
+  { id: 'bulletin-boards', name: 'Bulletin boards', about: 'The board by the back door in the kitchen.', cut: true, from: hung('board') },
   { id: 'mail-time', name: 'Mail time', about: 'The letter, held up for a closer look.', from: hung('letter') },
   { id: 'skidoo', name: 'Skidoo places', about: 'Where they end up after a skidoo.', from: hung('skidoo') },
   { id: 'notebooks', name: 'Notebooks', about: 'Every Handy Dandy Notebook, shown once with the first episode that uses it. Replicas by Handy Dandy Notebooks (handydandynotebooks.com).', cut: true, from: (slug) => { const n = (notebooks as Record<string, Found>)[slug] ?? art(slug).notebook; return n ? [n] : []; } },

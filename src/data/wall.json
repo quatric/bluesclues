@@ -684,8 +684,8 @@
   "board": [
    {
     "src": "/art/blues-abcs/board1.webp",
-    "w": 340,
-    "h": 304
+    "w": 300,
+    "h": 267
    }
   ],
   "skidoo": [
@@ -775,8 +775,8 @@
   "board": [
    {
     "src": "/art/blues-big-band/board1.webp",
-    "w": 277,
-    "h": 246
+    "w": 423,
+    "h": 370
    }
   ],
   "skidoo": [
@@ -1108,8 +1108,8 @@
   "board": [
    {
     "src": "/art/blues-collection/board1.webp",
-    "w": 178,
-    "h": 160
+    "w": 440,
+    "h": 384
    }
   ],
   "skidoo": [
@@ -1493,8 +1493,8 @@
   "board": [
    {
     "src": "/art/blues-story-time/board1.webp",
-    "w": 277,
-    "h": 245
+    "w": 440,
+    "h": 385
    }
   ],
   "skidoo": [
@@ -1956,8 +1956,8 @@
   "board": [
    {
     "src": "/art/dress-up-day/board1.webp",
-    "w": 223,
-    "h": 200
+    "w": 440,
+    "h": 386
    }
   ],
   "skidoo": [
@@ -2144,8 +2144,8 @@
   "board": [
    {
     "src": "/art/i-did-that/board1.webp",
-    "w": 216,
-    "h": 162
+    "w": 440,
+    "h": 318
    }
   ],
   "skidoo": [
@@ -2609,8 +2609,8 @@
   "board": [
    {
     "src": "/art/look-carefully/board1.webp",
-    "w": 178,
-    "h": 160
+    "w": 440,
+    "h": 387
    }
   ],
   "skidoo": [
@@ -3208,8 +3208,8 @@
   "board": [
    {
     "src": "/art/periwinkle-misses-his-friend/board1.webp",
-    "w": 223,
-    "h": 200
+    "w": 440,
+    "h": 387
    }
   ],
   "skidoo": [
@@ -3372,8 +3372,8 @@
   "board": [
    {
     "src": "/art/prehistoric-blue/board1.webp",
-    "w": 365,
-    "h": 320
+    "w": 440,
+    "h": 386
    }
   ],
   "skidoo": [
@@ -4146,8 +4146,8 @@
   "board": [
    {
     "src": "/art/signs/board1.webp",
-    "w": 223,
-    "h": 200
+    "w": 434,
+    "h": 378
    }
   ],
   "skidoo": [
@@ -4394,8 +4394,8 @@
   "board": [
    {
     "src": "/art/stormy-weather/board1.webp",
-    "w": 232,
-    "h": 205
+    "w": 440,
+    "h": 385
    }
   ],
   "skidoo": [
@@ -4766,8 +4766,8 @@
   "board": [
    {
     "src": "/art/the-legend-of-the-blue-puppy/board1.webp",
-    "w": 203,
-    "h": 158
+    "w": 440,
+    "h": 326
    }
   ]
  },
@@ -4808,8 +4808,8 @@
   "board": [
    {
     "src": "/art/the-lost-episode/board1.webp",
-    "w": 178,
-    "h": 160
+    "w": 440,
+    "h": 384
    }
   ],
   "skidoo": [
@@ -4857,8 +4857,8 @@
   "board": [
    {
     "src": "/art/the-scavenger-hunt/board1.webp",
-    "w": 178,
-    "h": 160
+    "w": 440,
+    "h": 385
    }
   ],
   "skidoo": [
@@ -4916,8 +4916,8 @@
   "board": [
    {
     "src": "/art/the-snack-chart/board1.webp",
-    "w": 223,
-    "h": 201
+    "w": 440,
+    "h": 386
    }
   ],
   "skidoo": [
@@ -5356,8 +5356,8 @@
   "board": [
    {
     "src": "/art/what-does-blue-want-to-do-with-her-picture/board1.webp",
-    "w": 178,
-    "h": 160
+    "w": 440,
+    "h": 385
    }
   ],
   "skidoo": [
@@ -5470,8 +5470,8 @@
   "board": [
    {
     "src": "/art/what-experiment-does-blue-want-to-try/board1.webp",
-    "w": 223,
-    "h": 201
+    "w": 440,
+    "h": 386
    }
   ],
   "skidoo": [
@@ -5512,8 +5512,8 @@
   "board": [
    {
     "src": "/art/what-game-does-blue-want-to-learn/board1.webp",
-    "w": 277,
-    "h": 246
+    "w": 440,
+    "h": 387
    }
   ],
   "skidoo": [

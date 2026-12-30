@@ -2,8 +2,8 @@
 """Cut the framed pictures out of episode video, as listed in scripts/wall.json.
 
 "picture" is the yellow clay frame in the living room, "felt" the oval Felt Friends frame,
-"bedroom" the purple frame in Blue's bedroom. "letter" (the host with the mail), "skidoo" (the place they skidoo to), "fridge" and "board" (the kitchen's
-fridge door and bulletin board) are kept whole. Boxes are
+"bedroom" the purple frame in Blue's bedroom. "letter" (the host with the mail), "skidoo" (the place they skidoo to) are kept whole; "fridge" and "board"
+(the kitchen's refrigerator and bulletin board) are cut along their own outline. Boxes are
 fractions of the video size. The wall around a frame is cut away along the frame's own edge (see cutout.py):
 - "donor" names another spot, "<slug> <kind> <number>", whose frame replaces this one's where something covers it;
   "inner" is the part to keep, as fractions of the edge drawing, for an opening of an unusual size
@@ -23,7 +23,8 @@ from video import deint
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DONE = ROOT / 'src/data/wall.json'
 SHOTS = ROOT / '.cache/wall'
-WHOLE = 'letter', 'skidoo', 'board', 'scene'   # cut as a plain rounded picture
+WHOLE = 'letter', 'skidoo', 'scene'   # cut as a plain rounded picture
+WOOD = .058  # width of a bulletin board's frame, as a part of its cork
 MARGIN = .13  # of wall kept around a frame's box, to find its edge in
 
 
@@ -97,6 +98,30 @@ def starfish(im):
     return cutout.trim(np.dstack([big, mask]))
 
 
+def board(im):
+    """Find the cork by its color, then cut along the pale wood around it."""
+    big = cv2.resize(im, None, fx=(q := 700 / im.shape[1]), fy=q, interpolation=cv2.INTER_CUBIC)
+    h, s, v = (c.astype(int) for c in cv2.split(cv2.cvtColor(cv2.GaussianBlur(big, (0, 0), 3), cv2.COLOR_BGR2HSV)))
+    cork = ((h > 6) & (h < 20) & (s > 130) & (v < 238)).astype(np.uint8)
+    cork = cv2.morphologyEx(cork, cv2.MORPH_OPEN, np.ones((9, 9), np.uint8))
+    cork = cv2.morphologyEx(cork, cv2.MORPH_CLOSE, np.ones((61, 61), np.uint8))
+    shape = max(cv2.findContours(cork, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)[0], key=cv2.contourArea)
+    solid = cv2.drawContours(np.zeros(cork.shape, np.uint8), [shape], -1, 1, -1)
+    for axis in (0, 1):   # leave out what only sticks out at an edge
+        sums = solid.sum(axis)
+        solid[(slice(None), sums < sums.max() * .5) if axis == 0 else (sums < sums.max() * .5, slice(None))] = 0
+    middle, (w, t), turn = cv2.minAreaRect(cv2.findNonZero(solid))
+    if w < t:
+        w, t, turn = t, w, turn - 90
+    if abs(turn) > 3:   # notes cover the corners; the board itself hangs straight
+        x, y, w, t = cv2.boundingRect(solid)
+        middle, turn = (x + w / 2, y + t / 2), 0
+    wood = w * WOOD
+    corners = cv2.boxPoints((middle, (w + 2 * wood, t + 2 * wood), turn))
+    mask = cv2.fillConvexPoly(np.zeros((big.shape[0] * 4, big.shape[1] * 4), np.uint8), np.int32(corners * 4), 255)
+    return cutout.trim(np.dstack([big, cv2.resize(mask, (big.shape[1], big.shape[0]), interpolation=cv2.INTER_AREA)]))
+
+
 def cut(spots, slug, kind, n):
     spot = spots[slug][kind][n - 1]
     im = shot(slug, kind, spot)
@@ -123,6 +148,8 @@ def cut(spots, slug, kind, n):
         out = cutout.trim(np.dstack([im, np.array(big.resize((im.shape[1], im.shape[0]), Image.LANCZOS))]))
     elif kind == 'fridge':
         out, quality = fridge(im, spot)
+    elif kind == 'board':
+        out = board(im)
     elif kind == 'bathroom':
         out = starfish(im)
     elif spot.get('own'):
@@ -165,7 +192,7 @@ def main():
         for old in (ROOT / 'public/art' / slug).glob('*.webp'):
             kind = old.stem.rstrip('0123456789')
             suffix = old.stem[len(kind):]
-            if kind in ('picture', 'felt', 'bedroom', 'bathroom', 'fridge', *WHOLE) and suffix.isdigit() and int(suffix) > len(spots[slug].get(kind, [])):
+            if kind in ('picture', 'felt', 'bedroom', 'bathroom', 'fridge', 'board', *WHOLE) and suffix.isdigit() and int(suffix) > len(spots[slug].get(kind, [])):
                 old.unlink()
     with concurrent.futures.ProcessPoolExecutor(4) as pool:
         for (slug, kind, n), (info, quality) in zip(jobs, pool.map(cut, *zip(*[(spots, *j) for j in jobs]), chunksize=8)):
