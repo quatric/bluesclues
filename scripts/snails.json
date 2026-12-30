@@ -638,6 +638,16 @@
     0.7606
    ],
    "n": 0
+  },
+  {
+   "file": "Blue's Clues/dvd/Blues.Clues.S03E19.Blues.Big.Musical.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
+   "time": 3951.0,
+   "at": [
+    0.24,
+    0.664,
+    0.05
+   ],
+   "caption": "Watching the music show from the audience"
   }
  ],
  "blues-big-mystery": [
@@ -6502,6 +6512,18 @@
     0.05
    ],
    "caption": "On the grass next to the bush"
+  }
+ ],
+ "you-into-the-blueniverse": [
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E02.Into.the.Blueniverse.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 370.67,
+   "at": [
+    0.44,
+    0.063,
+    0.05
+   ],
+   "caption": "On top of a paper planet hanging from the ceiling"
   }
  ]
 }

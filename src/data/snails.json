@@ -449,6 +449,12 @@
    "w": 640,
    "h": 433,
    "n": 0
+  },
+  {
+   "src": "/art/blues-big-musical/snail2.webp",
+   "w": 640,
+   "h": 430,
+   "caption": "Watching the music show from the audience"
   }
  ],
  "blues-big-mystery": [
@@ -3337,6 +3343,14 @@
    "w": 640,
    "h": 359,
    "caption": "At the foot of a tree while Rainbow Puppy rides past"
+  }
+ ],
+ "you-into-the-blueniverse": [
+  {
+   "src": "/art/you-into-the-blueniverse/snail1.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "On top of a paper planet hanging from the ceiling"
   }
  ],
  "you-its-your-birthday": [
