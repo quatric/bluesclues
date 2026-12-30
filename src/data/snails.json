@@ -1891,7 +1891,7 @@
   {
    "src": "/art/you-its-your-birthday/snail1.webp",
    "w": 640,
-   "h": 360,
+   "h": 359,
    "n": 0
   }
  ],
@@ -2155,13 +2155,13 @@
   {
    "src": "/art/you-ticketys-big-musical-morning/snail1.webp",
    "w": 640,
-   "h": 360,
+   "h": 359,
    "n": 0
   },
   {
    "src": "/art/you-ticketys-big-musical-morning/snail2.webp",
    "w": 640,
-   "h": 360,
+   "h": 359,
    "n": 1
   }
  ],
