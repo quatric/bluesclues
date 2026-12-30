@@ -1071,8 +1071,8 @@
   "letter": [
    {
     "src": "/art/blues-book-nook/letter1.webp",
-    "w": 406,
-    "h": 273
+    "w": 440,
+    "h": 330
    }
   ],
   "bedroom": [
@@ -1201,8 +1201,8 @@
   "letter": [
    {
     "src": "/art/blues-new-place/letter1.webp",
-    "w": 421,
-    "h": 287
+    "w": 440,
+    "h": 335
    }
   ],
   "bedroom": [
@@ -1666,8 +1666,8 @@
   "letter": [
    {
     "src": "/art/bugs/letter1.webp",
-    "w": 384,
-    "h": 249
+    "w": 440,
+    "h": 334
    }
   ],
   "fridge": [
@@ -2319,8 +2319,8 @@
   "letter": [
    {
     "src": "/art/joe-gets-a-clue/letter1.webp",
-    "w": 371,
-    "h": 252
+    "w": 440,
+    "h": 335
    }
   ],
   "bedroom": [
@@ -2434,7 +2434,7 @@
   "fridge": [
    {
     "src": "/art/joes-surprise-party/fridge1.webp",
-    "w": 309,
+    "w": 310,
     "h": 440
    }
   ]
@@ -2482,8 +2482,8 @@
   "letter": [
    {
     "src": "/art/lets-boogie/letter1.webp",
-    "w": 408,
-    "h": 296
+    "w": 440,
+    "h": 335
    }
   ],
   "fridge": [
@@ -2505,8 +2505,8 @@
   "letter": [
    {
     "src": "/art/lets-plant/letter1.webp",
-    "w": 398,
-    "h": 252
+    "w": 440,
+    "h": 334
    }
   ],
   "picture": [
@@ -3467,8 +3467,8 @@
   "letter": [
    {
     "src": "/art/rhyme-time/letter1.webp",
-    "w": 426,
-    "h": 261
+    "w": 440,
+    "h": 330
    }
   ],
   "bedroom": [
@@ -4258,8 +4258,8 @@
   "letter": [
    {
     "src": "/art/something-to-do-blue/letter1.webp",
-    "w": 384,
-    "h": 256
+    "w": 440,
+    "h": 334
    }
   ]
  },
@@ -4321,8 +4321,8 @@
   "letter": [
    {
     "src": "/art/steve-goes-to-college/letter1.webp",
-    "w": 352,
-    "h": 240
+    "w": 440,
+    "h": 335
    }
   ],
   "felt": [
@@ -5085,8 +5085,8 @@
   "letter": [
    {
     "src": "/art/un-d-a-con-plum/letter1.webp",
-    "w": 347,
-    "h": 277
+    "w": 440,
+    "h": 334
    }
   ],
   "fridge": [
@@ -5724,8 +5724,8 @@
   "letter": [
    {
     "src": "/art/whats-inside/letter1.webp",
-    "w": 376,
-    "h": 252
+    "w": 440,
+    "h": 334
    }
   ],
   "bedroom": [

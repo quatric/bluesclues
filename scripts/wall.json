@@ -1873,13 +1873,13 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E20.Blues.Book.Nook.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 711.7,
+    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 4/Blues.Clues.S04E18.Blues.Book.Nook.576p.AMZN.WEB-DL.DDP2.0.x264-AndreMor.mp4",
+    "time": 709.833,
     "box": [
-     0.1885,
-     0.0356,
-     0.7552,
-     0.545
+     0,
+     0,
+     1,
+     1
     ]
    }
   ],
@@ -2095,13 +2095,13 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E07.Blues.New.Place.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 851.85,
+    "file": "Blue's Clues/Paramount+ LATAM/Blues.Clues.S04E07.Blues.New.Place.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 850.85,
     "box": [
-     0.1715,
      0,
-     0.7577,
-     0.5383
+     0,
+     1,
+     1
     ]
    }
   ],
@@ -3145,13 +3145,13 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E11.Bugs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 769.77,
+    "file": "Blue's Clues/Paramount+ LATAM/Blues.Clues.S04E11.Bugs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 768.77,
     "box": [
-     0.2028,
-     0.1306,
-     0.7388,
-     0.5972
+     0,
+     0,
+     1,
+     1
     ]
    }
   ],
@@ -4339,13 +4339,13 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E22.Joe.Gets.a.Clue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 597.6,
+    "file": "Blue's Clues/Paramount+ LATAM/Blues.Clues.S04E24.Joe.Gets.a.Clue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 596.6,
     "box": [
-     0.2175,
-     0.1272,
-     0.7367,
-     0.5978
+     0,
+     0,
+     1,
+     1
     ]
    }
   ],
@@ -4539,13 +4539,30 @@
   ],
   "fridge": [
    {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E05.Joes.Surprise.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 1157.17,
+    "file": "Blue's Clues/Paramount+ LATAM/Blues.Clues.S05E10.Joes.Surprise.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 1216.2,
     "box": [
-     0.2313,
-     0.0625,
-     0.5969,
-     0.775
+     0.18,
+     0.08,
+     0.59,
+     0.87
+    ],
+    "also": [
+     {
+      "time": 1182.2,
+      "box": [
+       0.21,
+       0.06,
+       0.58,
+       0.76
+      ],
+      "part": [
+       0.8,
+       0,
+       1,
+       0.62
+      ]
+     }
     ]
    }
   ]
@@ -4628,13 +4645,13 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E15.Lets.Boogie.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 856.07,
+    "file": "Blue's Clues/Paramount+ LATAM/Blues.Clues.S04E16.Lets.Boogie.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 855.07,
     "box": [
-     0.1777,
-     0.0017,
-     0.7472,
-     0.5539
+     0,
+     0,
+     1,
+     1
     ]
    }
   ],
@@ -4666,13 +4683,13 @@
  "lets-plant": {
   "letter": [
    {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E17.Lets.Plant.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 714.51,
+    "file": "Blue's Clues/Paramount+ LATAM/Blues.Clues.S04E21.Lets.Plant.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 713.61,
     "box": [
-     0.1629,
-     0.0356,
-     0.7184,
-     0.5061
+     0,
+     0,
+     1,
+     1
     ]
    }
   ],
@@ -6467,13 +6484,13 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E18.Rhyme.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 771.17,
+    "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 4/Blues.Clues.S04E16.Rhyme.Time.576p.AMZN.WEB-DL.AAC2.0.AVC-AndreMor.mp4",
+    "time": 771.203,
     "box": [
-     0.1829,
-     0.0944,
-     0.7775,
-     0.5806
+     0,
+     0,
+     1,
+     1
     ]
    }
   ],
@@ -6895,13 +6912,13 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E30.Something.To.Do.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 893.09,
+    "file": "Blue's Clues/Paramount+ LATAM/Blues.Clues.S04E14.Something.To.Do.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 892.123,
     "box": [
-     0.1987,
-     0.0622,
-     0.7347,
-     0.5406
+     0,
+     0,
+     1,
+     1
     ]
    }
   ]
@@ -7004,13 +7021,13 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E23.Steve.Goes.to.College.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 824.82,
+    "file": "Blue's Clues/Paramount+ LATAM/Blues.Clues.S04E25.Steve.Goes.to.College.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 823.82,
     "box": [
-     0.2085,
-     0.1167,
-     0.6998,
-     0.5639
+     0,
+     0,
+     1,
+     1
     ]
    }
   ],
@@ -8373,13 +8390,13 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E12.Un.Dia.Con.Plum.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 833.42,
+    "file": "Blue's Clues/Paramount+ LATAM/Blues.Clues.S04E12.Un.Dia.Con.Plum.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 832.42,
     "box": [
-     0.23,
-     0.0261,
-     0.7158,
-     0.5433
+     0,
+     0,
+     1,
+     1
     ]
    }
   ],
@@ -9468,13 +9485,13 @@
   ],
   "letter": [
    {
-    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E13.Whats.Inside.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-    "time": 836.03,
+    "file": "Blue's Clues/Paramount+ LATAM/Blues.Clues.S04E08.Whats.Inside.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 835.03,
     "box": [
-     0.1959,
-     0.0744,
-     0.7208,
-     0.545
+     0,
+     0,
+     1,
+     1
     ]
    }
   ],
