@@ -4192,6 +4192,17 @@
  "you-magentas-thank-you-day-surprise": [
   {
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E08.Thank.You.Day.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 87.83,
+   "box": [
+    0.0672,
+    0.7139,
+    0.1016,
+    0.775
+   ],
+   "caption": "Behind the blue balloon weight"
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E08.Thank.You.Day.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
    "time": 832.582,
    "box": [
     0.0266,
@@ -4205,6 +4216,17 @@
  "you-meet-josh": [
   {
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E01.Meet.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 325.33,
+   "box": [
+    0.9109,
+    0.4417,
+    0.9453,
+    0.5028
+   ],
+   "n": 0
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E01.Meet.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
    "time": 431.528,
    "box": [
     0.0258,
@@ -4213,17 +4235,6 @@
     0.7792
    ],
    "n": 1
-  },
-  {
-   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E01.Meet.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-   "time": 325.33,
-   "box": [
-    0.9109,
-    0.4417,
-    0.9453,
-    0.5028
-   ],
-   "caption": "On the living room window sill"
   }
  ],
  "you-night-at-the-blueseum": [
@@ -4499,6 +4510,17 @@
     0.2181
    ],
    "n": 0
+  },
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E15.Spring.is.Here.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 1051.33,
+   "box": [
+    0.1219,
+    0.7278,
+    0.1562,
+    0.7889
+   ],
+   "caption": "In the flowers to the left of the tree"
   }
  ],
  "you-thankful-with-blue": [
@@ -4598,6 +4620,17 @@
   }
  ],
  "you-welcome-to-blues-bistro": [
+  {
+   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E06.Welcome.to.Blues.Bistro.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+   "time": 284.0,
+   "box": [
+    0.1109,
+    0.7972,
+    0.1453,
+    0.8583
+   ],
+   "caption": "Behind the purple stool"
+  },
   {
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E06.Welcome.to.Blues.Bistro.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
    "time": 810.108,

@@ -2648,6 +2648,12 @@
    "src": "/art/you-magentas-thank-you-day-surprise/snail1.webp",
    "w": 640,
    "h": 359,
+   "caption": "Behind the blue balloon weight"
+  },
+  {
+   "src": "/art/you-magentas-thank-you-day-surprise/snail2.webp",
+   "w": 640,
+   "h": 359,
    "caption": "On the left tree trunk"
   }
  ],
@@ -2664,13 +2670,13 @@
    "src": "/art/you-meet-josh/snail1.webp",
    "w": 640,
    "h": 359,
-   "n": 1
+   "n": 0
   },
   {
    "src": "/art/you-meet-josh/snail2.webp",
    "w": 640,
    "h": 359,
-   "caption": "On the living room window sill"
+   "n": 1
   }
  ],
  "you-night-at-the-blueseum": [
@@ -2843,6 +2849,12 @@
    "w": 640,
    "h": 359,
    "n": 0
+  },
+  {
+   "src": "/art/you-spring-is-here/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "In the flowers to the left of the tree"
   }
  ],
  "you-thankful-with-blue": [
@@ -2918,6 +2930,12 @@
  "you-welcome-to-blues-bistro": [
   {
    "src": "/art/you-welcome-to-blues-bistro/snail1.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the purple stool"
+  },
+  {
+   "src": "/art/you-welcome-to-blues-bistro/snail2.webp",
    "w": 640,
    "h": 359,
    "caption": "Behind the apple tree"
