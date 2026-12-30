@@ -44,6 +44,38 @@
      0.4
     ]
    }
+  ],
+  "felt": [
+   {
+    "file": "Blue's Clues/apple/S05e05 - Blue's Clues 100th Episode Celebration.mp4",
+    "time": 612.67,
+    "box": [
+     0.1405,
+     0.1009,
+     0.3673,
+     0.3366
+    ]
+   },
+   {
+    "file": "Blue's Clues/apple/S05e05 - Blue's Clues 100th Episode Celebration.mp4",
+    "time": 830.33,
+    "box": [
+     0.6659,
+     0.0543,
+     0.8966,
+     0.302
+    ]
+   },
+   {
+    "file": "Blue's Clues/apple/S05e05 - Blue's Clues 100th Episode Celebration.mp4",
+    "time": 880.33,
+    "box": [
+     0.0771,
+     0.101,
+     0.3385,
+     0.3761
+    ]
+   }
   ]
  },
  "a-brand-new-game": {
@@ -494,6 +526,18 @@
      0.65
     ]
    }
+  ],
+  "bathroom": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E28.Animals.in.our.House.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 405.0,
+    "box": [
+     0.55,
+     0.02,
+     0.86,
+     0.42
+    ]
+   }
   ]
  },
  "art-appreciation": {
@@ -901,6 +945,18 @@
      0.3583
     ]
    }
+  ],
+  "felt": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E19.Blue.Takes.You.To.School.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 267.67,
+    "box": [
+     0.2532,
+     0.0959,
+     0.4812,
+     0.3436
+    ]
+   }
   ]
  },
  "blue-wants-to-play-a-game": {
@@ -1106,7 +1162,7 @@
     "box": [
      0.0156,
      0.0375,
-     0.4,
+     0.352,
      0.7792
     ]
    }
@@ -2152,6 +2208,18 @@
      0,
      1,
      1
+    ]
+   }
+  ],
+  "bathroom": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E18.Blues.News.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 860.0,
+    "box": [
+     0.58,
+     0.05,
+     0.9,
+     0.45
     ]
    }
   ]
@@ -3690,6 +3758,18 @@
      1
     ]
    }
+  ],
+  "bathroom": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E16.Environments.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 883.0,
+    "box": [
+     0.03,
+     0.02,
+     0.35,
+     0.4
+    ]
+   }
   ]
  },
  "geography": {
@@ -4434,6 +4514,18 @@
      1
     ]
    }
+  ],
+  "bathroom": [
+   {
+    "file": "Blue's Clues/apple/S04 E22 - Joe's First Day.mp4",
+    "time": 551.0,
+    "box": [
+     0,
+     0,
+     0.27,
+     0.4
+    ]
+   }
   ]
  },
  "joes-surprise-party": {
@@ -5103,6 +5195,18 @@
      1
     ]
    }
+  ],
+  "bathroom": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E10.Making.Changes.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 423.0,
+    "box": [
+     0.62,
+     0.03,
+     0.96,
+     0.42
+    ]
+   }
   ]
  },
  "math": {
@@ -5363,6 +5467,18 @@
      0,
      1,
      1
+    ]
+   }
+  ],
+  "bathroom": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E29.Morning.Music.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 228.0,
+    "box": [
+     0,
+     0,
+     0.3,
+     0.42
     ]
    }
   ]
@@ -6054,6 +6170,18 @@
      0,
      1,
      1
+    ]
+   }
+  ],
+  "bathroom": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E11.Pool.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 730.0,
+    "box": [
+     0.08,
+     0.03,
+     0.4,
+     0.42
     ]
    }
   ]
@@ -7473,6 +7601,18 @@
      0.7458
     ]
    }
+  ],
+  "felt": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E09.The.Babys.Here.aka.Blues.Big.News.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 499.5,
+    "box": [
+     0.1222,
+     0.1026,
+     0.3387,
+     0.3349
+    ]
+   }
   ]
  },
  "the-big-book-about-us": {
@@ -8439,6 +8579,18 @@
      1
     ]
    }
+  ],
+  "bathroom": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E02.Weight.and.Balance.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 1387.0,
+    "box": [
+     0.08,
+     0,
+     0.38,
+     0.42
+    ]
+   }
   ]
  },
  "what-did-blue-see": {
@@ -8511,6 +8663,18 @@
      0,
      1,
      1
+    ]
+   }
+  ],
+  "bathroom": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E06.What.Does.Blue.Need.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 1112.0,
+    "box": [
+     0,
+     0,
+     0.29,
+     0.42
     ]
    }
   ]
@@ -9484,6 +9648,18 @@
      0,
      1,
      1
+    ]
+   }
+  ],
+  "bathroom": [
+   {
+    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E06.Whats.New.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+    "time": 575.0,
+    "box": [
+     0.0,
+     0.0,
+     0.27,
+     0.42
     ]
    }
   ]

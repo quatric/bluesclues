@@ -1,0 +1,8 @@
+---
+import Base from '../../layouts/Base.astro';
+import { galleries } from '../../lib/gallery';
+---
+<Base title="Picture gallery | Blue's Clues Index" description="Frames, refrigerator art, letters, skidoo places and snail sightings from every episode of Blue's Clues.">
+<div class="card title"><h1>Gallery</h1><p>Pictures from around the house, gathered from every episode.</p></div>
+<div class="shelves">{galleries.map((g) => <a class="card" href={`/gallery/${g.id}/`}><span class:list={['shelf', { cut: g.cut }]}>{[0, 1, 2, 3].map((i) => g.shots[Math.floor((i + .5) * g.shots.length / 4)]).filter((s, i, all) => all.indexOf(s) === i).map((s) => <img src={s.src} width={s.w} height={s.h} alt="" loading="lazy" />)}</span><h2>{g.name}</h2><p>{g.shots.length} pictures</p></a>)}</div>
+</Base>

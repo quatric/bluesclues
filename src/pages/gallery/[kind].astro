@@ -1,0 +1,13 @@
+---
+import Base from '../../layouts/Base.astro';
+import { SHOWS } from '../../lib/data';
+import { galleries } from '../../lib/gallery';
+export const getStaticPaths = () => galleries.map((gallery) => ({ params: { kind: gallery.id }, props: { gallery } }));
+const { gallery } = Astro.props;
+const groups = (['classic', 'room', 'you'] as const).map((show) => ({ show, shots: gallery.shots.filter((s) => s.show === show) })).filter((g) => g.shots.length);
+---
+<Base title={`${gallery.name} | Blue's Clues Index`} description={`${gallery.about} ${gallery.shots.length} pictures, each linked to its episode.`}>
+<div class="card title"><h1>{gallery.name}</h1><p>{gallery.about}</p></div>
+<nav class="kinds" aria-label="Galleries">{galleries.map((g) => <a href={`/gallery/${g.id}/`} aria-current={g.id === gallery.id ? 'page' : undefined}>{g.name}</a>)}</nav>
+{groups.map(({ show, shots }) => <section class="card"><h2>{SHOWS[show].name} <small>{shots.length}</small></h2><ul class:list={['shots', { cut: gallery.cut }]}>{shots.map((s) => <li><a href={`/episode/${s.slug}/`}><img src={s.src} width={s.w} height={s.h} alt={`${gallery.name}: ${s.text || s.title}`} loading="lazy" /><strong>{s.title}</strong>{s.text && <span>{s.text}</span>}</a></li>)}</ul></section>)}
+</Base>

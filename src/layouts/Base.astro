@@ -5,7 +5,7 @@ interface Props { title: string; description: string; show?: string; ld?: object
 const { title, description, show = 'classic', ld, noindex } = Astro.props;
 const url = new URL(Astro.url.pathname, Astro.site).href;
 const image = new URL('/banner.png', Astro.site).href;
-const nav = [['/', 'Episodes'], ['/wardrobe/', "Joe's shirts"], ['/games/', 'Game clues'], ['/about/', 'About']];
+const nav = [['/', 'Episodes'], ['/gallery/', 'Gallery'], ['/wardrobe/', "Joe's shirts"], ['/games/', 'Game clues'], ['/about/', 'About']];
 ---
 <!doctype html>
 <html lang="en">

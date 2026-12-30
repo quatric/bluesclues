@@ -22,7 +22,7 @@ from video import deint
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DONE = ROOT / 'src/data/wall.json'
 SHOTS = ROOT / '.cache/wall'
-WHOLE = 'letter', 'skidoo', 'fridge', 'board', 'scene'   # cut as a plain rounded picture
+WHOLE = 'letter', 'skidoo', 'board', 'scene'   # cut as a plain rounded picture
 MARGIN = .13  # of wall kept around a frame's box, to find its edge in
 
 
@@ -45,6 +45,55 @@ def shot(slug, kind, spot):
         im = im[max(round((y0 - h) * rows), 0):round((y1 + h) * rows), max(round((x0 - w) * cols), 0):round((x1 + w) * cols)]
         cv2.imwrite(str(path), im)
     return cv2.imread(str(path))
+
+
+def fridge(im, spot):
+    """Fit the outline every refrigerator shares to this one, and cut along it."""
+    if 'DVDRip' in spot['file']:   # stored as 720x480, shown as 4:3
+        im = cv2.resize(im, (im.shape[1], round(im.shape[0] * 9 / 8)))
+    seen = np.nonzero((im.max(2) > 40).mean(0) > .05)[0]   # without the black side bars
+    im = im[:, seen[0] + (3 if seen[0] else 0):seen[-1] + 1 - (3 if seen[-1] < im.shape[1] - 1 else 0)]
+    big = cv2.resize(im, None, fx=(q := 700 / im.shape[1]), fy=q, interpolation=cv2.INTER_CUBIC)
+    mask, lines = np.hsplit(cv2.imread(str(cutout.FRAMES / 'fridge.png'), 0), 2)
+    hsv = cv2.cvtColor(cv2.GaussianBlur(big, (0, 0), 2), cv2.COLOR_BGR2HSV).astype(int)
+    dark = ((hsv[..., 2] < 140) & (hsv[..., 1] < 110)).astype(np.float32)
+    want = (lines > 127).astype(np.float32)
+    best = -1, None
+    steps = (cv2.TERM_CRITERIA_EPS | cv2.TERM_CRITERIA_COUNT, 200, 1e-6)
+    (h, w), (rows, cols) = want.shape, dark.shape
+    for sx in (.84, .92, 1, 1.08):
+        for sy in (.84, .92, 1, 1.15):
+            # from the outline to the shot, starting from about the whole shot
+            kx, ky = cols / w * sx, (rows / h if sy <= 1 else cols / w) * sy
+            m = np.float32([[kx, 0, (cols - w * kx) / 2], [0, ky, (rows - h * ky) / 2 if sy <= 1 else 0]])
+            try:
+                for blur in (41, 9):
+                    fit, m = cv2.findTransformECC(want, dark, m, cv2.MOTION_AFFINE, steps, None, blur)
+            except cv2.error:
+                continue
+            if fit > best[0]:
+                best = fit, m
+    if best[0] < .5:
+        raise ValueError(f'No refrigerator found at {spot["time"]}: {best[0]:.2f}')
+    m = np.vstack([best[1], [0, 0, 1]]).astype(np.float32)
+    if best[0] < .72:   # seen from the side
+        fit, m = cv2.findTransformECC(want, dark, m, cv2.MOTION_HOMOGRAPHY, steps, None, 9)
+        best = fit, m
+    shape = cv2.warpPerspective(mask, m, (big.shape[1], big.shape[0]), flags=cv2.INTER_AREA)
+    return cutout.trim(np.dstack([big, cv2.erode(shape, np.ones((3, 3), np.uint8))])), best[0]
+
+
+def starfish(im):
+    """Cut the bathroom's pink starfish frame, picture and all, from its pale striped wall."""
+    big = cv2.resize(im, None, fx=2, fy=2, interpolation=cv2.INTER_CUBIC)
+    h, s, v = (c.astype(int) for c in cv2.split(cv2.cvtColor(cv2.GaussianBlur(big, (0, 0), 1.5), cv2.COLOR_BGR2HSV)))
+    pink = (((h < 12) | (h > 168)) & (s > 62) & (v > 120)).astype(np.uint8)
+    pink = cv2.morphologyEx(pink, cv2.MORPH_CLOSE, np.ones((7, 7), np.uint8))
+    shape = max(cv2.findContours(pink, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)[0], key=cv2.contourArea)
+    mask = cv2.drawContours(np.zeros(pink.shape, np.uint8), [shape], -1, 255, -1)
+    mask = cv2.morphologyEx(mask, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8))
+    mask = cv2.GaussianBlur(cv2.erode(mask, np.ones((3, 3), np.uint8)), (0, 0), 1.2)
+    return cutout.trim(np.dstack([big, mask]))
 
 
 def cut(spots, slug, kind, n):
@@ -70,6 +119,10 @@ def cut(spots, slug, kind, n):
         else:
             ImageDraw.Draw(big).polygon([(x * big.width, y * big.height) for x, y in spot['outline']], fill=255)
         out = cutout.trim(np.dstack([im, np.array(big.resize((im.shape[1], im.shape[0]), Image.LANCZOS))]))
+    elif kind == 'fridge':
+        out, quality = fridge(im, spot)
+    elif kind == 'bathroom':
+        out = starfish(im)
     elif spot.get('own'):
         out = cutout.cut(im, kind, you)
     else:
@@ -110,7 +163,7 @@ def main():
         for old in (ROOT / 'public/art' / slug).glob('*.webp'):
             kind = old.stem.rstrip('0123456789')
             suffix = old.stem[len(kind):]
-            if kind in ('picture', 'felt', 'bedroom', *WHOLE) and suffix.isdigit() and int(suffix) > len(spots[slug].get(kind, [])):
+            if kind in ('picture', 'felt', 'bedroom', 'bathroom', 'fridge', *WHOLE) and suffix.isdigit() and int(suffix) > len(spots[slug].get(kind, [])):
                 old.unlink()
     with concurrent.futures.ProcessPoolExecutor(4) as pool:
         for (slug, kind, n), (info, quality) in zip(jobs, pool.map(cut, *zip(*[(spots, *j) for j in jobs]), chunksize=8)):
