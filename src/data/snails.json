@@ -201,6 +201,12 @@
    "w": 640,
    "h": 487,
    "n": 0
+  },
+  {
+   "src": "/art/blocks/snail2.webp",
+   "w": 640,
+   "h": 487,
+   "n": 1
   }
  ],
  "blue-goes-to-the-beach": [
@@ -569,6 +575,12 @@
    "w": 640,
    "h": 486,
    "n": 2
+  },
+  {
+   "src": "/art/blues-new-place/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "n": 0
   }
  ],
  "blues-news": [
@@ -976,13 +988,19 @@
    "src": "/art/imagine-nation/snail1.webp",
    "w": 640,
    "h": 488,
-   "n": 0
+   "caption": "At the foot of the apple tree"
   },
   {
    "src": "/art/imagine-nation/snail2.webp",
    "w": 640,
    "h": 488,
    "caption": "Behind the post of the cardboard house"
+  },
+  {
+   "src": "/art/imagine-nation/snail3.webp",
+   "w": 640,
+   "h": 488,
+   "n": 0
   }
  ],
  "inventions": [
@@ -1073,6 +1091,18 @@
    "w": 640,
    "h": 487,
    "n": 1
+  },
+  {
+   "src": "/art/lets-boogie/snail2.webp",
+   "w": 640,
+   "h": 488,
+   "n": 0
+  },
+  {
+   "src": "/art/lets-boogie/snail3.webp",
+   "w": 640,
+   "h": 487,
+   "n": 2
   }
  ],
  "lets-plant": [
@@ -1316,7 +1346,7 @@
    "src": "/art/mr-salt-and-mrs-pepper-day/snail2.webp",
    "w": 640,
    "h": 487,
-   "caption": "Behind the right side of the Thinking Chair"
+   "n": 1
   }
  ],
  "nature": [
@@ -1717,6 +1747,12 @@
    "w": 640,
    "h": 487,
    "n": 2
+  },
+  {
+   "src": "/art/steve-goes-to-college/snail3.webp",
+   "w": 640,
+   "h": 488,
+   "n": 1
   }
  ],
  "stormy-weather": [
@@ -2567,6 +2603,12 @@
    "w": 640,
    "h": 359,
    "caption": "Behind the right side of the balloon arch"
+  },
+  {
+   "src": "/art/you-blues-backyard-sports-spectacular/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "On the yellow mat by the balloons"
   }
  ],
  "you-blues-beach-bonanza": [
@@ -2807,6 +2849,18 @@
    "w": 640,
    "h": 359,
    "caption": "Under the end of the red sled"
+  },
+  {
+   "src": "/art/you-blues-snowy-day-surprise/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "In the snow by the tree trunk"
+  },
+  {
+   "src": "/art/you-blues-snowy-day-surprise/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Sledding down the snowy hill"
   }
  ],
  "you-blues-treasure-hunt": [
@@ -2929,6 +2983,12 @@
    "w": 640,
    "h": 359,
    "caption": "On the lawn to the left of the big painting"
+  },
+  {
+   "src": "/art/you-colors-everywhere-with-blue/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "On the grass next to the round bush"
   }
  ],
  "you-feelin-filipino": [
@@ -3175,6 +3235,12 @@
    "w": 640,
    "h": 359,
    "caption": "Behind the left side of the barrel"
+  },
+  {
+   "src": "/art/you-mystery-of-the-missing-pies/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the rock by the pond"
   }
  ],
  "you-night-at-the-blueseum": [
@@ -3255,6 +3321,12 @@
    "w": 640,
    "h": 359,
    "caption": "Between the flower pots on the window sill"
+  },
+  {
+   "src": "/art/you-sad-day-with-blue/snail3.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "Behind the right side of the Thinking Chair"
   }
  ],
  "you-sage-gingers-baby-book": [
