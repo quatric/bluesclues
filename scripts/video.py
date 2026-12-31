@@ -170,7 +170,7 @@ def make(job):
     if slot.startswith('clue') and not cut.get('photo'):
         src = f'/art/{slug}/{slot}.svg'
         try:
-            w, h = strokes.draw(img, ROOT / ('public' + src), **{k: cut[k] for k in ('colors', 'chalk', 'white', 'crayon') if k in cut})
+            w, h = strokes.draw(img, ROOT / ('public' + src), **{k: cut[k] for k in ('colors', 'chalk', 'white', 'crayon', 'crayons', 'ink', 'reach', 'close', 'smooth', 'erase') if k in cut})
         except ValueError:
             return slug, slot, None
     else:

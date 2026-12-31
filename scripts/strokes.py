@@ -26,12 +26,12 @@ def specks(mask, least):
     return np.concatenate([[False], ndimage.sum(mask, labels, range(1, n + 1)) > least])[labels] if n else mask
 
 
-def lines(im, chalk):
+def lines(im, chalk, reach=.4):
     rgb, alpha, k = enlarge(im)
     dark = np.asarray(rgb).min(2) / 255 * alpha if chalk else 1 - rgb.max(2) / 255
     dark = ndimage.gaussian_filter(dark, .75 * k)
     strong = dark[dark > .12]
-    mask = dark > max(.4 * (np.percentile(strong, 92) if len(strong) else .5), .15)
+    mask = dark > max(reach * (np.percentile(strong, 92) if len(strong) else .5), .15)
     return specks(mask, max((1.6 * k) ** 2, .0006 * mask.sum())), k
 
 
@@ -71,12 +71,22 @@ def palette(im):
     return found
 
 
-def layers(im):
-    """One mask per color, each pixel going to the color it is closest to."""
+def tidy(mask, k, close=0, smooth=0):
+    """Bridge gaps up to "close" wide and round off rough edges; both are in pixels of the video."""
+    if close:
+        pad = round(close * k)
+        far = ndimage.distance_transform_edt(~np.pad(mask, pad)) <= close * k / 2
+        mask = (ndimage.distance_transform_edt(far) > close * k / 2)[pad:-pad, pad:-pad]
+    return ndimage.gaussian_filter(mask.astype(np.float32), smooth * k) > .5 if smooth else mask
+
+
+def layers(im, crayons=None, ink=True):
+    """One mask per color, each pixel going to the color it is closest to. "crayons" are the colors when they are known,
+    and "ink" says whether there are black lines too."""
     rgb, _, k = enlarge(im)
-    colors = palette(im)
+    colors = [np.array(c, float) for c in crayons] if crayons else palette(im)
     soft = lab(np.stack([ndimage.gaussian_filter(rgb[..., c], .7 * k) for c in range(3)], -1))
-    nearest = np.stack([np.linalg.norm((soft - lab(c)) * [.8, 1, 1], axis=-1) for c in INK + colors]).argmin(0)
+    nearest = np.stack([np.linalg.norm((soft - lab(c)) * [.8, 1, 1], axis=-1) for c in (INK if ink else INK[:2] + [np.full(3, 1e4)] * 2) + colors]).argmin(0)
     masks = [('#%02x%02x%02x' % tuple(int(v) for v in c), nearest == i + 4) for i, c in enumerate(colors)]
     masks.append((BLACK, (nearest == 2) | (nearest == 3)))
     masks = [(c, specks(m, (2.2 * k) ** 2)) for c, m in masks]
@@ -94,16 +104,23 @@ def trace(mask, speck):
     return m.group(1), path
 
 
-def draw(im, out, colors=False, chalk=False, white=False, crayon=BLACK):
+def draw(im, out, colors=False, chalk=False, white=False, crayon=BLACK, crayons=None, ink=True, reach=.4, close=0, smooth=0, erase=()):
     """Write the strokes to out and return their size. "colors" keeps several crayons apart, "crayon" is the one it was
-    all drawn with when that is not black, and "white" is for drawings with white crayon in them."""
+    all drawn with when that is not black, and "white" is for drawings with white crayon in them. "erase" lists parts (fractions of the
+    picture) that are not the drawing. See layers, lines and tidy for the others."""
     found = []
-    if colors:
-        found, k = layers(im)
+    if erase:
+        im = im.convert('RGBA')
+        for x0, y0, x1, y1 in erase:
+            im.paste((0, 0, 0, 0), (round(x0 * im.width), round(y0 * im.height), round(x1 * im.width), round(y1 * im.height)))
+    if colors or crayons:
+        found, k = layers(im, crayons, ink)
         speck = (1.5 * k) ** 2
     if not found:
-        mask, k = lines(im, chalk)
+        mask, k = lines(im, chalk, reach)
         found, speck = [(crayon, mask)], (2.2 * k) ** 2
+    if close or smooth:
+        found = [(c, tidy(m, k, close, smooth)) for c, m in found]
     if white:   # the shape itself, with a gray edge to show on white paper, below any black
         shape = specks(ndimage.binary_closing(enlarge(im)[1] > .5, iterations=2 * k), (6 * k) ** 2)
         found = [(c, m) for c, m in found if m.sum() > .02 * shape.sum()]

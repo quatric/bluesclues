@@ -123,7 +123,24 @@
     342,
     467
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "erase": [
+    [
+     0,
+     0,
+     0.08,
+     0.08
+    ],
+    [
+     0,
+     0.7,
+     0.08,
+     1
+    ]
+   ],
+   "smooth": 1.2,
+   "close": 5,
+   "reach": 0.18
   },
   "clue2": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E07.The.Fairy.Tale.Ball.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -547,7 +564,10 @@
     201,
     195
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "reach": 0.27,
+   "close": 6,
+   "smooth": 2
   },
   "clue2": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E01.Snack.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -558,7 +578,10 @@
     567,
     182
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "reach": 0.35,
+   "close": 4,
+   "smooth": 2
   },
   "clue3": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E01.Snack.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -569,7 +592,10 @@
     643,
     201
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "reach": 0.27,
+   "close": 6,
+   "smooth": 2
   }
  },
  "what-time-is-it-for-blue": {
@@ -597,7 +623,10 @@
     264,
     201
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "reach": 0.25,
+   "close": 9,
+   "smooth": 1.6
   },
   "clue2": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E02.What.Time.Is.It.for.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -803,7 +832,10 @@
     639,
     192
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "reach": 0.25,
+   "close": 9,
+   "smooth": 1.6
   }
  },
  "blue-goes-to-the-beach": {
@@ -1093,7 +1125,10 @@
     217,
     205
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "reach": 0.25,
+   "close": 9,
+   "smooth": 1.6
   },
   "clue2": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E16.Ticketys.Favorite.Nursery.Rhyme.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -1171,7 +1206,17 @@
     394,
     174
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "crayons": [
+    [
+     168,
+     168,
+     168
+    ]
+   ],
+   "smooth": 2.2,
+   "close": 5,
+   "colors": true
   },
   "clue1": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E19.What.Is.Blue.Afraid.Of.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -1182,7 +1227,10 @@
     186,
     213
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "reach": 0.27,
+   "close": 4,
+   "smooth": 1.4
   },
   "clue3": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E19.What.Is.Blue.Afraid.Of.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -1455,7 +1503,10 @@
     666,
     227
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "reach": 0.27,
+   "close": 6,
+   "smooth": 2
   },
   "clue2": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E07.What.Does.Blue.Want.To.Make.Out.of.Recycled.Things.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -1483,7 +1534,10 @@
     649,
     242
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "reach": 0.27,
+   "close": 6,
+   "smooth": 2
   },
   "clue3": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E08.Blues.Birthday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -1612,7 +1666,10 @@
     602,
     264
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "reach": 0.27,
+   "close": 6,
+   "smooth": 2
   },
   "clue1": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E12.What.Does.Blue.Wanna.Do.on.a.Rainy.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -2709,7 +2766,21 @@
     201
    ],
    "cut": "wall",
-   "colors": true
+   "colors": true,
+   "crayons": [
+    [
+     229,
+     78,
+     52
+    ],
+    [
+     240,
+     135,
+     112
+    ]
+   ],
+   "ink": false,
+   "smooth": 1.6
   },
   "clue2": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E25.Blues.Collection.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -2738,7 +2809,10 @@
     196,
     263
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "reach": 0.2,
+   "close": 16,
+   "smooth": 1.4
   },
   "clue2": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E27.Cafe.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -2799,7 +2873,10 @@
     271,
     270
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "reach": 0.16,
+   "close": 9,
+   "smooth": 1.6
   }
  },
  "imagine-nation": {
@@ -2935,7 +3012,17 @@
     402
    ],
    "cut": "wall",
-   "colors": true
+   "colors": true,
+   "erase": [
+    [
+     0,
+     0,
+     0.14,
+     0.35
+    ]
+   ],
+   "smooth": 0.6,
+   "close": 1.5
   },
   "clue3": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E06.Whats.New.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -2958,7 +3045,16 @@
     186
    ],
    "cut": "wall",
-   "colors": true
+   "colors": true,
+   "crayons": [
+    [
+     142,
+     98,
+     82
+    ]
+   ],
+   "smooth": 2,
+   "close": 5
   }
  },
  "blues-new-place": {
@@ -3025,7 +3121,10 @@
     414,
     130
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "reach": 0.2,
+   "close": 16,
+   "smooth": 1.4
   },
   "clue1": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E14.Blocks.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -3211,7 +3310,21 @@
     223
    ],
    "cut": "wall",
-   "colors": true
+   "colors": true,
+   "crayons": [
+    [
+     50,
+     75,
+     196
+    ],
+    [
+     120,
+     145,
+     225
+    ]
+   ],
+   "ink": false,
+   "smooth": 1
   },
   "clue3": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E01.Colors.Everywhere.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -3657,7 +3770,16 @@
    ],
    "cut": "wall",
    "loose": 70,
-   "colors": true
+   "colors": true,
+   "erase": [
+    [
+     0,
+     0.7,
+     0.1,
+     1
+    ]
+   ],
+   "smooth": 0.4
   },
   "clue3": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E21.Our.Neighborhood.Festival.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -3669,7 +3791,8 @@
     387
    ],
    "cut": "wall",
-   "colors": true
+   "colors": true,
+   "smooth": 0.6
   }
  },
  "blue-takes-you-to-school": {
@@ -3894,7 +4017,16 @@
     306,
     402
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "crayons": [
+    [
+     255,
+     85,
+     135
+    ]
+   ],
+   "smooth": 0.5,
+   "colors": true
   },
   "clue2": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E28.Animals.in.our.House.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -3944,7 +4076,16 @@
     264,
     249
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "crayons": [
+    [
+     255,
+     85,
+     135
+    ]
+   ],
+   "smooth": 0.4,
+   "colors": true
   }
  },
  "rhyme-time": {
@@ -4102,7 +4243,15 @@
     226
    ],
    "cut": "wall",
-   "colors": true
+   "colors": true,
+   "crayons": [
+    [
+     255,
+     85,
+     125
+    ]
+   ],
+   "smooth": 0.5
   }
  },
  "blues-school": {
@@ -5322,7 +5471,17 @@
     323
    ],
    "cut": "wall",
-   "loose": 70
+   "loose": 70,
+   "erase": [
+    [
+     0,
+     0.4,
+     0.13,
+     1
+    ]
+   ],
+   "smooth": 0.4,
+   "close": 1
   },
   "clue3": {
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E01.The.Legend.of.the.Jack.OLantern.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
@@ -5500,7 +5659,16 @@
     311
    ],
    "cut": "wall",
-   "colors": true
+   "colors": true,
+   "crayons": [
+    [
+     98,
+     150,
+     184
+    ]
+   ],
+   "ink": false,
+   "smooth": 0.6
   },
   "clue3": {
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E11.Night.at.the.Blueseum.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
@@ -6116,7 +6284,18 @@
     429,
     191
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "reach": 0.27,
+   "close": 3,
+   "smooth": 1.6,
+   "erase": [
+    [
+     0.3,
+     0.95,
+     1,
+     1
+    ]
+   ]
   },
   "clue3": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E16.What.Did.Blue.See.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -6236,7 +6415,21 @@
     213
    ],
    "cut": "wall",
-   "colors": true
+   "colors": true,
+   "crayons": [
+    [
+     72,
+     214,
+     42
+    ],
+    [
+     16,
+     122,
+     32
+    ]
+   ],
+   "ink": false,
+   "smooth": 1
   },
   "clue3": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E12.Draw.Along.With.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -6287,7 +6480,21 @@
     160
    ],
    "cut": "wall",
-   "colors": true
+   "colors": true,
+   "crayons": [
+    [
+     154,
+     217,
+     233
+    ],
+    [
+     60,
+     60,
+     60
+    ]
+   ],
+   "ink": false,
+   "smooth": 1.5
   },
   "answer": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E13.Nature.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -6444,7 +6651,26 @@
     234
    ],
    "cut": "wall",
-   "colors": true
+   "colors": true,
+   "crayons": [
+    [
+     86,
+     176,
+     50
+    ],
+    [
+     255,
+     90,
+     51
+    ],
+    [
+     255,
+     215,
+     70
+    ]
+   ],
+   "ink": false,
+   "smooth": 2.4
   },
   "answer": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E20.Prehistoric.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -6523,7 +6749,10 @@
     651,
     239
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "reach": 0.25,
+   "close": 9,
+   "smooth": 1.6
   },
   "answer": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E24.Stormy.Weather.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -7230,7 +7459,15 @@
     470
    ],
    "cut": "wall",
-   "colors": true
+   "colors": true,
+   "crayons": [
+    [
+     114,
+     50,
+     205
+    ]
+   ],
+   "smooth": 1.8
   },
   "clue3": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E24.Body.Language.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -7281,7 +7518,26 @@
     493,
     484
    ],
-   "cut": "wall"
+   "cut": "wall",
+   "erase": [
+    [
+     0,
+     0,
+     0.05,
+     0.1
+    ]
+   ],
+   "crayons": [
+    [
+     255,
+     85,
+     135
+    ]
+   ],
+   "smooth": 1.2,
+   "close": 7,
+   "reach": 0.25,
+   "colors": true
   },
   "answer": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E25.Blues.Big.Car.Trip.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -7299,7 +7555,21 @@
     401
    ],
    "cut": "wall",
-   "colors": true
+   "colors": true,
+   "crayons": [
+    [
+     250,
+     60,
+     30
+    ],
+    [
+     80,
+     215,
+     35
+    ]
+   ],
+   "smooth": 1.6,
+   "close": 5
   },
   "clue3": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E26.Look.Carefully.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -7363,7 +7633,16 @@
     276
    ],
    "cut": "wall",
-   "colors": true
+   "colors": true,
+   "crayons": [
+    [
+     107,
+     154,
+     248
+    ]
+   ],
+   "ink": false,
+   "smooth": 0.6
   },
   "answer": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E20.Blues.Book.Nook.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -7481,7 +7760,15 @@
     471
    ],
    "cut": "wall",
-   "colors": true
+   "colors": true,
+   "crayons": [
+    [
+     255,
+     110,
+     130
+    ]
+   ],
+   "smooth": 0.6
   },
   "answer": {
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E06.Playdates.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
@@ -7684,7 +7971,27 @@
    ],
    "cut": "wall",
    "loose": 50,
-   "colors": true
+   "colors": true,
+   "crayons": [
+    [
+     255,
+     110,
+     60
+    ],
+    [
+     250,
+     70,
+     170
+    ],
+    [
+     62,
+     45,
+     165
+    ]
+   ],
+   "ink": false,
+   "smooth": 2.5,
+   "close": 4
   }
  },
  "you-song-time-with-blue": {
@@ -9258,7 +9565,17 @@
     274
    ],
    "cut": "wall",
-   "loose": 85
+   "loose": 85,
+   "erase": [
+    [
+     0.82,
+     0.25,
+     1,
+     1
+    ]
+   ],
+   "smooth": 1.2,
+   "close": 6
   },
   "clue3": {
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E15.Blue.Ribbon.Prize.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
