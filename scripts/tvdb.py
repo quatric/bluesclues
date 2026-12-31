@@ -40,13 +40,17 @@ def main():
             reply = call(f'/series/{series}/episodes/default/eng?page={page}', token)
             for e in reply['data']['episodes']:
                 if e.get('name') and e.get('overview'):
-                    theirs[flat(e['name'])] = e['overview'].strip()
+                    theirs[flat(e['name'])] = ' '.join(e['overview'].replace('""', '"').split())
             if not reply['links'].get('next'):
                 break
             page += 1
         ours = {e['slug']: theirs[flat(e['title'])] for e in episodes if e['show'] == show and flat(e['title']) in theirs}
         print(name, len(ours), 'of', sum(e['show'] == show for e in episodes))
         found.update(ours)
+    # TheTVDB repeats one episode's text under another now and then: keep it only where the title fits
+    for slug, other in (('you-blues-beach-bonanza', 'you-blues-big-neighborhood-adventure'),):
+        if found.get(slug) == found.get(other):
+            found.pop(slug, None)
     (ROOT / 'src/data/tvdb.json').write_text(json.dumps(found, indent=1, ensure_ascii=False) + '\n')
 
 
