@@ -97,6 +97,104 @@
    "at": 1224
   }
  ],
+ "what-time-is-it-for-blue": [
+  {
+   "src": "/art/what-time-is-it-for-blue/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 88
+  },
+  {
+   "src": "/art/what-time-is-it-for-blue/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 144
+  },
+  {
+   "src": "/art/what-time-is-it-for-blue/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 232
+  },
+  {
+   "src": "/art/what-time-is-it-for-blue/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 336
+  },
+  {
+   "src": "/art/what-time-is-it-for-blue/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 392
+  },
+  {
+   "src": "/art/what-time-is-it-for-blue/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 456
+  },
+  {
+   "src": "/art/what-time-is-it-for-blue/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 616
+  },
+  {
+   "src": "/art/what-time-is-it-for-blue/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 680
+  },
+  {
+   "src": "/art/what-time-is-it-for-blue/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 824
+  },
+  {
+   "src": "/art/what-time-is-it-for-blue/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 872
+  },
+  {
+   "src": "/art/what-time-is-it-for-blue/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 928
+  },
+  {
+   "src": "/art/what-time-is-it-for-blue/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 984
+  },
+  {
+   "src": "/art/what-time-is-it-for-blue/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1032
+  },
+  {
+   "src": "/art/what-time-is-it-for-blue/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1096
+  },
+  {
+   "src": "/art/what-time-is-it-for-blue/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1152
+  },
+  {
+   "src": "/art/what-time-is-it-for-blue/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1280
+  }
+ ],
  "mailboxs-birthday": [
   {
    "src": "/art/mailboxs-birthday/shot1.webp",
@@ -389,6 +487,104 @@
    "w": 708,
    "h": 536,
    "at": 1320
+  }
+ ],
+ "what-does-blue-need": [
+  {
+   "src": "/art/what-does-blue-need/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 80
+  },
+  {
+   "src": "/art/what-does-blue-need/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 168
+  },
+  {
+   "src": "/art/what-does-blue-need/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 264
+  },
+  {
+   "src": "/art/what-does-blue-need/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 312
+  },
+  {
+   "src": "/art/what-does-blue-need/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 368
+  },
+  {
+   "src": "/art/what-does-blue-need/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 480
+  },
+  {
+   "src": "/art/what-does-blue-need/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 576
+  },
+  {
+   "src": "/art/what-does-blue-need/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 824
+  },
+  {
+   "src": "/art/what-does-blue-need/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 880
+  },
+  {
+   "src": "/art/what-does-blue-need/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 952
+  },
+  {
+   "src": "/art/what-does-blue-need/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1000
+  },
+  {
+   "src": "/art/what-does-blue-need/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1048
+  },
+  {
+   "src": "/art/what-does-blue-need/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1104
+  },
+  {
+   "src": "/art/what-does-blue-need/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1184
+  },
+  {
+   "src": "/art/what-does-blue-need/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1256
+  },
+  {
+   "src": "/art/what-does-blue-need/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1312
   }
  ],
  "adventures-in-art": [
@@ -1273,6 +1469,202 @@
    "at": 1304
   }
  ],
+ "ticketys-favorite-nursery-rhyme": [
+  {
+   "src": "/art/ticketys-favorite-nursery-rhyme/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/ticketys-favorite-nursery-rhyme/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 120
+  },
+  {
+   "src": "/art/ticketys-favorite-nursery-rhyme/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 216
+  },
+  {
+   "src": "/art/ticketys-favorite-nursery-rhyme/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 264
+  },
+  {
+   "src": "/art/ticketys-favorite-nursery-rhyme/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 320
+  },
+  {
+   "src": "/art/ticketys-favorite-nursery-rhyme/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 408
+  },
+  {
+   "src": "/art/ticketys-favorite-nursery-rhyme/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 520
+  },
+  {
+   "src": "/art/ticketys-favorite-nursery-rhyme/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 584
+  },
+  {
+   "src": "/art/ticketys-favorite-nursery-rhyme/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 672
+  },
+  {
+   "src": "/art/ticketys-favorite-nursery-rhyme/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 720
+  },
+  {
+   "src": "/art/ticketys-favorite-nursery-rhyme/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 768
+  },
+  {
+   "src": "/art/ticketys-favorite-nursery-rhyme/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 824
+  },
+  {
+   "src": "/art/ticketys-favorite-nursery-rhyme/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 960
+  },
+  {
+   "src": "/art/ticketys-favorite-nursery-rhyme/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1064
+  },
+  {
+   "src": "/art/ticketys-favorite-nursery-rhyme/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1168
+  },
+  {
+   "src": "/art/ticketys-favorite-nursery-rhyme/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1248
+  }
+ ],
+ "what-does-blue-want-to-make": [
+  {
+   "src": "/art/what-does-blue-want-to-make/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 120
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 192
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 240
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 296
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 408
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 464
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 688
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 768
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 816
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 920
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1016
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1080
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1192
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1256
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1312
+  }
+ ],
  "blues-news": [
   {
    "src": "/art/blues-news/shot1.webp",
@@ -1371,6 +1763,104 @@
    "at": 1288
   }
  ],
+ "what-is-blue-afraid-of": [
+  {
+   "src": "/art/what-is-blue-afraid-of/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/what-is-blue-afraid-of/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 160
+  },
+  {
+   "src": "/art/what-is-blue-afraid-of/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 232
+  },
+  {
+   "src": "/art/what-is-blue-afraid-of/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 296
+  },
+  {
+   "src": "/art/what-is-blue-afraid-of/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 368
+  },
+  {
+   "src": "/art/what-is-blue-afraid-of/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 464
+  },
+  {
+   "src": "/art/what-is-blue-afraid-of/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 496
+  },
+  {
+   "src": "/art/what-is-blue-afraid-of/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 560
+  },
+  {
+   "src": "/art/what-is-blue-afraid-of/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 608
+  },
+  {
+   "src": "/art/what-is-blue-afraid-of/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 656
+  },
+  {
+   "src": "/art/what-is-blue-afraid-of/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 712
+  },
+  {
+   "src": "/art/what-is-blue-afraid-of/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 848
+  },
+  {
+   "src": "/art/what-is-blue-afraid-of/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 912
+  },
+  {
+   "src": "/art/what-is-blue-afraid-of/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1072
+  },
+  {
+   "src": "/art/what-is-blue-afraid-of/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1152
+  },
+  {
+   "src": "/art/what-is-blue-afraid-of/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1320
+  }
+ ],
  "steve-gets-the-sniffles": [
   {
    "src": "/art/steve-gets-the-sniffles/shot1.webp",
@@ -1467,6 +1957,104 @@
    "w": 708,
    "h": 536,
    "at": 1288
+  }
+ ],
+ "what-does-blue-want-to-build": [
+  {
+   "src": "/art/what-does-blue-want-to-build/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/what-does-blue-want-to-build/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 120
+  },
+  {
+   "src": "/art/what-does-blue-want-to-build/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 208
+  },
+  {
+   "src": "/art/what-does-blue-want-to-build/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 272
+  },
+  {
+   "src": "/art/what-does-blue-want-to-build/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 320
+  },
+  {
+   "src": "/art/what-does-blue-want-to-build/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 384
+  },
+  {
+   "src": "/art/what-does-blue-want-to-build/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 440
+  },
+  {
+   "src": "/art/what-does-blue-want-to-build/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 504
+  },
+  {
+   "src": "/art/what-does-blue-want-to-build/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 568
+  },
+  {
+   "src": "/art/what-does-blue-want-to-build/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 608
+  },
+  {
+   "src": "/art/what-does-blue-want-to-build/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 648
+  },
+  {
+   "src": "/art/what-does-blue-want-to-build/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 720
+  },
+  {
+   "src": "/art/what-does-blue-want-to-build/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 784
+  },
+  {
+   "src": "/art/what-does-blue-want-to-build/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 872
+  },
+  {
+   "src": "/art/what-does-blue-want-to-build/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 976
+  },
+  {
+   "src": "/art/what-does-blue-want-to-build/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1312
   }
  ],
  "blues-abcs": [
@@ -1665,6 +2253,104 @@
    "at": 1344
   }
  ],
+ "what-experiment-does-blue-want-to-try": [
+  {
+   "src": "/art/what-experiment-does-blue-want-to-try/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/what-experiment-does-blue-want-to-try/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 120
+  },
+  {
+   "src": "/art/what-experiment-does-blue-want-to-try/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 224
+  },
+  {
+   "src": "/art/what-experiment-does-blue-want-to-try/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 368
+  },
+  {
+   "src": "/art/what-experiment-does-blue-want-to-try/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 424
+  },
+  {
+   "src": "/art/what-experiment-does-blue-want-to-try/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 512
+  },
+  {
+   "src": "/art/what-experiment-does-blue-want-to-try/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 584
+  },
+  {
+   "src": "/art/what-experiment-does-blue-want-to-try/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 664
+  },
+  {
+   "src": "/art/what-experiment-does-blue-want-to-try/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 712
+  },
+  {
+   "src": "/art/what-experiment-does-blue-want-to-try/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 776
+  },
+  {
+   "src": "/art/what-experiment-does-blue-want-to-try/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 888
+  },
+  {
+   "src": "/art/what-experiment-does-blue-want-to-try/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 952
+  },
+  {
+   "src": "/art/what-experiment-does-blue-want-to-try/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1096
+  },
+  {
+   "src": "/art/what-experiment-does-blue-want-to-try/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1152
+  },
+  {
+   "src": "/art/what-experiment-does-blue-want-to-try/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1240
+  },
+  {
+   "src": "/art/what-experiment-does-blue-want-to-try/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1344
+  }
+ ],
  "blues-senses": [
   {
    "src": "/art/blues-senses/shot1.webp",
@@ -1763,6 +2449,104 @@
    "at": 1272
   }
  ],
+ "what-does-blue-want-to-make-out-of-recycled-things": [
+  {
+   "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 96
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 192
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 272
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 376
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 424
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 504
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 584
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 672
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 760
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 952
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1008
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1064
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1144
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1192
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1256
+  },
+  {
+   "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1336
+  }
+ ],
  "blues-birthday": [
   {
    "src": "/art/blues-birthday/shot1.webp",
@@ -1856,6 +2640,202 @@
   },
   {
    "src": "/art/blues-birthday/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1328
+  }
+ ],
+ "what-was-blues-dream-about": [
+  {
+   "src": "/art/what-was-blues-dream-about/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 72
+  },
+  {
+   "src": "/art/what-was-blues-dream-about/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 160
+  },
+  {
+   "src": "/art/what-was-blues-dream-about/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 256
+  },
+  {
+   "src": "/art/what-was-blues-dream-about/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 304
+  },
+  {
+   "src": "/art/what-was-blues-dream-about/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 424
+  },
+  {
+   "src": "/art/what-was-blues-dream-about/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 488
+  },
+  {
+   "src": "/art/what-was-blues-dream-about/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 544
+  },
+  {
+   "src": "/art/what-was-blues-dream-about/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 672
+  },
+  {
+   "src": "/art/what-was-blues-dream-about/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 736
+  },
+  {
+   "src": "/art/what-was-blues-dream-about/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 800
+  },
+  {
+   "src": "/art/what-was-blues-dream-about/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 864
+  },
+  {
+   "src": "/art/what-was-blues-dream-about/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 936
+  },
+  {
+   "src": "/art/what-was-blues-dream-about/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1016
+  },
+  {
+   "src": "/art/what-was-blues-dream-about/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1088
+  },
+  {
+   "src": "/art/what-was-blues-dream-about/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1144
+  },
+  {
+   "src": "/art/what-was-blues-dream-about/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1216
+  }
+ ],
+ "what-does-blue-want-to-do-with-her-picture": [
+  {
+   "src": "/art/what-does-blue-want-to-do-with-her-picture/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-with-her-picture/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 136
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-with-her-picture/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 224
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-with-her-picture/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 320
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-with-her-picture/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 376
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-with-her-picture/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 448
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-with-her-picture/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 496
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-with-her-picture/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 560
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-with-her-picture/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 744
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-with-her-picture/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 848
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-with-her-picture/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 952
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-with-her-picture/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1008
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-with-her-picture/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1064
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-with-her-picture/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1144
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-with-her-picture/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1224
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-with-her-picture/shot16.webp",
    "w": 708,
    "h": 536,
    "at": 1328
@@ -1957,6 +2937,104 @@
    "w": 708,
    "h": 536,
    "at": 1256
+  }
+ ],
+ "what-does-blue-want-to-do-on-a-rainy-day": [
+  {
+   "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 80
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 144
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 216
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 304
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 368
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 464
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 528
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 640
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 752
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 880
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 944
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 992
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1040
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1104
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1176
+  },
+  {
+   "src": "/art/what-does-blue-want-to-do-on-a-rainy-day/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1264
   }
  ],
  "blues-surprise-at-two-oclock": [
@@ -2155,6 +3233,300 @@
    "at": 1328
   }
  ],
+ "what-game-does-blue-want-to-learn": [
+  {
+   "src": "/art/what-game-does-blue-want-to-learn/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/what-game-does-blue-want-to-learn/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 120
+  },
+  {
+   "src": "/art/what-game-does-blue-want-to-learn/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 160
+  },
+  {
+   "src": "/art/what-game-does-blue-want-to-learn/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 208
+  },
+  {
+   "src": "/art/what-game-does-blue-want-to-learn/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 296
+  },
+  {
+   "src": "/art/what-game-does-blue-want-to-learn/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 352
+  },
+  {
+   "src": "/art/what-game-does-blue-want-to-learn/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 496
+  },
+  {
+   "src": "/art/what-game-does-blue-want-to-learn/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 688
+  },
+  {
+   "src": "/art/what-game-does-blue-want-to-learn/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 784
+  },
+  {
+   "src": "/art/what-game-does-blue-want-to-learn/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 880
+  },
+  {
+   "src": "/art/what-game-does-blue-want-to-learn/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1008
+  },
+  {
+   "src": "/art/what-game-does-blue-want-to-learn/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1056
+  },
+  {
+   "src": "/art/what-game-does-blue-want-to-learn/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1152
+  },
+  {
+   "src": "/art/what-game-does-blue-want-to-learn/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1200
+  },
+  {
+   "src": "/art/what-game-does-blue-want-to-learn/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1256
+  },
+  {
+   "src": "/art/what-game-does-blue-want-to-learn/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1304
+  }
+ ],
+ "what-story-does-blue-want-to-play": [
+  {
+   "src": "/art/what-story-does-blue-want-to-play/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/what-story-does-blue-want-to-play/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 128
+  },
+  {
+   "src": "/art/what-story-does-blue-want-to-play/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 208
+  },
+  {
+   "src": "/art/what-story-does-blue-want-to-play/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 304
+  },
+  {
+   "src": "/art/what-story-does-blue-want-to-play/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 360
+  },
+  {
+   "src": "/art/what-story-does-blue-want-to-play/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 448
+  },
+  {
+   "src": "/art/what-story-does-blue-want-to-play/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 512
+  },
+  {
+   "src": "/art/what-story-does-blue-want-to-play/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 560
+  },
+  {
+   "src": "/art/what-story-does-blue-want-to-play/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 664
+  },
+  {
+   "src": "/art/what-story-does-blue-want-to-play/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 776
+  },
+  {
+   "src": "/art/what-story-does-blue-want-to-play/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 848
+  },
+  {
+   "src": "/art/what-story-does-blue-want-to-play/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 984
+  },
+  {
+   "src": "/art/what-story-does-blue-want-to-play/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1080
+  },
+  {
+   "src": "/art/what-story-does-blue-want-to-play/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1144
+  },
+  {
+   "src": "/art/what-story-does-blue-want-to-play/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1256
+  },
+  {
+   "src": "/art/what-story-does-blue-want-to-play/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1336
+  }
+ ],
+ "what-did-blue-see": [
+  {
+   "src": "/art/what-did-blue-see/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 72
+  },
+  {
+   "src": "/art/what-did-blue-see/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 160
+  },
+  {
+   "src": "/art/what-did-blue-see/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 224
+  },
+  {
+   "src": "/art/what-did-blue-see/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 312
+  },
+  {
+   "src": "/art/what-did-blue-see/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 408
+  },
+  {
+   "src": "/art/what-did-blue-see/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 464
+  },
+  {
+   "src": "/art/what-did-blue-see/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 544
+  },
+  {
+   "src": "/art/what-did-blue-see/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 608
+  },
+  {
+   "src": "/art/what-did-blue-see/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 736
+  },
+  {
+   "src": "/art/what-did-blue-see/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 848
+  },
+  {
+   "src": "/art/what-did-blue-see/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 944
+  },
+  {
+   "src": "/art/what-did-blue-see/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1016
+  },
+  {
+   "src": "/art/what-did-blue-see/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1104
+  },
+  {
+   "src": "/art/what-did-blue-see/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1176
+  },
+  {
+   "src": "/art/what-did-blue-see/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1232
+  },
+  {
+   "src": "/art/what-did-blue-see/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1312
+  }
+ ],
  "nurture": [
   {
    "src": "/art/nurture/shot1.webp",
@@ -2349,6 +3721,104 @@
    "w": 708,
    "h": 536,
    "at": 1280
+  }
+ ],
+ "what-is-blue-trying-to-do": [
+  {
+   "src": "/art/what-is-blue-trying-to-do/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/what-is-blue-trying-to-do/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 128
+  },
+  {
+   "src": "/art/what-is-blue-trying-to-do/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 176
+  },
+  {
+   "src": "/art/what-is-blue-trying-to-do/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 240
+  },
+  {
+   "src": "/art/what-is-blue-trying-to-do/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 296
+  },
+  {
+   "src": "/art/what-is-blue-trying-to-do/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 360
+  },
+  {
+   "src": "/art/what-is-blue-trying-to-do/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 632
+  },
+  {
+   "src": "/art/what-is-blue-trying-to-do/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 680
+  },
+  {
+   "src": "/art/what-is-blue-trying-to-do/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 728
+  },
+  {
+   "src": "/art/what-is-blue-trying-to-do/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 864
+  },
+  {
+   "src": "/art/what-is-blue-trying-to-do/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 912
+  },
+  {
+   "src": "/art/what-is-blue-trying-to-do/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1024
+  },
+  {
+   "src": "/art/what-is-blue-trying-to-do/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1088
+  },
+  {
+   "src": "/art/what-is-blue-trying-to-do/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1160
+  },
+  {
+   "src": "/art/what-is-blue-trying-to-do/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1232
+  },
+  {
+   "src": "/art/what-is-blue-trying-to-do/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1296
   }
  ],
  "blues-big-treasure-hunt": [
@@ -2643,6 +4113,202 @@
    "w": 708,
    "h": 536,
    "at": 1248
+  }
+ ],
+ "weight-and-balance": [
+  {
+   "src": "/art/weight-and-balance/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/weight-and-balance/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 128
+  },
+  {
+   "src": "/art/weight-and-balance/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 184
+  },
+  {
+   "src": "/art/weight-and-balance/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 272
+  },
+  {
+   "src": "/art/weight-and-balance/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 320
+  },
+  {
+   "src": "/art/weight-and-balance/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 432
+  },
+  {
+   "src": "/art/weight-and-balance/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 520
+  },
+  {
+   "src": "/art/weight-and-balance/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 568
+  },
+  {
+   "src": "/art/weight-and-balance/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 640
+  },
+  {
+   "src": "/art/weight-and-balance/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 696
+  },
+  {
+   "src": "/art/weight-and-balance/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 824
+  },
+  {
+   "src": "/art/weight-and-balance/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1128
+  },
+  {
+   "src": "/art/weight-and-balance/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1184
+  },
+  {
+   "src": "/art/weight-and-balance/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1240
+  },
+  {
+   "src": "/art/weight-and-balance/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1296
+  },
+  {
+   "src": "/art/weight-and-balance/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1344
+  }
+ ],
+ "whats-that-sound": [
+  {
+   "src": "/art/whats-that-sound/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/whats-that-sound/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 104
+  },
+  {
+   "src": "/art/whats-that-sound/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 168
+  },
+  {
+   "src": "/art/whats-that-sound/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 264
+  },
+  {
+   "src": "/art/whats-that-sound/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 312
+  },
+  {
+   "src": "/art/whats-that-sound/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 376
+  },
+  {
+   "src": "/art/whats-that-sound/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 432
+  },
+  {
+   "src": "/art/whats-that-sound/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 488
+  },
+  {
+   "src": "/art/whats-that-sound/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 544
+  },
+  {
+   "src": "/art/whats-that-sound/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 624
+  },
+  {
+   "src": "/art/whats-that-sound/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 720
+  },
+  {
+   "src": "/art/whats-that-sound/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 928
+  },
+  {
+   "src": "/art/whats-that-sound/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1104
+  },
+  {
+   "src": "/art/whats-that-sound/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1192
+  },
+  {
+   "src": "/art/whats-that-sound/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1296
+  },
+  {
+   "src": "/art/whats-that-sound/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1344
   }
  ],
  "animal-behavior": [
@@ -3821,6 +5487,104 @@
    "at": 1344
   }
  ],
+ "whats-so-funny": [
+  {
+   "src": "/art/whats-so-funny/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/whats-so-funny/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 144
+  },
+  {
+   "src": "/art/whats-so-funny/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 272
+  },
+  {
+   "src": "/art/whats-so-funny/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 360
+  },
+  {
+   "src": "/art/whats-so-funny/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 448
+  },
+  {
+   "src": "/art/whats-so-funny/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 608
+  },
+  {
+   "src": "/art/whats-so-funny/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 696
+  },
+  {
+   "src": "/art/whats-so-funny/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 760
+  },
+  {
+   "src": "/art/whats-so-funny/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 896
+  },
+  {
+   "src": "/art/whats-so-funny/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 936
+  },
+  {
+   "src": "/art/whats-so-funny/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 992
+  },
+  {
+   "src": "/art/whats-so-funny/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1056
+  },
+  {
+   "src": "/art/whats-so-funny/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1112
+  },
+  {
+   "src": "/art/whats-so-funny/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1168
+  },
+  {
+   "src": "/art/whats-so-funny/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1224
+  },
+  {
+   "src": "/art/whats-so-funny/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1328
+  }
+ ],
  "blues-big-costume-party": [
   {
    "src": "/art/blues-big-costume-party/shot1.webp",
@@ -4211,6 +5975,202 @@
    "w": 708,
    "h": 536,
    "at": 1320
+  }
+ ],
+ "the-wrong-shirt": [
+  {
+   "src": "/art/the-wrong-shirt/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/the-wrong-shirt/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 112
+  },
+  {
+   "src": "/art/the-wrong-shirt/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 192
+  },
+  {
+   "src": "/art/the-wrong-shirt/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 232
+  },
+  {
+   "src": "/art/the-wrong-shirt/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 272
+  },
+  {
+   "src": "/art/the-wrong-shirt/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 376
+  },
+  {
+   "src": "/art/the-wrong-shirt/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 448
+  },
+  {
+   "src": "/art/the-wrong-shirt/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 576
+  },
+  {
+   "src": "/art/the-wrong-shirt/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 640
+  },
+  {
+   "src": "/art/the-wrong-shirt/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 736
+  },
+  {
+   "src": "/art/the-wrong-shirt/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 872
+  },
+  {
+   "src": "/art/the-wrong-shirt/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 928
+  },
+  {
+   "src": "/art/the-wrong-shirt/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 992
+  },
+  {
+   "src": "/art/the-wrong-shirt/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1048
+  },
+  {
+   "src": "/art/the-wrong-shirt/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1112
+  },
+  {
+   "src": "/art/the-wrong-shirt/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1192
+  }
+ ],
+ "words": [
+  {
+   "src": "/art/words/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/words/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 128
+  },
+  {
+   "src": "/art/words/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 192
+  },
+  {
+   "src": "/art/words/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 264
+  },
+  {
+   "src": "/art/words/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 352
+  },
+  {
+   "src": "/art/words/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 448
+  },
+  {
+   "src": "/art/words/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 560
+  },
+  {
+   "src": "/art/words/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 664
+  },
+  {
+   "src": "/art/words/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 720
+  },
+  {
+   "src": "/art/words/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 768
+  },
+  {
+   "src": "/art/words/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 816
+  },
+  {
+   "src": "/art/words/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 872
+  },
+  {
+   "src": "/art/words/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1024
+  },
+  {
+   "src": "/art/words/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1184
+  },
+  {
+   "src": "/art/words/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1232
+  },
+  {
+   "src": "/art/words/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1344
   }
  ],
  "shy": [
@@ -5193,6 +7153,104 @@
    "at": 1344
   }
  ],
+ "whats-new-blue": [
+  {
+   "src": "/art/whats-new-blue/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 72
+  },
+  {
+   "src": "/art/whats-new-blue/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 168
+  },
+  {
+   "src": "/art/whats-new-blue/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 288
+  },
+  {
+   "src": "/art/whats-new-blue/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 360
+  },
+  {
+   "src": "/art/whats-new-blue/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 440
+  },
+  {
+   "src": "/art/whats-new-blue/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 496
+  },
+  {
+   "src": "/art/whats-new-blue/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 552
+  },
+  {
+   "src": "/art/whats-new-blue/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 616
+  },
+  {
+   "src": "/art/whats-new-blue/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 664
+  },
+  {
+   "src": "/art/whats-new-blue/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 736
+  },
+  {
+   "src": "/art/whats-new-blue/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 832
+  },
+  {
+   "src": "/art/whats-new-blue/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1096
+  },
+  {
+   "src": "/art/whats-new-blue/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1152
+  },
+  {
+   "src": "/art/whats-new-blue/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1216
+  },
+  {
+   "src": "/art/whats-new-blue/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1264
+  },
+  {
+   "src": "/art/whats-new-blue/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1304
+  }
+ ],
  "blues-new-place": [
   {
    "src": "/art/blues-new-place/shot1.webp",
@@ -5678,6 +7736,202 @@
   },
   {
    "src": "/art/bugs/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1344
+  }
+ ],
+ "un-d-a-con-plum": [
+  {
+   "src": "/art/un-d-a-con-plum/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/un-d-a-con-plum/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 184
+  },
+  {
+   "src": "/art/un-d-a-con-plum/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 232
+  },
+  {
+   "src": "/art/un-d-a-con-plum/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 360
+  },
+  {
+   "src": "/art/un-d-a-con-plum/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 416
+  },
+  {
+   "src": "/art/un-d-a-con-plum/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 472
+  },
+  {
+   "src": "/art/un-d-a-con-plum/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 520
+  },
+  {
+   "src": "/art/un-d-a-con-plum/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 616
+  },
+  {
+   "src": "/art/un-d-a-con-plum/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 680
+  },
+  {
+   "src": "/art/un-d-a-con-plum/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 736
+  },
+  {
+   "src": "/art/un-d-a-con-plum/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 800
+  },
+  {
+   "src": "/art/un-d-a-con-plum/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1000
+  },
+  {
+   "src": "/art/un-d-a-con-plum/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1080
+  },
+  {
+   "src": "/art/un-d-a-con-plum/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1136
+  },
+  {
+   "src": "/art/un-d-a-con-plum/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1200
+  },
+  {
+   "src": "/art/un-d-a-con-plum/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1320
+  }
+ ],
+ "whats-inside": [
+  {
+   "src": "/art/whats-inside/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 72
+  },
+  {
+   "src": "/art/whats-inside/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 168
+  },
+  {
+   "src": "/art/whats-inside/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 224
+  },
+  {
+   "src": "/art/whats-inside/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 344
+  },
+  {
+   "src": "/art/whats-inside/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 432
+  },
+  {
+   "src": "/art/whats-inside/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 584
+  },
+  {
+   "src": "/art/whats-inside/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 680
+  },
+  {
+   "src": "/art/whats-inside/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 752
+  },
+  {
+   "src": "/art/whats-inside/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 808
+  },
+  {
+   "src": "/art/whats-inside/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 912
+  },
+  {
+   "src": "/art/whats-inside/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 968
+  },
+  {
+   "src": "/art/whats-inside/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1120
+  },
+  {
+   "src": "/art/whats-inside/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1192
+  },
+  {
+   "src": "/art/whats-inside/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1240
+  },
+  {
+   "src": "/art/whats-inside/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1296
+  },
+  {
+   "src": "/art/whats-inside/shot16.webp",
    "w": 708,
    "h": 536,
    "at": 1344
@@ -7251,6 +9505,202 @@
    "at": 1328
   }
  ],
+ "shape-searchers": [
+  {
+   "src": "/art/shape-searchers/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/shape-searchers/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 128
+  },
+  {
+   "src": "/art/shape-searchers/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 384
+  },
+  {
+   "src": "/art/shape-searchers/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 480
+  },
+  {
+   "src": "/art/shape-searchers/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 552
+  },
+  {
+   "src": "/art/shape-searchers/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 600
+  },
+  {
+   "src": "/art/shape-searchers/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 656
+  },
+  {
+   "src": "/art/shape-searchers/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 712
+  },
+  {
+   "src": "/art/shape-searchers/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 760
+  },
+  {
+   "src": "/art/shape-searchers/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 816
+  },
+  {
+   "src": "/art/shape-searchers/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 872
+  },
+  {
+   "src": "/art/shape-searchers/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 976
+  },
+  {
+   "src": "/art/shape-searchers/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1040
+  },
+  {
+   "src": "/art/shape-searchers/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1144
+  },
+  {
+   "src": "/art/shape-searchers/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1240
+  },
+  {
+   "src": "/art/shape-searchers/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1304
+  }
+ ],
+ "blue-goes-to-the-doctor": [
+  {
+   "src": "/art/blue-goes-to-the-doctor/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/blue-goes-to-the-doctor/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 144
+  },
+  {
+   "src": "/art/blue-goes-to-the-doctor/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 232
+  },
+  {
+   "src": "/art/blue-goes-to-the-doctor/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 312
+  },
+  {
+   "src": "/art/blue-goes-to-the-doctor/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 376
+  },
+  {
+   "src": "/art/blue-goes-to-the-doctor/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 440
+  },
+  {
+   "src": "/art/blue-goes-to-the-doctor/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 536
+  },
+  {
+   "src": "/art/blue-goes-to-the-doctor/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 584
+  },
+  {
+   "src": "/art/blue-goes-to-the-doctor/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 632
+  },
+  {
+   "src": "/art/blue-goes-to-the-doctor/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 768
+  },
+  {
+   "src": "/art/blue-goes-to-the-doctor/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 824
+  },
+  {
+   "src": "/art/blue-goes-to-the-doctor/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 880
+  },
+  {
+   "src": "/art/blue-goes-to-the-doctor/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 968
+  },
+  {
+   "src": "/art/blue-goes-to-the-doctor/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1168
+  },
+  {
+   "src": "/art/blue-goes-to-the-doctor/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1224
+  },
+  {
+   "src": "/art/blue-goes-to-the-doctor/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1328
+  }
+ ],
  "contraptions": [
   {
    "src": "/art/contraptions/shot1.webp",
@@ -7545,6 +9995,1672 @@
    "at": 1336
   }
  ],
+ "dress-up-day": [
+  {
+   "src": "/art/dress-up-day/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 96
+  },
+  {
+   "src": "/art/dress-up-day/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 160
+  },
+  {
+   "src": "/art/dress-up-day/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 216
+  },
+  {
+   "src": "/art/dress-up-day/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 272
+  },
+  {
+   "src": "/art/dress-up-day/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 360
+  },
+  {
+   "src": "/art/dress-up-day/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 464
+  },
+  {
+   "src": "/art/dress-up-day/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 536
+  },
+  {
+   "src": "/art/dress-up-day/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 648
+  },
+  {
+   "src": "/art/dress-up-day/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 704
+  },
+  {
+   "src": "/art/dress-up-day/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 840
+  },
+  {
+   "src": "/art/dress-up-day/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 912
+  },
+  {
+   "src": "/art/dress-up-day/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 984
+  },
+  {
+   "src": "/art/dress-up-day/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1048
+  },
+  {
+   "src": "/art/dress-up-day/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1112
+  },
+  {
+   "src": "/art/dress-up-day/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1208
+  },
+  {
+   "src": "/art/dress-up-day/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1320
+  }
+ ],
+ "blues-big-band": [
+  {
+   "src": "/art/blues-big-band/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 80
+  },
+  {
+   "src": "/art/blues-big-band/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 168
+  },
+  {
+   "src": "/art/blues-big-band/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 232
+  },
+  {
+   "src": "/art/blues-big-band/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 320
+  },
+  {
+   "src": "/art/blues-big-band/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 416
+  },
+  {
+   "src": "/art/blues-big-band/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 472
+  },
+  {
+   "src": "/art/blues-big-band/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 552
+  },
+  {
+   "src": "/art/blues-big-band/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 744
+  },
+  {
+   "src": "/art/blues-big-band/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 808
+  },
+  {
+   "src": "/art/blues-big-band/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 888
+  },
+  {
+   "src": "/art/blues-big-band/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 928
+  },
+  {
+   "src": "/art/blues-big-band/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 968
+  },
+  {
+   "src": "/art/blues-big-band/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1064
+  },
+  {
+   "src": "/art/blues-big-band/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1160
+  },
+  {
+   "src": "/art/blues-big-band/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1208
+  },
+  {
+   "src": "/art/blues-big-band/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1304
+  }
+ ],
+ "up-down-all-around": [
+  {
+   "src": "/art/up-down-all-around/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/up-down-all-around/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 168
+  },
+  {
+   "src": "/art/up-down-all-around/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 328
+  },
+  {
+   "src": "/art/up-down-all-around/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 416
+  },
+  {
+   "src": "/art/up-down-all-around/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 520
+  },
+  {
+   "src": "/art/up-down-all-around/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 576
+  },
+  {
+   "src": "/art/up-down-all-around/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 656
+  },
+  {
+   "src": "/art/up-down-all-around/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 712
+  },
+  {
+   "src": "/art/up-down-all-around/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 784
+  },
+  {
+   "src": "/art/up-down-all-around/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 848
+  },
+  {
+   "src": "/art/up-down-all-around/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 952
+  },
+  {
+   "src": "/art/up-down-all-around/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1000
+  },
+  {
+   "src": "/art/up-down-all-around/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1048
+  },
+  {
+   "src": "/art/up-down-all-around/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1160
+  },
+  {
+   "src": "/art/up-down-all-around/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1264
+  },
+  {
+   "src": "/art/up-down-all-around/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1312
+  }
+ ],
+ "story-wall": [
+  {
+   "src": "/art/story-wall/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/story-wall/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 120
+  },
+  {
+   "src": "/art/story-wall/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 176
+  },
+  {
+   "src": "/art/story-wall/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 248
+  },
+  {
+   "src": "/art/story-wall/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 368
+  },
+  {
+   "src": "/art/story-wall/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 432
+  },
+  {
+   "src": "/art/story-wall/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 512
+  },
+  {
+   "src": "/art/story-wall/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 600
+  },
+  {
+   "src": "/art/story-wall/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 760
+  },
+  {
+   "src": "/art/story-wall/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 832
+  },
+  {
+   "src": "/art/story-wall/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 896
+  },
+  {
+   "src": "/art/story-wall/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 952
+  },
+  {
+   "src": "/art/story-wall/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1000
+  },
+  {
+   "src": "/art/story-wall/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1120
+  },
+  {
+   "src": "/art/story-wall/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1216
+  },
+  {
+   "src": "/art/story-wall/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1320
+  }
+ ],
+ "the-alphabet-train": [
+  {
+   "src": "/art/the-alphabet-train/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/the-alphabet-train/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 120
+  },
+  {
+   "src": "/art/the-alphabet-train/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 232
+  },
+  {
+   "src": "/art/the-alphabet-train/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 288
+  },
+  {
+   "src": "/art/the-alphabet-train/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 368
+  },
+  {
+   "src": "/art/the-alphabet-train/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 480
+  },
+  {
+   "src": "/art/the-alphabet-train/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 536
+  },
+  {
+   "src": "/art/the-alphabet-train/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 592
+  },
+  {
+   "src": "/art/the-alphabet-train/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 648
+  },
+  {
+   "src": "/art/the-alphabet-train/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 696
+  },
+  {
+   "src": "/art/the-alphabet-train/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 840
+  },
+  {
+   "src": "/art/the-alphabet-train/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 928
+  },
+  {
+   "src": "/art/the-alphabet-train/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 984
+  },
+  {
+   "src": "/art/the-alphabet-train/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1112
+  },
+  {
+   "src": "/art/the-alphabet-train/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1208
+  },
+  {
+   "src": "/art/the-alphabet-train/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1312
+  }
+ ],
+ "numbers-everywhere": [
+  {
+   "src": "/art/numbers-everywhere/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/numbers-everywhere/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 112
+  },
+  {
+   "src": "/art/numbers-everywhere/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 160
+  },
+  {
+   "src": "/art/numbers-everywhere/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 240
+  },
+  {
+   "src": "/art/numbers-everywhere/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 288
+  },
+  {
+   "src": "/art/numbers-everywhere/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 344
+  },
+  {
+   "src": "/art/numbers-everywhere/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 448
+  },
+  {
+   "src": "/art/numbers-everywhere/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 528
+  },
+  {
+   "src": "/art/numbers-everywhere/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 592
+  },
+  {
+   "src": "/art/numbers-everywhere/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 664
+  },
+  {
+   "src": "/art/numbers-everywhere/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 776
+  },
+  {
+   "src": "/art/numbers-everywhere/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 840
+  },
+  {
+   "src": "/art/numbers-everywhere/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 896
+  },
+  {
+   "src": "/art/numbers-everywhere/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 992
+  },
+  {
+   "src": "/art/numbers-everywhere/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1152
+  },
+  {
+   "src": "/art/numbers-everywhere/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1296
+  }
+ ],
+ "blues-predictions": [
+  {
+   "src": "/art/blues-predictions/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 128
+  },
+  {
+   "src": "/art/blues-predictions/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 216
+  },
+  {
+   "src": "/art/blues-predictions/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 280
+  },
+  {
+   "src": "/art/blues-predictions/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 320
+  },
+  {
+   "src": "/art/blues-predictions/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 368
+  },
+  {
+   "src": "/art/blues-predictions/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 432
+  },
+  {
+   "src": "/art/blues-predictions/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 488
+  },
+  {
+   "src": "/art/blues-predictions/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 552
+  },
+  {
+   "src": "/art/blues-predictions/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 624
+  },
+  {
+   "src": "/art/blues-predictions/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 696
+  },
+  {
+   "src": "/art/blues-predictions/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 848
+  },
+  {
+   "src": "/art/blues-predictions/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1024
+  },
+  {
+   "src": "/art/blues-predictions/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1080
+  },
+  {
+   "src": "/art/blues-predictions/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1128
+  },
+  {
+   "src": "/art/blues-predictions/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1256
+  },
+  {
+   "src": "/art/blues-predictions/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1328
+  }
+ ],
+ "our-neighborhood-festival": [
+  {
+   "src": "/art/our-neighborhood-festival/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/our-neighborhood-festival/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 144
+  },
+  {
+   "src": "/art/our-neighborhood-festival/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 208
+  },
+  {
+   "src": "/art/our-neighborhood-festival/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 304
+  },
+  {
+   "src": "/art/our-neighborhood-festival/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 376
+  },
+  {
+   "src": "/art/our-neighborhood-festival/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 424
+  },
+  {
+   "src": "/art/our-neighborhood-festival/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 520
+  },
+  {
+   "src": "/art/our-neighborhood-festival/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 624
+  },
+  {
+   "src": "/art/our-neighborhood-festival/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 712
+  },
+  {
+   "src": "/art/our-neighborhood-festival/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 792
+  },
+  {
+   "src": "/art/our-neighborhood-festival/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 880
+  },
+  {
+   "src": "/art/our-neighborhood-festival/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 960
+  },
+  {
+   "src": "/art/our-neighborhood-festival/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1056
+  },
+  {
+   "src": "/art/our-neighborhood-festival/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1112
+  },
+  {
+   "src": "/art/our-neighborhood-festival/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1224
+  },
+  {
+   "src": "/art/our-neighborhood-festival/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1328
+  }
+ ],
+ "blue-takes-you-to-school": [
+  {
+   "src": "/art/blue-takes-you-to-school/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 80
+  },
+  {
+   "src": "/art/blue-takes-you-to-school/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 144
+  },
+  {
+   "src": "/art/blue-takes-you-to-school/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 232
+  },
+  {
+   "src": "/art/blue-takes-you-to-school/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 392
+  },
+  {
+   "src": "/art/blue-takes-you-to-school/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 448
+  },
+  {
+   "src": "/art/blue-takes-you-to-school/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 520
+  },
+  {
+   "src": "/art/blue-takes-you-to-school/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 672
+  },
+  {
+   "src": "/art/blue-takes-you-to-school/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 784
+  },
+  {
+   "src": "/art/blue-takes-you-to-school/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 832
+  },
+  {
+   "src": "/art/blue-takes-you-to-school/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 880
+  },
+  {
+   "src": "/art/blue-takes-you-to-school/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 936
+  },
+  {
+   "src": "/art/blue-takes-you-to-school/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1024
+  },
+  {
+   "src": "/art/blue-takes-you-to-school/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1128
+  },
+  {
+   "src": "/art/blue-takes-you-to-school/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1208
+  },
+  {
+   "src": "/art/blue-takes-you-to-school/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1256
+  },
+  {
+   "src": "/art/blue-takes-you-to-school/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1304
+  }
+ ],
+ "meet-polka-dots": [
+  {
+   "src": "/art/meet-polka-dots/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/meet-polka-dots/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 112
+  },
+  {
+   "src": "/art/meet-polka-dots/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 160
+  },
+  {
+   "src": "/art/meet-polka-dots/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 344
+  },
+  {
+   "src": "/art/meet-polka-dots/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 448
+  },
+  {
+   "src": "/art/meet-polka-dots/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 536
+  },
+  {
+   "src": "/art/meet-polka-dots/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 584
+  },
+  {
+   "src": "/art/meet-polka-dots/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 856
+  },
+  {
+   "src": "/art/meet-polka-dots/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 920
+  },
+  {
+   "src": "/art/meet-polka-dots/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 968
+  },
+  {
+   "src": "/art/meet-polka-dots/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1008
+  },
+  {
+   "src": "/art/meet-polka-dots/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1048
+  },
+  {
+   "src": "/art/meet-polka-dots/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1120
+  },
+  {
+   "src": "/art/meet-polka-dots/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1184
+  },
+  {
+   "src": "/art/meet-polka-dots/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1248
+  },
+  {
+   "src": "/art/meet-polka-dots/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1296
+  }
+ ],
+ "the-scavenger-hunt": [
+  {
+   "src": "/art/the-scavenger-hunt/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 72
+  },
+  {
+   "src": "/art/the-scavenger-hunt/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 168
+  },
+  {
+   "src": "/art/the-scavenger-hunt/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 296
+  },
+  {
+   "src": "/art/the-scavenger-hunt/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 344
+  },
+  {
+   "src": "/art/the-scavenger-hunt/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 408
+  },
+  {
+   "src": "/art/the-scavenger-hunt/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 472
+  },
+  {
+   "src": "/art/the-scavenger-hunt/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 552
+  },
+  {
+   "src": "/art/the-scavenger-hunt/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 616
+  },
+  {
+   "src": "/art/the-scavenger-hunt/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 680
+  },
+  {
+   "src": "/art/the-scavenger-hunt/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 744
+  },
+  {
+   "src": "/art/the-scavenger-hunt/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 840
+  },
+  {
+   "src": "/art/the-scavenger-hunt/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1016
+  },
+  {
+   "src": "/art/the-scavenger-hunt/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1088
+  },
+  {
+   "src": "/art/the-scavenger-hunt/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1152
+  },
+  {
+   "src": "/art/the-scavenger-hunt/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1280
+  },
+  {
+   "src": "/art/the-scavenger-hunt/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1336
+  }
+ ],
+ "lets-write": [
+  {
+   "src": "/art/lets-write/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/lets-write/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 112
+  },
+  {
+   "src": "/art/lets-write/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 216
+  },
+  {
+   "src": "/art/lets-write/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 352
+  },
+  {
+   "src": "/art/lets-write/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 416
+  },
+  {
+   "src": "/art/lets-write/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 496
+  },
+  {
+   "src": "/art/lets-write/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 576
+  },
+  {
+   "src": "/art/lets-write/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 632
+  },
+  {
+   "src": "/art/lets-write/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 712
+  },
+  {
+   "src": "/art/lets-write/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 760
+  },
+  {
+   "src": "/art/lets-write/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1000
+  },
+  {
+   "src": "/art/lets-write/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1064
+  },
+  {
+   "src": "/art/lets-write/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1160
+  },
+  {
+   "src": "/art/lets-write/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1224
+  },
+  {
+   "src": "/art/lets-write/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1272
+  },
+  {
+   "src": "/art/lets-write/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1320
+  }
+ ],
+ "magentas-messages": [
+  {
+   "src": "/art/magentas-messages/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/magentas-messages/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 136
+  },
+  {
+   "src": "/art/magentas-messages/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 248
+  },
+  {
+   "src": "/art/magentas-messages/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 312
+  },
+  {
+   "src": "/art/magentas-messages/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 408
+  },
+  {
+   "src": "/art/magentas-messages/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 472
+  },
+  {
+   "src": "/art/magentas-messages/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 536
+  },
+  {
+   "src": "/art/magentas-messages/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 616
+  },
+  {
+   "src": "/art/magentas-messages/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 800
+  },
+  {
+   "src": "/art/magentas-messages/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 896
+  },
+  {
+   "src": "/art/magentas-messages/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 952
+  },
+  {
+   "src": "/art/magentas-messages/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1008
+  },
+  {
+   "src": "/art/magentas-messages/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1144
+  },
+  {
+   "src": "/art/magentas-messages/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1224
+  },
+  {
+   "src": "/art/magentas-messages/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1280
+  },
+  {
+   "src": "/art/magentas-messages/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1336
+  }
+ ],
+ "body-language": [
+  {
+   "src": "/art/body-language/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 72
+  },
+  {
+   "src": "/art/body-language/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 144
+  },
+  {
+   "src": "/art/body-language/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 192
+  },
+  {
+   "src": "/art/body-language/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 320
+  },
+  {
+   "src": "/art/body-language/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 400
+  },
+  {
+   "src": "/art/body-language/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 464
+  },
+  {
+   "src": "/art/body-language/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 552
+  },
+  {
+   "src": "/art/body-language/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 624
+  },
+  {
+   "src": "/art/body-language/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 720
+  },
+  {
+   "src": "/art/body-language/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 776
+  },
+  {
+   "src": "/art/body-language/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 856
+  },
+  {
+   "src": "/art/body-language/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 944
+  },
+  {
+   "src": "/art/body-language/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1032
+  },
+  {
+   "src": "/art/body-language/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1136
+  },
+  {
+   "src": "/art/body-language/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1192
+  },
+  {
+   "src": "/art/body-language/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1312
+  }
+ ],
+ "blues-big-car-trip": [
+  {
+   "src": "/art/blues-big-car-trip/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 72
+  },
+  {
+   "src": "/art/blues-big-car-trip/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 120
+  },
+  {
+   "src": "/art/blues-big-car-trip/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 168
+  },
+  {
+   "src": "/art/blues-big-car-trip/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 312
+  },
+  {
+   "src": "/art/blues-big-car-trip/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 376
+  },
+  {
+   "src": "/art/blues-big-car-trip/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 440
+  },
+  {
+   "src": "/art/blues-big-car-trip/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 584
+  },
+  {
+   "src": "/art/blues-big-car-trip/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 696
+  },
+  {
+   "src": "/art/blues-big-car-trip/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 752
+  },
+  {
+   "src": "/art/blues-big-car-trip/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 832
+  },
+  {
+   "src": "/art/blues-big-car-trip/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 872
+  },
+  {
+   "src": "/art/blues-big-car-trip/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 984
+  },
+  {
+   "src": "/art/blues-big-car-trip/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1048
+  },
+  {
+   "src": "/art/blues-big-car-trip/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1120
+  },
+  {
+   "src": "/art/blues-big-car-trip/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1216
+  },
+  {
+   "src": "/art/blues-big-car-trip/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1288
+  }
+ ],
+ "look-carefully": [
+  {
+   "src": "/art/look-carefully/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/look-carefully/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 152
+  },
+  {
+   "src": "/art/look-carefully/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 208
+  },
+  {
+   "src": "/art/look-carefully/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 296
+  },
+  {
+   "src": "/art/look-carefully/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 344
+  },
+  {
+   "src": "/art/look-carefully/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 400
+  },
+  {
+   "src": "/art/look-carefully/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 576
+  },
+  {
+   "src": "/art/look-carefully/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 640
+  },
+  {
+   "src": "/art/look-carefully/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 776
+  },
+  {
+   "src": "/art/look-carefully/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 904
+  },
+  {
+   "src": "/art/look-carefully/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 992
+  },
+  {
+   "src": "/art/look-carefully/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1056
+  },
+  {
+   "src": "/art/look-carefully/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1120
+  },
+  {
+   "src": "/art/look-carefully/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1184
+  },
+  {
+   "src": "/art/look-carefully/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1248
+  },
+  {
+   "src": "/art/look-carefully/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1304
+  }
+ ],
+ "i-did-that": [
+  {
+   "src": "/art/i-did-that/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/i-did-that/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 104
+  },
+  {
+   "src": "/art/i-did-that/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 152
+  },
+  {
+   "src": "/art/i-did-that/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 344
+  },
+  {
+   "src": "/art/i-did-that/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 408
+  },
+  {
+   "src": "/art/i-did-that/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 496
+  },
+  {
+   "src": "/art/i-did-that/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 560
+  },
+  {
+   "src": "/art/i-did-that/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 704
+  },
+  {
+   "src": "/art/i-did-that/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 776
+  },
+  {
+   "src": "/art/i-did-that/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 832
+  },
+  {
+   "src": "/art/i-did-that/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 912
+  },
+  {
+   "src": "/art/i-did-that/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 968
+  },
+  {
+   "src": "/art/i-did-that/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1056
+  },
+  {
+   "src": "/art/i-did-that/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1144
+  },
+  {
+   "src": "/art/i-did-that/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1208
+  },
+  {
+   "src": "/art/i-did-that/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1296
+  }
+ ],
  "animals-in-our-house": [
   {
    "src": "/art/animals-in-our-house/shot1.webp",
@@ -7641,6 +11757,1672 @@
    "w": 708,
    "h": 536,
    "at": 1328
+  }
+ ],
+ "morning-music": [
+  {
+   "src": "/art/morning-music/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 72
+  },
+  {
+   "src": "/art/morning-music/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 152
+  },
+  {
+   "src": "/art/morning-music/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 216
+  },
+  {
+   "src": "/art/morning-music/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 280
+  },
+  {
+   "src": "/art/morning-music/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 328
+  },
+  {
+   "src": "/art/morning-music/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 448
+  },
+  {
+   "src": "/art/morning-music/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 496
+  },
+  {
+   "src": "/art/morning-music/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 536
+  },
+  {
+   "src": "/art/morning-music/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 600
+  },
+  {
+   "src": "/art/morning-music/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 656
+  },
+  {
+   "src": "/art/morning-music/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 776
+  },
+  {
+   "src": "/art/morning-music/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 936
+  },
+  {
+   "src": "/art/morning-music/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1008
+  },
+  {
+   "src": "/art/morning-music/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1096
+  },
+  {
+   "src": "/art/morning-music/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1184
+  },
+  {
+   "src": "/art/morning-music/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1304
+  }
+ ],
+ "rhyme-time": [
+  {
+   "src": "/art/rhyme-time/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/rhyme-time/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 112
+  },
+  {
+   "src": "/art/rhyme-time/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 168
+  },
+  {
+   "src": "/art/rhyme-time/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 224
+  },
+  {
+   "src": "/art/rhyme-time/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 328
+  },
+  {
+   "src": "/art/rhyme-time/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 400
+  },
+  {
+   "src": "/art/rhyme-time/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 472
+  },
+  {
+   "src": "/art/rhyme-time/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 584
+  },
+  {
+   "src": "/art/rhyme-time/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 672
+  },
+  {
+   "src": "/art/rhyme-time/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 816
+  },
+  {
+   "src": "/art/rhyme-time/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 968
+  },
+  {
+   "src": "/art/rhyme-time/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1032
+  },
+  {
+   "src": "/art/rhyme-time/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1120
+  },
+  {
+   "src": "/art/rhyme-time/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1224
+  },
+  {
+   "src": "/art/rhyme-time/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1288
+  },
+  {
+   "src": "/art/rhyme-time/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1344
+  }
+ ],
+ "puppets": [
+  {
+   "src": "/art/puppets/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/puppets/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 168
+  },
+  {
+   "src": "/art/puppets/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 352
+  },
+  {
+   "src": "/art/puppets/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 400
+  },
+  {
+   "src": "/art/puppets/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 488
+  },
+  {
+   "src": "/art/puppets/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 568
+  },
+  {
+   "src": "/art/puppets/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 624
+  },
+  {
+   "src": "/art/puppets/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 744
+  },
+  {
+   "src": "/art/puppets/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 816
+  },
+  {
+   "src": "/art/puppets/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 880
+  },
+  {
+   "src": "/art/puppets/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 952
+  },
+  {
+   "src": "/art/puppets/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1008
+  },
+  {
+   "src": "/art/puppets/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1096
+  },
+  {
+   "src": "/art/puppets/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1168
+  },
+  {
+   "src": "/art/puppets/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1272
+  },
+  {
+   "src": "/art/puppets/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1328
+  }
+ ],
+ "blues-book-nook": [
+  {
+   "src": "/art/blues-book-nook/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/blues-book-nook/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 144
+  },
+  {
+   "src": "/art/blues-book-nook/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 216
+  },
+  {
+   "src": "/art/blues-book-nook/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 312
+  },
+  {
+   "src": "/art/blues-book-nook/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 392
+  },
+  {
+   "src": "/art/blues-book-nook/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 472
+  },
+  {
+   "src": "/art/blues-book-nook/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 536
+  },
+  {
+   "src": "/art/blues-book-nook/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 584
+  },
+  {
+   "src": "/art/blues-book-nook/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 632
+  },
+  {
+   "src": "/art/blues-book-nook/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 792
+  },
+  {
+   "src": "/art/blues-book-nook/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 880
+  },
+  {
+   "src": "/art/blues-book-nook/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 944
+  },
+  {
+   "src": "/art/blues-book-nook/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1096
+  },
+  {
+   "src": "/art/blues-book-nook/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1168
+  },
+  {
+   "src": "/art/blues-book-nook/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1224
+  },
+  {
+   "src": "/art/blues-book-nook/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1288
+  }
+ ],
+ "blues-first-holiday": [
+  {
+   "src": "/art/blues-first-holiday/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/blues-first-holiday/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 128
+  },
+  {
+   "src": "/art/blues-first-holiday/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 216
+  },
+  {
+   "src": "/art/blues-first-holiday/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 304
+  },
+  {
+   "src": "/art/blues-first-holiday/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 368
+  },
+  {
+   "src": "/art/blues-first-holiday/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 424
+  },
+  {
+   "src": "/art/blues-first-holiday/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 488
+  },
+  {
+   "src": "/art/blues-first-holiday/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 536
+  },
+  {
+   "src": "/art/blues-first-holiday/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 576
+  },
+  {
+   "src": "/art/blues-first-holiday/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 640
+  },
+  {
+   "src": "/art/blues-first-holiday/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 688
+  },
+  {
+   "src": "/art/blues-first-holiday/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 752
+  },
+  {
+   "src": "/art/blues-first-holiday/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 976
+  },
+  {
+   "src": "/art/blues-first-holiday/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1072
+  },
+  {
+   "src": "/art/blues-first-holiday/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1136
+  },
+  {
+   "src": "/art/blues-first-holiday/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1328
+  }
+ ],
+ "the-legend-of-the-blue-puppy": [
+  {
+   "src": "/art/the-legend-of-the-blue-puppy/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 104
+  },
+  {
+   "src": "/art/the-legend-of-the-blue-puppy/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 168
+  },
+  {
+   "src": "/art/the-legend-of-the-blue-puppy/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 264
+  },
+  {
+   "src": "/art/the-legend-of-the-blue-puppy/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 344
+  },
+  {
+   "src": "/art/the-legend-of-the-blue-puppy/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 408
+  },
+  {
+   "src": "/art/the-legend-of-the-blue-puppy/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 480
+  },
+  {
+   "src": "/art/the-legend-of-the-blue-puppy/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 536
+  },
+  {
+   "src": "/art/the-legend-of-the-blue-puppy/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 592
+  },
+  {
+   "src": "/art/the-legend-of-the-blue-puppy/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 696
+  },
+  {
+   "src": "/art/the-legend-of-the-blue-puppy/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 744
+  },
+  {
+   "src": "/art/the-legend-of-the-blue-puppy/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 816
+  },
+  {
+   "src": "/art/the-legend-of-the-blue-puppy/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 984
+  },
+  {
+   "src": "/art/the-legend-of-the-blue-puppy/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1072
+  },
+  {
+   "src": "/art/the-legend-of-the-blue-puppy/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1144
+  },
+  {
+   "src": "/art/the-legend-of-the-blue-puppy/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1216
+  },
+  {
+   "src": "/art/the-legend-of-the-blue-puppy/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1392
+  }
+ ],
+ "blues-wishes": [
+  {
+   "src": "/art/blues-wishes/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 72
+  },
+  {
+   "src": "/art/blues-wishes/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 200
+  },
+  {
+   "src": "/art/blues-wishes/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 272
+  },
+  {
+   "src": "/art/blues-wishes/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 344
+  },
+  {
+   "src": "/art/blues-wishes/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 456
+  },
+  {
+   "src": "/art/blues-wishes/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 512
+  },
+  {
+   "src": "/art/blues-wishes/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 616
+  },
+  {
+   "src": "/art/blues-wishes/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 816
+  },
+  {
+   "src": "/art/blues-wishes/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 872
+  },
+  {
+   "src": "/art/blues-wishes/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 952
+  },
+  {
+   "src": "/art/blues-wishes/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1032
+  },
+  {
+   "src": "/art/blues-wishes/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1104
+  },
+  {
+   "src": "/art/blues-wishes/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1200
+  },
+  {
+   "src": "/art/blues-wishes/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1264
+  },
+  {
+   "src": "/art/blues-wishes/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1320
+  },
+  {
+   "src": "/art/blues-wishes/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1376
+  }
+ ],
+ "love-day": [
+  {
+   "src": "/art/love-day/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/love-day/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 144
+  },
+  {
+   "src": "/art/love-day/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 256
+  },
+  {
+   "src": "/art/love-day/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 336
+  },
+  {
+   "src": "/art/love-day/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 416
+  },
+  {
+   "src": "/art/love-day/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 480
+  },
+  {
+   "src": "/art/love-day/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 568
+  },
+  {
+   "src": "/art/love-day/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 736
+  },
+  {
+   "src": "/art/love-day/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 808
+  },
+  {
+   "src": "/art/love-day/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 856
+  },
+  {
+   "src": "/art/love-day/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 904
+  },
+  {
+   "src": "/art/love-day/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 960
+  },
+  {
+   "src": "/art/love-day/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1032
+  },
+  {
+   "src": "/art/love-day/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1080
+  },
+  {
+   "src": "/art/love-day/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1216
+  },
+  {
+   "src": "/art/love-day/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1392
+  }
+ ],
+ "joes-clues": [
+  {
+   "src": "/art/joes-clues/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 160
+  },
+  {
+   "src": "/art/joes-clues/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 256
+  },
+  {
+   "src": "/art/joes-clues/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 328
+  },
+  {
+   "src": "/art/joes-clues/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 416
+  },
+  {
+   "src": "/art/joes-clues/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 472
+  },
+  {
+   "src": "/art/joes-clues/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 544
+  },
+  {
+   "src": "/art/joes-clues/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 640
+  },
+  {
+   "src": "/art/joes-clues/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 704
+  },
+  {
+   "src": "/art/joes-clues/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 744
+  },
+  {
+   "src": "/art/joes-clues/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 784
+  },
+  {
+   "src": "/art/joes-clues/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 848
+  },
+  {
+   "src": "/art/joes-clues/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 928
+  },
+  {
+   "src": "/art/joes-clues/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1016
+  },
+  {
+   "src": "/art/joes-clues/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1096
+  },
+  {
+   "src": "/art/joes-clues/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1256
+  },
+  {
+   "src": "/art/joes-clues/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1320
+  }
+ ],
+ "skidoo-adventure": [
+  {
+   "src": "/art/skidoo-adventure/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/skidoo-adventure/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 136
+  },
+  {
+   "src": "/art/skidoo-adventure/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 224
+  },
+  {
+   "src": "/art/skidoo-adventure/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 304
+  },
+  {
+   "src": "/art/skidoo-adventure/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 360
+  },
+  {
+   "src": "/art/skidoo-adventure/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 424
+  },
+  {
+   "src": "/art/skidoo-adventure/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 504
+  },
+  {
+   "src": "/art/skidoo-adventure/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 608
+  },
+  {
+   "src": "/art/skidoo-adventure/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 680
+  },
+  {
+   "src": "/art/skidoo-adventure/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 744
+  },
+  {
+   "src": "/art/skidoo-adventure/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 824
+  },
+  {
+   "src": "/art/skidoo-adventure/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 880
+  },
+  {
+   "src": "/art/skidoo-adventure/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 976
+  },
+  {
+   "src": "/art/skidoo-adventure/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1160
+  },
+  {
+   "src": "/art/skidoo-adventure/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1336
+  },
+  {
+   "src": "/art/skidoo-adventure/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1400
+  }
+ ],
+ "playdates": [
+  {
+   "src": "/art/playdates/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 104
+  },
+  {
+   "src": "/art/playdates/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 176
+  },
+  {
+   "src": "/art/playdates/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 376
+  },
+  {
+   "src": "/art/playdates/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 432
+  },
+  {
+   "src": "/art/playdates/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 488
+  },
+  {
+   "src": "/art/playdates/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 688
+  },
+  {
+   "src": "/art/playdates/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 752
+  },
+  {
+   "src": "/art/playdates/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 808
+  },
+  {
+   "src": "/art/playdates/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 896
+  },
+  {
+   "src": "/art/playdates/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 968
+  },
+  {
+   "src": "/art/playdates/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1040
+  },
+  {
+   "src": "/art/playdates/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1096
+  },
+  {
+   "src": "/art/playdates/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1152
+  },
+  {
+   "src": "/art/playdates/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1224
+  },
+  {
+   "src": "/art/playdates/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1304
+  },
+  {
+   "src": "/art/playdates/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1384
+  }
+ ],
+ "the-fairy-tale-ball": [
+  {
+   "src": "/art/the-fairy-tale-ball/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/the-fairy-tale-ball/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 120
+  },
+  {
+   "src": "/art/the-fairy-tale-ball/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 176
+  },
+  {
+   "src": "/art/the-fairy-tale-ball/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 280
+  },
+  {
+   "src": "/art/the-fairy-tale-ball/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 432
+  },
+  {
+   "src": "/art/the-fairy-tale-ball/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 552
+  },
+  {
+   "src": "/art/the-fairy-tale-ball/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 608
+  },
+  {
+   "src": "/art/the-fairy-tale-ball/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 672
+  },
+  {
+   "src": "/art/the-fairy-tale-ball/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 728
+  },
+  {
+   "src": "/art/the-fairy-tale-ball/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 792
+  },
+  {
+   "src": "/art/the-fairy-tale-ball/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 904
+  },
+  {
+   "src": "/art/the-fairy-tale-ball/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 968
+  },
+  {
+   "src": "/art/the-fairy-tale-ball/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1032
+  },
+  {
+   "src": "/art/the-fairy-tale-ball/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1136
+  },
+  {
+   "src": "/art/the-fairy-tale-ball/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1216
+  },
+  {
+   "src": "/art/the-fairy-tale-ball/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1296
+  }
+ ],
+ "soccer-practice": [
+  {
+   "src": "/art/soccer-practice/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/soccer-practice/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 168
+  },
+  {
+   "src": "/art/soccer-practice/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 256
+  },
+  {
+   "src": "/art/soccer-practice/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 312
+  },
+  {
+   "src": "/art/soccer-practice/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 392
+  },
+  {
+   "src": "/art/soccer-practice/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 464
+  },
+  {
+   "src": "/art/soccer-practice/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 552
+  },
+  {
+   "src": "/art/soccer-practice/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 680
+  },
+  {
+   "src": "/art/soccer-practice/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 752
+  },
+  {
+   "src": "/art/soccer-practice/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 912
+  },
+  {
+   "src": "/art/soccer-practice/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1048
+  },
+  {
+   "src": "/art/soccer-practice/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1112
+  },
+  {
+   "src": "/art/soccer-practice/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1240
+  },
+  {
+   "src": "/art/soccer-practice/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1296
+  },
+  {
+   "src": "/art/soccer-practice/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1352
+  },
+  {
+   "src": "/art/soccer-practice/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1400
+  }
+ ],
+ "bluestock": [
+  {
+   "src": "/art/bluestock/shot1.webp",
+   "w": 628,
+   "h": 476,
+   "at": 64
+  },
+  {
+   "src": "/art/bluestock/shot2.webp",
+   "w": 628,
+   "h": 476,
+   "at": 160
+  },
+  {
+   "src": "/art/bluestock/shot3.webp",
+   "w": 628,
+   "h": 476,
+   "at": 288
+  },
+  {
+   "src": "/art/bluestock/shot4.webp",
+   "w": 628,
+   "h": 476,
+   "at": 392
+  },
+  {
+   "src": "/art/bluestock/shot5.webp",
+   "w": 628,
+   "h": 476,
+   "at": 480
+  },
+  {
+   "src": "/art/bluestock/shot6.webp",
+   "w": 628,
+   "h": 476,
+   "at": 536
+  },
+  {
+   "src": "/art/bluestock/shot7.webp",
+   "w": 628,
+   "h": 476,
+   "at": 632
+  },
+  {
+   "src": "/art/bluestock/shot8.webp",
+   "w": 628,
+   "h": 476,
+   "at": 728
+  },
+  {
+   "src": "/art/bluestock/shot9.webp",
+   "w": 628,
+   "h": 476,
+   "at": 792
+  },
+  {
+   "src": "/art/bluestock/shot10.webp",
+   "w": 628,
+   "h": 476,
+   "at": 976
+  },
+  {
+   "src": "/art/bluestock/shot11.webp",
+   "w": 628,
+   "h": 476,
+   "at": 1040
+  },
+  {
+   "src": "/art/bluestock/shot12.webp",
+   "w": 628,
+   "h": 476,
+   "at": 1120
+  },
+  {
+   "src": "/art/bluestock/shot13.webp",
+   "w": 628,
+   "h": 476,
+   "at": 1176
+  },
+  {
+   "src": "/art/bluestock/shot14.webp",
+   "w": 628,
+   "h": 476,
+   "at": 1248
+  },
+  {
+   "src": "/art/bluestock/shot15.webp",
+   "w": 628,
+   "h": 476,
+   "at": 1328
+  },
+  {
+   "src": "/art/bluestock/shot16.webp",
+   "w": 628,
+   "h": 476,
+   "at": 1408
+  }
+ ],
+ "blues-school": [
+  {
+   "src": "/art/blues-school/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 80
+  },
+  {
+   "src": "/art/blues-school/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 168
+  },
+  {
+   "src": "/art/blues-school/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 224
+  },
+  {
+   "src": "/art/blues-school/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 328
+  },
+  {
+   "src": "/art/blues-school/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 424
+  },
+  {
+   "src": "/art/blues-school/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 544
+  },
+  {
+   "src": "/art/blues-school/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 600
+  },
+  {
+   "src": "/art/blues-school/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 656
+  },
+  {
+   "src": "/art/blues-school/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 712
+  },
+  {
+   "src": "/art/blues-school/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 776
+  },
+  {
+   "src": "/art/blues-school/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 840
+  },
+  {
+   "src": "/art/blues-school/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 904
+  },
+  {
+   "src": "/art/blues-school/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1104
+  },
+  {
+   "src": "/art/blues-school/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1208
+  },
+  {
+   "src": "/art/blues-school/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1256
+  },
+  {
+   "src": "/art/blues-school/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1344
+  }
+ ],
+ "joe-gets-a-clue": [
+  {
+   "src": "/art/joe-gets-a-clue/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/joe-gets-a-clue/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 128
+  },
+  {
+   "src": "/art/joe-gets-a-clue/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 184
+  },
+  {
+   "src": "/art/joe-gets-a-clue/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 240
+  },
+  {
+   "src": "/art/joe-gets-a-clue/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 400
+  },
+  {
+   "src": "/art/joe-gets-a-clue/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 448
+  },
+  {
+   "src": "/art/joe-gets-a-clue/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 504
+  },
+  {
+   "src": "/art/joe-gets-a-clue/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 560
+  },
+  {
+   "src": "/art/joe-gets-a-clue/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 664
+  },
+  {
+   "src": "/art/joe-gets-a-clue/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 760
+  },
+  {
+   "src": "/art/joe-gets-a-clue/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 952
+  },
+  {
+   "src": "/art/joe-gets-a-clue/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1008
+  },
+  {
+   "src": "/art/joe-gets-a-clue/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1112
+  },
+  {
+   "src": "/art/joe-gets-a-clue/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1232
+  },
+  {
+   "src": "/art/joe-gets-a-clue/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1280
+  },
+  {
+   "src": "/art/joe-gets-a-clue/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1328
+  }
+ ],
+ "joes-first-day": [
+  {
+   "src": "/art/joes-first-day/shot1.webp",
+   "w": 628,
+   "h": 476,
+   "at": 88
+  },
+  {
+   "src": "/art/joes-first-day/shot2.webp",
+   "w": 628,
+   "h": 476,
+   "at": 136
+  },
+  {
+   "src": "/art/joes-first-day/shot3.webp",
+   "w": 628,
+   "h": 476,
+   "at": 176
+  },
+  {
+   "src": "/art/joes-first-day/shot4.webp",
+   "w": 628,
+   "h": 476,
+   "at": 296
+  },
+  {
+   "src": "/art/joes-first-day/shot5.webp",
+   "w": 628,
+   "h": 476,
+   "at": 352
+  },
+  {
+   "src": "/art/joes-first-day/shot6.webp",
+   "w": 628,
+   "h": 476,
+   "at": 472
+  },
+  {
+   "src": "/art/joes-first-day/shot7.webp",
+   "w": 628,
+   "h": 476,
+   "at": 528
+  },
+  {
+   "src": "/art/joes-first-day/shot8.webp",
+   "w": 628,
+   "h": 476,
+   "at": 616
+  },
+  {
+   "src": "/art/joes-first-day/shot9.webp",
+   "w": 628,
+   "h": 476,
+   "at": 688
+  },
+  {
+   "src": "/art/joes-first-day/shot10.webp",
+   "w": 628,
+   "h": 476,
+   "at": 816
+  },
+  {
+   "src": "/art/joes-first-day/shot11.webp",
+   "w": 628,
+   "h": 476,
+   "at": 872
+  },
+  {
+   "src": "/art/joes-first-day/shot12.webp",
+   "w": 628,
+   "h": 476,
+   "at": 936
+  },
+  {
+   "src": "/art/joes-first-day/shot13.webp",
+   "w": 628,
+   "h": 476,
+   "at": 1000
+  },
+  {
+   "src": "/art/joes-first-day/shot14.webp",
+   "w": 628,
+   "h": 476,
+   "at": 1072
+  },
+  {
+   "src": "/art/joes-first-day/shot15.webp",
+   "w": 628,
+   "h": 476,
+   "at": 1128
+  },
+  {
+   "src": "/art/joes-first-day/shot16.webp",
+   "w": 628,
+   "h": 476,
+   "at": 1192
   }
  ],
  "you-blues-big-city-adventure": [
