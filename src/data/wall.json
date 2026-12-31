@@ -2681,6 +2681,13 @@
     "w": 440,
     "h": 334
    }
+  ],
+  "bedroom": [
+   {
+    "src": "/art/magenta-gets-glasses/bedroom1.webp",
+    "w": 189,
+    "h": 181
+   }
   ]
  },
  "magentas-messages": {
@@ -6478,6 +6485,27 @@
    }
   ]
  },
+ "you-blues-big-city-adventure": {
+  "letter": [
+   {
+    "src": "/art/you-blues-big-city-adventure/letter1.webp",
+    "w": 720,
+    "h": 405
+   },
+   {
+    "src": "/art/you-blues-big-city-adventure/letter2.webp",
+    "w": 720,
+    "h": 405
+   }
+  ],
+  "skidoo": [
+   {
+    "src": "/art/you-blues-big-city-adventure/skidoo1.webp",
+    "w": 720,
+    "h": 405
+   }
+  ]
+ },
  "you-blues-big-costume-parade": {
   "picture": [
    {
@@ -9167,27 +9195,6 @@
     "src": "/art/you-what-i-like-about-blue/skidoo1.webp",
     "w": 440,
     "h": 247
-   }
-  ]
- },
- "you-blues-big-city-adventure": {
-  "letter": [
-   {
-    "src": "/art/you-blues-big-city-adventure/letter1.webp",
-    "w": 720,
-    "h": 405
-   },
-   {
-    "src": "/art/you-blues-big-city-adventure/letter2.webp",
-    "w": 720,
-    "h": 405
-   }
-  ],
-  "skidoo": [
-   {
-    "src": "/art/you-blues-big-city-adventure/skidoo1.webp",
-    "w": 720,
-    "h": 405
    }
   ]
  }

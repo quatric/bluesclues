@@ -37,10 +37,10 @@
    }
   ],
   "map": {
-   "src": "/art/a-brand-new-game/map.webp",
-   "w": 1918,
-   "h": 417,
-   "file": "Blue's clues a brand new game background by jjmunden deviantart.png"
+   "src": "/art/a-brand-new-game/house.webp",
+   "w": 2484,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E10.A.Brand.New.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/a-brand-new-game/answer-video.webp",
@@ -111,10 +111,10 @@
    }
   ],
   "map": {
-   "src": "/art/a-surprise-guest/map.webp",
-   "w": 3224,
-   "h": 248,
-   "file": "Blue's clues a surprise guest background by jjmunden deviantart.png"
+   "src": "/art/a-surprise-guest/house.webp",
+   "w": 7020,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E11.Surprise.Guest.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/a-surprise-guest/answer-video.webp",
@@ -290,10 +290,10 @@
    }
   ],
   "map": {
-   "src": "/art/animals-in-our-house/map.webp",
-   "w": 3577,
-   "h": 162,
-   "file": "Blue's clues animals in our house? background by jjmunden deviantart.png"
+   "src": "/art/animals-in-our-house/house.webp",
+   "w": 11923,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E28.Animals.in.our.House.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/animals-in-our-house/answer-video.webp",
@@ -370,10 +370,10 @@
    "file": "A368EE09-71B1-40E1-84C1-C67BEED07C74.png"
   },
   "map": {
-   "src": "/art/bedtime-business/map.webp",
-   "w": 3286,
-   "h": 243,
-   "file": "Blue's clues bedtime business background by jjmunden deviantart.png"
+   "src": "/art/bedtime-business/house.webp",
+   "w": 7302,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E06.Bedtime.Business.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/bedtime-business/answer-video.webp",
@@ -481,10 +481,10 @@
    }
   ],
   "map": {
-   "src": "/art/blue-goes-to-the-doctor/map.webp",
-   "w": 2538,
-   "h": 315,
-   "file": "Blue's clues blue goes to the doctor background by jjmunden deviantart.png"
+   "src": "/art/blue-goes-to-the-doctor/house.webp",
+   "w": 4351,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E08.Blue.Goes.to.the.Doctor.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/blue-goes-to-the-doctor/answer-video.webp",
@@ -561,10 +561,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E19.Blue.Takes.You.To.School.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/blue-takes-you-to-school/map.webp",
-   "w": 3349,
-   "h": 238,
-   "file": "Blue's clues blue takes you to school background by jjmunden deviantart.jpeg"
+   "src": "/art/blue-takes-you-to-school/house.webp",
+   "w": 7599,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E19.Blue.Takes.You.To.School.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "blue-wants-to-play-a-game": {
@@ -826,10 +826,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E28.Blues.Big.Costume.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/blues-big-costume-party/map.webp",
-   "w": 2290,
-   "h": 349,
-   "file": "Blue's clues blue's big costume party background by jjmunden deviantart.jpeg"
+   "src": "/art/blues-big-costume-party/house.webp",
+   "w": 3543,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E28.Blues.Big.Costume.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "blues-big-holiday": {
@@ -2511,7 +2511,7 @@
    }
   ],
   "map": {
-   "src": "/art/magenta-gets-glasses/map.webp",
+   "src": "/art/magenta-gets-glasses/house.webp",
    "w": 3504,
    "h": 540,
    "file": "Blue's Clues Magenta Gets Glasses Background.png"

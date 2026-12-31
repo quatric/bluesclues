@@ -34,13 +34,16 @@ def shot(slug, kind, spot):
     path = SHOTS / f'{slug}--{kind}--{key}.png'
     if not path.exists():
         SHOTS.mkdir(parents=True, exist_ok=True)
-        base = os.environ['VIDEO_BASE']
-        if not base.startswith(('http://', 'https://')):
-            raise ValueError(f'VIDEO_BASE must be an http(s) URL: {base}')
-        url = base.rstrip('/') + '/' + urllib.parse.quote(spot['file'])
-        bmp = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(spot['time']), '-i', url, *deint(spot['file']), '-frames:v', '1',
-                              '-f', 'image2pipe', '-vcodec', 'bmp', '-'], capture_output=True, check=True, timeout=300).stdout
-        im = cv2.imdecode(np.frombuffer(bmp, np.uint8), cv2.IMREAD_COLOR)
+        if spot['file'].startswith('/art/'):   # only seen in a picture we already have
+            im = cv2.imread(str(ROOT / 'public') + spot['file'])
+        else:
+            base = os.environ['VIDEO_BASE']
+            if not base.startswith(('http://', 'https://')):
+                raise ValueError(f'VIDEO_BASE must be an http(s) URL: {base}')
+            url = base.rstrip('/') + '/' + urllib.parse.quote(spot['file'])
+            bmp = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(spot['time']), '-i', url, *deint(spot['file']), '-frames:v', '1',
+                                  '-f', 'image2pipe', '-vcodec', 'bmp', '-'], capture_output=True, check=True, timeout=300).stdout
+            im = cv2.imdecode(np.frombuffer(bmp, np.uint8), cv2.IMREAD_COLOR)
         rows, cols = im.shape[:2]
         x0, y0, x1, y1 = spot['box']
         w, h = (0, 0) if kind in WHOLE or spot.get('whole') else ((x1 - x0) * MARGIN, (y1 - y0) * MARGIN)
