@@ -2929,6 +2929,15 @@
    "caption": "Behind the right side of the Thinking Chair"
   }
  ],
+ "you-blues-big-city-adventure": [
+  {
+   "src": "/art/you-blues-big-city-adventure/snail1.webp",
+   "w": 640,
+   "h": 360,
+   "n": 0,
+   "caption": "Playing the saxophone in the grass"
+  }
+ ],
  "you-blues-big-costume-parade": [
   {
    "src": "/art/you-blues-big-costume-parade/snail1.webp",
@@ -3386,6 +3395,12 @@
    "src": "/art/you-happy-birthday-sage-ginger/snail1.webp",
    "w": 640,
    "h": 359,
+   "caption": "In a party hat by the window, behind the slice of watermelon"
+  },
+  {
+   "src": "/art/you-happy-birthday-sage-ginger/snail2.webp",
+   "w": 640,
+   "h": 359,
    "caption": "Riding a bubble by the pink frosting hill"
   }
  ],
@@ -3649,6 +3664,12 @@
    "w": 640,
    "h": 359,
    "n": 0
+  },
+  {
+   "src": "/art/you-our-new-neighbor/snail2.webp",
+   "w": 640,
+   "h": 359,
+   "caption": "In sunglasses on the party banner, behind the balloons"
   }
  ],
  "you-pajama-party-with-blue": [
@@ -4009,15 +4030,6 @@
    "w": 640,
    "h": 359,
    "caption": "On the pile of rocks"
-  }
- ],
- "you-blues-big-city-adventure": [
-  {
-   "src": "/art/you-blues-big-city-adventure/snail1.webp",
-   "w": 640,
-   "h": 360,
-   "n": 0,
-   "caption": "Playing the saxophone in the grass"
   }
  ]
 }
