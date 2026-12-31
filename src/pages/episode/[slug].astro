@@ -10,7 +10,6 @@ import credits from '../../data/credits.json';
 import notebooks from '../../data/notebooks.json';
 import notes from '../../data/notes.json';
 import singing from '../../data/singing.json';
-import transcripts from '../../data/transcripts.json';
 import hiding from '../../data/hiding.json';
 import snailPics from '../../data/snails.json';
 import titles from '../../data/titles.json';
@@ -40,7 +39,6 @@ type Still = { src: string; w: number; h: number; at: number };
 const versions = ([[e.host || show.name, (shotPics as Record<string, Still[]>)[e.slug] ?? []], ['Kevin (UK)', (ukPics as Record<string, Still[]>)[e.slug] ?? []]] as const).filter(([, list]) => list.length);
 const uk = (ukCredits as Record<string, { title?: string; list: string[][] }>)[e.slug];
 const hidden = (hiding as Record<string, string>)[e.slug];
-const transcript = (transcripts as Record<string, string>)[e.slug];
 const owned = (synopses as Record<string, string>)[e.slug]; const fromDb = (tvdb as Record<string, string>)[e.slug]; const fromApple = (apple as Record<string, string>)[e.slug];
 const fetched = owned ? undefined : fromDb ?? fromApple;
 const source = fromDb ? ['TheTVDB', 'https://thetvdb.com/'] : ['Apple TV', e.watch.apple];
@@ -53,7 +51,7 @@ const official = ([['Paramount+', e.watch.paramount], ['Apple TV', e.watch.apple
 const links = ([['YouTube', e.watch.youtube], ['Paramount+', e.watch.paramount], ['Apple TV', e.watch.apple]] as const).filter(([, u]) => u);
 ---
 <Base title={`${e.title} | ${show.name} clues and answer`} description={text.slice(0, 300)} show={e.show} ld={ld}>
-<div class="card title"><span class:list={['tag', e.show]}>{show.name}</span><br /><h1>{e.title}</h1><p>{owned ?? fetched ?? (blurbs as Record<string, string>)[e.slug] ?? text}</p>{fetched && <p class="meta">Description from <a href={source[1]}>{source[0]}</a></p>}{official && !owned && !fetched && <p class="official"><a href={official[1]}>Official description on {official[0]}</a></p>}{transcript && <p class="actions script"><a href={transcript}>Transcript on the Blue's Clues Wiki</a></p>}</div>
+<div class="card title"><span class:list={['tag', e.show]}>{show.name}</span><br /><h1>{e.title}</h1><p>{owned ?? fetched ?? (blurbs as Record<string, string>)[e.slug] ?? text}</p>{fetched && <p class="meta">Description from <a href={source[1]}>{source[0]}</a></p>}{official && !owned && !fetched && <p class="official"><a href={official[1]}>Official description on {official[0]}</a></p>}</div>
 {e.clues.length === 0 && <section class="card"><h2>No clues this time</h2><p>{note ?? "This episode doesn't have a Blue's Clues game with three clues."}</p></section>}
 {e.clues.length > 0 && <section class="card"><h2>{e.question || 'The clues'}</h2>{note && <p>{note}</p>}<ol class="clues">{e.clues.map((c, i) => { const p = pics.clues[i]; return <li><span class="pawnum"><img src="/img/paw.png" width="48" height="48" alt="Clue " /><b>{i + 1}</b></span><span class="art">{p ? <img src={p.src} width={p.w} height={p.h} alt={c.name} title={c.name} /> : <img class="paw" src="/img/paw.png" width="120" height="120" alt={`${c.name} (no picture yet)`} title={c.name} />}</span><strong>{c.name}</strong></li>; })}</ol></section>}
 {e.clues.length > 0 && e.answer && <details class="card"><summary>Reveal the answer to Blue's Clues</summary><div class="answer">{pics.answer && <img src={pics.answer.src} width={pics.answer.w} height={pics.answer.h} alt={e.answer} title={e.answer} loading="lazy" />}<p>{e.answer}</p></div></details>}

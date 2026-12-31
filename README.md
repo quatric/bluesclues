@@ -8,7 +8,6 @@ Astro and Materialize CSS, built as a static site and hosted on GitHub Pages.
 - `python3 scripts/youtube.py`: link each episode to YouTube's official purchase listing
 - `TVDB_API_KEY=... python3 scripts/tvdb.py`: fetch episode descriptions from TheTVDB
 - `python3 scripts/apple.py`: fill the ones TheTVDB lacks from Apple TV
-- `python3 scripts/words.py .cache/captions`: index quoted lines for the search
 - `python3 scripts/unframe.py`: trim black borders off screenshots
 - `python3 scripts/wrong.py`: record the wrong answers from each episode page
 - `python3 scripts/wardrobe.py`: record shirt colors

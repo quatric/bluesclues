@@ -64,7 +64,6 @@ for (const [slug, list] of ['shots', 'shots-uk'].flatMap((f) => Object.entries(r
   if (!slugs.has(slug)) errs.push(`shots.json: unknown slug ${slug}`);
   for (const p of list) { checkAsset(`shots:${slug}`, p); if (!Number.isInteger(p.at)) errs.push(`shots:${slug}: no time for ${p.src}`); }
 }
-for (const slug of read('../public/words/index.json')) if (!slugs.has(slug)) errs.push(`words: unknown slug ${slug}`);
 for (const [slug, list] of Object.entries(read('../src/data/snails.json'))) {
   const e = bySlug.get(slug);
   if (!e) errs.push(`snails.json: unknown slug ${slug}`);

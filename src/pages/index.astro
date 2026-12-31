@@ -10,7 +10,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'WebSite', name: "Blue's
 ---
 <Base title="Blue's Clues Index: unofficial episode guide" description={desc} ld={ld}>
 <div class="card title"><h1>Let's play Blue's Clues!</h1><p>{desc}</p></div>
-<form class="card tools" role="search"><label>Search<input id="q" type="search" placeholder="Title, clue, answer, or a line from the show…" autocomplete="off" /></label>
+<form class="card tools" role="search"><label>Search<input id="q" type="search" placeholder="Title, clue, answer, writer, place…" autocomplete="off" /></label>
 <label>Show<select id="show" class="browser-default"><option value="">All shows</option>{Object.entries(SHOWS).map(([k, s]) => <option value={k}>{s.name}</option>)}</select></label>
 <label>Season<select id="season" class="browser-default"><option value="">All</option>{seasons.map((s) => <option>{s}</option>)}</select></label>
 <label>Host<select id="host" class="browser-default"><option value="">All</option>{['Steve', 'Joe', 'Josh'].map((s) => <option>{s}</option>)}</select></label>
@@ -21,29 +21,23 @@ const ld = { '@context': 'https://schema.org', '@type': 'WebSite', name: "Blue's
 </Base>
 <script>
 import { norm } from '../lib/find';
-import { said } from '../lib/said';
-import { clock } from '../lib/gallery-clock';
 const $ = <T extends HTMLElement>(i: string) => document.getElementById(i) as T;
 const q = $<HTMLInputElement>('q'), sel = ['show', 'season', 'host', 'shirt'].map((i) => $<HTMLSelectElement>(i));
 const cards = [...document.querySelectorAll<HTMLElement>('#grid .card')];
 let index: Record<string, string> = {};
 const flat = (s: string) => (norm(s).match(/[a-z0-9]+/g) ?? []).join(' ');
-let turn = 0, spoken = new Map<string, number[]>();
-// The words typed count as one phrase, in the details of an episode or in what gets said during it.
+// The words typed count as one phrase.
 function show() {
   const phrase = flat(q.value); let n = 0;
   for (const c of cards) {
-    const slug = c.dataset.slug!, text = Object.hasOwn(index, slug) ? index[slug] : flat(c.textContent!), at = spoken.get(slug);
-    const ok = (!phrase || text.includes(phrase) || !!at) && sel.every((s) => !s.value || (c.dataset[s.id] ?? '').split(' ').includes(s.value));
+    const slug = c.dataset.slug!, text = Object.hasOwn(index, slug) ? index[slug] : flat(c.textContent!);
+    const ok = (!phrase || text.includes(phrase)) && sel.every((s) => !s.value || (c.dataset[s.id] ?? '').split(' ').includes(s.value));
     c.hidden = !ok; if (ok) n++;
-    let line = c.querySelector<HTMLElement>('.said');
-    if (ok && at) { if (!line) { line = document.createElement('span'); line.className = 'said'; c.append(line); } line.textContent = `Said at ${at.slice(0, 4).map(clock).join(', ')}${at.length > 4 ? ` and ${at.length - 4} more` : ''}`; } else line?.remove();
   }
   $('count').textContent = `${n} episode${n === 1 ? '' : 's'}`; $('none').hidden = n > 0;
 }
 function run() {
-  const mine = ++turn; spoken = new Map(); show();
-  said(norm(q.value)).then((found) => { if (mine === turn && found.size) { spoken = found; show(); } }).catch(() => {});
+  show();
   const u = new URL(location.href); q.value ? u.searchParams.set('q', q.value) : u.searchParams.delete('q'); for (const s of sel) s.value ? u.searchParams.set(s.id, s.value) : u.searchParams.delete(s.id); if (u.search !== location.search) history.replaceState(null, '', u);
 }
 document.querySelector<HTMLFormElement>('form.tools')?.addEventListener('submit', (e) => e.preventDefault());
