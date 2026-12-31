@@ -4,7 +4,8 @@ import Shirt from '../components/Shirt.astro';
 import { episodes, SHOWS, longDate, art, shirts } from '../lib/data';
 const colors = (list: string[]) => [...new Set(list)].sort();
 const shirtColors = colors(episodes.flatMap(shirts));
-const desc = `Look up the clues, answers, air dates, skidoo destinations and credits for ${episodes.length} episodes of Blue's Clues, Blue's Room and Blue's Clues & You!`;
+const films = episodes.filter((e) => e.movie).length, total = episodes.length - films;
+const desc = `Look up the clues, answers, air dates, skidoo destinations and credits for ${total} episodes of Blue's Clues, Blue's Room and Blue's Clues & You!, plus the movie Blue's Big City Adventure`;
 const seasons = [...new Set(episodes.map((e) => e.season).filter(Boolean))].sort((a, b) => a! - b!);
 const ld = { '@context': 'https://schema.org', '@type': 'WebSite', name: "Blue's Clues Index", url: Astro.site, description: desc };
 ---
@@ -15,8 +16,8 @@ const ld = { '@context': 'https://schema.org', '@type': 'WebSite', name: "Blue's
 <label>Season<select id="season" class="browser-default"><option value="">All</option>{seasons.map((s) => <option>{s}</option>)}</select></label>
 <label>Host<select id="host" class="browser-default"><option value="">All</option>{['Steve', 'Joe', 'Josh'].map((s) => <option>{s}</option>)}</select></label>
 <label>Shirt<select id="shirt" class="browser-default"><option value="">Any</option>{shirtColors.map((s) => <option>{s}</option>)}</select></label></form>
-<p><span id="count" class="count" aria-live="polite">{episodes.length} episodes</span></p>
-<div class="grid" id="grid">{episodes.map((e) => <a class="card" href={`/episode/${e.slug}/`} data-show={e.show} data-season={e.season} data-host={e.host} data-shirt={shirts(e).join(' ')} data-slug={e.slug}><span><span class:list={['tag', e.show]}>{SHOWS[e.show].name}</span></span><h2>{e.title}</h2><span class="meta">{[e.movie ? 'Movie' : e.season && `Season ${e.season}`, e.date && longDate(e.date)].filter(Boolean).join(' · ')}</span><span class="wear">{shirts(e).map((c) => <Shirt color={c} />)}</span>{e.clues.length > 0 && <span class="mini">{e.clues.map((c, i) => { const p = art(e.slug).clues[i]; return <span>{p ? <img src={p.src} width={p.w} height={p.h} alt={c.name} title={c.name} loading="lazy" decoding="async" /> : <img class="paw" src="/img/paw.png" width="60" height="60" alt={c.name} title={c.name} loading="lazy" />}</span>; })}</span>}</a>)}</div>
+<p><span id="count" class="count" aria-live="polite">{total} episodes and {films} movie</span></p>
+<div class="grid" id="grid">{episodes.map((e) => <a class="card" href={`/episode/${e.slug}/`} data-show={e.show} data-movie={e.movie} data-season={e.season} data-host={e.host} data-shirt={shirts(e).join(' ')} data-slug={e.slug}><span><span class:list={['tag', e.show]}>{SHOWS[e.show].name}</span></span><h2>{e.title}</h2><span class="meta">{[e.movie ? 'Movie' : e.season && `Season ${e.season}`, e.date && longDate(e.date)].filter(Boolean).join(' · ')}</span><span class="wear">{shirts(e).map((c) => <Shirt color={c} />)}</span>{e.clues.length > 0 && <span class="mini">{e.clues.map((c, i) => { const p = art(e.slug).clues[i]; return <span>{p ? <img src={p.src} width={p.w} height={p.h} alt={c.name} title={c.name} loading="lazy" decoding="async" /> : <img class="paw" src="/img/paw.png" width="60" height="60" alt={c.name} title={c.name} loading="lazy" />}</span>; })}</span>}</a>)}</div>
 <p id="none" hidden>No episodes match. Try a shorter search or clear a filter.</p>
 </Base>
 <script>
@@ -26,9 +27,9 @@ const q = $<HTMLInputElement>('q'), sel = ['show', 'season', 'host', 'shirt'].ma
 const cards = [...document.querySelectorAll<HTMLElement>('#grid .card')];
 let index: Record<string, string> = {};
 function run() {
-  const words = norm(q.value).split(/\s+/).filter(Boolean); let n = 0;
-  for (const c of cards) { const slug = c.dataset.slug!; const text = Object.hasOwn(index, slug) ? index[slug] : norm(c.textContent!); const ok = words.every((w) => text.includes(w)) && sel.every((s) => !s.value || (c.dataset[s.id] ?? '').split(' ').includes(s.value)); c.hidden = !ok; if (ok) n++; }
-  $('count').textContent = `${n} episode${n === 1 ? '' : 's'}`; $('none').hidden = n > 0;
+  const words = norm(q.value).split(/\s+/).filter(Boolean); let n = 0, films = 0;
+  for (const c of cards) { const slug = c.dataset.slug!; const text = Object.hasOwn(index, slug) ? index[slug] : norm(c.textContent!); const ok = words.every((w) => text.includes(w)) && sel.every((s) => !s.value || (c.dataset[s.id] ?? '').split(' ').includes(s.value)); c.hidden = !ok; if (ok) c.dataset.movie ? films++ : n++; }
+  $('count').textContent = [n || !films ? `${n} episode${n === 1 ? '' : 's'}` : '', films ? `${films} movie` : ''].filter(Boolean).join(' and '); $('none').hidden = n + films > 0;
   const u = new URL(location.href); q.value ? u.searchParams.set('q', q.value) : u.searchParams.delete('q'); for (const s of sel) s.value ? u.searchParams.set(s.id, s.value) : u.searchParams.delete(s.id); if (u.search !== location.search) history.replaceState(null, '', u);
 }
 document.querySelector<HTMLFormElement>('form.tools')?.addEventListener('submit', (e) => e.preventDefault());

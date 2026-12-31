@@ -11,6 +11,7 @@ box.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ')
 function open(img: HTMLImageElement) {
   const big = new Image(), text = document.createElement('p');
   big.src = img.currentSrc || img.src; big.alt = img.alt; text.textContent = img.dataset.caption ?? img.alt;
+  big.classList.toggle('paper', !!img.closest('.art'));   // drawings keep the paper they are shown on
   const w = img.naturalWidth || +img.getAttribute('width')!, h = img.naturalHeight || +img.getAttribute('height')!;
   big.width = w; big.height = h; big.style.setProperty('--w', String(w)); big.style.setProperty('--r', String(w / h));
   box.replaceChildren(big, text); box.showModal();
