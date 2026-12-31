@@ -4,6 +4,7 @@ import Shirt from '../../components/Shirt.astro';
 // Synopses by slug: one in synopses.json (text the site owner supplies) wins over our own in blurbs.json.
 import blurbs from '../../data/blurbs.json';
 import synopses from '../../data/synopses.json';
+import tvdb from '../../data/tvdb.json';
 import credits from '../../data/credits.json';
 import notebooks from '../../data/notebooks.json';
 import notes from '../../data/notes.json';
@@ -39,6 +40,7 @@ const versions = ([[e.host || show.name, (shotPics as Record<string, Still[]>)[e
 const uk = (ukCredits as Record<string, { title?: string; list: string[][] }>)[e.slug];
 const hidden = (hiding as Record<string, string>)[e.slug];
 const transcript = (transcripts as Record<string, string>)[e.slug];
+const owned = (synopses as Record<string, string>)[e.slug]; const fetched = owned ? undefined : (tvdb as Record<string, string>)[e.slug];
 const note = (notes as Record<string, string>)[e.slug]; const sings = singing.includes(e.slug);
 const rooms = [['On the wall', [['Living room picture', hung.picture ?? []], ['Felt Friends picture', hung.felt ?? []], ['Bedroom picture', hung.bedroom ?? []], ['Bathroom picture', hung.bathroom ?? []]]], ['In the kitchen', [['Refrigerator', hung.fridge ?? []], ['Bulletin board', hung.board ?? []]]]] as const; const iso = e.date && e.time ? easternISO(e.date, e.time) : null; const text = summary(e);
 const person = (name: string) => ({ '@type': 'Person', name });
@@ -48,7 +50,7 @@ const official = ([['Paramount+', e.watch.paramount], ['Apple TV', e.watch.apple
 const links = ([['YouTube', e.watch.youtube], ['Paramount+', e.watch.paramount], ['Apple TV', e.watch.apple]] as const).filter(([, u]) => u);
 ---
 <Base title={`${e.title} | ${show.name} clues and answer`} description={text.slice(0, 300)} show={e.show} ld={ld}>
-<div class="card title"><span class:list={['tag', e.show]}>{show.name}</span><br /><h1>{e.title}</h1><p>{(synopses as Record<string, string>)[e.slug] ?? (blurbs as Record<string, string>)[e.slug] ?? text}</p>{official && !(synopses as Record<string, string>)[e.slug] && <p class="official"><a href={official[1]}>Official description on {official[0]}</a></p>}{transcript && <p class="actions script"><a href={transcript}>Transcript on the Blue's Clues Wiki</a></p>}</div>
+<div class="card title"><span class:list={['tag', e.show]}>{show.name}</span><br /><h1>{e.title}</h1><p>{owned ?? fetched ?? (blurbs as Record<string, string>)[e.slug] ?? text}</p>{fetched && <p class="meta">Description from <a href="https://thetvdb.com/">TheTVDB</a></p>}{official && !owned && !fetched && <p class="official"><a href={official[1]}>Official description on {official[0]}</a></p>}{transcript && <p class="actions script"><a href={transcript}>Transcript on the Blue's Clues Wiki</a></p>}</div>
 {e.clues.length === 0 && <section class="card"><h2>No clues this time</h2><p>{note ?? "This episode doesn't have a Blue's Clues game with three clues."}</p></section>}
 {e.clues.length > 0 && <section class="card"><h2>{e.question || 'The clues'}</h2>{note && <p>{note}</p>}<ol class="clues">{e.clues.map((c, i) => { const p = pics.clues[i]; return <li><span class="pawnum"><img src="/img/paw.png" width="48" height="48" alt="Clue " /><b>{i + 1}</b></span><span class="art">{p ? <img src={p.src} width={p.w} height={p.h} alt={c.name} title={c.name} /> : <img class="paw" src="/img/paw.png" width="120" height="120" alt={`${c.name} (no picture yet)`} title={c.name} />}</span><strong>{c.name}</strong></li>; })}</ol></section>}
 {e.clues.length > 0 && e.answer && <details class="card"><summary>Reveal the answer to Blue's Clues</summary><div class="answer">{pics.answer && <img src={pics.answer.src} width={pics.answer.w} height={pics.answer.h} alt={e.answer} title={e.answer} loading="lazy" />}<p>{e.answer}</p></div></details>}
