@@ -1067,7 +1067,7 @@
    {
     "src": "/art/blues-book-nook/letter1.webp",
     "w": 440,
-    "h": 330
+    "h": 334
    }
   ],
   "bedroom": [
@@ -3105,7 +3105,7 @@
   "fridge": [
    {
     "src": "/art/occupations/fridge1.webp",
-    "w": 311,
+    "w": 310,
     "h": 440
    }
   ],
@@ -3463,7 +3463,7 @@
    {
     "src": "/art/rhyme-time/letter1.webp",
     "w": 440,
-    "h": 330
+    "h": 335
    }
   ],
   "bedroom": [
