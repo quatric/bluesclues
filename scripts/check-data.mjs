@@ -56,6 +56,10 @@ for (const [slug, p] of Object.entries(read('../src/data/notebooks.json'))) {
   if (!slugs.has(slug)) errs.push(`notebooks.json: unknown slug ${slug}`);
   checkAsset(`notebooks:${slug}`, p);
 }
+for (const [slug, p] of Object.entries(read('../src/data/titles.json'))) {
+  if (!slugs.has(slug)) errs.push(`titles.json: unknown slug ${slug}`);
+  checkAsset(`titles:${slug}`, p);
+}
 for (const [slug, list] of Object.entries(read('../src/data/snails.json'))) {
   const e = bySlug.get(slug);
   if (!e) errs.push(`snails.json: unknown slug ${slug}`);

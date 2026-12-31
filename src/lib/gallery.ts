@@ -1,5 +1,6 @@
 import snails from '../data/snails.json';
 import notebooks from '../data/notebooks.json';
+import titles from '../data/titles.json';
 import { art, episodes, wall } from './data';
 
 export type Shot = { src: string; w: number; h: number; slug: string; title: string; show: string; text?: string };
@@ -8,6 +9,7 @@ const hung = (kind: 'picture' | 'felt' | 'bedroom' | 'bathroom' | 'fridge' | 'bo
 
 // Every kind of picture on the episode pages. "cut" ones have no background of their own.
 const KINDS: { id: string; name: string; about: string; cut?: boolean; from: (slug: string) => Found[] }[] = [
+  { id: 'title-cards', name: 'Title cards', about: "The episode's name, on a banner at the front door in Joe's episodes and as Josh opens the door in Blue's Clues & You!", from: (slug) => { const t = (titles as Record<string, Found>)[slug]; return t ? [t] : []; } },
   { id: 'living-room', name: 'Living room pictures', about: 'The gold-framed picture by the Thinking Chair, which changes from episode to episode.', cut: true, from: hung('picture') },
   { id: 'felt-friends', name: 'Felt Friends pictures', about: 'The round red frame where the Felt Friends live.', cut: true, from: hung('felt') },
   { id: 'bedroom', name: 'Bedroom pictures', about: 'The purple-framed picture on the bedroom wall.', cut: true, from: hung('bedroom') },

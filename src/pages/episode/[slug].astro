@@ -10,6 +10,7 @@ import notes from '../../data/notes.json';
 import singing from '../../data/singing.json';
 import hiding from '../../data/hiding.json';
 import snailPics from '../../data/snails.json';
+import titles from '../../data/titles.json';
 import { episodes, SHOWS, summary, longDate, easternISO, art, shirts, wall, type Episode } from '../../lib/data';
 export const getStaticPaths = () => episodes.map((e, i) => ({ params: { slug: e.slug }, props: { e, prev: episodes[i - 1]?.show === e.show ? episodes[i - 1] : null, next: episodes[i + 1]?.show === e.show ? episodes[i + 1] : null } }));
 const { e, prev, next } = Astro.props as { e: Episode; prev: Episode | null; next: Episode | null };
@@ -17,7 +18,7 @@ const show = SHOWS[e.show]; const pics = art(e.slug); const hung = wall(e.slug);
 const replica = (notebooks as Record<string, { src: string; w: number; h: number }>)[e.slug]; const notebook = replica ?? pics.notebook;
 type Snail = { src: string; w: number; h: number; n?: number; caption?: string };
 const snailShots = (snailPics as Record<string, Snail[]>)[e.slug] ?? [];
-// the written list first, then sightings that only the pictures record (or extra shots sharing an index); three episodes slipped in a fourth
+// the written list first, then sightings that only the pictures record (or extra shots sharing an index)
 const usedShots = new Set<Snail>();
 const sightings = [
   ...e.snails.map((text, i) => {
@@ -27,7 +28,7 @@ const sightings = [
   }),
   ...snailShots.filter((p) => !usedShots.has(p)).map((pic) => ({ text: pic.caption ?? '', pic })),
 ];
-const snailGoal = ['shy', 'playing-store', 'our-neighborhood-festival'].includes(e.slug) ? 4 : 3;
+const titleCard = (titles as Record<string, { src: string; w: number; h: number }>)[e.slug];
 const hidden = (hiding as Record<string, string>)[e.slug];
 const note = (notes as Record<string, string>)[e.slug]; const sings = singing.includes(e.slug);
 const rooms = [['On the wall', [['Living room picture', hung.picture ?? []], ['Felt Friends picture', hung.felt ?? []], ['Bedroom picture', hung.bedroom ?? []], ['Bathroom picture', hung.bathroom ?? []]]], ['In the kitchen', [['Refrigerator', hung.fridge ?? []], ['Bulletin board', hung.board ?? []]]]] as const; const iso = e.date && e.time ? easternISO(e.date, e.time) : null; const text = summary(e);
@@ -42,10 +43,11 @@ const links = ([['YouTube', e.watch.youtube], ['Paramount+', e.watch.paramount],
 {e.clues.length > 0 && <section class="card"><h2>{e.question || 'The clues'}</h2>{note && <p>{note}</p>}<ol class="clues">{e.clues.map((c, i) => { const p = pics.clues[i]; return <li><span class="pawnum"><img src="/img/paw.png" width="48" height="48" alt="Clue " /><b>{i + 1}</b></span><span class="art">{p ? <img src={p.src} width={p.w} height={p.h} alt={c.name} title={c.name} /> : <img class="paw" src="/img/paw.png" width="120" height="120" alt={`${c.name} (no picture yet)`} title={c.name} />}</span><strong>{c.name}</strong></li>; })}</ol></section>}
 {e.clues.length > 0 && e.answer && <details class="card"><summary>Reveal the answer to Blue's Clues</summary><div class="answer">{pics.answer && <img src={pics.answer.src} width={pics.answer.w} height={pics.answer.h} alt={e.answer} title={e.answer} loading="lazy" />}<p>{e.answer}</p></div></details>}
 {pics.map && <section class="card house"><h2>Around the house</h2><div class="scroll" tabindex="0" role="region" aria-label="House background, scrolls sideways"><img src={pics.map.src} width={pics.map.w} height={pics.map.h} alt={`The house in ${e.title}`} title={`The house in ${e.title}`} loading="lazy" /></div><input class="pan" type="range" min="0" max="1000" value="0" aria-label="Slide through the house" /></section>}
-{sightings.length > 0 && <section class="card"><h2>Snail sightings</h2><ol class="snails">{sightings.map(({ text, pic }) => <li>{pic ? <img src={pic.src} width={pic.w} height={pic.h} alt={`The snail: ${text}`} loading="lazy" /> : <span class="nopic"><img src="/img/paw.png" width="48" height="48" alt="" /></span>}<span>{text}</span></li>)}</ol>{sightings.length < snailGoal && <p class="note">{sightings.length} of {snailGoal} recorded so far.</p>}</section>}
+{sightings.length > 0 && <section class="card"><h2>Snail sightings</h2><ol class="snails">{sightings.map(({ text, pic }) => <li>{pic ? <img src={pic.src} width={pic.w} height={pic.h} alt={`The snail: ${text}`} loading="lazy" /> : <span class="nopic"><img src="/img/paw.png" width="48" height="48" alt="" /></span>}<span>{text}</span></li>)}</ol></section>}
 <div class="cols">
 <section class="card details"><h2>Details</h2><dl class="facts">{e.wrong && <><dt>{e.wrong.length > 1 ? 'Wrong answers' : 'Wrong answer'}</dt><dd>{e.wrong.map((w) => <span class="guess">{w}</span>)}</dd></>}{e.season && <><dt>Season</dt><dd>{e.season}{e.episode && `, episode ${e.episode}`}</dd></>}{e.code && <><dt>Production code</dt><dd>{e.code}</dd></>}{e.host && <><dt>Host</dt><dd>{e.host}</dd></>}{e.shirt && <><dt>{e.host ? `${e.host}'s shirt` : 'Shirt'}</dt><dd>{shirts(e).map((c) => <span class="swatch"><Shirt color={c} />{c}</span>)}</dd></>}{sings && <><dt>Singing clues</dt><dd>Yes</dd></>}{hidden && <><dt>Blue hides in the theme song</dt><dd>{hidden}</dd></>}{e.skidoo && !hung.skidoo && <><dt>Skidoo to</dt><dd>{e.skidoo}</dd></>}{e.skidooVia && !hung.skidoo && <><dt>Skidoo into</dt><dd>{e.skidooVia[0].toUpperCase() + e.skidooVia.slice(1)}</dd></>}{e.noSkidoo && <><dt>Skidoo</dt><dd>None in this episode</dd></>}</dl></section>
 {notebook && <section class="card book"><h2>Notebook</h2><img class="notebook" src={notebook.src} width={notebook.w} height={notebook.h} alt={`The notebook used in ${e.title}`} title={`The notebook used in ${e.title}`} loading="lazy" />{replica && <small class="credit">Replica by <a href="https://handydandynotebooks.com/">Handy Dandy Notebooks</a></small>}</section>}
+{titleCard && <section class="card"><h2>Title card</h2><p class="mail"><img src={titleCard.src} width={titleCard.w} height={titleCard.h} alt={`Title card: ${e.title}`} title={`Title card: ${e.title}`} loading="lazy" /></p></section>}
 {hung.scene && <section class="card details"><h2>Scenes</h2><ul class="snails">{hung.scene.map((p) => <li><img src={p.src} width={p.w} height={p.h} alt={p.note} loading="lazy" />{p.note}</li>)}</ul></section>}
 {hung.letter && <section class="card"><h2>Mail time</h2><p class="mail">{hung.letter.map((p) => <img src={p.src} width={p.w} height={p.h} alt={`${e.host || 'The host'} with the letter in ${e.title}`} title={`${e.host || 'The host'} with the letter in ${e.title}`} loading="lazy" />)}</p></section>}
 {hung.skidoo && <section class="card"><h2>Skidoo</h2><p class="mail">{hung.skidoo.map((p) => { const label = e.skidoo ? `Skidoo to: ${e.skidoo}` : `Where they skidoo in ${e.title}`; return <img src={p.src} width={p.w} height={p.h} alt={label} title={label} loading="lazy" />; })}</p>{(e.skidoo || e.skidooVia) && <p>{e.skidoo}{e.skidooVia && <>{e.skidoo && <br />}<small>Through {e.skidooVia}</small></>}</p>}</section>}
