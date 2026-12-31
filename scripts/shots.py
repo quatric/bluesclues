@@ -30,7 +30,7 @@ def pick(job):
     files = sorted(pathlib.Path(folder, slug).glob('*.jpg'))
     n = len(files)
     # nothing from the opening song or the credits
-    first, last = rule.get('from', 64), rule.get('until', n * EVERY - 130)
+    first, last = rule.get('from', 56 if slug.startswith('you-') else 64), rule.get('until', n * EVERY - (56 if slug.startswith('you-') else 130))
     use = [i for i in range(n) if first <= i * EVERY <= last and i + 1 not in rule.get('skip', [])]
     seen = {i: look(files[i]) for i in use}
     typical = np.median([s[1] for s in seen.values()])

@@ -75,6 +75,7 @@ def pick(job):
 def main(us, uk, only):
     shots = json.loads((ROOT / 'src/data/shots.json').read_text())
     done = json.loads(DONE.read_text()) if DONE.exists() else {}
+    rules = json.loads((ROOT / 'scripts/shots.json').read_text())
     jobs = [(s, us, f'{uk}/uk-{s}.mkv', p) for s, p in shots.items() if (not only or s in only) and pathlib.Path(uk, f'uk-{s}.mkv').exists() and pathlib.Path(us, s).is_dir()]
     with ProcessPoolExecutor(4) as pool:
         for slug, pics in pool.map(pick, jobs):
@@ -86,7 +87,10 @@ def main(us, uk, only):
                     (ROOT / ('public' + p['src'])).unlink()
                 continue
             print(slug, f'likeness {like:.2f}', flush=True)
-            done[slug] = [{k: v for k, v in p.items() if k != 'like'} for p in pics]
+            left_out = rules.get(slug, {}).get('uk-skip', [])   # picture numbers: close-ups of children in the letters
+            for i in left_out:
+                (ROOT / ('public' + pics[i]['src'])).unlink()
+            done[slug] = [{k: v for k, v in p.items() if k != 'like'} for i, p in enumerate(pics) if i not in left_out]
     DONE.write_text(json.dumps({s: done[s] for s in shots if s in done}, indent=1) + '\n')
 
 

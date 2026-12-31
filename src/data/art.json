@@ -1079,10 +1079,10 @@
    }
   ],
   "map": {
-   "src": "/art/blues-book-nook/map.webp",
-   "w": 2454,
-   "h": 325,
-   "file": "Blue's clues blue's book nook background by jjmunden deviantart.png"
+   "src": "/art/blues-book-nook/house.webp",
+   "w": 4077,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E20.Blues.Book.Nook.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/blues-book-nook/answer-video.webp",
@@ -1122,10 +1122,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E25.Blues.Collection.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/blues-collection/map.webp",
-   "w": 2476,
-   "h": 323,
-   "file": "Blue's clues blue's collection background by jjmunden deviantart.jpeg"
+   "src": "/art/blues-collection/house.webp",
+   "w": 4139,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E25.Blues.Collection.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "blues-favorite-song": {
@@ -1159,10 +1159,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E05.Blues.Favorite.Song.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/blues-favorite-song/map.webp",
+   "src": "/art/blues-favorite-song/house.webp",
    "w": 2538,
-   "h": 540,
-   "file": "Blue's Clues Blue's Favortie Song Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E05.Blues.Favorite.Song.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "blues-first-holiday": {
@@ -1221,10 +1221,10 @@
    }
   ],
   "map": {
-   "src": "/art/blues-new-place/map.webp",
-   "w": 3220,
-   "h": 248,
-   "file": "Blue's clues blue's new place background by jjmunden deviantart.png"
+   "src": "/art/blues-new-place/house.webp",
+   "w": 7011,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E07.Blues.New.Place.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/blues-new-place/answer-video.webp",
@@ -1264,10 +1264,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E18.Blues.News.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/blues-news/map.webp",
+   "src": "/art/blues-news/house.webp",
    "w": 7680,
-   "h": 540,
-   "file": "Blue's Clues Blue's News Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E18.Blues.News.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "blues-play": {
@@ -1295,10 +1295,10 @@
    }
   ],
   "map": {
-   "src": "/art/blues-play/map.webp",
-   "w": 2148,
-   "h": 372,
-   "file": "Blue's clues blue's play background by jjmunden deviantart.jpeg"
+   "src": "/art/blues-play/house.webp",
+   "w": 3118,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E19.Blues.Play.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/blues-play/answer-video.webp",
@@ -1332,10 +1332,10 @@
    }
   ],
   "map": {
-   "src": "/art/blues-predictions/map.webp",
-   "w": 2721,
-   "h": 293,
-   "file": "Blue's clues blue's predictions background by jjmunden deviantart.jpeg"
+   "src": "/art/blues-predictions/house.webp",
+   "w": 5015,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E18.Blues.Prediction.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/blues-predictions/answer-video.webp",
@@ -1369,10 +1369,10 @@
    }
   ],
   "map": {
-   "src": "/art/blues-sad-day/map.webp",
+   "src": "/art/blues-sad-day/house.webp",
    "w": 4302,
-   "h": 540,
-   "file": "Blue's Clues Blue's Sad Day Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E11.Blues.Sad.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/blues-sad-day/answer-video.webp",
@@ -1406,10 +1406,10 @@
    }
   ],
   "map": {
-   "src": "/art/blues-school/map.webp",
-   "w": 3328,
-   "h": 240,
-   "file": "Blue's clues blue's school background by jjmunden deviantart.png"
+   "src": "/art/blues-school/house.webp",
+   "w": 7488,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E29.Blues.School.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/blues-school/answer-video.webp",
@@ -1449,10 +1449,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E06.Blues.Senses.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/blues-senses/map.webp",
+   "src": "/art/blues-senses/house.webp",
    "w": 4587,
-   "h": 540,
-   "file": "Blue's Clues Blue's Senses Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E06.Blues.Senses.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "blues-story-time": {
@@ -1486,10 +1486,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E04.Blues.Story.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/blues-story-time/map.webp",
+   "src": "/art/blues-story-time/house.webp",
    "w": 5610,
-   "h": 540,
-   "file": "Blue's Clues Blue's Story Time Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E04.Blues.Story.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "blues-surprise-at-two-oclock": {
@@ -1517,10 +1517,10 @@
    }
   ],
   "map": {
-   "src": "/art/blues-surprise-at-two-oclock/map.webp",
-   "w": 2890,
-   "h": 276,
-   "file": "Blue's clues blue's surprise at 2 o'clock background by jjmunden deviantart.png"
+   "src": "/art/blues-surprise-at-two-oclock/house.webp",
+   "w": 5654,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E13.Blues.Surprise.at.Two.OClock.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/blues-surprise-at-two-oclock/answer-video.webp",
@@ -1616,10 +1616,10 @@
    }
   ],
   "map": {
-   "src": "/art/body-language/map.webp",
-   "w": 2930,
-   "h": 273,
-   "file": "Blue's clues body language background by jjmunden deviantart.png"
+   "src": "/art/body-language/house.webp",
+   "w": 5796,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E24.Body.Language.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/body-language/answer-video.webp",
@@ -1653,10 +1653,10 @@
    }
   ],
   "map": {
-   "src": "/art/bugs/map.webp",
-   "w": 2604,
-   "h": 307,
-   "file": "Blue's clues bugs! background by jjmunden deviantart.png"
+   "src": "/art/bugs/house.webp",
+   "w": 4580,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E11.Bugs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/bugs/answer-video.webp",
@@ -1696,10 +1696,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E27.Cafe.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/cafe-blue/map.webp",
+   "src": "/art/cafe-blue/house.webp",
    "w": 5547,
-   "h": 540,
-   "file": "Blue's Clues Cafe Blue Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E27.Cafe.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "can-you-help": {
@@ -1758,10 +1758,10 @@
    }
   ],
   "map": {
-   "src": "/art/colors-everywhere/map.webp",
-   "w": 2403,
-   "h": 332,
-   "file": "Blue's clues colors everywhere! background by jjmunden deviantart.png"
+   "src": "/art/colors-everywhere/house.webp",
+   "w": 3908,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E01.Colors.Everywhere.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/colors-everywhere/answer-video.webp",
@@ -1795,10 +1795,10 @@
    }
   ],
   "map": {
-   "src": "/art/contraptions/map.webp",
-   "w": 2712,
-   "h": 294,
-   "file": "Blue's clues contraptions background by jjmunden deviantart.jpeg"
+   "src": "/art/contraptions/house.webp",
+   "w": 4981,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E09.Contraptions.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/contraptions/answer-video.webp",
@@ -1838,10 +1838,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E12.Draw.Along.With.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/draw-along-with-blue/map.webp",
-   "w": 2309,
-   "h": 346,
-   "file": "Blue's clues draw along with blue background by jjmunden deviantart.jpeg"
+   "src": "/art/draw-along-with-blue/house.webp",
+   "w": 3604,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E12.Draw.Along.With.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "dress-up-day": {
@@ -1869,10 +1869,10 @@
    }
   ],
   "map": {
-   "src": "/art/dress-up-day/map.webp",
-   "w": 2636,
-   "h": 303,
-   "file": "Blue's clues dress up day background by jjmunden deviantart.png"
+   "src": "/art/dress-up-day/house.webp",
+   "w": 4698,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E12.Dress.Up.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/dress-up-day/answer-video.webp",
@@ -1906,10 +1906,10 @@
    }
   ],
   "map": {
-   "src": "/art/environments/map.webp",
-   "w": 3476,
-   "h": 230,
-   "file": "Blue's clues environments background by jjmunden deviantart.png"
+   "src": "/art/environments/house.webp",
+   "w": 8161,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E16.Environments.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/environments/answer-video.webp",
@@ -1943,10 +1943,10 @@
    }
   ],
   "map": {
-   "src": "/art/geography/map.webp",
-   "w": 3399,
-   "h": 235,
-   "file": "Blue's clues geography background by jjmunden deviantart.jpeg"
+   "src": "/art/geography/house.webp",
+   "w": 7810,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E03.Geography.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/geography/answer-video.webp",
@@ -1986,10 +1986,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E06.Hide.and.Seek.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/hide-and-seek/map.webp",
+   "src": "/art/hide-and-seek/house.webp",
    "w": 6300,
-   "h": 540,
-   "file": "Blue's Clues Hide and Seek Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E06.Hide.and.Seek.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "i-did-that": {
@@ -2017,10 +2017,10 @@
    }
   ],
   "map": {
-   "src": "/art/i-did-that/map.webp",
-   "w": 3319,
-   "h": 240,
-   "file": "Blue's clues i did that! background by jjmunden deviantart.png"
+   "src": "/art/i-did-that/house.webp",
+   "w": 7468,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E27.I.Did.That.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/i-did-that/answer-video.webp",
@@ -2085,10 +2085,10 @@
    }
   ],
   "map": {
-   "src": "/art/imagine-nation/map.webp",
-   "w": 2721,
-   "h": 293,
-   "file": "Blue's clues imagine nation background by jjmunden deviantart.png"
+   "src": "/art/imagine-nation/house.webp",
+   "w": 5015,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E02.Imagine.Nation.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/imagine-nation/answer-video.webp",
@@ -2122,10 +2122,10 @@
    }
   ],
   "map": {
-   "src": "/art/inventions/map.webp",
-   "w": 3026,
-   "h": 264,
-   "file": "Blue's clues inventions background by jjmunden deviantart.png"
+   "src": "/art/inventions/house.webp",
+   "w": 6190,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E14.Inventions.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/inventions/answer-video.webp",
@@ -2215,10 +2215,10 @@
    null
   ],
   "map": {
-   "src": "/art/joes-first-day/map.webp",
-   "w": 3284,
-   "h": 243,
-   "file": "Blue's clues joe's first day background by jjmunden deviantart.png"
+   "src": "/art/joes-first-day/house.webp",
+   "w": 7298,
+   "h": 536,
+   "file": "Blue's Clues/apple/S04 E22 - Joe's First Day.mp4"
   },
   "answer": {
    "src": "/art/joes-first-day/answer-video.webp",
@@ -2252,10 +2252,10 @@
    }
   ],
   "map": {
-   "src": "/art/joes-surprise-party/map.webp",
-   "w": 4096,
-   "h": 456,
-   "file": "Blue's Clues Joe's Surprise Party Background.png"
+   "src": "/art/joes-surprise-party/house.webp",
+   "w": 4851,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E05.Joes.Surprise.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "lets-boogie": {
@@ -2289,10 +2289,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E15.Lets.Boogie.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/lets-boogie/map.webp",
-   "w": 2747,
-   "h": 291,
-   "file": "Blue's clues let's boogie background by jjmunden deviantart.png"
+   "src": "/art/lets-boogie/house.webp",
+   "w": 5098,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E15.Lets.Boogie.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "lets-plant": {
@@ -2320,10 +2320,10 @@
    }
   ],
   "map": {
-   "src": "/art/lets-plant/map.webp",
-   "w": 3060,
-   "h": 261,
-   "file": "Blue's clues let's plant background by jjmunden deviantart.png"
+   "src": "/art/lets-plant/house.webp",
+   "w": 6331,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E17.Lets.Plant.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/lets-plant/answer-video.webp",
@@ -2357,10 +2357,10 @@
    }
   ],
   "map": {
-   "src": "/art/lets-write/map.webp",
-   "w": 2795,
-   "h": 286,
-   "file": "Blue's clues let's write background by jjmunden deviantart.png"
+   "src": "/art/lets-write/house.webp",
+   "w": 5277,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E22.Lets.Write.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/lets-write/answer-video.webp",
@@ -2394,10 +2394,10 @@
    }
   ],
   "map": {
-   "src": "/art/look-carefully/map.webp",
-   "w": 2629,
-   "h": 304,
-   "file": "Blue's clues look carefully... background by jjmunden deviantart.png"
+   "src": "/art/look-carefully/house.webp",
+   "w": 4670,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E26.Look.Carefully.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/look-carefully/answer-video.webp",
@@ -2437,10 +2437,10 @@
    "file": "Joes heart shaped notebook by casey265314 dddwsxd-pre.png"
   },
   "map": {
-   "src": "/art/love-day/map.webp",
-   "w": 2284,
-   "h": 350,
-   "file": "Blue's clues love day background by jjmunden deviantart.png"
+   "src": "/art/love-day/house.webp",
+   "w": 3524,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E02.Love.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/love-day/answer-video.webp",
@@ -2480,10 +2480,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E15.Magenta.Comes.Over.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/magenta-comes-over/map.webp",
+   "src": "/art/magenta-comes-over/house.webp",
    "w": 5214,
-   "h": 540,
-   "file": "Magenta Comes Over Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E15.Magenta.Comes.Over.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "magenta-gets-glasses": {
@@ -2616,10 +2616,10 @@
    }
   ],
   "map": {
-   "src": "/art/making-changes/map.webp",
-   "w": 2720,
-   "h": 294,
-   "file": "Blue's clues making changes background by jjmunden deviantart.jpeg"
+   "src": "/art/making-changes/house.webp",
+   "w": 4996,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E10.Making.Changes.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/making-changes/answer-video.webp",
@@ -2659,10 +2659,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E04.Math.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/math/map.webp",
-   "w": 2309,
-   "h": 346,
-   "file": "Blue's clues math! background by jjmunden deviantart.jpeg"
+   "src": "/art/math/house.webp",
+   "w": 3604,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E04.Math.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "mechanics": {
@@ -2727,10 +2727,10 @@
    "file": "014392C8-A30A-4099-8528-22A81184C654.png"
   },
   "map": {
-   "src": "/art/meet-polka-dots/map.webp",
-   "w": 2887,
-   "h": 277,
-   "file": "Blue's clues meet polka dots! background by jjmunden deviantart.png"
+   "src": "/art/meet-polka-dots/house.webp",
+   "w": 5628,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E20.Meet.Polka.Dots.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/meet-polka-dots/answer-video.webp",
@@ -2826,10 +2826,10 @@
    }
   ],
   "map": {
-   "src": "/art/nature/map.webp",
-   "w": 2649,
-   "h": 301,
-   "file": "Blue's clues nature background by jjmunden deviantart.jpeg"
+   "src": "/art/nature/house.webp",
+   "w": 4752,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E13.Nature.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/nature/answer-video.webp",
@@ -2863,10 +2863,10 @@
    }
   ],
   "map": {
-   "src": "/art/numbers-everywhere/map.webp",
-   "w": 3016,
-   "h": 265,
-   "file": "Blue's clues numbers everywhere! background by jjmunden deviantart.png"
+   "src": "/art/numbers-everywhere/house.webp",
+   "w": 6146,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E17.Numbers.Everywhere.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/numbers-everywhere/answer-video.webp",
@@ -2906,10 +2906,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E17.Nurture.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/nurture/map.webp",
+   "src": "/art/nurture/house.webp",
    "w": 5760,
-   "h": 540,
-   "file": "Blue's Clues Nurture Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E17.Nurture.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "occupations": {
@@ -2937,10 +2937,10 @@
    }
   ],
   "map": {
-   "src": "/art/occupations/map.webp",
-   "w": 3412,
-   "h": 234,
-   "file": "Blue's clues occupations background by jjmunden deviantart.jpeg"
+   "src": "/art/occupations/house.webp",
+   "w": 7874,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E08.Occupations.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/occupations/answer-video.webp",
@@ -3005,10 +3005,10 @@
    }
   ],
   "map": {
-   "src": "/art/patience/map.webp",
-   "w": 2403,
-   "h": 332,
-   "file": "Blue's clues patience background by jjmunden deviantart.png"
+   "src": "/art/patience/house.webp",
+   "w": 3908,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E04.Patience.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/patience/answer-video.webp",
@@ -3073,10 +3073,10 @@
    }
   ],
   "map": {
-   "src": "/art/playdates/map.webp",
-   "w": 1885,
-   "h": 424,
-   "file": "Blue's clues playdates background by jjmunden deviantart.png"
+   "src": "/art/playdates/house.webp",
+   "w": 2401,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E06.Playdates.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/playdates/answer-video.webp",
@@ -3172,10 +3172,10 @@
    }
   ],
   "map": {
-   "src": "/art/prehistoric-blue/map.webp",
-   "w": 2568,
-   "h": 311,
-   "file": "Blue's clues prehistoric blue background by jjmunden deviantart.jpeg"
+   "src": "/art/prehistoric-blue/house.webp",
+   "w": 4459,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E20.Prehistoric.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/prehistoric-blue/answer-video.webp",
@@ -3215,10 +3215,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E11.Pretend.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/pretend-time/map.webp",
+   "src": "/art/pretend-time/house.webp",
    "w": 4500,
-   "h": 540,
-   "file": "Blue's Clues Pretend Time Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E11.Pretend.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "puppets": {
@@ -3246,10 +3246,10 @@
    }
   ],
   "map": {
-   "src": "/art/puppets/map.webp",
-   "w": 2692,
-   "h": 297,
-   "file": "Blue's clues puppets background by jjmunden deviantart.png"
+   "src": "/art/puppets/house.webp",
+   "w": 4895,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E19.Puppets.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/puppets/answer-video.webp",
@@ -3283,10 +3283,10 @@
    }
   ],
   "map": {
-   "src": "/art/rhyme-time/map.webp",
-   "w": 3105,
-   "h": 257,
-   "file": "Blue's clues rhyme time background by jjmunden deviantart.png"
+   "src": "/art/rhyme-time/house.webp",
+   "w": 6524,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E18.Rhyme.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/rhyme-time/answer-video.webp",
@@ -3469,10 +3469,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E07.Shape.Searchers.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/shape-searchers/map.webp",
-   "w": 2936,
-   "h": 272,
-   "file": "Blue's clues shape searchers background by jjmunden deviantart.jpeg"
+   "src": "/art/shape-searchers/house.webp",
+   "w": 5829,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E07.Shape.Searchers.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "shy": {
@@ -3506,10 +3506,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E18.Shy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/shy/map.webp",
-   "w": 2738,
-   "h": 292,
-   "file": "Blue's clues shy background by jjmunden deviantart.png"
+   "src": "/art/shy/house.webp",
+   "w": 5063,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E18.Shy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "signs": {
@@ -3543,10 +3543,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E05.Signs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/signs/map.webp",
+   "src": "/art/signs/house.webp",
    "w": 6450,
-   "h": 540,
-   "file": "Blue's Clues Signs Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E05.Signs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "skidoo-adventure": {
@@ -3556,10 +3556,10 @@
    null
   ],
   "map": {
-   "src": "/art/skidoo-adventure/map.webp",
-   "w": 2050,
-   "h": 390,
-   "file": "Blue's clues skidoo adventure background by jjmunden deviantart.jpeg"
+   "src": "/art/skidoo-adventure/house.webp",
+   "w": 2838,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E05.Skidoo.Adventure.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "snack-time": {
@@ -3593,10 +3593,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E01.Snack.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/snack-time/map.webp",
+   "src": "/art/snack-time/house.webp",
    "w": 5784,
-   "h": 540,
-   "file": "Snack Time Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E01.Snack.Time.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "soccer-practice": {
@@ -3655,10 +3655,10 @@
    }
   ],
   "map": {
-   "src": "/art/something-to-do-blue/map.webp",
-   "w": 2176,
-   "h": 367,
-   "file": "Blue's clues something to do blue background by jjmunden deviantart.png"
+   "src": "/art/something-to-do-blue/house.webp",
+   "w": 3202,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E30.Something.To.Do.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/something-to-do-blue/answer-video.webp",
@@ -3698,10 +3698,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E01.Steve.Gets.the.Sniffles.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/steve-gets-the-sniffles/map.webp",
+   "src": "/art/steve-gets-the-sniffles/house.webp",
    "w": 5838,
-   "h": 540,
-   "file": "Blue's Clues Steve Gets the Sniffles Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E01.Steve.Gets.the.Sniffles.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "steve-goes-to-college": {
@@ -3760,10 +3760,10 @@
    }
   ],
   "map": {
-   "src": "/art/stormy-weather/map.webp",
-   "w": 2918,
-   "h": 274,
-   "file": "Blue's clues stormy weather background by jjmunden deviantart.png"
+   "src": "/art/stormy-weather/house.webp",
+   "w": 5751,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E24.Stormy.Weather.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/stormy-weather/answer-video.webp",
@@ -3797,10 +3797,10 @@
    }
   ],
   "map": {
-   "src": "/art/story-wall/map.webp",
-   "w": 2585,
-   "h": 309,
-   "file": "Blue's clues story wall background by jjmunden deviantart.png"
+   "src": "/art/story-wall/house.webp",
+   "w": 4517,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E15.The.Story.Wall.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/story-wall/answer-video.webp",
@@ -3834,10 +3834,10 @@
    }
   ],
   "map": {
-   "src": "/art/superfriends/map.webp",
-   "w": 3296,
-   "h": 242,
-   "file": "Blue's clues superfriends background by jjmunden deviantart.png"
+   "src": "/art/superfriends/house.webp",
+   "w": 7355,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E05.Superfriends.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/superfriends/answer-video.webp",
@@ -3871,10 +3871,10 @@
    }
   ],
   "map": {
-   "src": "/art/thankful/map.webp",
-   "w": 2890,
-   "h": 276,
-   "file": "Blue's clues thankful background by jjmunden deviantart.jpeg"
+   "src": "/art/thankful/house.webp",
+   "w": 5654,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E29.Thankful.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/thankful/answer-video.webp",
@@ -3908,10 +3908,10 @@
    }
   ],
   "map": {
-   "src": "/art/the-alphabet-train/map.webp",
-   "w": 2489,
-   "h": 321,
-   "file": "Blue's clues the alphabet train background by jjmunden deviantart.png"
+   "src": "/art/the-alphabet-train/house.webp",
+   "w": 4187,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E16.Alphabet.Train.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/the-alphabet-train/answer-video.webp",
@@ -3951,10 +3951,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E04.The.Anything.Box.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/the-anything-box/map.webp",
-   "w": 2396,
-   "h": 333,
-   "file": "Blue's clues the anything box background by jjmunden deviantart.png"
+   "src": "/art/the-anything-box/house.webp",
+   "w": 3885,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E04.The.Anything.Box.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "the-babys-here": {
@@ -3982,10 +3982,10 @@
    }
   ],
   "map": {
-   "src": "/art/the-babys-here/map.webp",
-   "w": 2503,
-   "h": 319,
-   "file": "Blue's clues the baby's here! background by jjmunden deviantart.png"
+   "src": "/art/the-babys-here/house.webp",
+   "w": 4237,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E09.The.Babys.Here.aka.Blues.Big.News.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/the-babys-here/answer-video.webp",
@@ -4019,10 +4019,10 @@
    }
   ],
   "map": {
-   "src": "/art/the-big-book-about-us/map.webp",
-   "w": 2616,
-   "h": 305,
-   "file": "Blue's clues the big book about us background by jjmunden deviantart.jpeg"
+   "src": "/art/the-big-book-about-us/house.webp",
+   "w": 4632,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E25.The.Big.Book.About.Us.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/the-big-book-about-us/answer-video.webp",
@@ -4056,10 +4056,10 @@
    }
   ],
   "map": {
-   "src": "/art/the-boat-float/map.webp",
+   "src": "/art/the-boat-float/house.webp",
    "w": 5100,
-   "h": 540,
-   "file": "Blue's Clues The Boat Float Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E27.The.Boat.Float.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/the-boat-float/answer-video.webp",
@@ -4130,10 +4130,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E13.The.Grow.Show.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/the-grow-show/map.webp",
+   "src": "/art/the-grow-show/house.webp",
    "w": 5040,
-   "h": 540,
-   "file": "Blue's Clues The Grow Show Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E13.The.Grow.Show.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "the-legend-of-the-blue-puppy": {
@@ -4174,10 +4174,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E14.The.Lost.Episode.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/the-lost-episode/map.webp",
-   "w": 2626,
-   "h": 304,
-   "file": "Blue's clues the lost episode background by jjmunden deviantart.png"
+   "src": "/art/the-lost-episode/house.webp",
+   "w": 4665,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E14.The.Lost.Episode.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "the-scavenger-hunt": {
@@ -4273,10 +4273,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E10.The.Trying.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/the-trying-game/map.webp",
+   "src": "/art/the-trying-game/house.webp",
    "w": 5940,
-   "h": 540,
-   "file": "Blue's Clues The Trying Game Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E10.The.Trying.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "the-wrong-shirt": {
@@ -4310,10 +4310,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E26.The.Wrong.Shirt.formerly.Opposites.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/the-wrong-shirt/map.webp",
-   "w": 2319,
-   "h": 344,
-   "file": "Blue's clues the wrong shirt background by jjmunden deviantart.png"
+   "src": "/art/the-wrong-shirt/house.webp",
+   "w": 3640,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E26.The.Wrong.Shirt.formerly.Opposites.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "ticketys-favorite-nursery-rhyme": {
@@ -4347,10 +4347,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E16.Ticketys.Favorite.Nursery.Rhyme.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/ticketys-favorite-nursery-rhyme/map.webp",
+   "src": "/art/ticketys-favorite-nursery-rhyme/house.webp",
    "w": 5172,
-   "h": 540,
-   "file": "Blue's Clues Tickety's Favorite Nursery Rhyme Back.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E16.Ticketys.Favorite.Nursery.Rhyme.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "un-d-a-con-plum": {
@@ -4378,10 +4378,10 @@
    }
   ],
   "map": {
-   "src": "/art/un-d-a-con-plum/map.webp",
-   "w": 2549,
-   "h": 313,
-   "file": "Blue's clues un día con plum! background by jjmunden deviantart.png"
+   "src": "/art/un-d-a-con-plum/house.webp",
+   "w": 4398,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E12.Un.Dia.Con.Plum.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/un-d-a-con-plum/answer-video.webp",
@@ -4452,10 +4452,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E02.Weight.and.Balance.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/weight-and-balance/map.webp",
-   "w": 2966,
-   "h": 269,
-   "file": "Blue's clues weight and balance background by jjmunden deviantart.jpeg"
+   "src": "/art/weight-and-balance/house.webp",
+   "w": 5954,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E02.Weight.and.Balance.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "what-did-blue-see": {
@@ -4520,10 +4520,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E06.What.Does.Blue.Need.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/what-does-blue-need/map.webp",
+   "src": "/art/what-does-blue-need/house.webp",
    "w": 4650,
-   "h": 540,
-   "file": "What Does Blue Need Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E06.What.Does.Blue.Need.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "what-does-blue-want-to-build": {
@@ -4551,10 +4551,10 @@
    }
   ],
   "map": {
-   "src": "/art/what-does-blue-want-to-build/map.webp",
-   "w": 2250,
-   "h": 355,
-   "file": "Blue's clues what does blue want to build? background by jjmunden deviantart.png"
+   "src": "/art/what-does-blue-want-to-build/house.webp",
+   "w": 3423,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E02.What.Does.Blue.Want.To.Build.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/what-does-blue-want-to-build/answer-video.webp",
@@ -4656,10 +4656,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E17.What.Does.Blue.Want.To.Make.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/what-does-blue-want-to-make/map.webp",
+   "src": "/art/what-does-blue-want-to-make/house.webp",
    "w": 4740,
-   "h": 540,
-   "file": "Blue's Clues What Does Blue Want To Make Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E17.What.Does.Blue.Want.To.Make.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "what-does-blue-want-to-make-out-of-recycled-things": {
@@ -4724,10 +4724,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E05.What.Experiment.Does.Blue.Want.To.Try.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/what-experiment-does-blue-want-to-try/map.webp",
-   "w": 2651,
-   "h": 301,
-   "file": "Blue's clues what experiment does blue want to try? background by jjmunden deviantart.png"
+   "src": "/art/what-experiment-does-blue-want-to-try/house.webp",
+   "w": 4756,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E05.What.Experiment.Does.Blue.Want.To.Try.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "what-game-does-blue-want-to-learn": {
@@ -4792,10 +4792,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E19.What.Is.Blue.Afraid.Of.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/what-is-blue-afraid-of/map.webp",
+   "src": "/art/what-is-blue-afraid-of/house.webp",
    "w": 4950,
-   "h": 540,
-   "file": "Blue's Clues What's Blue Afraid Of Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E19.What.Is.Blue.Afraid.Of.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "what-is-blue-trying-to-do": {
@@ -4823,10 +4823,10 @@
    }
   ],
   "map": {
-   "src": "/art/what-is-blue-trying-to-do/map.webp",
+   "src": "/art/what-is-blue-trying-to-do/house.webp",
    "w": 7050,
-   "h": 540,
-   "file": "Blue's Clues What Is Blue Trying to Do Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E19.What.Is.Blue.Trying.To.Do.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/what-is-blue-trying-to-do/answer-video.webp",
@@ -4860,10 +4860,10 @@
    }
   ],
   "map": {
-   "src": "/art/what-story-does-blue-want-to-play/map.webp",
+   "src": "/art/what-story-does-blue-want-to-play/house.webp",
    "w": 5640,
-   "h": 540,
-   "file": "Blue's Clues What Story Does Blue Want to Play background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E20.What.Story.Does.Blue.Want.To.Play.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/what-story-does-blue-want-to-play/answer-video.webp",
@@ -4903,10 +4903,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E02.What.Time.Is.It.for.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/what-time-is-it-for-blue/map.webp",
+   "src": "/art/what-time-is-it-for-blue/house.webp",
    "w": 4704,
-   "h": 540,
-   "file": "What Time is It For Blue Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E02.What.Time.Is.It.for.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "what-was-blues-dream-about": {
@@ -4965,10 +4965,10 @@
    }
   ],
   "map": {
-   "src": "/art/whats-inside/map.webp",
-   "w": 2912,
-   "h": 274,
-   "file": "Blue's clues what's inside? background by jjmunden deviantart.png"
+   "src": "/art/whats-inside/house.webp",
+   "w": 5739,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E13.Whats.Inside.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/whats-inside/answer-video.webp",
@@ -5008,10 +5008,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E06.Whats.New.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/whats-new-blue/map.webp",
-   "w": 3577,
-   "h": 166,
-   "file": "Blue's clues what's new, blue? background by jjmunden deviantart.png"
+   "src": "/art/whats-new-blue/house.webp",
+   "w": 11636,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E06.Whats.New.Blue.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "whats-so-funny": {
@@ -5039,10 +5039,10 @@
    }
   ],
   "map": {
-   "src": "/art/whats-so-funny/map.webp",
-   "w": 3041,
-   "h": 263,
-   "file": "Blue's clues what's so funny? background by jjmunden deviantart.png"
+   "src": "/art/whats-so-funny/house.webp",
+   "w": 6244,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E15.Whats.So.Funny.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/whats-so-funny/answer-video.webp",
@@ -5076,10 +5076,10 @@
    }
   ],
   "map": {
-   "src": "/art/whats-that-sound/map.webp",
-   "w": 3577,
-   "h": 207,
-   "file": "Blue's clues what's that sound background by jjmunden deviantart.png"
+   "src": "/art/whats-that-sound/house.webp",
+   "w": 9331,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E04.Whats.that.Sound.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/whats-that-sound/answer-video.webp",
@@ -5113,10 +5113,10 @@
    }
   ],
   "map": {
-   "src": "/art/words/map.webp",
-   "w": 3412,
-   "h": 234,
-   "file": "Blue's clues words background by jjmunden deviantart.png"
+   "src": "/art/words/house.webp",
+   "w": 7874,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E22.Words.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/words/answer-video.webp",
