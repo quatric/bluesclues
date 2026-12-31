@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import { readFileSync } from 'node:fs';
+import { episodes, SHOWS } from '../lib/data';
+const covered = JSON.parse(readFileSync('public/words/index.json', 'utf8')).length;
+const names = Object.fromEntries(episodes.map((e) => [e.slug, [e.title, e.show, SHOWS[e.show].name, e.season && e.episode ? `Season ${e.season}, episode ${e.episode}` : '']]));
+const tries = ['banana', 'dinosaur', 'peanut butter', 'birthday cake', 'telescope'];
+---
+<Base title="Word search | Blue's Clues Index" description="Type a word and see every episode of Blue's Clues, Blue's Room and Blue's Clues & You! where somebody says it, and around which minute.">
+<div class="card title"><h1>Who said that?</h1><p>Type a word and see every episode where somebody says it, and around which minute.</p></div>
+<form class="card tools find" role="search"><label>Words said in the show<input id="q" type="search" placeholder="Banana, dinosaur, birthday cake…" autocomplete="off" /></label><p class="found" id="count" aria-live="polite"></p></form>
+<p class="kinds" id="tries">{tries.map((t) => <a href={`?q=${encodeURIComponent(t)}`}>{t}</a>)}</p>
+<ol class="heard" id="heard"></ol>
+<p class="card note">{covered < episodes.length && `Covers the ${covered} episodes that have captions. `}Several words find the moments where all of them come up within a minute of each other. Everyday words such as "the" and "you" are left out, and times can be a little off on other copies of an episode.</p>
+<script type="application/json" id="names" is:inline set:html={JSON.stringify(names).replace(/</g, '\\u003c')} />
+</Base>
+<script>
+import { keepInUrl, norm } from '../lib/find';
+type Letter = Record<string, string>;
+const q = document.getElementById('q') as HTMLInputElement, count = document.getElementById('count')!, list = document.getElementById('heard')!, tries = document.getElementById('tries')!;
+const names: Record<string, [string, string, string, string]> = JSON.parse(document.getElementById('names')!.textContent!);
+const files = new Map<string, Promise<any>>();
+const get = <T,>(name: string): Promise<T> => {
+  if (!files.has(name)) files.set(name, fetch(`/words/${name}.json`).then((r) => { if (!r.ok) throw r.status; return r.json(); }).catch((e) => { files.delete(name); throw e; }));
+  return files.get(name)!;
+};
+const plural = (n: number, one: string) => `${n} ${one}${n === 1 ? '' : 's'}`;
+// Episode number to the minutes where the word is said. A longer word also counts when it starts with what was typed.
+async function minutes(word: string) {
+  const letter = await get<Letter>(/[a-z]/.test(word[0]) ? word[0] : '0'), found = new Map<number, Set<number>>();
+  for (const [w, places] of Object.entries(letter)) {
+    if (w !== word && !(word.length > 3 && w.startsWith(word))) continue;
+    for (const p of places.split(';')) { const [e, m] = p.split(':'), at = found.get(+e) ?? new Set(); m.split(',').forEach((x) => at.add(+x)); found.set(+e, at); }
+  }
+  return found;
+}
+let turn = 0;
+async function run() {
+  const mine = ++turn, text = norm(q.value); keepInUrl(q.value);
+  const words = [...new Set(text.match(/[a-z0-9]+/g) ?? [])].filter((w) => w.length > 1);
+  tries.hidden = q.value.trim() !== '';
+  if (!words.length) { list.replaceChildren(); count.textContent = ''; return; }
+  try {
+    const order = await get<string[]>('index'), all = await Promise.all(words.map(minutes));
+    if (mine !== turn) return;
+    const known = all.filter((m) => m.size), missing = words.filter((_, i) => !all[i].size);
+    // A word nobody says (or that is too common to be listed) only counts against the search when it is the only one.
+    const hits = known.length ? order.flatMap((slug, e) => {
+      if (!known.every((m) => m.has(e))) return [];
+      const at = [...known[0].get(e)!].filter((t) => known.every((m) => [t - 1, t, t + 1].some((x) => m.get(e)!.has(x)))).sort((a, b) => a - b);
+      return at.length ? [{ slug, at }] : [];
+    }) : [];
+    hits.sort((a, b) => b.at.length - a.at.length);
+    count.textContent = hits.length ? plural(hits.length, 'episode') + (missing.length ? `, not counting “${missing.join('”, “')}”` : '') : 'No episodes found';
+    list.replaceChildren(...hits.map(({ slug, at }) => {
+      const [title, show, name, code] = names[slug], li = document.createElement('li'), a = document.createElement('a'), tag = document.createElement('span'), h = document.createElement('strong'), meta = document.createElement('small'), when = document.createElement('span');
+      a.className = 'card'; a.href = `/episode/${slug}/`; tag.className = `tag ${show}`; tag.textContent = name; h.textContent = title; meta.textContent = code; when.className = 'when';
+      when.append(...at.map((t) => { const b = document.createElement('b'); b.textContent = `${t}:00`; b.title = `Between ${t}:00 and ${t + 1}:00`; return b; }));
+      a.append(tag, h, meta, when); li.append(a); return li;
+    }));
+  } catch { if (mine === turn) count.textContent = 'The search could not load. Try again in a moment.'; }
+}
+document.querySelector('form.find')!.addEventListener('submit', (e) => e.preventDefault());
+tries.addEventListener('click', (e) => { const a = (e.target as HTMLElement).closest('a'); if (a) { e.preventDefault(); q.value = a.textContent!; run(); } });
+q.value = new URLSearchParams(location.search).get('q') ?? ''; q.addEventListener('input', run); run();
+</script>

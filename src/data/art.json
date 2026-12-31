@@ -74,10 +74,10 @@
    }
   ],
   "map": {
-   "src": "/art/a-snowy-day/map.webp",
+   "src": "/art/a-snowy-day/house.webp",
    "w": 5550,
-   "h": 540,
-   "file": "-A-Snowy-Day-Background-821701905.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E09.A.Snowy.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/a-snowy-day/answer-video.webp",
@@ -148,10 +148,10 @@
    }
   ],
   "map": {
-   "src": "/art/adventure/map.webp",
-   "w": 2566,
-   "h": 311,
-   "file": "Blue's clues adventure background by jjmunden deviantart.png"
+   "src": "/art/adventure/house.webp",
+   "w": 4455,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E03.Adventure.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/adventure/answer-video.webp",
@@ -191,10 +191,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E07.Adventures.in.Art.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/adventures-in-art/map.webp",
+   "src": "/art/adventures-in-art/house.webp",
    "w": 4560,
-   "h": 540,
-   "file": "Blue's Clues Adventures in Art Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E07.Adventures.in.Art.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "anatomy": {
@@ -222,10 +222,10 @@
    }
   ],
   "map": {
-   "src": "/art/anatomy/map.webp",
-   "w": 2828,
-   "h": 282,
-   "file": "Blue's clues anatomy background by jjmunden deviantart.png"
+   "src": "/art/anatomy/house.webp",
+   "w": 5415,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E09.Anatomy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/anatomy/answer-video.webp",
@@ -327,10 +327,10 @@
    }
   ],
   "map": {
-   "src": "/art/art-appreciation/map.webp",
+   "src": "/art/art-appreciation/house.webp",
    "w": 6861,
-   "h": 540,
-   "file": "Blue's Clues Art Appreciation Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S03E01.Art.Appreciation.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/art-appreciation/answer-video.webp",
@@ -413,10 +413,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E14.Blocks.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/blocks/map.webp",
-   "w": 1815,
-   "h": 440,
-   "file": "Blue's clues blocks background by jjmunden deviantart.png"
+   "src": "/art/blocks/house.webp",
+   "w": 2228,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E14.Blocks.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "blue-goes-to-the-beach": {
@@ -444,10 +444,10 @@
    }
   ],
   "map": {
-   "src": "/art/blue-goes-to-the-beach/map.webp",
+   "src": "/art/blue-goes-to-the-beach/house.webp",
    "w": 6384,
-   "h": 540,
-   "file": "Blue's Clues Blue Goes To The Beach Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E08.Blue.Goes.to.the.Beach.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/blue-goes-to-the-beach/answer-video.webp",
@@ -518,10 +518,10 @@
    }
   ],
   "map": {
-   "src": "/art/blue-is-frustrated/map.webp",
-   "w": 2890,
-   "h": 276,
-   "file": "Blue's clues blue is frusturated background by jjmunden deviantart.jpeg"
+   "src": "/art/blue-is-frustrated/house.webp",
+   "w": 5654,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E18.Blue.is.Frustrated.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/blue-is-frustrated/answer-video.webp",
@@ -592,10 +592,10 @@
    }
   ],
   "map": {
-   "src": "/art/blue-wants-to-play-a-game/map.webp",
+   "src": "/art/blue-wants-to-play-a-game/house.webp",
    "w": 8769,
-   "h": 540,
-   "file": "Blue's Clues Blue Wants To Play a Game Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E12.Blue.Wants.To.Play.a.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/blue-wants-to-play-a-game/answer-video.webp",
@@ -629,10 +629,10 @@
    }
   ],
   "map": {
-   "src": "/art/blue-wants-to-play-a-song-game/map.webp",
+   "src": "/art/blue-wants-to-play-a-song-game/house.webp",
    "w": 5100,
-   "h": 540,
-   "file": "Blue's Clues Blue Wants To Play A Song Game Background.png"
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E14.Blue.Wants.To.Play.a.Song.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/blue-wants-to-play-a-song-game/answer-video.webp",
@@ -666,10 +666,10 @@
    }
   ],
   "map": {
-   "src": "/art/blues-abcs/map.webp",
-   "w": 2828,
-   "h": 282,
-   "file": "Blue's clues blue's abcs background by jjmunden deviantart.jpeg"
+   "src": "/art/blues-abcs/house.webp",
+   "w": 5415,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S02E03.Blues.ABCs.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "answer": {
    "src": "/art/blues-abcs/answer-video.webp",
@@ -709,10 +709,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E16.Blues.Backyard.Ballgame.Bonanza.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/blues-backyard-ballgame-bonanza/map.webp",
-   "w": 2343,
-   "h": 341,
-   "file": "Blue's clues blue's backyard ballgame bonaza background by jjmunden deviantart.png"
+   "src": "/art/blues-backyard-ballgame-bonanza/house.webp",
+   "w": 3710,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E16.Blues.Backyard.Ballgame.Bonanza.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "blues-big-band": {
@@ -2585,10 +2585,10 @@
    "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E03.Mailboxs.Birthday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   },
   "map": {
-   "src": "/art/mailboxs-birthday/map.webp",
-   "w": 4096,
-   "h": 483,
-   "file": "Blue's Clues Mailbox's Birthday Background.png"
+   "src": "/art/mailboxs-birthday/house.webp",
+   "w": 4579,
+   "h": 536,
+   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S01E03.Mailboxs.Birthday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv"
   }
  },
  "making-changes": {
@@ -7979,6 +7979,37 @@
    "w": 720,
    "h": 404,
    "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E12.What.I.Like.About.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv"
+  }
+ },
+ "you-blues-big-city-adventure": {
+  "clues": [
+   {
+    "src": "/art/you-blues-big-city-adventure/clue1-sign.webp",
+    "w": 348,
+    "h": 250,
+    "file": "Blue's Big City Adventure (2022)",
+    "color": true
+   },
+   {
+    "src": "/art/you-blues-big-city-adventure/clue2-sign.webp",
+    "w": 254,
+    "h": 224,
+    "file": "Blue's Big City Adventure (2022)",
+    "color": true
+   },
+   {
+    "src": "/art/you-blues-big-city-adventure/clue3-sign.webp",
+    "w": 352,
+    "h": 336,
+    "file": "Blue's Big City Adventure (2022)",
+    "color": true
+   }
+  ],
+  "answer": {
+   "src": "/art/you-blues-big-city-adventure/answer.webp",
+   "w": 720,
+   "h": 405,
+   "file": "Blue's Big City Adventure (2022)"
   }
  }
 }

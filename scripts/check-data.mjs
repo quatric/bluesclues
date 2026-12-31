@@ -39,7 +39,7 @@ const checkAsset = (label, p) => {
   if (!existsSync(new URL(`../public${src}`, import.meta.url))) errs.push(`${label}: missing ${src}`);
   if (!Number.isFinite(p.w) || p.w <= 0 || !Number.isFinite(p.h) || p.h <= 0) errs.push(`${label}: invalid dimensions for ${src}`);
 };
-for (const name of ['blurbs', 'synopses', 'credits', 'hiding', 'notes']) {
+for (const name of ['blurbs', 'synopses', 'credits', 'credits-uk', 'hiding', 'notes']) {
   for (const slug of Object.keys(read(`../src/data/${name}.json`))) {
     if (!slugs.has(slug)) errs.push(`${name}.json: unknown slug ${slug}`);
   }
@@ -60,6 +60,11 @@ for (const [slug, p] of Object.entries(read('../src/data/titles.json'))) {
   if (!slugs.has(slug)) errs.push(`titles.json: unknown slug ${slug}`);
   checkAsset(`titles:${slug}`, p);
 }
+for (const [slug, list] of ['shots', 'shots-uk'].flatMap((f) => Object.entries(read(`../src/data/${f}.json`)))) {
+  if (!slugs.has(slug)) errs.push(`shots.json: unknown slug ${slug}`);
+  for (const p of list) { checkAsset(`shots:${slug}`, p); if (!Number.isInteger(p.at)) errs.push(`shots:${slug}: no time for ${p.src}`); }
+}
+for (const slug of read('../public/words/index.json')) if (!slugs.has(slug)) errs.push(`words: unknown slug ${slug}`);
 for (const [slug, list] of Object.entries(read('../src/data/snails.json'))) {
   const e = bySlug.get(slug);
   if (!e) errs.push(`snails.json: unknown slug ${slug}`);

@@ -10229,6 +10229,50 @@
   }
  },
  {
+  "slug": "you-blues-big-city-adventure",
+  "title": "Blue's Big City Adventure",
+  "show": "you",
+  "season": null,
+  "episode": null,
+  "code": null,
+  "host": "Josh",
+  "question": "Where is Josh's audition?",
+  "clues": [
+   {
+    "name": "A piano"
+   },
+   {
+    "name": "Rainbow curtains"
+   },
+   {
+    "name": "A stage"
+   }
+  ],
+  "answer": "At a theater with a piano, rainbow curtains and a stage",
+  "date": "2022-11-18",
+  "time": null,
+  "dateStatus": "wiki",
+  "wikiDate": "2022-11-18",
+  "writer": [
+   "Angela C. Santomero"
+  ],
+  "director": [
+   "Matt Stawski"
+  ],
+  "skidoo": "New York City",
+  "snails": [
+   "Playing the saxophone in the grass"
+  ],
+  "shirt": "",
+  "wiki": "Blue's Big City Adventure",
+  "rev": 0,
+  "skidooVia": "",
+  "noSkidoo": false,
+  "watch": {},
+  "wrong": null,
+  "movie": true
+ },
+ {
   "slug": "you-a-blue-christmas-with-you",
   "title": "A Blue Christmas with You!",
   "show": "you",

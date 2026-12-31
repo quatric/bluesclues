@@ -11,6 +11,10 @@ import singing from '../../data/singing.json';
 import hiding from '../../data/hiding.json';
 import snailPics from '../../data/snails.json';
 import titles from '../../data/titles.json';
+import shotPics from '../../data/shots.json';
+import ukPics from '../../data/shots-uk.json';
+import ukCredits from '../../data/credits-uk.json';
+import { clock } from '../../lib/gallery';
 import { episodes, SHOWS, summary, longDate, easternISO, art, shirts, wall, type Episode } from '../../lib/data';
 export const getStaticPaths = () => episodes.map((e, i) => ({ params: { slug: e.slug }, props: { e, prev: episodes[i - 1]?.show === e.show ? episodes[i - 1] : null, next: episodes[i + 1]?.show === e.show ? episodes[i + 1] : null } }));
 const { e, prev, next } = Astro.props as { e: Episode; prev: Episode | null; next: Episode | null };
@@ -29,6 +33,9 @@ const sightings = [
   ...snailShots.filter((p) => !usedShots.has(p)).map((pic) => ({ text: pic.caption ?? '', pic })),
 ];
 const titleCard = (titles as Record<string, { src: string; w: number; h: number }>)[e.slug];
+type Still = { src: string; w: number; h: number; at: number };
+const versions = ([[e.host || show.name, (shotPics as Record<string, Still[]>)[e.slug] ?? []], ['Kevin (UK)', (ukPics as Record<string, Still[]>)[e.slug] ?? []]] as const).filter(([, list]) => list.length);
+const uk = (ukCredits as Record<string, { title?: string; list: string[][] }>)[e.slug];
 const hidden = (hiding as Record<string, string>)[e.slug];
 const note = (notes as Record<string, string>)[e.slug]; const sings = singing.includes(e.slug);
 const rooms = [['On the wall', [['Living room picture', hung.picture ?? []], ['Felt Friends picture', hung.felt ?? []], ['Bedroom picture', hung.bedroom ?? []], ['Bathroom picture', hung.bathroom ?? []]]], ['In the kitchen', [['Refrigerator', hung.fridge ?? []], ['Bulletin board', hung.board ?? []]]]] as const; const iso = e.date && e.time ? easternISO(e.date, e.time) : null; const text = summary(e);
@@ -44,6 +51,7 @@ const links = ([['YouTube', e.watch.youtube], ['Paramount+', e.watch.paramount],
 {e.clues.length > 0 && e.answer && <details class="card"><summary>Reveal the answer to Blue's Clues</summary><div class="answer">{pics.answer && <img src={pics.answer.src} width={pics.answer.w} height={pics.answer.h} alt={e.answer} title={e.answer} loading="lazy" />}<p>{e.answer}</p></div></details>}
 {pics.map && <section class="card house"><h2>Around the house</h2><div class="scroll" tabindex="0" role="region" aria-label="House background, scrolls sideways"><img src={pics.map.src} width={pics.map.w} height={pics.map.h} alt={`The house in ${e.title}`} title={`The house in ${e.title}`} loading="lazy" /></div><input class="pan" type="range" min="0" max="1000" value="0" aria-label="Slide through the house" /></section>}
 {sightings.length > 0 && <section class="card"><h2>Snail sightings</h2><ol class="snails">{sightings.map(({ text, pic }) => <li>{pic ? <img src={pic.src} width={pic.w} height={pic.h} alt={`The snail: ${text}`} loading="lazy" /> : <span class="nopic"><img src="/img/paw.png" width="48" height="48" alt="" /></span>}<span>{text}</span></li>)}</ol></section>}
+{versions.length > 0 && <section class="card versions"><h2>Screenshots</h2>{versions.length > 1 && <p class="kinds" role="group" aria-label="Host">{versions.map(([name], i) => <button type="button" aria-pressed={i === 0 ? 'true' : 'false'}>{name}</button>)}</p>}{versions.map(([name, list], i) => <p class="stills" hidden={i > 0}>{list.map((p) => { const label = `${e.title}${i > 0 ? ` with ${name}` : ''} at ${clock(p.at)}`; return <img src={p.src} width={p.w} height={p.h} alt={label} title={label} loading="lazy" />; })}</p>)}</section>}
 <div class="cols">
 <section class="card details"><h2>Details</h2><dl class="facts">{e.wrong && <><dt>{e.wrong.length > 1 ? 'Wrong answers' : 'Wrong answer'}</dt><dd>{e.wrong.map((w) => <span class="guess">{w}</span>)}</dd></>}{e.season && <><dt>Season</dt><dd>{e.season}{e.episode && `, episode ${e.episode}`}</dd></>}{e.code && <><dt>Production code</dt><dd>{e.code}</dd></>}{e.host && <><dt>Host</dt><dd>{e.host}</dd></>}{e.shirt && <><dt>{e.host ? `${e.host}'s shirt` : 'Shirt'}</dt><dd>{shirts(e).map((c) => <span class="swatch"><Shirt color={c} />{c}</span>)}</dd></>}{sings && <><dt>Singing clues</dt><dd>Yes</dd></>}{hidden && <><dt>Blue hides in the theme song</dt><dd>{hidden}</dd></>}{e.skidoo && !hung.skidoo && <><dt>Skidoo to</dt><dd>{e.skidoo}</dd></>}{e.skidooVia && !hung.skidoo && <><dt>Skidoo into</dt><dd>{e.skidooVia[0].toUpperCase() + e.skidooVia.slice(1)}</dd></>}{e.noSkidoo && <><dt>Skidoo</dt><dd>None in this episode</dd></>}</dl></section>
 {notebook && <section class="card book"><h2>Notebook</h2><img class="notebook" src={notebook.src} width={notebook.w} height={notebook.h} alt={`The notebook used in ${e.title}`} title={`The notebook used in ${e.title}`} loading="lazy" />{replica && <small class="credit">Replica by <a href="https://handydandynotebooks.com/">Handy Dandy Notebooks</a></small>}</section>}
@@ -58,9 +66,14 @@ const links = ([['YouTube', e.watch.youtube], ['Paramount+', e.watch.paramount],
 
 </div>
 {full && <details class="card credits"><summary>Full credits</summary><dl>{full.list.map(([role, names]) => <><dt>{role}</dt><dd>{names}</dd></>)}</dl></details>}
+{uk && <details class="card credits"><summary>UK credits</summary><dl>{uk.title && <><dt>UK title</dt><dd>{uk.title}</dd></>}{uk.list.map(([role, names]) => <><dt>{role}</dt><dd>{names}</dd></>)}</dl></details>}
 <nav class="actions" aria-label="Episode navigation" style="margin-top:1.2rem">{prev && <a href={`/episode/${prev.slug}/`}>← {prev.title}</a>}{next && <a href={`/episode/${next.slug}/`} style={!prev ? 'margin-left:auto' : undefined}>{next.title} →</a>}</nav>
 </Base>
 <script>
+for (const box of document.querySelectorAll('.versions')) {
+  const tabs = [...box.querySelectorAll<HTMLButtonElement>('.kinds button')], sets = [...box.querySelectorAll<HTMLElement>('.stills')];
+  tabs.forEach((tab, i) => tab.addEventListener('click', () => { tabs.forEach((t, j) => t.setAttribute('aria-pressed', String(i === j))); sets.forEach((s, j) => { s.hidden = i !== j; }); }));
+}
 for (const house of document.querySelectorAll<HTMLElement>('.house')) {
   const view = house.querySelector<HTMLElement>('.scroll')!, slider = house.querySelector<HTMLInputElement>('.pan')!;
   const span = () => Math.max(0, view.scrollWidth - view.clientWidth);

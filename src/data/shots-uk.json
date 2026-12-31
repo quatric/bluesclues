@@ -1,0 +1,100 @@
+{
+ "anatomy": [
+  {
+   "src": "/art/anatomy/uk1.webp",
+   "w": 719,
+   "h": 540,
+   "at": 58
+  },
+  {
+   "src": "/art/anatomy/uk2.webp",
+   "w": 719,
+   "h": 540,
+   "at": 148
+  },
+  {
+   "src": "/art/anatomy/uk3.webp",
+   "w": 719,
+   "h": 540,
+   "at": 337
+  },
+  {
+   "src": "/art/anatomy/uk4.webp",
+   "w": 719,
+   "h": 540,
+   "at": 392
+  },
+  {
+   "src": "/art/anatomy/uk5.webp",
+   "w": 719,
+   "h": 540,
+   "at": 549
+  },
+  {
+   "src": "/art/anatomy/uk6.webp",
+   "w": 719,
+   "h": 540,
+   "at": 621
+  },
+  {
+   "src": "/art/anatomy/uk7.webp",
+   "w": 719,
+   "h": 540,
+   "at": 709
+  },
+  {
+   "src": "/art/anatomy/uk8.webp",
+   "w": 719,
+   "h": 540,
+   "at": 762
+  },
+  {
+   "src": "/art/anatomy/uk9.webp",
+   "w": 719,
+   "h": 540,
+   "at": 801
+  },
+  {
+   "src": "/art/anatomy/uk10.webp",
+   "w": 719,
+   "h": 540,
+   "at": 871
+  },
+  {
+   "src": "/art/anatomy/uk11.webp",
+   "w": 719,
+   "h": 540,
+   "at": 984
+  },
+  {
+   "src": "/art/anatomy/uk12.webp",
+   "w": 719,
+   "h": 540,
+   "at": 1039
+  },
+  {
+   "src": "/art/anatomy/uk13.webp",
+   "w": 719,
+   "h": 540,
+   "at": 1122
+  },
+  {
+   "src": "/art/anatomy/uk14.webp",
+   "w": 719,
+   "h": 540,
+   "at": 1183
+  },
+  {
+   "src": "/art/anatomy/uk15.webp",
+   "w": 719,
+   "h": 540,
+   "at": 1254
+  },
+  {
+   "src": "/art/anatomy/uk16.webp",
+   "w": 719,
+   "h": 540,
+   "at": 1342
+  }
+ ]
+}

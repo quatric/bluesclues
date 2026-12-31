@@ -1,15 +1,22 @@
 import snails from '../data/snails.json';
 import notebooks from '../data/notebooks.json';
 import titles from '../data/titles.json';
+import shots from '../data/shots.json';
+import ukShots from '../data/shots-uk.json';
 import { art, episodes, wall } from './data';
 
 export type Shot = { src: string; w: number; h: number; slug: string; title: string; show: string; text?: string };
 type Found = { src: string; w: number; h: number; n?: number; caption?: string; note?: string };
 const hung = (kind: 'picture' | 'felt' | 'bedroom' | 'bathroom' | 'fridge' | 'board' | 'letter' | 'skidoo' | 'scene') => (slug: string): Found[] => wall(slug)[kind] ?? [];
 
+// Seconds as 12:05
+export const clock = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+
 // Every kind of picture on the episode pages. "cut" ones have no background of their own.
 const KINDS: { id: string; name: string; about: string; cut?: boolean; from: (slug: string) => Found[] }[] = [
   { id: 'title-cards', name: 'Title cards', about: "The episode's name, on a banner at the front door in Joe's episodes and as Josh opens the door in Blue's Clues & You!", from: (slug) => { const t = (titles as Record<string, Found>)[slug]; return t ? [t] : []; } },
+  { id: 'screenshots', name: 'Screenshots', about: 'A few moments from every episode, in the order they happen.', from: (slug) => ((shots as Record<string, (Found & { at: number })[]>)[slug] ?? []).map((s) => ({ ...s, note: clock(s.at) })) },
+  { id: 'kevin', name: 'Kevin (UK)', about: 'The same moments in the UK episodes, with Kevin as the host.', from: (slug) => ((ukShots as Record<string, (Found & { at: number })[]>)[slug] ?? []).map((s) => ({ ...s, note: clock(s.at) })) },
   { id: 'living-room', name: 'Living room pictures', about: 'The gold-framed picture by the Thinking Chair, which changes from episode to episode.', cut: true, from: hung('picture') },
   { id: 'felt-friends', name: 'Felt Friends pictures', about: 'The round red frame where the Felt Friends live.', cut: true, from: hung('felt') },
   { id: 'bedroom', name: 'Bedroom pictures', about: 'The purple-framed picture on the bedroom wall.', cut: true, from: hung('bedroom') },

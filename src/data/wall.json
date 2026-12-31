@@ -9169,5 +9169,26 @@
     "h": 247
    }
   ]
+ },
+ "you-blues-big-city-adventure": {
+  "letter": [
+   {
+    "src": "/art/you-blues-big-city-adventure/letter1.webp",
+    "w": 720,
+    "h": 405
+   },
+   {
+    "src": "/art/you-blues-big-city-adventure/letter2.webp",
+    "w": 720,
+    "h": 405
+   }
+  ],
+  "skidoo": [
+   {
+    "src": "/art/you-blues-big-city-adventure/skidoo1.webp",
+    "w": 720,
+    "h": 405
+   }
+  ]
  }
 }
