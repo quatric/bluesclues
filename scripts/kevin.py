@@ -78,7 +78,14 @@ def main(us, uk, only):
     jobs = [(s, us, f'{uk}/uk-{s}.mkv', p) for s, p in shots.items() if (not only or s in only) and pathlib.Path(uk, f'uk-{s}.mkv').exists() and pathlib.Path(us, s).is_dir()]
     with ProcessPoolExecutor(4) as pool:
         for slug, pics in pool.map(pick, jobs):
-            print(slug, 'likeness', round(float(np.median([p['like'] for p in pics])), 2), flush=True)
+            like = float(np.median([p['like'] for p in pics]))
+            if like > .87:   # the same host: the file only claims to be the UK version
+                print(slug, f'{like:.2f} is the American version')
+                done.pop(slug, None)
+                for p in pics:
+                    (ROOT / ('public' + p['src'])).unlink()
+                continue
+            print(slug, f'likeness {like:.2f}', flush=True)
             done[slug] = [{k: v for k, v in p.items() if k != 'like'} for p in pics]
     DONE.write_text(json.dumps({s: done[s] for s in shots if s in done}, indent=1) + '\n')
 

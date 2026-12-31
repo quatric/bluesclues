@@ -4409,6 +4409,104 @@
    "at": 1328
   }
  ],
+ "blues-big-pajama-party": [
+  {
+   "src": "/art/blues-big-pajama-party/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 72
+  },
+  {
+   "src": "/art/blues-big-pajama-party/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 144
+  },
+  {
+   "src": "/art/blues-big-pajama-party/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 216
+  },
+  {
+   "src": "/art/blues-big-pajama-party/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 264
+  },
+  {
+   "src": "/art/blues-big-pajama-party/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 312
+  },
+  {
+   "src": "/art/blues-big-pajama-party/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 400
+  },
+  {
+   "src": "/art/blues-big-pajama-party/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 544
+  },
+  {
+   "src": "/art/blues-big-pajama-party/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 656
+  },
+  {
+   "src": "/art/blues-big-pajama-party/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 728
+  },
+  {
+   "src": "/art/blues-big-pajama-party/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 840
+  },
+  {
+   "src": "/art/blues-big-pajama-party/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 896
+  },
+  {
+   "src": "/art/blues-big-pajama-party/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1056
+  },
+  {
+   "src": "/art/blues-big-pajama-party/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1168
+  },
+  {
+   "src": "/art/blues-big-pajama-party/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1224
+  },
+  {
+   "src": "/art/blues-big-pajama-party/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1280
+  },
+  {
+   "src": "/art/blues-big-pajama-party/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1336
+  }
+ ],
  "draw-along-with-blue": [
   {
    "src": "/art/draw-along-with-blue/shot1.webp",
@@ -4796,6 +4894,104 @@
   },
   {
    "src": "/art/blues-big-holiday/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1344
+  }
+ ],
+ "pool-party": [
+  {
+   "src": "/art/pool-party/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/pool-party/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 120
+  },
+  {
+   "src": "/art/pool-party/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 168
+  },
+  {
+   "src": "/art/pool-party/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 272
+  },
+  {
+   "src": "/art/pool-party/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 352
+  },
+  {
+   "src": "/art/pool-party/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 392
+  },
+  {
+   "src": "/art/pool-party/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 440
+  },
+  {
+   "src": "/art/pool-party/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 568
+  },
+  {
+   "src": "/art/pool-party/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 624
+  },
+  {
+   "src": "/art/pool-party/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 664
+  },
+  {
+   "src": "/art/pool-party/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 744
+  },
+  {
+   "src": "/art/pool-party/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 792
+  },
+  {
+   "src": "/art/pool-party/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1000
+  },
+  {
+   "src": "/art/pool-party/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1128
+  },
+  {
+   "src": "/art/pool-party/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1192
+  },
+  {
+   "src": "/art/pool-party/shot16.webp",
    "w": 708,
    "h": 536,
    "at": 1344
@@ -9211,6 +9407,104 @@
    "at": 1280
   }
  ],
+ "joes-surprise-party": [
+  {
+   "src": "/art/joes-surprise-party/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 72
+  },
+  {
+   "src": "/art/joes-surprise-party/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 128
+  },
+  {
+   "src": "/art/joes-surprise-party/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 184
+  },
+  {
+   "src": "/art/joes-surprise-party/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 328
+  },
+  {
+   "src": "/art/joes-surprise-party/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 424
+  },
+  {
+   "src": "/art/joes-surprise-party/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 512
+  },
+  {
+   "src": "/art/joes-surprise-party/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 608
+  },
+  {
+   "src": "/art/joes-surprise-party/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 696
+  },
+  {
+   "src": "/art/joes-surprise-party/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 752
+  },
+  {
+   "src": "/art/joes-surprise-party/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 848
+  },
+  {
+   "src": "/art/joes-surprise-party/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 928
+  },
+  {
+   "src": "/art/joes-surprise-party/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1064
+  },
+  {
+   "src": "/art/joes-surprise-party/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1152
+  },
+  {
+   "src": "/art/joes-surprise-party/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1208
+  },
+  {
+   "src": "/art/joes-surprise-party/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1272
+  },
+  {
+   "src": "/art/joes-surprise-party/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1328
+  }
+ ],
  "im-so-happy": [
   {
    "src": "/art/im-so-happy/shot1.webp",
@@ -13224,6 +13518,104 @@
   },
   {
    "src": "/art/blues-school/shot16.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1344
+  }
+ ],
+ "something-to-do-blue": [
+  {
+   "src": "/art/something-to-do-blue/shot1.webp",
+   "w": 708,
+   "h": 536,
+   "at": 64
+  },
+  {
+   "src": "/art/something-to-do-blue/shot2.webp",
+   "w": 708,
+   "h": 536,
+   "at": 144
+  },
+  {
+   "src": "/art/something-to-do-blue/shot3.webp",
+   "w": 708,
+   "h": 536,
+   "at": 200
+  },
+  {
+   "src": "/art/something-to-do-blue/shot4.webp",
+   "w": 708,
+   "h": 536,
+   "at": 440
+  },
+  {
+   "src": "/art/something-to-do-blue/shot5.webp",
+   "w": 708,
+   "h": 536,
+   "at": 480
+  },
+  {
+   "src": "/art/something-to-do-blue/shot6.webp",
+   "w": 708,
+   "h": 536,
+   "at": 528
+  },
+  {
+   "src": "/art/something-to-do-blue/shot7.webp",
+   "w": 708,
+   "h": 536,
+   "at": 584
+  },
+  {
+   "src": "/art/something-to-do-blue/shot8.webp",
+   "w": 708,
+   "h": 536,
+   "at": 640
+  },
+  {
+   "src": "/art/something-to-do-blue/shot9.webp",
+   "w": 708,
+   "h": 536,
+   "at": 696
+  },
+  {
+   "src": "/art/something-to-do-blue/shot10.webp",
+   "w": 708,
+   "h": 536,
+   "at": 816
+  },
+  {
+   "src": "/art/something-to-do-blue/shot11.webp",
+   "w": 708,
+   "h": 536,
+   "at": 896
+  },
+  {
+   "src": "/art/something-to-do-blue/shot12.webp",
+   "w": 708,
+   "h": 536,
+   "at": 960
+  },
+  {
+   "src": "/art/something-to-do-blue/shot13.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1120
+  },
+  {
+   "src": "/art/something-to-do-blue/shot14.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1176
+  },
+  {
+   "src": "/art/something-to-do-blue/shot15.webp",
+   "w": 708,
+   "h": 536,
+   "at": 1296
+  },
+  {
+   "src": "/art/something-to-do-blue/shot16.webp",
    "w": 708,
    "h": 536,
    "at": 1344
