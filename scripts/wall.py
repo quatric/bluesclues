@@ -185,6 +185,8 @@ def cut(spots, slug, kind, n):
             im, place = cutout.patch(im, place, other, donor_place, kind, you, spot.get('inner'))
         out = cutout.cut(im, kind, you, place)
     img = Image.fromarray(cv2.cvtColor(out, cv2.COLOR_BGRA2RGBA))
+    if 'DVDRip' in spot['file'] and not whole and kind != 'fridge':   # those two are already back in shape
+        img = img.resize((img.width, round(img.height * 9 / 8)), Image.LANCZOS)
     img.thumbnail((440, 440), Image.LANCZOS)
     src = f'/art/{slug}/{kind}{n}.webp'
     (ROOT / 'public/art' / slug).mkdir(parents=True, exist_ok=True)

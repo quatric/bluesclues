@@ -882,6 +882,11 @@
   "picture": [
    {
     "src": "/art/blues-big-musical/picture1.webp",
+    "w": 177,
+    "h": 155
+   },
+   {
+    "src": "/art/blues-big-musical/picture2.webp",
     "w": 165,
     "h": 143
    }
