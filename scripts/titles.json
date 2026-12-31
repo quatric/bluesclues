@@ -1,210 +1,542 @@
 {
+ "can-you-help": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E24.Can.You.Help.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "colors-everywhere": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E01.Colors.Everywhere.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
  "the-snack-chart": {
   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E02.The.Snack.Chart.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-  "time": 35
+  "time": 34.6
+ },
+ "the-big-book-about-us": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E25.The.Big.Book.About.Us.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "playing-store": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E03.Playing.Store.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "patience": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E04.Patience.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
  },
  "100th-episode-celebration": {
   "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 5/Blues.Clues.S05E05.Blues.Clues.100.100th.Episode.Celebration.576p.AMZN.WEB-DL.DDP2.0.x264-AndreMor.mp4",
   "time": 14
  },
+ "joes-surprise-party": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E05.Joes.Surprise.Party.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "im-so-happy": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E26.Im.So.Happy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "the-boat-float": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E27.The.Boat.Float.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "bedtime-business": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E06.Bedtime.Business.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "shape-searchers": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E07.Shape.Searchers.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "blue-goes-to-the-doctor": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E08.Blue.Goes.to.the.Doctor.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "contraptions": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E09.Contraptions.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "a-brand-new-game": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E10.A.Brand.New.Game.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "a-surprise-guest": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E11.Surprise.Guest.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "dress-up-day": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E12.Dress.Up.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "blues-big-band": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E13.Blues.Big.Band.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "up-down-all-around": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E14.Up.Down.All.Around.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "story-wall": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E15.The.Story.Wall.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "the-alphabet-train": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E16.Alphabet.Train.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "numbers-everywhere": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E17.Numbers.Everywhere.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "blues-predictions": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E18.Blues.Prediction.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "our-neighborhood-festival": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E21.Our.Neighborhood.Festival.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "blue-takes-you-to-school": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E19.Blue.Takes.You.To.School.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "meet-polka-dots": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E20.Meet.Polka.Dots.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "the-scavenger-hunt": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S04E28.The.Scavenger.Hunt.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "lets-write": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E22.Lets.Write.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "magentas-messages": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E23.Magentas.Messages.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "body-language": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E24.Body.Language.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
  "blues-big-car-trip": {
   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E25.Blues.Big.Car.Trip.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-  "time": 41
+  "time": 34.6
  },
  "look-carefully": {
   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E26.Look.Carefully.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-  "time": 35
+  "time": 34.6
+ },
+ "i-did-that": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E27.I.Did.That.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
  },
  "animals-in-our-house": {
   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E28.Animals.in.our.House.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-  "time": 35
+  "time": 34.6
+ },
+ "morning-music": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E29.Morning.Music.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "blues-first-holiday": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S05E30.Blues.First.Holiday.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "the-legend-of-the-blue-puppy": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E01.The.Legend.of.the.Blue.Puppy.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 22.0
+ },
+ "blues-wishes": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E03.Wishes.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "love-day": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E02.Love.Day.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "joes-clues": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E04.Joes.Clues.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
  },
  "skidoo-adventure": {
   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E05.Skidoo.Adventure.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-  "time": 33.5
+  "time": 34.6
  },
  "playdates": {
   "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E06.Playdates.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
-  "time": 41
+  "time": 34.6
+ },
+ "the-fairy-tale-ball": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E07.The.Fairy.Tale.Ball.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
+ },
+ "soccer-practice": {
+  "file": "Blue's Clues/Paramount+ USA/Blues.Clues.S06E08.Soccer.Practice.540p.PMTP.WEB-DL.AAC2.0.H.264-.mkv",
+  "time": 34.6
  },
  "bluestock": {
   "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 6/Blues.Clues.S06E09.Bluestock.576p.AMZN.WEB-DL.DDP2.0.AVC-AndreMor.mp4",
   "time": 41
  },
+ "you-big-news-with-blue": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E03.Big.News.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
+ "you-meet-josh": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E01.Meet.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
  "you-playdate-with-magenta": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E02.Playdate.with.Magenta.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 40.33
+  "time": 40.0
+ },
+ "you-abcs-with-blue": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E04.ABCs.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
  },
  "you-123s-with-blue": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E05.123s.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 36.0
+  "time": 40.0
+ },
+ "you-sad-day-with-blue": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E06.Sad.Day.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
+ "you-laugh-with-blue": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E07.Laugh.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
+ "you-song-time-with-blue": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E08.Song.Time.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
  },
  "you-getting-glasses-with-magenta": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E09.Getting.Glasses.with.Magenta.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 40.33
+  "time": 40.0
+ },
+ "you-growing-with-blue": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E10.Growing.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
+ "you-happy-birthday-blue": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E11.Happy.Birthday.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
  },
  "you-story-time-with-blue": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E12.Story.Time.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 40.33
+  "time": 40.0
  },
  "you-the-thinking-squad": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E13.The.Thinking.Squad.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
   "time": 40.0
  },
+ "you-science-with-blue": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E14.Science.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
+ "you-colors-everywhere-with-blue": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E15.Colors.Everywhere.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.5
+ },
+ "you-pajama-party-with-blue": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E16.Pajama.Party.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
+ "you-bluestock-blues-clues-you": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S01E17.Bluestock.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
+ "you-blues-big-beat-band": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E01.Blues.Big.Beat.Band.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
+ "you-hide-and-seek-with-blue": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E02.Hide.and.Seek.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 39.7
+ },
+ "you-spooky-costume-party-with-blue": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E04.Spooky.Costume.Party.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
  "you-thankful-with-blue": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E05.Thankful.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 40.33
+  "time": 40.0
+ },
+ "you-blues-treasure-hunt": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E03.Blues.Treasure.Hunt.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
+ "you-getting-healthy-with-blue": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E05.Getting.Healthy.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
+ "you-welcome-to-blues-bistro": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E06.Welcome.to.Blues.Bistro.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
+ "you-blues-big-baking-show": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E07.Blues.Big.Baking.Show.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
  },
  "you-blues-night-before-christmas": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E08.Blues.Night.Before.Christmas.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 36.0
+  "time": 40.0
+ },
+ "you-sleepy-singalong-with-blue": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E09.Sleepy.Singalong.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
+ "you-blues-big-dance-party": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E10.Blues.Big.Dance.Party.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
+ "you-blues-big-imagination": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E11.Blues.Big.Imagination.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
  },
  "you-what-i-like-about-blue": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E12.What.I.Like.About.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 40.33
+  "time": 40.0
+ },
+ "you-blues-show-and-tell-surprise": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E13.Blues.Show.and.Tell.Surprise.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
  },
  "you-blues-rainy-day-rainbow": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E14.Blues.Rainy.Day.Rainbow.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 40.33
+  "time": 40.0
  },
  "you-blues-anywhere-box-surprise": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E18.Blues.Anywhere.Box.Surprise.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 40.33
+  "time": 40.0
  },
  "you-spring-is-here": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E15.Spring.is.Here.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 40.33
+  "time": 40.0
+ },
+ "you-blues-big-neighborhood-adventure": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E16.Blues.Big.Neighborhood.Adventure.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
+ "you-blues-beach-bonanza": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E17.Blues.Beach.Bonanza.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
+ "you-mystery-of-the-missing-pies": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E19.Mystery.of.the.Missing.Pies.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
  },
  "you-its-your-birthday": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E21.Its.Your.Birthday.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 40.33
+  "time": 40.0
  },
  "you-blue-makes-a-movie-with-you": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S02E20.Blue.Makes.a.Movie.with.YOU.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 36.0
+  "time": 40.0
+ },
+ "you-blues-big-costume-parade": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E03.Blues.Big.Costume.Parade.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
  },
  "you-our-new-neighbor": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E01.Our.New.Neighbor.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 41.33
+  "time": 40.0
  },
  "you-the-ghost-of-the-living-room": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E02.The.Ghost.of.the.Living.Room.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 41.33
+  "time": 40.0
  },
  "you-blues-mystery-present": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E09.Blues.Mystery.Present.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 41.33
+  "time": 40.0
  },
  "you-a-blues-clues-festival-of-lights": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E04.A.Blues.Clues.Festival.of.Lights.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 37.0
+  "time": 40.0
+ },
+ "you-blues-snowy-day-surprise": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E05.Blues.Snowy.Day.Surprise.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
  },
  "you-blues-dino-clues": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E06.Blues.Dino.Clues.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 41.33
+  "time": 40.0
+ },
+ "you-building-with-blue": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E07.Building.with.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
+ "you-blues-backyard-sports-spectacular": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E08.Blues.Backyard.Sports.Spectacular.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
+ "you-mailtime-mystery": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E10.Mailtime.Mystery.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
  },
  "you-magentas-case-of-the-giggles": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E11.Magentas.Case.of.the.Giggles.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 37.0
+  "time": 40.0
  },
  "you-joshini-the-amazing": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E04.Joshini.the.Amazing.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 37.0
+  "time": 40.0
  },
  "you-ticketys-big-musical-morning": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E16.Ticketys.Big.Musical.Morning.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 41.33
+  "time": 40.0
+ },
+ "you-something-new-at-blues-school": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E17.Something.New.at.Blues.School.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
+ "you-sage-gingers-baby-book": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E03.Sage.and.Gingers.Baby.Book.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
  },
  "you-blues-storytime-with-camila": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E15.Blues.Storytime.with.Camila.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 41.33
+  "time": 40.0
  },
  "you-rainbow-puppys-skidoo-adventure": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E12.Rainbow.Puppys.Skidoo.Adventure.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 40.7
+  "time": 40.0
+ },
+ "you-blues-treasure-of-clue-lagoon": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E13.Blues.Treasure.of.Clue.Lagoon.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
  },
  "you-blue-and-little-rainbow-riding-hood": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E14.Blue.and.Little.Rainbow.Riding.Hood.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 41.33
+  "time": 40.0
+ },
+ "you-feelin-filipino": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S03E18.Feelin.Filipino.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
+ "you-the-legend-of-the-jack-olantern": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E01.The.Legend.of.the.Jack.OLantern.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
+ },
+ "you-into-the-blueniverse": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E02.Into.the.Blueniverse.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
  },
  "you-a-blue-christmas-with-you": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E06.A.Blue.Christmas.with.You.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 35.33
+  "time": 40.0
  },
  "you-blues-wish-comes-true": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E07.Blues.Wish.Comes.True.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 41.33
+  "time": 40.0
  },
  "you-magentas-thank-you-day-surprise": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E08.Thank.You.Day.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 41.33
+  "time": 40.0
  },
  "you-firefighter-blue-to-the-rescue": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E09.Firefighter.Blue.to.the.Rescue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 35.33
+  "time": 40.0
  },
  "you-knights-of-the-snack-table-blues-clues-you": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E10.Knights.of.the.Snack.Table.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 41.33
+  "time": 40.0
  },
  "you-night-at-the-blueseum": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E11.Night.at.the.Blueseum.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 41.33
+  "time": 40.0
  },
  "you-a-tale-of-shovel-pail": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E12.A.Tale.of.Shovel.and.Pail.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 35.33
+  "time": 40.0
+ },
+ "you-the-case-of-the-missing-thinking-chair": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E13.The.Case.of.the.Missing.Thinking.Chair.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
  },
  "you-return-of-the-thinking-squad": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E14.Return.of.the.Thinking.Squad.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 41.33
+  "time": 40.0
+ },
+ "you-rainbow-puppys-big-farm-fair": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E15.Blue.Ribbon.Prize.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
  },
  "you-pearls-kickball-championship": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E16.Pearls.Kickball.Championship.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 41.33
+  "time": 40.0
  },
  "you-the-big-blue-derby": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E17.The.Big.Blue.Derby.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 41.33
+  "time": 40.0
+ },
+ "you-blues-new-pet": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E18.Blues.New.Pet.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
  },
  "you-the-wizard-of-skidoo": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E19.The.Wizard.of.Skidoo.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 40.7
+  "time": 40.0
+ },
+ "you-joshs-crummy-day": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E20.Joshs.Crummy.Day.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.5
  },
  "you-josh-and-blues-ice-cream-shop": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E21.Josh.and.Blues.Ice.Cream.Shoppe.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 41.33
+  "time": 40.0
  },
  "you-the-silly-smelly-smell": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E22.The.Smelly.Smell.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 41.33
+  "time": 40.0
  },
  "you-rock-on-rainbow-puppy": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E23.Rock.On.Rainbow.Puppy.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 41.33
+  "time": 39.5
+ },
+ "you-hola-mexico-city": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E24.Hola.Mexico.City.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 40.0
  },
  "you-josh-visits-the-philippines": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E25.Kamusta.Philippines.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 41.33
+  "time": 40.0
  },
  "you-happy-birthday-sage-ginger": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E26.Happy.Birthday.Sage.and.Ginger.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 35.33
+  "time": 40.0
  },
  "you-hotel-blue": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E28.Hotel.Blue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 40.9
+  "time": 41
  },
  "you-blues-breaking-news": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E29.Blues.Breaking.News.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 35.33
+  "time": 41
+ },
+ "you-blues-countdown-celebration": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E30.Blues.Countdown.Celebration.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 41
+ },
+ "you-if-you-dont-see-it-be-it": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S04E27.If.You.Dont.See.It.Be.It.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 41
+ },
+ "you-blue-goes-green": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E01.Blue.Goes.Green.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 41
  },
  "you-blues-big-backyard-carnival": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E04.Blue.Big.Carnival.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 42.33
+  "time": 41.2
+ },
+ "you-camp-clue-hits-the-trail": {
+  "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E03.Camp.Clue.Hits.the.Trail.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
+  "time": 41
  },
  "you-welcome-to-camp-clue": {
   "file": "Blue's Clues & You!/apple/Blues.Clues.and.You.S05E02.Welcome.to.Camp.Clue.1080p.iT.WEB-DL.AAC2.0.x264.mkv",
-  "time": 42.33
+  "time": 41
  }
 }

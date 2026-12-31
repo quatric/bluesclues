@@ -4,259 +4,674 @@
   "w": 615,
   "h": 468
  },
+ "a-brand-new-game": {
+  "src": "/art/a-brand-new-game/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "a-surprise-guest": {
+  "src": "/art/a-surprise-guest/title.webp",
+  "w": 640,
+  "h": 487
+ },
  "animals-in-our-house": {
   "src": "/art/animals-in-our-house/title.webp",
   "w": 640,
-  "h": 488
+  "h": 487
+ },
+ "bedtime-business": {
+  "src": "/art/bedtime-business/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "blue-goes-to-the-doctor": {
+  "src": "/art/blue-goes-to-the-doctor/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "blue-takes-you-to-school": {
+  "src": "/art/blue-takes-you-to-school/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "blues-big-band": {
+  "src": "/art/blues-big-band/title.webp",
+  "w": 640,
+  "h": 487
  },
  "blues-big-car-trip": {
   "src": "/art/blues-big-car-trip/title.webp",
   "w": 640,
-  "h": 488
+  "h": 487
+ },
+ "blues-first-holiday": {
+  "src": "/art/blues-first-holiday/title.webp",
+  "w": 640,
+  "h": 485
+ },
+ "blues-predictions": {
+  "src": "/art/blues-predictions/title.webp",
+  "w": 640,
+  "h": 485
+ },
+ "blues-wishes": {
+  "src": "/art/blues-wishes/title.webp",
+  "w": 640,
+  "h": 485
  },
  "bluestock": {
   "src": "/art/bluestock/title.webp",
   "w": 615,
   "h": 468
  },
+ "body-language": {
+  "src": "/art/body-language/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "can-you-help": {
+  "src": "/art/can-you-help/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "colors-everywhere": {
+  "src": "/art/colors-everywhere/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "contraptions": {
+  "src": "/art/contraptions/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "dress-up-day": {
+  "src": "/art/dress-up-day/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "i-did-that": {
+  "src": "/art/i-did-that/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "im-so-happy": {
+  "src": "/art/im-so-happy/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "joes-clues": {
+  "src": "/art/joes-clues/title.webp",
+  "w": 640,
+  "h": 485
+ },
+ "joes-surprise-party": {
+  "src": "/art/joes-surprise-party/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "lets-write": {
+  "src": "/art/lets-write/title.webp",
+  "w": 640,
+  "h": 487
+ },
  "look-carefully": {
   "src": "/art/look-carefully/title.webp",
   "w": 640,
-  "h": 488
+  "h": 487
+ },
+ "love-day": {
+  "src": "/art/love-day/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "magentas-messages": {
+  "src": "/art/magentas-messages/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "meet-polka-dots": {
+  "src": "/art/meet-polka-dots/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "morning-music": {
+  "src": "/art/morning-music/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "numbers-everywhere": {
+  "src": "/art/numbers-everywhere/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "our-neighborhood-festival": {
+  "src": "/art/our-neighborhood-festival/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "patience": {
+  "src": "/art/patience/title.webp",
+  "w": 640,
+  "h": 487
  },
  "playdates": {
   "src": "/art/playdates/title.webp",
   "w": 640,
   "h": 485
  },
+ "playing-store": {
+  "src": "/art/playing-store/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "shape-searchers": {
+  "src": "/art/shape-searchers/title.webp",
+  "w": 640,
+  "h": 487
+ },
  "skidoo-adventure": {
   "src": "/art/skidoo-adventure/title.webp",
   "w": 640,
   "h": 485
  },
+ "soccer-practice": {
+  "src": "/art/soccer-practice/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "story-wall": {
+  "src": "/art/story-wall/title.webp",
+  "w": 640,
+  "h": 485
+ },
+ "the-alphabet-train": {
+  "src": "/art/the-alphabet-train/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "the-big-book-about-us": {
+  "src": "/art/the-big-book-about-us/title.webp",
+  "w": 640,
+  "h": 485
+ },
+ "the-boat-float": {
+  "src": "/art/the-boat-float/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "the-fairy-tale-ball": {
+  "src": "/art/the-fairy-tale-ball/title.webp",
+  "w": 640,
+  "h": 485
+ },
+ "the-legend-of-the-blue-puppy": {
+  "src": "/art/the-legend-of-the-blue-puppy/title.webp",
+  "w": 640,
+  "h": 487
+ },
+ "the-scavenger-hunt": {
+  "src": "/art/the-scavenger-hunt/title.webp",
+  "w": 640,
+  "h": 487
+ },
  "the-snack-chart": {
   "src": "/art/the-snack-chart/title.webp",
   "w": 640,
-  "h": 488
+  "h": 487
+ },
+ "up-down-all-around": {
+  "src": "/art/up-down-all-around/title.webp",
+  "w": 640,
+  "h": 487
  },
  "you-123s-with-blue": {
   "src": "/art/you-123s-with-blue/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-a-blue-christmas-with-you": {
   "src": "/art/you-a-blue-christmas-with-you/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-a-blues-clues-festival-of-lights": {
   "src": "/art/you-a-blues-clues-festival-of-lights/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-a-tale-of-shovel-pail": {
   "src": "/art/you-a-tale-of-shovel-pail/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
+ },
+ "you-abcs-with-blue": {
+  "src": "/art/you-abcs-with-blue/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-big-news-with-blue": {
+  "src": "/art/you-big-news-with-blue/title.webp",
+  "w": 640,
+  "h": 359
  },
  "you-blue-and-little-rainbow-riding-hood": {
   "src": "/art/you-blue-and-little-rainbow-riding-hood/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
+ },
+ "you-blue-goes-green": {
+  "src": "/art/you-blue-goes-green/title.webp",
+  "w": 640,
+  "h": 359
  },
  "you-blue-makes-a-movie-with-you": {
   "src": "/art/you-blue-makes-a-movie-with-you/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-blues-anywhere-box-surprise": {
   "src": "/art/you-blues-anywhere-box-surprise/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
+ },
+ "you-blues-backyard-sports-spectacular": {
+  "src": "/art/you-blues-backyard-sports-spectacular/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-blues-beach-bonanza": {
+  "src": "/art/you-blues-beach-bonanza/title.webp",
+  "w": 640,
+  "h": 359
  },
  "you-blues-big-backyard-carnival": {
   "src": "/art/you-blues-big-backyard-carnival/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
+ },
+ "you-blues-big-baking-show": {
+  "src": "/art/you-blues-big-baking-show/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-blues-big-beat-band": {
+  "src": "/art/you-blues-big-beat-band/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-blues-big-costume-parade": {
+  "src": "/art/you-blues-big-costume-parade/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-blues-big-dance-party": {
+  "src": "/art/you-blues-big-dance-party/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-blues-big-imagination": {
+  "src": "/art/you-blues-big-imagination/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-blues-big-neighborhood-adventure": {
+  "src": "/art/you-blues-big-neighborhood-adventure/title.webp",
+  "w": 640,
+  "h": 359
  },
  "you-blues-breaking-news": {
   "src": "/art/you-blues-breaking-news/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
+ },
+ "you-blues-countdown-celebration": {
+  "src": "/art/you-blues-countdown-celebration/title.webp",
+  "w": 640,
+  "h": 359
  },
  "you-blues-dino-clues": {
   "src": "/art/you-blues-dino-clues/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-blues-mystery-present": {
   "src": "/art/you-blues-mystery-present/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
+ },
+ "you-blues-new-pet": {
+  "src": "/art/you-blues-new-pet/title.webp",
+  "w": 640,
+  "h": 359
  },
  "you-blues-night-before-christmas": {
   "src": "/art/you-blues-night-before-christmas/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-blues-rainy-day-rainbow": {
   "src": "/art/you-blues-rainy-day-rainbow/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
+ },
+ "you-blues-show-and-tell-surprise": {
+  "src": "/art/you-blues-show-and-tell-surprise/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-blues-snowy-day-surprise": {
+  "src": "/art/you-blues-snowy-day-surprise/title.webp",
+  "w": 640,
+  "h": 359
  },
  "you-blues-storytime-with-camila": {
   "src": "/art/you-blues-storytime-with-camila/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
+ },
+ "you-blues-treasure-hunt": {
+  "src": "/art/you-blues-treasure-hunt/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-blues-treasure-of-clue-lagoon": {
+  "src": "/art/you-blues-treasure-of-clue-lagoon/title.webp",
+  "w": 640,
+  "h": 359
  },
  "you-blues-wish-comes-true": {
   "src": "/art/you-blues-wish-comes-true/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
+ },
+ "you-bluestock-blues-clues-you": {
+  "src": "/art/you-bluestock-blues-clues-you/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-building-with-blue": {
+  "src": "/art/you-building-with-blue/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-camp-clue-hits-the-trail": {
+  "src": "/art/you-camp-clue-hits-the-trail/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-colors-everywhere-with-blue": {
+  "src": "/art/you-colors-everywhere-with-blue/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-feelin-filipino": {
+  "src": "/art/you-feelin-filipino/title.webp",
+  "w": 640,
+  "h": 359
  },
  "you-firefighter-blue-to-the-rescue": {
   "src": "/art/you-firefighter-blue-to-the-rescue/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-getting-glasses-with-magenta": {
   "src": "/art/you-getting-glasses-with-magenta/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
+ },
+ "you-getting-healthy-with-blue": {
+  "src": "/art/you-getting-healthy-with-blue/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-growing-with-blue": {
+  "src": "/art/you-growing-with-blue/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-happy-birthday-blue": {
+  "src": "/art/you-happy-birthday-blue/title.webp",
+  "w": 640,
+  "h": 359
  },
  "you-happy-birthday-sage-ginger": {
   "src": "/art/you-happy-birthday-sage-ginger/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
+ },
+ "you-hide-and-seek-with-blue": {
+  "src": "/art/you-hide-and-seek-with-blue/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-hola-mexico-city": {
+  "src": "/art/you-hola-mexico-city/title.webp",
+  "w": 640,
+  "h": 359
  },
  "you-hotel-blue": {
   "src": "/art/you-hotel-blue/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
+ },
+ "you-if-you-dont-see-it-be-it": {
+  "src": "/art/you-if-you-dont-see-it-be-it/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-into-the-blueniverse": {
+  "src": "/art/you-into-the-blueniverse/title.webp",
+  "w": 640,
+  "h": 359
  },
  "you-its-your-birthday": {
   "src": "/art/you-its-your-birthday/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-josh-and-blues-ice-cream-shop": {
   "src": "/art/you-josh-and-blues-ice-cream-shop/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-josh-visits-the-philippines": {
   "src": "/art/you-josh-visits-the-philippines/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-joshini-the-amazing": {
   "src": "/art/you-joshini-the-amazing/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
+ },
+ "you-joshs-crummy-day": {
+  "src": "/art/you-joshs-crummy-day/title.webp",
+  "w": 640,
+  "h": 359
  },
  "you-knights-of-the-snack-table-blues-clues-you": {
   "src": "/art/you-knights-of-the-snack-table-blues-clues-you/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
+ },
+ "you-laugh-with-blue": {
+  "src": "/art/you-laugh-with-blue/title.webp",
+  "w": 640,
+  "h": 359
  },
  "you-magentas-case-of-the-giggles": {
   "src": "/art/you-magentas-case-of-the-giggles/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-magentas-thank-you-day-surprise": {
   "src": "/art/you-magentas-thank-you-day-surprise/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
+ },
+ "you-mailtime-mystery": {
+  "src": "/art/you-mailtime-mystery/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-meet-josh": {
+  "src": "/art/you-meet-josh/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-mystery-of-the-missing-pies": {
+  "src": "/art/you-mystery-of-the-missing-pies/title.webp",
+  "w": 640,
+  "h": 359
  },
  "you-night-at-the-blueseum": {
   "src": "/art/you-night-at-the-blueseum/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-our-new-neighbor": {
   "src": "/art/you-our-new-neighbor/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
+ },
+ "you-pajama-party-with-blue": {
+  "src": "/art/you-pajama-party-with-blue/title.webp",
+  "w": 640,
+  "h": 359
  },
  "you-pearls-kickball-championship": {
   "src": "/art/you-pearls-kickball-championship/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-playdate-with-magenta": {
   "src": "/art/you-playdate-with-magenta/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
+ },
+ "you-rainbow-puppys-big-farm-fair": {
+  "src": "/art/you-rainbow-puppys-big-farm-fair/title.webp",
+  "w": 640,
+  "h": 359
  },
  "you-rainbow-puppys-skidoo-adventure": {
   "src": "/art/you-rainbow-puppys-skidoo-adventure/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-return-of-the-thinking-squad": {
   "src": "/art/you-return-of-the-thinking-squad/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-rock-on-rainbow-puppy": {
   "src": "/art/you-rock-on-rainbow-puppy/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
+ },
+ "you-sad-day-with-blue": {
+  "src": "/art/you-sad-day-with-blue/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-sage-gingers-baby-book": {
+  "src": "/art/you-sage-gingers-baby-book/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-science-with-blue": {
+  "src": "/art/you-science-with-blue/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-sleepy-singalong-with-blue": {
+  "src": "/art/you-sleepy-singalong-with-blue/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-something-new-at-blues-school": {
+  "src": "/art/you-something-new-at-blues-school/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-song-time-with-blue": {
+  "src": "/art/you-song-time-with-blue/title.webp",
+  "w": 640,
+  "h": 359
+ },
+ "you-spooky-costume-party-with-blue": {
+  "src": "/art/you-spooky-costume-party-with-blue/title.webp",
+  "w": 640,
+  "h": 359
  },
  "you-spring-is-here": {
   "src": "/art/you-spring-is-here/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-story-time-with-blue": {
   "src": "/art/you-story-time-with-blue/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-thankful-with-blue": {
   "src": "/art/you-thankful-with-blue/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-the-big-blue-derby": {
   "src": "/art/you-the-big-blue-derby/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
+ },
+ "you-the-case-of-the-missing-thinking-chair": {
+  "src": "/art/you-the-case-of-the-missing-thinking-chair/title.webp",
+  "w": 640,
+  "h": 359
  },
  "you-the-ghost-of-the-living-room": {
   "src": "/art/you-the-ghost-of-the-living-room/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
+ },
+ "you-the-legend-of-the-jack-olantern": {
+  "src": "/art/you-the-legend-of-the-jack-olantern/title.webp",
+  "w": 640,
+  "h": 359
  },
  "you-the-silly-smelly-smell": {
   "src": "/art/you-the-silly-smelly-smell/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-the-thinking-squad": {
   "src": "/art/you-the-thinking-squad/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-the-wizard-of-skidoo": {
   "src": "/art/you-the-wizard-of-skidoo/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-ticketys-big-musical-morning": {
   "src": "/art/you-ticketys-big-musical-morning/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
+ },
+ "you-welcome-to-blues-bistro": {
+  "src": "/art/you-welcome-to-blues-bistro/title.webp",
+  "w": 640,
+  "h": 359
  },
  "you-welcome-to-camp-clue": {
   "src": "/art/you-welcome-to-camp-clue/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  },
  "you-what-i-like-about-blue": {
   "src": "/art/you-what-i-like-about-blue/title.webp",
   "w": 640,
-  "h": 360
+  "h": 359
  }
 }
