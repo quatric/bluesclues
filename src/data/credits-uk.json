@@ -1,1 +1,4686 @@
-{}
+{
+ "adventure": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "anatomy": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Technical coordinator",
+    "Jenya Zekin"
+   ],
+   [
+    "Sound recordist",
+    "Angus Anderson"
+   ],
+   [
+    "Floor manager",
+    "Jill Rees-Heaver"
+   ],
+   [
+    "VT operator",
+    "Ian Jones"
+   ],
+   [
+    "Dubbing mixer",
+    "Dave McGrath"
+   ],
+   [
+    "Lighting cameraman",
+    "Geoff Glover"
+   ],
+   [
+    "Boom operator",
+    "Louise Machin"
+   ],
+   [
+    "Ultimatte",
+    "Eddie Winkler"
+   ],
+   [
+    "Assistant studio hand",
+    "Mark Mayhew"
+   ],
+   [
+    "Props",
+    "Jess Monks"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "animal-behavior": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Production coordinator",
+    "Kirsty Craik"
+   ],
+   [
+    "Script supervisor",
+    "Sue Kendall"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Co-producer / technical advisor",
+    "Robert M. Charde"
+   ],
+   [
+    "Co-producer",
+    "Sarah Chumsky"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Alison McHaffie, Lisa Davis"
+   ],
+   [
+    "Editor / animator",
+    "K. O'Reilly"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Producer",
+    "Wendy Harris"
+   ],
+   [
+    "Director, research & development",
+    "Dr. Alice Wilder"
+   ]
+  ]
+ },
+ "art-appreciation": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Production coordinator",
+    "Kirsty Craik"
+   ],
+   [
+    "Script supervisor",
+    "Sue Kendall"
+   ],
+   [
+    "Editor",
+    "K. O'Reilly"
+   ],
+   [
+    "Producer",
+    "Sarah Chumsky"
+   ],
+   [
+    "Prop maker",
+    "Alison McHaffie, Lisa Davis"
+   ],
+   [
+    "Technical advisor / animator",
+    "Robert M. Charde"
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Dr. Alice Wilder"
+   ]
+  ]
+ },
+ "blocks": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "blue-is-frustrated": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Production coordinator",
+    "Kirsty Craik"
+   ],
+   [
+    "Script supervisor",
+    "Sue Kendall"
+   ],
+   [
+    "Producer",
+    "Sarah Chumsky"
+   ],
+   [
+    "Prop maker",
+    "Alison McHaffie, Lisa Davis"
+   ],
+   [
+    "Technical advisor / animator",
+    "Robert M. Charde"
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Dr. Alice Wilder"
+   ]
+  ]
+ },
+ "blue-wants-to-play-a-game": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Alice Wilder"
+   ],
+   [
+    "Music & sound design",
+    "Nick Balaban & Michael Rubin"
+   ],
+   [
+    "Coordinating producer",
+    "Penelope Jewkes"
+   ],
+   [
+    "Animation coordinator",
+    "Soo Kyung Kim"
+   ],
+   [
+    "Production coordinator",
+    "Amy Starr"
+   ],
+   [
+    "Writing coordinator",
+    "Michael Smith"
+   ],
+   [
+    "Video letters directed by",
+    "Jonathan Bosley"
+   ],
+   [
+    "Nickelodeon casting",
+    "Jill Mendelson, Barbara Cavargna"
+   ],
+   [
+    "UK executive producer",
+    "Howard Litton"
+   ],
+   [
+    "Vice-president, Nick Jr. production & development",
+    "Brown Johnson"
+   ],
+   [
+    "Executive in charge of production",
+    "Janice Burgess"
+   ]
+  ]
+ },
+ "blue-wants-to-play-a-song-game": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Production coordinator",
+    "Nicky Futcher"
+   ],
+   [
+    "Producer",
+    "Sarah Chumsky"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Technical advisor / animator",
+    "Robert M. Charde"
+   ],
+   [
+    "Editor",
+    "Andrew Filippone Jnr."
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Alice Wilder"
+   ]
+  ]
+ },
+ "blues-backyard-ballgame-bonanza": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "UK executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "blues-big-band": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "blues-big-mystery": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Technical coordinator",
+    "Jenya Zekin"
+   ],
+   [
+    "Sound recordist",
+    "Angus Anderson"
+   ],
+   [
+    "Floor manager",
+    "Jill Rees-Heaver"
+   ],
+   [
+    "VT operator",
+    "Ian Jones"
+   ],
+   [
+    "Dubbing mixer",
+    "Dave McGrath"
+   ],
+   [
+    "Lighting cameraman",
+    "Geoff Glover"
+   ],
+   [
+    "Boom operator",
+    "Louise Machin"
+   ],
+   [
+    "Ultimatte",
+    "Gerhard Weiss"
+   ],
+   [
+    "Assistant studio hand",
+    "Mark Mayhew"
+   ],
+   [
+    "Props",
+    "Jess Monks"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "blues-birthday": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Production coordinator",
+    "Nicky Futcher"
+   ],
+   [
+    "Producer",
+    "Sarah Chumsky"
+   ],
+   [
+    "Technical advisor / animator",
+    "Robert M. Charde"
+   ],
+   [
+    "Prop maker",
+    "Alison McHaffie"
+   ],
+   [
+    "Editor",
+    "Andrew Filippone Jnr."
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Alice Wilder"
+   ]
+  ]
+ },
+ "blues-collection": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "K. O'Reilly"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "blues-new-place": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "blues-news": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Alice Wilder"
+   ],
+   [
+    "Music & sound design",
+    "Nick Balaban & Michael Rubin"
+   ],
+   [
+    "Animation coordinator",
+    "Soo Kyung Kim"
+   ],
+   [
+    "Production coordinator",
+    "Amy Starr"
+   ],
+   [
+    "Writing coordinator",
+    "Michael Smith"
+   ],
+   [
+    "Video letters directed by",
+    "Jonathan Bosley"
+   ],
+   [
+    "Creative consultant",
+    "Steven Burns"
+   ],
+   [
+    "Content consultant",
+    "Dr. Dan Anderson, Amy Dombro, Dr. Karen Hill Scott"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "International producer",
+    "Sarah Chumsky"
+   ],
+   [
+    "UK executive producer",
+    "Howard Litton"
+   ],
+   [
+    "Vice-president, Nick Jr. production & development",
+    "Brown Johnson"
+   ],
+   [
+    "Executive in charge of production",
+    "Janice Burgess"
+   ]
+  ]
+ },
+ "blues-play": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Technical coordinator",
+    "Jenya Zekin"
+   ],
+   [
+    "Sound recordist",
+    "Angus Anderson"
+   ],
+   [
+    "Floor manager",
+    "Jill Rees-Heaver"
+   ],
+   [
+    "VT operator",
+    "Ian Jones"
+   ],
+   [
+    "Dubbing mixer",
+    "Dave McGrath"
+   ],
+   [
+    "Lighting cameraman",
+    "Geoff Glover"
+   ],
+   [
+    "Boom operator",
+    "Louise Machin"
+   ],
+   [
+    "Ultimatte",
+    "Gerhard Weiss"
+   ],
+   [
+    "Assistant studio hand",
+    "Mark Mayhew"
+   ],
+   [
+    "Props",
+    "Jess Monks"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "blues-sad-day": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Production coordinator",
+    "Kirsty Craik"
+   ],
+   [
+    "Script supervisor",
+    "Sue Kendall"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Sarah Chumsky"
+   ]
+  ]
+ },
+ "blues-senses": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Production coordinator",
+    "Nicky Futcher"
+   ],
+   [
+    "Producer",
+    "Sarah Chumsky"
+   ],
+   [
+    "Technical advisor / animator",
+    "Robert M. Charde"
+   ],
+   [
+    "Prop maker",
+    "Alison McHaffie"
+   ],
+   [
+    "Editor",
+    "Andrew Filippone Jnr."
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Alice Wilder"
+   ]
+  ]
+ },
+ "blues-surprise-at-two-oclock": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Production coordinator",
+    "Kirsty Craik"
+   ],
+   [
+    "Script supervisor",
+    "Sue Kendall"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Co-producer / technical advisor",
+    "Robert M. Charde"
+   ],
+   [
+    "Co-producer",
+    "Sarah Chumsky"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Alison McHaffie, Lisa Davis"
+   ],
+   [
+    "Editor / animator",
+    "K. O'Reilly"
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Dr. Alice Wilder"
+   ]
+  ]
+ },
+ "bugs": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ],
+   [
+    "Editor",
+    "K. O'Reilly"
+   ]
+  ]
+ },
+ "cafe-blue": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "can-you-help": {
+  "list": [
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ],
+   [
+    "Editor",
+    "K. O'Reilly"
+   ]
+  ]
+ },
+ "colors-everywhere": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "UK executive producer",
+    "Gill Slaven, Howard Litton"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "draw-along-with-blue": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "environments": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "geography": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Technical coordinator",
+    "Jenya Zekin"
+   ],
+   [
+    "Sound recordist",
+    "Angus Anderson"
+   ],
+   [
+    "Floor manager",
+    "Jill Rees-Heaver"
+   ],
+   [
+    "VT operator",
+    "Ian Jones"
+   ],
+   [
+    "Dubbing mixer",
+    "Dave McGrath"
+   ],
+   [
+    "Lighting cameraman",
+    "Geoff Glover"
+   ],
+   [
+    "Boom operator",
+    "Louise Machin"
+   ],
+   [
+    "Ultimatte",
+    "Gerhard Weiss"
+   ],
+   [
+    "Assistant studio hand",
+    "Mark Mayhew"
+   ],
+   [
+    "Props",
+    "Jess Monks"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "hide-and-seek": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Special guest",
+    "Phoebe Snow"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Technical coordinator",
+    "Jenya Zekin"
+   ],
+   [
+    "Sound recordist",
+    "Angus Anderson"
+   ],
+   [
+    "Floor manager",
+    "Jill Rees-Heaver"
+   ],
+   [
+    "VT operator",
+    "Ian Jones"
+   ],
+   [
+    "Dubbing mixer",
+    "Dave McGrath"
+   ],
+   [
+    "Lighting cameraman",
+    "Geoff Glover"
+   ],
+   [
+    "Boom operator",
+    "Louise Machin"
+   ],
+   [
+    "Ultimatte",
+    "Gerhard Weiss"
+   ],
+   [
+    "Assistant studio hand",
+    "Mark Mayhew"
+   ],
+   [
+    "Props",
+    "Jess Monks"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "im-so-happy": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "UK executive producer",
+    "Gill Slaven, Howard Litton"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "imagine-nation": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "inventions": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Technical coordinator",
+    "Jenya Zekin"
+   ],
+   [
+    "Sound recordist",
+    "Angus Anderson"
+   ],
+   [
+    "Floor manager",
+    "Jill Rees-Heaver"
+   ],
+   [
+    "VT operator",
+    "Tim Huish"
+   ],
+   [
+    "Dubbing mixer",
+    "Dave McGrath"
+   ],
+   [
+    "Lighting cameraman",
+    "Geoff Glover"
+   ],
+   [
+    "Boom operator",
+    "Louise Machin"
+   ],
+   [
+    "Ultimatte",
+    "Eddie Winkler"
+   ],
+   [
+    "Assistant studio hand",
+    "Mark Mayhew"
+   ],
+   [
+    "Props",
+    "Jess Monks"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "lets-boogie": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "lets-plant": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "magenta-comes-over": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Creative consultant",
+    "Steven Burns"
+   ],
+   [
+    "Content consultant",
+    "Dr. Dan Anderson, Amy Dombro, Dr. Karen Hill Scott"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Alice Wilder"
+   ],
+   [
+    "Music & sound design",
+    "Nick Balaban & Michael Rubin"
+   ],
+   [
+    "Coordinating producer",
+    "Penelope Jewkes"
+   ],
+   [
+    "Animation coordinator",
+    "Soo Kyung Kim"
+   ],
+   [
+    "Production coordinator",
+    "Amy Starr"
+   ],
+   [
+    "Writing coordinator",
+    "Michael Smith"
+   ],
+   [
+    "Video letters directed by",
+    "Jonathan Bosley"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "International producer",
+    "Sarah Chumsky"
+   ],
+   [
+    "UK executive producer",
+    "Howard Litton"
+   ],
+   [
+    "Vice-president, Nick Jr. production & development",
+    "Brown Johnson"
+   ],
+   [
+    "Executive in charge of production",
+    "Janice Burgess"
+   ]
+  ]
+ },
+ "making-changes": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "UK executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ]
+  ]
+ },
+ "math": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Production coordinator",
+    "Nicky Futcher"
+   ],
+   [
+    "Producer",
+    "Sarah Chumsky"
+   ],
+   [
+    "Technical advisor / animator",
+    "Robert M. Charde"
+   ],
+   [
+    "Prop maker",
+    "Alison McHaffie"
+   ],
+   [
+    "Editor",
+    "Andrew Filippone Jnr."
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Alice Wilder"
+   ]
+  ]
+ },
+ "mechanics": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Production coordinator",
+    "Kirsty Craik"
+   ],
+   [
+    "Script supervisor",
+    "Sue Kendall"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Sarah Chumsky"
+   ],
+   [
+    "Prop maker",
+    "Alison McHaffie, Lisa Davis"
+   ],
+   [
+    "Technical advisor / animator",
+    "Robert M. Charde"
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Dr. Alice Wilder"
+   ]
+  ]
+ },
+ "mr-salt-and-mrs-pepper-day": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "nature": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Technical coordinator",
+    "Jenya Zekin"
+   ],
+   [
+    "Sound recordist",
+    "Angus Anderson"
+   ],
+   [
+    "Floor manager",
+    "Jill Rees-Heaver"
+   ],
+   [
+    "VT operator",
+    "Ian Jones"
+   ],
+   [
+    "Dubbing mixer",
+    "Dave McGrath"
+   ],
+   [
+    "Lighting cameraman",
+    "Geoff Glover"
+   ],
+   [
+    "Boom operator",
+    "Louise Machin"
+   ],
+   [
+    "Ultimatte",
+    "Gerhard Weiss"
+   ],
+   [
+    "Assistant studio hand",
+    "Mark Mayhew"
+   ],
+   [
+    "Props",
+    "Jess Monks"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ],
+   [
+    "Editor",
+    "K. O'Reilly"
+   ]
+  ]
+ },
+ "nurture": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Production coordinator",
+    "Kirsty Craik"
+   ],
+   [
+    "Script supervisor",
+    "Sue Kendall"
+   ],
+   [
+    "Editor",
+    "K. O'Reilly"
+   ],
+   [
+    "Producer",
+    "Sarah Chumsky"
+   ],
+   [
+    "Prop maker",
+    "Alison McHaffie, Lisa Davis"
+   ],
+   [
+    "Technical advisor / animator",
+    "Robert M. Charde"
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Dr. Alice Wilder"
+   ]
+  ]
+ },
+ "occupations": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Technical coordinator",
+    "Jenya Zekin"
+   ],
+   [
+    "Sound recordist",
+    "Angus Anderson"
+   ],
+   [
+    "Floor manager",
+    "Jill Rees-Heaver"
+   ],
+   [
+    "VT operator",
+    "Ian Jones"
+   ],
+   [
+    "Dubbing mixer",
+    "Dave McGrath"
+   ],
+   [
+    "Lighting cameraman",
+    "Geoff Glover"
+   ],
+   [
+    "Boom operator",
+    "Louise Machin"
+   ],
+   [
+    "Ultimatte",
+    "Gerhard Weiss"
+   ],
+   [
+    "Assistant studio hand",
+    "Mark Mayhew"
+   ],
+   [
+    "Props",
+    "Jess Monks"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "patience": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "UK executive producer",
+    "Gill Slaven, Howard Litton"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "periwinkle-misses-his-friend": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "playing-store": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "UK executive producer",
+    "Gill Slaven, Howard Litton"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "prehistoric-blue": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "UK executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "pretend-time": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Alice Wilder"
+   ],
+   [
+    "Music & sound design",
+    "Nick Balaban & Michael Rubin"
+   ],
+   [
+    "Animation coordinator",
+    "Soo Kyung Kim"
+   ],
+   [
+    "Production coordinator",
+    "Amy Starr"
+   ],
+   [
+    "Writing coordinator",
+    "Michael Smith"
+   ],
+   [
+    "Video letters directed by",
+    "Jonathan Bosley"
+   ],
+   [
+    "Creative consultant",
+    "Steven Burns"
+   ],
+   [
+    "Content consultant",
+    "Dr. Dan Anderson, Amy Dombro, Dr. Karen Hill Scott"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Nickelodeon casting",
+    "Jill Mendelson, Barbara Cavargna"
+   ],
+   [
+    "UK executive producer",
+    "Howard Litton"
+   ],
+   [
+    "Vice-president, Nick Jr. production & development",
+    "Brown Johnson"
+   ],
+   [
+    "Executive in charge of production",
+    "Janice Burgess"
+   ]
+  ]
+ },
+ "puppets": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "shape-searchers": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "UK executive producer",
+    "Gill Slaven, Howard Litton"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "something-to-do-blue": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "UK executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ]
+  ]
+ },
+ "steve-gets-the-sniffles": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Production coordinator",
+    "Nicky Futcher"
+   ],
+   [
+    "Producer",
+    "Sarah Chumsky"
+   ],
+   [
+    "Prop maker",
+    "Alison McHaffie"
+   ],
+   [
+    "Technical advisor / animator",
+    "Robert M. Charde"
+   ],
+   [
+    "Editor",
+    "Andrew Filippone Jnr."
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Alice Wilder"
+   ]
+  ]
+ },
+ "superfriends": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "the-babys-here": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "UK executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "the-big-book-about-us": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "UK executive producer",
+    "Gill Slaven, Howard Litton"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "the-grow-show": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Creative consultant",
+    "Steven Burns"
+   ],
+   [
+    "Content consultant",
+    "Dr. Dan Anderson, Amy Dombro, Dr. Karen Hill Scott"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Alice Wilder"
+   ],
+   [
+    "Music & sound design",
+    "Nick Balaban & Michael Rubin"
+   ],
+   [
+    "Coordinating producer",
+    "Penelope Jewkes"
+   ],
+   [
+    "Animation coordinator",
+    "Soo Kyung Kim"
+   ],
+   [
+    "Production coordinator",
+    "Amy Starr"
+   ],
+   [
+    "Writing coordinator",
+    "Michael Smith"
+   ],
+   [
+    "Video letters directed by",
+    "Jonathan Bosley"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "International producer",
+    "Sarah Chumsky"
+   ],
+   [
+    "UK executive producer",
+    "Howard Litton"
+   ],
+   [
+    "Vice-president, Nick Jr. production & development",
+    "Brown Johnson"
+   ],
+   [
+    "Executive in charge of production",
+    "Janice Burgess"
+   ]
+  ]
+ },
+ "the-lost-episode": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Production coordinator",
+    "Kirsty Craik"
+   ],
+   [
+    "Script supervisor",
+    "Sue Kendall"
+   ],
+   [
+    "Editor",
+    "K. O'Reilly"
+   ],
+   [
+    "Producer",
+    "Sarah Chumsky"
+   ],
+   [
+    "Prop maker",
+    "Alison McHaffie, Lisa Davis"
+   ],
+   [
+    "Technical advisor / animator",
+    "Robert M. Charde"
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Dr. Alice Wilder"
+   ]
+  ]
+ },
+ "the-snack-chart": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "UK executive producer",
+    "Gill Slaven, Howard Litton"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "the-wrong-shirt": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "un-d-a-con-plum": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ],
+   [
+    "Editor",
+    "K. O'Reilly"
+   ]
+  ]
+ },
+ "what-does-blue-want-to-build": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Production coordinator",
+    "Nicky Futcher"
+   ],
+   [
+    "Producer",
+    "Sarah Chumsky"
+   ],
+   [
+    "Prop maker",
+    "Alison McHaffie"
+   ],
+   [
+    "Technical advisor / animator",
+    "Robert M. Charde"
+   ],
+   [
+    "Editor",
+    "Andrew Filippone Jnr."
+   ],
+   [
+    "Director, research & development",
+    "Alice Wilder"
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ]
+  ]
+ },
+ "what-does-blue-want-to-do-on-a-rainy-day": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Production coordinator",
+    "Kirsty Craik"
+   ],
+   [
+    "Script supervisor",
+    "Sue Kendall"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Sarah Chumsky"
+   ],
+   [
+    "Prop maker",
+    "Alison McHaffie, Lisa Davis"
+   ],
+   [
+    "Technical advisor / animator",
+    "Robert M. Charde"
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Dr. Alice Wilder"
+   ]
+  ]
+ },
+ "what-does-blue-want-to-do-with-her-picture": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Production coordinator",
+    "Nicky Futcher"
+   ],
+   [
+    "Producer",
+    "Sarah Chumsky"
+   ],
+   [
+    "Prop maker",
+    "Alison McHaffie"
+   ],
+   [
+    "Technical advisor / animator",
+    "Robert M. Charde"
+   ],
+   [
+    "Editor",
+    "Andrew Filippone Jnr."
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Dr. Alice Wilder"
+   ]
+  ]
+ },
+ "what-does-blue-want-to-make": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Creative consultant",
+    "Steven Burns"
+   ],
+   [
+    "Content consultant",
+    "Dr. Dan Anderson, Amy Dombro, Dr. Karen Hill Scott"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Alice Wilder"
+   ],
+   [
+    "Music & sound design",
+    "Nick Balaban & Michael Rubin"
+   ],
+   [
+    "Coordinating producer",
+    "Penelope Jewkes"
+   ],
+   [
+    "Animation coordinator",
+    "Soo Kyung Kim"
+   ],
+   [
+    "Production coordinator",
+    "Amy Starr"
+   ],
+   [
+    "Writing coordinator",
+    "Michael Smith"
+   ],
+   [
+    "Video letters directed by",
+    "Jonathan Bosley"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "International producer",
+    "Sarah Chumsky"
+   ],
+   [
+    "UK executive producer",
+    "Howard Litton"
+   ],
+   [
+    "Vice-president, Nick Jr. production & development",
+    "Brown Johnson"
+   ],
+   [
+    "Executive in charge of production",
+    "Janice Burgess"
+   ]
+  ]
+ },
+ "what-experiment-does-blue-want-to-try": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Production coordinator",
+    "Nicky Futcher"
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ]
+  ]
+ },
+ "what-is-blue-afraid-of": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Coordinating producer",
+    "Penelope Jewkes"
+   ],
+   [
+    "Writing coordinator",
+    "Michael Smith"
+   ],
+   [
+    "Nickelodeon casting",
+    "Jill Mendelson, Barbara Cavargna"
+   ],
+   [
+    "UK executive producer",
+    "Howard Litton"
+   ],
+   [
+    "Vice-president, Nick Jr. production & development",
+    "Brown Johnson"
+   ],
+   [
+    "Executive in charge of production",
+    "Janice Burgess"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Alice Wilder"
+   ],
+   [
+    "Music & sound design",
+    "Nick Balaban & Michael Rubin"
+   ],
+   [
+    "Animation coordinator",
+    "Soo Kyung Kim"
+   ],
+   [
+    "Production coordinator",
+    "Amy Starr"
+   ],
+   [
+    "Video letters directed by",
+    "Jonathan Bosley"
+   ],
+   [
+    "Creative consultant",
+    "Steven Burns"
+   ],
+   [
+    "Content consultant",
+    "Dr. Dan Anderson, Amy Dombro, Dr. Karen Hill Scott"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ]
+  ]
+ },
+ "what-story-does-blue-want-to-play": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Music & sound design",
+    "Nick Balaban & Michael Rubin"
+   ],
+   [
+    "Coordinating producer",
+    "Penelope Jewkes"
+   ],
+   [
+    "Animation coordinator",
+    "Soo Kyung Kim"
+   ],
+   [
+    "Production coordinator",
+    "Amy Starr"
+   ],
+   [
+    "Writing coordinator",
+    "Michael Smith"
+   ],
+   [
+    "Video letters directed by",
+    "Jonathan Bosley"
+   ],
+   [
+    "Nickelodeon casting",
+    "Jill Mendelson, Barbara Cavargna"
+   ],
+   [
+    "UK executive producer",
+    "Howard Litton"
+   ],
+   [
+    "Vice-president, Nick Jr. production & development",
+    "Brown Johnson"
+   ],
+   [
+    "Executive in charge of production",
+    "Janice Burgess"
+   ]
+  ]
+ },
+ "what-was-blues-dream-about": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Production coordinator",
+    "Nicky Futcher"
+   ],
+   [
+    "Producer / head writer",
+    "Angela C. Santomero"
+   ],
+   [
+    "Producer / designer",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Alice Wilder"
+   ]
+  ]
+ },
+ "whats-inside": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "whats-new-blue": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "whats-so-funny": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Howard Litton, Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Fiona Wilson"
+   ],
+   [
+    "Production coordinator",
+    "Kate Delin"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Technical coordinator",
+    "Jenya Zekin"
+   ],
+   [
+    "Sound recordist",
+    "Angus Anderson"
+   ],
+   [
+    "Floor manager",
+    "Jill Rees-Heaver"
+   ],
+   [
+    "VT operator",
+    "Tim Huish"
+   ],
+   [
+    "Dubbing mixer",
+    "Dave McGrath"
+   ],
+   [
+    "Lighting cameraman",
+    "Geoff Glover"
+   ],
+   [
+    "Boom operator",
+    "Louise Machin"
+   ],
+   [
+    "Ultimatte",
+    "Eddie Winkler"
+   ],
+   [
+    "Assistant studio hand",
+    "Mark Mayhew"
+   ],
+   [
+    "Props",
+    "Jess Monks"
+   ],
+   [
+    "Producer",
+    "Robert Charde"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Lisa Davis"
+   ],
+   [
+    "Animator",
+    "Andrew Levin"
+   ],
+   [
+    "Assistant animator",
+    "Richard Stiehm"
+   ]
+  ]
+ },
+ "whats-that-sound": {
+  "list": [
+   [
+    "Created by",
+    "Traci Paige Johnson, Todd Kessler, Angela C. Santomero"
+   ],
+   [
+    "Produced & directed by",
+    "John Rowe"
+   ],
+   [
+    "Starring",
+    "Kevin Duala"
+   ],
+   [
+    "Character voices",
+    "Kara Tritton"
+   ],
+   [
+    "Voice of Blue",
+    "Traci Paige Johnson"
+   ],
+   [
+    "Executive producer",
+    "Todd Kessler"
+   ],
+   [
+    "Line producer",
+    "Gill Slaven"
+   ],
+   [
+    "Script supervisor",
+    "Sue Kendall"
+   ],
+   [
+    "Editor",
+    "Ralston Humble"
+   ],
+   [
+    "Co-producer / technical advisor",
+    "Robert M. Charde"
+   ],
+   [
+    "Co-producer",
+    "Sarah Chumsky"
+   ],
+   [
+    "Production manager",
+    "Leslie Freeman"
+   ],
+   [
+    "Prop maker",
+    "Alison McHaffie, Lisa Davis"
+   ],
+   [
+    "Editor / animator",
+    "K. O'Reilly"
+   ],
+   [
+    "Supervising producer",
+    "Jennifer Twomey-Perello"
+   ],
+   [
+    "Director, research & development",
+    "Dr. Alice Wilder"
+   ]
+  ]
+ }
+}

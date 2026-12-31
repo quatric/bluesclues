@@ -1371,6 +1371,104 @@
    "at": 1333
   }
  ],
+ "blues-senses": [
+  {
+   "src": "/art/blues-senses/uk1.webp",
+   "w": 719,
+   "h": 540,
+   "at": 147
+  },
+  {
+   "src": "/art/blues-senses/uk2.webp",
+   "w": 719,
+   "h": 540,
+   "at": 208
+  },
+  {
+   "src": "/art/blues-senses/uk3.webp",
+   "w": 719,
+   "h": 540,
+   "at": 273
+  },
+  {
+   "src": "/art/blues-senses/uk4.webp",
+   "w": 719,
+   "h": 540,
+   "at": 370
+  },
+  {
+   "src": "/art/blues-senses/uk5.webp",
+   "w": 719,
+   "h": 540,
+   "at": 439
+  },
+  {
+   "src": "/art/blues-senses/uk6.webp",
+   "w": 719,
+   "h": 540,
+   "at": 535
+  },
+  {
+   "src": "/art/blues-senses/uk7.webp",
+   "w": 719,
+   "h": 540,
+   "at": 602
+  },
+  {
+   "src": "/art/blues-senses/uk8.webp",
+   "w": 719,
+   "h": 540,
+   "at": 692
+  },
+  {
+   "src": "/art/blues-senses/uk9.webp",
+   "w": 719,
+   "h": 540,
+   "at": 774
+  },
+  {
+   "src": "/art/blues-senses/uk10.webp",
+   "w": 719,
+   "h": 540,
+   "at": 868
+  },
+  {
+   "src": "/art/blues-senses/uk11.webp",
+   "w": 719,
+   "h": 540,
+   "at": 917
+  },
+  {
+   "src": "/art/blues-senses/uk12.webp",
+   "w": 719,
+   "h": 540,
+   "at": 955
+  },
+  {
+   "src": "/art/blues-senses/uk13.webp",
+   "w": 719,
+   "h": 540,
+   "at": 1006
+  },
+  {
+   "src": "/art/blues-senses/uk14.webp",
+   "w": 719,
+   "h": 540,
+   "at": 1107
+  },
+  {
+   "src": "/art/blues-senses/uk15.webp",
+   "w": 719,
+   "h": 540,
+   "at": 1170
+  },
+  {
+   "src": "/art/blues-senses/uk16.webp",
+   "w": 719,
+   "h": 540,
+   "at": 1266
+  }
+ ],
  "what-does-blue-want-to-make-out-of-recycled-things": [
   {
    "src": "/art/what-does-blue-want-to-make-out-of-recycled-things/uk1.webp",
@@ -3907,6 +4005,104 @@
    "at": 1338
   }
  ],
+ "prehistoric-blue": [
+  {
+   "src": "/art/prehistoric-blue/uk1.webp",
+   "w": 673,
+   "h": 540,
+   "at": 64
+  },
+  {
+   "src": "/art/prehistoric-blue/uk2.webp",
+   "w": 673,
+   "h": 540,
+   "at": 119
+  },
+  {
+   "src": "/art/prehistoric-blue/uk3.webp",
+   "w": 673,
+   "h": 540,
+   "at": 165
+  },
+  {
+   "src": "/art/prehistoric-blue/uk4.webp",
+   "w": 673,
+   "h": 540,
+   "at": 223
+  },
+  {
+   "src": "/art/prehistoric-blue/uk5.webp",
+   "w": 673,
+   "h": 540,
+   "at": 325
+  },
+  {
+   "src": "/art/prehistoric-blue/uk6.webp",
+   "w": 673,
+   "h": 540,
+   "at": 372
+  },
+  {
+   "src": "/art/prehistoric-blue/uk7.webp",
+   "w": 673,
+   "h": 540,
+   "at": 516
+  },
+  {
+   "src": "/art/prehistoric-blue/uk8.webp",
+   "w": 673,
+   "h": 540,
+   "at": 625
+  },
+  {
+   "src": "/art/prehistoric-blue/uk9.webp",
+   "w": 673,
+   "h": 540,
+   "at": 693
+  },
+  {
+   "src": "/art/prehistoric-blue/uk10.webp",
+   "w": 673,
+   "h": 540,
+   "at": 771
+  },
+  {
+   "src": "/art/prehistoric-blue/uk11.webp",
+   "w": 673,
+   "h": 540,
+   "at": 863
+  },
+  {
+   "src": "/art/prehistoric-blue/uk12.webp",
+   "w": 673,
+   "h": 540,
+   "at": 926
+  },
+  {
+   "src": "/art/prehistoric-blue/uk13.webp",
+   "w": 673,
+   "h": 540,
+   "at": 980
+  },
+  {
+   "src": "/art/prehistoric-blue/uk14.webp",
+   "w": 673,
+   "h": 540,
+   "at": 1149
+  },
+  {
+   "src": "/art/prehistoric-blue/uk15.webp",
+   "w": 673,
+   "h": 540,
+   "at": 1206
+  },
+  {
+   "src": "/art/prehistoric-blue/uk16.webp",
+   "w": 673,
+   "h": 540,
+   "at": 1332
+  }
+ ],
  "the-wrong-shirt": [
   {
    "src": "/art/the-wrong-shirt/uk1.webp",
@@ -4881,6 +5077,300 @@
    "at": 1332
   }
  ],
+ "the-babys-here": [
+  {
+   "src": "/art/the-babys-here/uk1.webp",
+   "w": 628,
+   "h": 472,
+   "at": 63
+  },
+  {
+   "src": "/art/the-babys-here/uk2.webp",
+   "w": 628,
+   "h": 472,
+   "at": 125
+  },
+  {
+   "src": "/art/the-babys-here/uk3.webp",
+   "w": 628,
+   "h": 472,
+   "at": 180
+  },
+  {
+   "src": "/art/the-babys-here/uk4.webp",
+   "w": 628,
+   "h": 472,
+   "at": 341
+  },
+  {
+   "src": "/art/the-babys-here/uk5.webp",
+   "w": 628,
+   "h": 472,
+   "at": 393
+  },
+  {
+   "src": "/art/the-babys-here/uk6.webp",
+   "w": 628,
+   "h": 472,
+   "at": 535
+  },
+  {
+   "src": "/art/the-babys-here/uk7.webp",
+   "w": 628,
+   "h": 472,
+   "at": 592
+  },
+  {
+   "src": "/art/the-babys-here/uk8.webp",
+   "w": 628,
+   "h": 472,
+   "at": 628
+  },
+  {
+   "src": "/art/the-babys-here/uk9.webp",
+   "w": 628,
+   "h": 472,
+   "at": 703
+  },
+  {
+   "src": "/art/the-babys-here/uk10.webp",
+   "w": 628,
+   "h": 472,
+   "at": 776
+  },
+  {
+   "src": "/art/the-babys-here/uk11.webp",
+   "w": 628,
+   "h": 472,
+   "at": 873
+  },
+  {
+   "src": "/art/the-babys-here/uk12.webp",
+   "w": 628,
+   "h": 472,
+   "at": 960
+  },
+  {
+   "src": "/art/the-babys-here/uk13.webp",
+   "w": 628,
+   "h": 472,
+   "at": 1065
+  },
+  {
+   "src": "/art/the-babys-here/uk14.webp",
+   "w": 628,
+   "h": 472,
+   "at": 1145
+  },
+  {
+   "src": "/art/the-babys-here/uk15.webp",
+   "w": 628,
+   "h": 472,
+   "at": 1189
+  },
+  {
+   "src": "/art/the-babys-here/uk16.webp",
+   "w": 628,
+   "h": 472,
+   "at": 1342
+  }
+ ],
+ "making-changes": [
+  {
+   "src": "/art/making-changes/uk1.webp",
+   "w": 673,
+   "h": 540,
+   "at": 73
+  },
+  {
+   "src": "/art/making-changes/uk2.webp",
+   "w": 673,
+   "h": 540,
+   "at": 205
+  },
+  {
+   "src": "/art/making-changes/uk3.webp",
+   "w": 673,
+   "h": 540,
+   "at": 254
+  },
+  {
+   "src": "/art/making-changes/uk4.webp",
+   "w": 673,
+   "h": 540,
+   "at": 370
+  },
+  {
+   "src": "/art/making-changes/uk5.webp",
+   "w": 673,
+   "h": 540,
+   "at": 422
+  },
+  {
+   "src": "/art/making-changes/uk6.webp",
+   "w": 673,
+   "h": 540,
+   "at": 493
+  },
+  {
+   "src": "/art/making-changes/uk7.webp",
+   "w": 673,
+   "h": 540,
+   "at": 553
+  },
+  {
+   "src": "/art/making-changes/uk8.webp",
+   "w": 673,
+   "h": 540,
+   "at": 604
+  },
+  {
+   "src": "/art/making-changes/uk9.webp",
+   "w": 673,
+   "h": 540,
+   "at": 688
+  },
+  {
+   "src": "/art/making-changes/uk10.webp",
+   "w": 673,
+   "h": 540,
+   "at": 852
+  },
+  {
+   "src": "/art/making-changes/uk11.webp",
+   "w": 673,
+   "h": 540,
+   "at": 922
+  },
+  {
+   "src": "/art/making-changes/uk12.webp",
+   "w": 673,
+   "h": 540,
+   "at": 971
+  },
+  {
+   "src": "/art/making-changes/uk13.webp",
+   "w": 673,
+   "h": 540,
+   "at": 1043
+  },
+  {
+   "src": "/art/making-changes/uk14.webp",
+   "w": 673,
+   "h": 540,
+   "at": 1154
+  },
+  {
+   "src": "/art/making-changes/uk15.webp",
+   "w": 673,
+   "h": 540,
+   "at": 1262
+  },
+  {
+   "src": "/art/making-changes/uk16.webp",
+   "w": 673,
+   "h": 540,
+   "at": 1326
+  }
+ ],
+ "bugs": [
+  {
+   "src": "/art/bugs/uk1.webp",
+   "w": 673,
+   "h": 540,
+   "at": 65
+  },
+  {
+   "src": "/art/bugs/uk2.webp",
+   "w": 673,
+   "h": 540,
+   "at": 106
+  },
+  {
+   "src": "/art/bugs/uk3.webp",
+   "w": 673,
+   "h": 540,
+   "at": 171
+  },
+  {
+   "src": "/art/bugs/uk4.webp",
+   "w": 673,
+   "h": 540,
+   "at": 251
+  },
+  {
+   "src": "/art/bugs/uk5.webp",
+   "w": 673,
+   "h": 540,
+   "at": 316
+  },
+  {
+   "src": "/art/bugs/uk6.webp",
+   "w": 673,
+   "h": 540,
+   "at": 462
+  },
+  {
+   "src": "/art/bugs/uk7.webp",
+   "w": 673,
+   "h": 540,
+   "at": 552
+  },
+  {
+   "src": "/art/bugs/uk8.webp",
+   "w": 673,
+   "h": 540,
+   "at": 622
+  },
+  {
+   "src": "/art/bugs/uk9.webp",
+   "w": 673,
+   "h": 540,
+   "at": 716
+  },
+  {
+   "src": "/art/bugs/uk10.webp",
+   "w": 673,
+   "h": 540,
+   "at": 816
+  },
+  {
+   "src": "/art/bugs/uk11.webp",
+   "w": 673,
+   "h": 540,
+   "at": 959
+  },
+  {
+   "src": "/art/bugs/uk12.webp",
+   "w": 673,
+   "h": 540,
+   "at": 1031
+  },
+  {
+   "src": "/art/bugs/uk13.webp",
+   "w": 673,
+   "h": 540,
+   "at": 1084
+  },
+  {
+   "src": "/art/bugs/uk14.webp",
+   "w": 673,
+   "h": 540,
+   "at": 1151
+  },
+  {
+   "src": "/art/bugs/uk15.webp",
+   "w": 673,
+   "h": 540,
+   "at": 1271
+  },
+  {
+   "src": "/art/bugs/uk16.webp",
+   "w": 673,
+   "h": 540,
+   "at": 1338
+  }
+ ],
  "un-d-a-con-plum": [
   {
    "src": "/art/un-d-a-con-plum/uk1.webp",
@@ -5271,6 +5761,104 @@
    "w": 628,
    "h": 472,
    "at": 1364
+  }
+ ],
+ "blues-backyard-ballgame-bonanza": [
+  {
+   "src": "/art/blues-backyard-ballgame-bonanza/uk1.webp",
+   "w": 628,
+   "h": 472,
+   "at": 64
+  },
+  {
+   "src": "/art/blues-backyard-ballgame-bonanza/uk2.webp",
+   "w": 628,
+   "h": 472,
+   "at": 155
+  },
+  {
+   "src": "/art/blues-backyard-ballgame-bonanza/uk3.webp",
+   "w": 628,
+   "h": 472,
+   "at": 209
+  },
+  {
+   "src": "/art/blues-backyard-ballgame-bonanza/uk4.webp",
+   "w": 628,
+   "h": 472,
+   "at": 294
+  },
+  {
+   "src": "/art/blues-backyard-ballgame-bonanza/uk5.webp",
+   "w": 628,
+   "h": 472,
+   "at": 396
+  },
+  {
+   "src": "/art/blues-backyard-ballgame-bonanza/uk6.webp",
+   "w": 628,
+   "h": 472,
+   "at": 468
+  },
+  {
+   "src": "/art/blues-backyard-ballgame-bonanza/uk7.webp",
+   "w": 628,
+   "h": 472,
+   "at": 549
+  },
+  {
+   "src": "/art/blues-backyard-ballgame-bonanza/uk8.webp",
+   "w": 628,
+   "h": 472,
+   "at": 616
+  },
+  {
+   "src": "/art/blues-backyard-ballgame-bonanza/uk9.webp",
+   "w": 628,
+   "h": 472,
+   "at": 699
+  },
+  {
+   "src": "/art/blues-backyard-ballgame-bonanza/uk10.webp",
+   "w": 628,
+   "h": 472,
+   "at": 894
+  },
+  {
+   "src": "/art/blues-backyard-ballgame-bonanza/uk11.webp",
+   "w": 628,
+   "h": 472,
+   "at": 1030
+  },
+  {
+   "src": "/art/blues-backyard-ballgame-bonanza/uk12.webp",
+   "w": 628,
+   "h": 472,
+   "at": 1088
+  },
+  {
+   "src": "/art/blues-backyard-ballgame-bonanza/uk13.webp",
+   "w": 628,
+   "h": 472,
+   "at": 1180
+  },
+  {
+   "src": "/art/blues-backyard-ballgame-bonanza/uk14.webp",
+   "w": 628,
+   "h": 472,
+   "at": 1224
+  },
+  {
+   "src": "/art/blues-backyard-ballgame-bonanza/uk15.webp",
+   "w": 628,
+   "h": 472,
+   "at": 1264
+  },
+  {
+   "src": "/art/blues-backyard-ballgame-bonanza/uk16.webp",
+   "w": 628,
+   "h": 472,
+   "at": 1336
   }
  ],
  "lets-plant": [
@@ -5953,6 +6541,104 @@
    "at": 1303
   }
  ],
+ "im-so-happy": [
+  {
+   "src": "/art/im-so-happy/uk1.webp",
+   "w": 628,
+   "h": 472,
+   "at": 60
+  },
+  {
+   "src": "/art/im-so-happy/uk2.webp",
+   "w": 628,
+   "h": 472,
+   "at": 207
+  },
+  {
+   "src": "/art/im-so-happy/uk3.webp",
+   "w": 628,
+   "h": 472,
+   "at": 248
+  },
+  {
+   "src": "/art/im-so-happy/uk4.webp",
+   "w": 628,
+   "h": 472,
+   "at": 298
+  },
+  {
+   "src": "/art/im-so-happy/uk5.webp",
+   "w": 628,
+   "h": 472,
+   "at": 404
+  },
+  {
+   "src": "/art/im-so-happy/uk6.webp",
+   "w": 628,
+   "h": 472,
+   "at": 446
+  },
+  {
+   "src": "/art/im-so-happy/uk7.webp",
+   "w": 628,
+   "h": 472,
+   "at": 484
+  },
+  {
+   "src": "/art/im-so-happy/uk8.webp",
+   "w": 628,
+   "h": 472,
+   "at": 548
+  },
+  {
+   "src": "/art/im-so-happy/uk9.webp",
+   "w": 628,
+   "h": 472,
+   "at": 596
+  },
+  {
+   "src": "/art/im-so-happy/uk10.webp",
+   "w": 628,
+   "h": 472,
+   "at": 639
+  },
+  {
+   "src": "/art/im-so-happy/uk11.webp",
+   "w": 628,
+   "h": 472,
+   "at": 839
+  },
+  {
+   "src": "/art/im-so-happy/uk12.webp",
+   "w": 628,
+   "h": 472,
+   "at": 911
+  },
+  {
+   "src": "/art/im-so-happy/uk13.webp",
+   "w": 628,
+   "h": 472,
+   "at": 978
+  },
+  {
+   "src": "/art/im-so-happy/uk14.webp",
+   "w": 628,
+   "h": 472,
+   "at": 1067
+  },
+  {
+   "src": "/art/im-so-happy/uk15.webp",
+   "w": 628,
+   "h": 472,
+   "at": 1123
+  },
+  {
+   "src": "/art/im-so-happy/uk16.webp",
+   "w": 628,
+   "h": 472,
+   "at": 1182
+  }
+ ],
  "shape-searchers": [
   {
    "src": "/art/shape-searchers/uk1.webp",
@@ -6245,6 +6931,98 @@
    "w": 468,
    "h": 352,
    "at": 1349
+  }
+ ],
+ "something-to-do-blue": [
+  {
+   "src": "/art/something-to-do-blue/uk1.webp",
+   "w": 628,
+   "h": 472,
+   "at": 73
+  },
+  {
+   "src": "/art/something-to-do-blue/uk2.webp",
+   "w": 628,
+   "h": 472,
+   "at": 142
+  },
+  {
+   "src": "/art/something-to-do-blue/uk3.webp",
+   "w": 628,
+   "h": 472,
+   "at": 198
+  },
+  {
+   "src": "/art/something-to-do-blue/uk4.webp",
+   "w": 628,
+   "h": 472,
+   "at": 442
+  },
+  {
+   "src": "/art/something-to-do-blue/uk5.webp",
+   "w": 628,
+   "h": 472,
+   "at": 477
+  },
+  {
+   "src": "/art/something-to-do-blue/uk6.webp",
+   "w": 628,
+   "h": 472,
+   "at": 522
+  },
+  {
+   "src": "/art/something-to-do-blue/uk7.webp",
+   "w": 628,
+   "h": 472,
+   "at": 571
+  },
+  {
+   "src": "/art/something-to-do-blue/uk8.webp",
+   "w": 628,
+   "h": 472,
+   "at": 634
+  },
+  {
+   "src": "/art/something-to-do-blue/uk9.webp",
+   "w": 628,
+   "h": 472,
+   "at": 687
+  },
+  {
+   "src": "/art/something-to-do-blue/uk10.webp",
+   "w": 628,
+   "h": 472,
+   "at": 800
+  },
+  {
+   "src": "/art/something-to-do-blue/uk12.webp",
+   "w": 628,
+   "h": 472,
+   "at": 950
+  },
+  {
+   "src": "/art/something-to-do-blue/uk13.webp",
+   "w": 628,
+   "h": 472,
+   "at": 1113
+  },
+  {
+   "src": "/art/something-to-do-blue/uk14.webp",
+   "w": 628,
+   "h": 472,
+   "at": 1167
+  },
+  {
+   "src": "/art/something-to-do-blue/uk15.webp",
+   "w": 628,
+   "h": 472,
+   "at": 1288
+  },
+  {
+   "src": "/art/something-to-do-blue/uk16.webp",
+   "w": 628,
+   "h": 472,
+   "at": 1334
   }
  ]
 }
