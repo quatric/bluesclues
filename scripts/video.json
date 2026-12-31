@@ -490,41 +490,47 @@
  },
  "blues-big-musical": {
   "clue1": {
-   "file": "Blue's Clues/dvd/Blues.Clues.S03E19.Blues.Big.Musical.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
-   "time": 3403.7,
+   "file": "Blue's Clues/Blues.Big.Musical.Movie.2000.480p.AMZN.WEB-DL.DDP2.0.H.264-.mkv",
+   "time": 3341.205,
    "box": [
-    69,
     48,
-    213,
-    176
+    45,
+    182,
+    177
    ],
    "cut": "wall"
   },
   "clue2": {
-   "file": "Blue's Clues/dvd/Blues.Clues.S03E19.Blues.Big.Musical.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
-   "time": 3401.698,
+   "file": "Blue's Clues/Blues.Big.Musical.Movie.2000.480p.AMZN.WEB-DL.DDP2.0.H.264-.mkv",
+   "time": 3339.136,
    "box": [
-    319,
-    42,
-    418,
-    113
+    281,
+    38,
+    374,
+    112
    ],
    "cut": "wall"
   },
   "clue3": {
-   "file": "Blue's Clues/dvd/Blues.Clues.S03E19.Blues.Big.Musical.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
-   "time": 3405.702,
+   "file": "Blue's Clues/Blues.Big.Musical.Movie.2000.480p.AMZN.WEB-DL.DDP2.0.H.264-.mkv",
+   "time": 3343.173,
    "box": [
-    519,
-    68,
-    654,
+    468,
+    65,
+    594,
     162
    ],
    "cut": "wall"
   },
   "answer": {
-   "file": "Blue's Clues/dvd/Blues.Clues.S03E19.Blues.Big.Musical.480i.DVDRip.DD2.0.MPEG-AndreMor.mkv",
-   "time": 3407.704
+   "file": "Blue's Clues/Blues.Big.Musical.Movie.2000.480p.AMZN.WEB-DL.DDP2.0.H.264-.mkv",
+   "time": 3344.842,
+   "box": [
+    2,
+    0,
+    630,
+    478
+   ]
   }
  },
  "snack-time": {
@@ -9269,8 +9275,14 @@
  },
  "100th-episode-celebration": {
   "answer": {
-   "file": "Blue's Clues/apple/S05e05 - Blue's Clues 100th Episode Celebration.mp4",
-   "time": 1071.0
+   "file": "Blue's Clues/Amazon Prime (Paramount+ USA)/Season 5/Blues.Clues.S05E05.Blues.Clues.100.100th.Episode.Celebration.576p.AMZN.WEB-DL.DDP2.0.x264-AndreMor.mp4",
+   "time": 1078.444,
+   "box": [
+    15,
+    3,
+    626,
+    469
+   ]
   }
  }
 }

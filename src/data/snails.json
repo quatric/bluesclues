@@ -2,20 +2,20 @@
  "100th-episode-celebration": [
   {
    "src": "/art/100th-episode-celebration/snail1.webp",
-   "w": 638,
-   "h": 490,
+   "w": 616,
+   "h": 469,
    "caption": "Behind the picket fence"
   },
   {
    "src": "/art/100th-episode-celebration/snail2.webp",
-   "w": 638,
-   "h": 490,
+   "w": 616,
+   "h": 469,
    "caption": "Under the beach umbrella"
   },
   {
    "src": "/art/100th-episode-celebration/snail3.webp",
-   "w": 640,
-   "h": 490,
+   "w": 627,
+   "h": 476,
    "caption": "Behind the right side of the Thinking Chair"
   }
  ],
@@ -458,20 +458,20 @@
  "blues-big-musical": [
   {
    "src": "/art/blues-big-musical/snail1.webp",
-   "w": 624,
-   "h": 476,
+   "w": 640,
+   "h": 480,
    "n": 0
   },
   {
    "src": "/art/blues-big-musical/snail2.webp",
-   "w": 629,
-   "h": 476,
+   "w": 640,
+   "h": 480,
    "caption": "Watching the music show from the audience"
   },
   {
    "src": "/art/blues-big-musical/snail3.webp",
-   "w": 628,
-   "h": 476,
+   "w": 640,
+   "h": 480,
    "n": 2
   }
  ],
@@ -3374,7 +3374,7 @@
    "src": "/art/you-happy-birthday-sage-ginger/snail1.webp",
    "w": 640,
    "h": 359,
-   "caption": "On the pink frosting hill"
+   "caption": "Riding a bubble by the pink frosting hill"
   }
  ],
  "you-hide-and-seek-with-blue": [

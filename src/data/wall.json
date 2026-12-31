@@ -3,47 +3,47 @@
   "picture": [
    {
     "src": "/art/100th-episode-celebration/picture1.webp",
-    "w": 176,
-    "h": 154
+    "w": 170,
+    "h": 149
    },
    {
     "src": "/art/100th-episode-celebration/picture2.webp",
-    "w": 166,
-    "h": 146
+    "w": 160,
+    "h": 139
    },
    {
     "src": "/art/100th-episode-celebration/picture3.webp",
-    "w": 165,
-    "h": 145
+    "w": 158,
+    "h": 139
    }
   ],
   "bedroom": [
    {
     "src": "/art/100th-episode-celebration/bedroom1.webp",
-    "w": 169,
-    "h": 165
+    "w": 162,
+    "h": 157
    },
    {
     "src": "/art/100th-episode-celebration/bedroom2.webp",
-    "w": 168,
-    "h": 163
+    "w": 162,
+    "h": 156
    }
   ],
   "felt": [
    {
     "src": "/art/100th-episode-celebration/felt1.webp",
-    "w": 144,
-    "h": 116
+    "w": 138,
+    "h": 111
    },
    {
     "src": "/art/100th-episode-celebration/felt2.webp",
-    "w": 147,
-    "h": 117
+    "w": 140,
+    "h": 113
    },
    {
     "src": "/art/100th-episode-celebration/felt3.webp",
-    "w": 168,
-    "h": 136
+    "w": 161,
+    "h": 130
    }
   ]
  },
@@ -875,26 +875,21 @@
   "felt": [
    {
     "src": "/art/blues-big-musical/felt1.webp",
-    "w": 182,
-    "h": 131
+    "w": 169,
+    "h": 136
    }
   ],
   "picture": [
    {
     "src": "/art/blues-big-musical/picture1.webp",
-    "w": 177,
-    "h": 138
-   },
-   {
-    "src": "/art/blues-big-musical/picture2.webp",
-    "w": 178,
-    "h": 138
+    "w": 165,
+    "h": 143
    }
   ],
   "fridge": [
    {
     "src": "/art/blues-big-musical/fridge1.webp",
-    "w": 309,
+    "w": 314,
     "h": 440
    }
   ],
@@ -902,7 +897,7 @@
    {
     "src": "/art/blues-big-musical/skidoo1.webp",
     "w": 440,
-    "h": 335
+    "h": 330
    }
   ]
  },
